@@ -1,0 +1,47 @@
+name = "Phonon-Nano"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from Fermion Research."
+checked = "2026-12-22"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano"
+released = "2026-12-10"
+openWeights = true
+weights = "https://huggingface.co/FermionResearch/Phonon-Nano"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 1
+codes = ["en"]
+source = "https://huggingface.co/FermionResearch/Phonon-Nano"
+
+[onDevice]
+note = "Runs in the browser; 8.4 MB."
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+
+[undocumented]
+price = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+language = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+languages = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+keyterms = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+prompt = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+useMultiChannel = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+languageDetection = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+codeSwitching = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+confidence = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+interimResults = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+turnDetection = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+diarize = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+numSpeakers = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+diarizationThreshold = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+noVerbatim = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+tagAudioEvents = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+entityDetection = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+entityRedaction = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+entityRedactionMode = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+numbersFormat = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+translation = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+
+[features.timestampGranularities]
+values = ["word", "segment"]
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"

@@ -8,7 +8,7 @@ source = "artificial-analysis-tts"
 released = "2026-08-23"
 openWeights = true
 weights = "https://huggingface.co/BreezeBlue/Breeze-TTS-2"
-synced = ["model", "released", "openWeights", "weights", "languages", "price"]
+synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
 count = 2
@@ -16,6 +16,65 @@ codes = ["en", "zh"]
 source = "https://huggingface.co/BreezeBlue/Breeze-TTS-2"
 
 [price]
-amount = 34
+amount = 30
 unit = "million_characters"
-source = "artificial-analysis-tts"
+official = "$3 per 10,000 credits, 1 credit per 10 characters"
+note = "Chinese, Japanese and Korean characters count twice."
+source = "https://docs.breezeblue.ai/concepts/pricing"
+
+[undocumented]
+pronunciation = "https://huggingface.co/BreezeBlue/Breeze-TTS-2"
+ssml = "https://huggingface.co/BreezeBlue/Breeze-TTS-2"
+
+[features.voice]
+field = { path = "voice_id" }
+source = "https://docs.breezeblue.ai/api-reference/text-to-speech/convert-text-to-speech"
+
+[features.language]
+field = { path = "language_code" }
+source = "https://docs.breezeblue.ai/api-reference/text-to-speech/convert-text-to-speech"
+
+[features.speed]
+field = { path = "voice_settings.speed" }
+source = "https://docs.breezeblue.ai/guides/text-to-speech"
+
+[features.instructions]
+field = { path = "instructions" }
+source = "https://docs.breezeblue.ai/api-reference/text-to-speech/convert-text-to-speech"
+
+[features.emotion]
+field = { path = "text" }
+source = "https://docs.breezeblue.ai/guides/text-to-speech"
+
+[features.voiceCloning]
+field = { path = "reference_audio" }
+source = "https://docs.breezeblue.ai/api-reference/voice-previews/create-clone-preview"
+
+[features.timestamps]
+source = "https://docs.breezeblue.ai/api-reference/text-to-speech/convert-with-timestamps"
+
+[features.stream]
+source = "https://docs.breezeblue.ai/concepts/streaming"
+
+[features.outputFormat]
+field = { path = "output_format" }
+source = "https://docs.breezeblue.ai/concepts/output-format"
+
+[features.sampleRate]
+field = { path = "output_format" }
+source = "https://docs.breezeblue.ai/concepts/output-format"
+
+[features.seed]
+field = { path = "seed" }
+source = "https://huggingface.co/BreezeBlue/Breeze-TTS-2/raw/main/README.md"
+
+[features.voiceDesign]
+field = { path = "voice_description" }
+source = "https://docs.breezeblue.ai/api-reference/voice-previews/create-design-previews"
+
+[features.multiSpeaker]
+supported = false
+source = "https://docs.breezeblue.ai/guides/text-to-speech"
+
+[features.streamInput]
+source = "https://docs.breezeblue.ai/concepts/streaming"

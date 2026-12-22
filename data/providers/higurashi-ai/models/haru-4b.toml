@@ -5,12 +5,43 @@ status = "ga"
 description = "Open weights speech to speech model from Higurashi AI."
 checked = "2026-12-22"
 source = "https://huggingface.co/higurashi-ai/Haru-4B"
-released = "2026-11-12"
+released = "2026-11-13"
 openWeights = true
 weights = "https://huggingface.co/higurashi-ai/Haru-4B"
-synced = ["model", "released", "openWeights", "weights", "languages"]
+synced = ["model", "openWeights", "weights", "languages"]
 
 [languages]
 count = 9
 codes = ["en", "es", "pt", "de", "fr", "zh", "ja", "ru", "ko"]
 source = "https://huggingface.co/higurashi-ai/Haru-4B"
+
+[undocumented]
+price = "https://huggingface.co/higurashi-ai/Haru-4B"
+interruption = "https://raw.githubusercontent.com/higurashi-ai/Haru/main/README.md"
+turnDetection = "https://raw.githubusercontent.com/higurashi-ai/Haru/main/README.md"
+tools = "https://raw.githubusercontent.com/higurashi-ai/Haru/main/README.md"
+language = "https://huggingface.co/higurashi-ai/Haru-4B"
+inputTranscript = "https://huggingface.co/higurashi-ai/Haru-4B"
+imageInput = "https://huggingface.co/higurashi-ai/Haru-4B"
+reasoning = "https://huggingface.co/higurashi-ai/Haru-4B"
+translation = "https://huggingface.co/higurashi-ai/Haru-4B"
+webrtc = "https://huggingface.co/higurashi-ai/Haru-4B"
+sip = "https://huggingface.co/higurashi-ai/Haru-4B"
+sessionResume = "https://huggingface.co/higurashi-ai/Haru-4B"
+
+[features.fullDuplex]
+source = "https://raw.githubusercontent.com/higurashi-ai/Haru/main/README.md"
+
+[features.instructions]
+field = { path = "system_prompt" }
+source = "https://raw.githubusercontent.com/higurashi-ai/Haru/main/README.md"
+
+[features.voice]
+field = { path = "reference" }
+source = "https://raw.githubusercontent.com/higurashi-ai/Haru/main/README.md"
+
+[features.voiceCloning]
+source = "https://raw.githubusercontent.com/higurashi-ai/Haru/main/README.md"
+
+[features.outputTranscript]
+source = "https://raw.githubusercontent.com/higurashi-ai/Haru/main/README.md"

@@ -14,3 +14,44 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 1
 codes = ["en"]
 source = "https://huggingface.co/nari-labs/Dia-1.6B"
+
+[undocumented]
+price = "https://huggingface.co/nari-labs/Dia-1.6B"
+language = "https://huggingface.co/nari-labs/Dia-1.6B"
+speed = "https://huggingface.co/nari-labs/Dia-1.6B"
+instructions = "https://huggingface.co/nari-labs/Dia-1.6B"
+timestamps = "https://huggingface.co/nari-labs/Dia-1.6B"
+stream = "https://huggingface.co/nari-labs/Dia-1.6B"
+pronunciation = "https://huggingface.co/nari-labs/Dia-1.6B"
+voiceDesign = "https://huggingface.co/nari-labs/Dia-1.6B"
+streamInput = "https://huggingface.co/nari-labs/Dia-1.6B"
+ssml = "https://huggingface.co/nari-labs/Dia-1.6B"
+
+[features.sampleRate]
+values = ["44100"]
+always = true
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+
+[features.voice]
+field = { syntax = "audio prompt with its transcript before the generation text" }
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+
+[features.emotion]
+field = { syntax = "condition the output on an audio prompt" }
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+
+[features.voiceCloning]
+field = { syntax = "audio prompt and its transcript before the generation text" }
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+
+[features.outputFormat]
+field = { syntax = "save generated output to an .mp3 filename" }
+source = "https://raw.githubusercontent.com/nari-labs/dia/main/README.md"
+
+[features.seed]
+field = { syntax = "set the random seed before generation" }
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+
+[features.multiSpeaker]
+field = { syntax = "alternate [S1] and [S2] tags in the input text" }
+source = "https://huggingface.co/nari-labs/Dia-1.6B"

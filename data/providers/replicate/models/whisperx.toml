@@ -29,6 +29,7 @@ codeSwitching = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
 confidence = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
 interimResults = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
 turnDetection = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+languageCount = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 
 [features.language]
 field = { path = "language" }

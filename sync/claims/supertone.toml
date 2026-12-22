@@ -1,0 +1,109 @@
+provider = "supertone"
+
+[[claims]]
+models = ["supertonic-3"]
+field = "voiceCloning"
+source = "https://raw.githubusercontent.com/supertone-inc/supertonic/main/README.md"
+quote = "This open-weight repository focuses on fixed-voice, local TTS and does not include an official voice-cloning pipeline."
+value = { supported = false }
+
+[[claims]]
+models = ["supertonic-3"]
+field = "sampleRate"
+source = "https://raw.githubusercontent.com/supertone-inc/supertonic/main/README.md"
+quote = "Outputs 44.1kHz 16-bit WAV files"
+value = { values = ["44100"], always = true }
+
+[[claims]]
+models = ["supertonic-3"]
+field = "outputFormat"
+source = "https://raw.githubusercontent.com/supertone-inc/supertonic/main/README.md"
+quote = "Outputs 44.1kHz 16-bit WAV files"
+value = { values = ["wav"], always = true }
+
+[[claims]]
+models = ["supertonic-3"]
+field = "price"
+source = "https://huggingface.co/Supertone/supertonic-3"
+documented = false
+
+[[claims]]
+models = ["supertonic-3"]
+field = "voice"
+source = "https://huggingface.co/Supertone/supertonic-3"
+quote = "style = tts.get_voice_style(voice_name=\"M1\")"
+value = { field = { path = "voice_style" }, note = "Choose the preset by name with get_voice_style(voice_name=...)." }
+
+[[claims]]
+models = ["supertonic-3"]
+field = "language"
+source = "https://huggingface.co/Supertone/supertonic-3"
+quote = "wav, duration = tts.synthesize(text, voice_style=style, lang=\"en\" )"
+value = { field = { path = "lang" } }
+
+[[claims]]
+models = ["supertonic-3"]
+field = "speed"
+source = "https://huggingface.co/Supertone/supertonic-3"
+documented = false
+
+[[claims]]
+models = ["supertonic-3"]
+field = "instructions"
+source = "https://huggingface.co/Supertone/supertonic-3"
+documented = false
+
+[[claims]]
+models = ["supertonic-3"]
+field = "emotion"
+source = "https://huggingface.co/Supertone/supertonic-3"
+quote = "Expression tags : supports simple tags such as <laugh> , <breath> , and <sigh> ."
+value = { field = { syntax = "insert expression tags such as <laugh>, <breath>, and <sigh> in text" } }
+
+[[claims]]
+models = ["supertonic-3"]
+field = "timestamps"
+source = "https://huggingface.co/Supertone/supertonic-3"
+documented = false
+
+[[claims]]
+models = ["supertonic-3"]
+field = "stream"
+source = "https://huggingface.co/Supertone/supertonic-3"
+documented = false
+
+[[claims]]
+models = ["supertonic-3"]
+field = "seed"
+source = "https://huggingface.co/Supertone/supertonic-3"
+documented = false
+
+[[claims]]
+models = ["supertonic-3"]
+field = "pronunciation"
+source = "https://huggingface.co/Supertone/supertonic-3"
+documented = false
+
+[[claims]]
+models = ["supertonic-3"]
+field = "voiceDesign"
+source = "https://huggingface.co/Supertone/supertonic-3"
+documented = false
+
+[[claims]]
+models = ["supertonic-3"]
+field = "multiSpeaker"
+source = "https://huggingface.co/Supertone/supertonic-3"
+documented = false
+
+[[claims]]
+models = ["supertonic-3"]
+field = "streamInput"
+source = "https://huggingface.co/Supertone/supertonic-3"
+documented = false
+
+[[claims]]
+models = ["supertonic-3"]
+field = "ssml"
+source = "https://huggingface.co/Supertone/supertonic-3"
+documented = false

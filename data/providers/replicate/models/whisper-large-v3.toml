@@ -30,6 +30,8 @@ numbersFormat = "https://replicate.com/openai/whisper/llms.txt"
 codeSwitching = "https://replicate.com/openai/whisper/llms.txt"
 interimResults = "https://replicate.com/openai/whisper/llms.txt"
 turnDetection = "https://replicate.com/openai/whisper/llms.txt"
+languageCount = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+confidence = "https://replicate.com/openai/whisper/llms.txt"
 
 [features.language]
 field = { path = "language" }

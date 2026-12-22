@@ -20,5 +20,35 @@ amount = 0.99
 unit = "million_characters"
 source = "https://openrouter.ai/hexgrad/kokoro-82m"
 
+[undocumented]
+outputFormat = "https://raw.githubusercontent.com/hexgrad/kokoro/main/README.md"
+instructions = "https://huggingface.co/hexgrad/Kokoro-82M"
+emotion = "https://huggingface.co/hexgrad/Kokoro-82M"
+voiceCloning = "https://huggingface.co/hexgrad/Kokoro-82M"
+timestamps = "https://huggingface.co/hexgrad/Kokoro-82M"
+stream = "https://huggingface.co/hexgrad/Kokoro-82M"
+seed = "https://huggingface.co/hexgrad/Kokoro-82M"
+voiceDesign = "https://huggingface.co/hexgrad/Kokoro-82M"
+multiSpeaker = "https://huggingface.co/hexgrad/Kokoro-82M"
+streamInput = "https://huggingface.co/hexgrad/Kokoro-82M"
+ssml = "https://huggingface.co/hexgrad/Kokoro-82M"
+
 [features.voice]
 source = "https://huggingface.co/hexgrad/Kokoro-82M/raw/main/README.md"
+
+[features.pronunciation]
+note = "Phonemes in the text, as [word](/phonemes/)."
+source = "https://raw.githubusercontent.com/hexgrad/kokoro/main/README.md"
+
+[features.sampleRate]
+values = ["24000"]
+always = true
+source = "https://raw.githubusercontent.com/hexgrad/kokoro/main/README.md"
+
+[features.language]
+field = { path = "lang_code" }
+source = "https://raw.githubusercontent.com/hexgrad/kokoro/main/README.md"
+
+[features.speed]
+field = { path = "speed" }
+source = "https://raw.githubusercontent.com/hexgrad/kokoro/main/README.md"

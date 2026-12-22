@@ -1,0 +1,66 @@
+name = "Phonon-2.5"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from Fermion Research."
+checked = "2026-12-22"
+source = "https://huggingface.co/FermionResearch/Phonon-2.5"
+released = "2026-10-22"
+openWeights = true
+weights = "https://huggingface.co/FermionResearch/Phonon-2.5"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 25
+codes = ["en", "es", "fr", "de", "it", "pt", "nl", "pl", "ru", "uk", "ro", "cs", "sk", "bg", "hr", "sv", "da", "fi", "et", "lv", "lt", "hu", "sl", "mt", "el"]
+source = "https://huggingface.co/FermionResearch/Phonon-2.5"
+
+[onDevice]
+note = "Runs on Macs and on Linux and Windows CPUs."
+source = "https://huggingface.co/FermionResearch/Phonon-2.5/raw/main/README.md"
+
+[undocumented]
+price = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+languages = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+codeSwitching = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+diarize = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+numSpeakers = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+diarizationThreshold = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+noVerbatim = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+tagAudioEvents = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+entityDetection = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+entityRedaction = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+entityRedactionMode = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+numbersFormat = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+translation = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+confidence = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+
+[features.language]
+supported = false
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+
+[features.prompt]
+supported = false
+note = "The prompt field is read as a list of names and terms."
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+
+[features.timestampGranularities]
+field = { path = "timestamp_granularities" }
+values = ["word", "segment"]
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+
+[features.useMultiChannel]
+supported = false
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+
+[features.interimResults]
+note = "On the WebSocket endpoint /v1/audio/stream."
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+
+[features.turnDetection]
+note = "Closes a segment after about 0.7 seconds of silence."
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+
+[features.languageDetection]
+always = true
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/README.md"

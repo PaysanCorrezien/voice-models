@@ -13,3 +13,56 @@ synced = ["model", "released", "openWeights", "price"]
 amount = 0.407
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/whisper"
+
+[languages]
+count = 98
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+
+[undocumented]
+languages = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+keyterms = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+diarizationThreshold = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+noVerbatim = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+tagAudioEvents = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+entityDetection = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+entityRedaction = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+entityRedactionMode = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+useMultiChannel = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+numbersFormat = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+codeSwitching = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+confidence = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+turnDetection = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+
+[features.language]
+field = { path = "language" }
+values = ["af", "am", "ar", "as", "az", "ba", "be", "bg", "bn", "bo", "br", "bs", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fo", "fr", "gl", "gu", "ha", "haw", "he", "hi", "hr", "ht", "hu", "hy", "id", "is", "it", "ja", "jw", "ka", "kk", "km", "kn", "ko", "la", "lb", "ln", "lo", "lt", "lv", "mg", "mi", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "nn", "no", "oc", "pa", "pl", "ps", "pt", "ro", "ru", "sa", "sd", "si", "sk", "sl", "sn", "so", "sq", "sr", "su", "sv", "sw", "ta", "te", "tg", "th", "tk", "tl", "tr", "tt", "uk", "ur", "uz", "vi", "yi", "yo", "zh"]
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+
+[features.prompt]
+field = { path = "prompt" }
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+
+[features.diarize]
+field = { path = "diarize" }
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+
+[features.numSpeakers]
+field = { path = "num_speakers" }
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+
+[features.timestampGranularities]
+field = { path = "chunk_level" }
+values = ["segment", "word"]
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+
+[features.languageDetection]
+field = { path = "language" }
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+
+[features.translation]
+field = { path = "task" }
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+
+[features.interimResults]
+supported = false
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"

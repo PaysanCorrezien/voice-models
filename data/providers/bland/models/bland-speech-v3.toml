@@ -7,9 +7,55 @@ checked = "2026-12-22"
 source = "artificial-analysis-tts"
 released = "2026-08-05"
 openWeights = false
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
-amount = 40
+amount = 15
 unit = "million_characters"
-source = "artificial-analysis-tts"
+official = "$0.015 per 1,000 characters"
+note = "Limited-time launch price; the standard price is $0.04 per 1,000 characters."
+source = "https://docs.bland.ai/api-v2/post/tts"
+
+[languages]
+count = 17
+atLeast = true
+source = "https://docs.bland.ai/tts/voices"
+
+[undocumented]
+emotion = "https://docs.bland.ai/api-v2/post/tts"
+timestamps = "https://docs.bland.ai/api-v2/post/tts"
+seed = "https://docs.bland.ai/api-v2/post/tts"
+voiceDesign = "https://docs.bland.ai/api-v2/post/tts"
+ssml = "https://docs.bland.ai/api-v2/post/tts"
+
+[features.voice]
+field = { path = "voice" }
+source = "https://docs.bland.ai/api-v2/post/tts"
+
+[features.speed]
+supported = false
+source = "https://docs.bland.ai/api-v2/post/audio-speech"
+
+[features.instructions]
+supported = false
+source = "https://docs.bland.ai/api-v2/post/audio-speech"
+
+[features.voiceCloning]
+source = "https://docs.bland.ai/api-v1/post/clone"
+
+[features.stream]
+always = true
+source = "https://docs.bland.ai/api-v2/post/tts"
+
+[features.outputFormat]
+field = { path = "audio.encoding" }
+source = "https://docs.bland.ai/api-v2/post/tts"
+
+[features.sampleRate]
+field = { path = "audio.sample_rate" }
+source = "https://docs.bland.ai/api-v2/post/tts"
+
+[features.streamInput]
+always = true
+note = "Realtime Speech WebSocket only."
+source = "https://docs.bland.ai/api-v2/post/tts-ws"

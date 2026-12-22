@@ -13,3 +13,51 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 [languages]
 count = 646
 source = "https://huggingface.co/k2-fsa/OmniVoice"
+
+[undocumented]
+price = "https://huggingface.co/k2-fsa/OmniVoice"
+timestamps = "https://huggingface.co/k2-fsa/OmniVoice"
+stream = "https://huggingface.co/k2-fsa/OmniVoice"
+outputFormat = "https://huggingface.co/k2-fsa/OmniVoice"
+seed = "https://huggingface.co/k2-fsa/OmniVoice"
+multiSpeaker = "https://huggingface.co/k2-fsa/OmniVoice"
+streamInput = "https://huggingface.co/k2-fsa/OmniVoice"
+ssml = "https://huggingface.co/k2-fsa/OmniVoice"
+
+[features.sampleRate]
+values = ["24000"]
+always = true
+source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
+
+[features.voice]
+field = { path = "ref_audio" }
+note = "The reference audio supplies the voice to clone."
+source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
+
+[features.language]
+field = { path = "language_id" }
+source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
+
+[features.speed]
+field = { path = "speed" }
+source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
+
+[features.instructions]
+field = { path = "instruct" }
+source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
+
+[features.emotion]
+field = { syntax = "inline tags such as [laughter], [sigh], and [surprise-ah] in text" }
+source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
+
+[features.voiceCloning]
+field = { path = "ref_audio" }
+source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
+
+[features.pronunciation]
+field = { syntax = "Chinese pinyin with tone numbers or uppercase CMU phonemes in square brackets" }
+source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
+
+[features.voiceDesign]
+field = { path = "instruct" }
+source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"

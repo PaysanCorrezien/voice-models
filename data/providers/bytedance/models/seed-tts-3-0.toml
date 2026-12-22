@@ -5,9 +5,77 @@ status = "ga"
 description = "ByteDance text to speech model."
 checked = "2026-12-22"
 source = "https://openrouter.ai/bytedance-seed/seed-tts-3-0"
-synced = ["model", "price"]
+synced = ["model"]
 
 [price]
 amount = 20
 unit = "million_characters"
-source = "https://openrouter.ai/bytedance-seed/seed-tts-3-0"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/TTS_Billing"
+
+[languages]
+count = 100
+atLeast = true
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-language-support"
+
+[undocumented]
+seed = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+voiceDesign = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+multiSpeaker = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+
+[features.voice]
+field = { path = "voice_id" }
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+
+[features.language]
+field = { path = "language_code" }
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+
+[features.speed]
+field = { path = "voice_settings.speed" }
+limits = { min = 0.5, max = 2 }
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+
+[features.instructions]
+field = { path = "voice_settings.instructions" }
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+
+[features.emotion]
+field = { syntax = "Audio Tags embedded in the input text" }
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/audiotags"
+
+[features.voiceCloning]
+field = { path = "audio.data" }
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-voice-cloning-register"
+
+[features.timestamps]
+field = { path = "enable_subtitle", whenTrue = true }
+values = ["word"]
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+
+[features.stream]
+supported = true
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+
+[features.outputFormat]
+field = { path = "output_format.format" }
+values = ["mp3", "pcm", "ogg_opus"]
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+
+[features.sampleRate]
+field = { path = "output_format.sample_rate" }
+values = ["8000", "16000", "22050", "24000", "32000", "44100", "48000"]
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+
+[features.pronunciation]
+field = { path = "pronunciation_dictionary.tone" }
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+
+[features.streamInput]
+supported = true
+field = { path = "content" }
+note = "Send text events on the bidirectional WebSocket."
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-websocket"
+
+[features.ssml]
+field = { path = "ssml" }
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"

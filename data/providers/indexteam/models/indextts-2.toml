@@ -14,3 +14,42 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 2
 codes = ["en", "zh"]
 source = "https://huggingface.co/IndexTeam/IndexTTS-2"
+
+[undocumented]
+price = "https://huggingface.co/IndexTeam/IndexTTS-2"
+language = "https://huggingface.co/IndexTeam/IndexTTS-2"
+timestamps = "https://huggingface.co/IndexTeam/IndexTTS-2"
+stream = "https://huggingface.co/IndexTeam/IndexTTS-2"
+outputFormat = "https://huggingface.co/IndexTeam/IndexTTS-2"
+sampleRate = "https://huggingface.co/IndexTeam/IndexTTS-2"
+seed = "https://huggingface.co/IndexTeam/IndexTTS-2"
+voiceDesign = "https://huggingface.co/IndexTeam/IndexTTS-2"
+multiSpeaker = "https://huggingface.co/IndexTeam/IndexTTS-2"
+streamInput = "https://huggingface.co/IndexTeam/IndexTTS-2"
+ssml = "https://huggingface.co/IndexTeam/IndexTTS-2"
+
+[features.pronunciation]
+note = "Chinese Pinyin only."
+source = "https://raw.githubusercontent.com/index-tts/index-tts/main/README.md"
+
+[features.emotion]
+field = { path = "emo_vector" }
+note = "Also from reference audio or a text description."
+source = "https://raw.githubusercontent.com/index-tts/index-tts/main/README.md"
+
+[features.instructions]
+field = { path = "emo_text" }
+note = "Emotion only."
+source = "https://raw.githubusercontent.com/index-tts/index-tts/main/README.md"
+
+[features.speed]
+supported = false
+source = "https://raw.githubusercontent.com/index-tts/index-tts/main/README.md"
+
+[features.voice]
+field = { path = "spk_audio_prompt" }
+source = "https://raw.githubusercontent.com/index-tts/index-tts/main/README.md"
+
+[features.voiceCloning]
+field = { path = "spk_audio_prompt" }
+source = "https://raw.githubusercontent.com/index-tts/index-tts/main/README.md"

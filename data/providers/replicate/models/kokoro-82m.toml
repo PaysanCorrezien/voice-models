@@ -29,6 +29,7 @@ voiceDesign = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
 multiSpeaker = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
 streamInput = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
 ssml = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+languageCount = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
 
 [features.voice]
 field = { path = "voice" }

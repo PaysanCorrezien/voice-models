@@ -1,0 +1,65 @@
+provider = "nyralabs"
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "languageCount"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+quote = "leaderboard for disfluency F1 across ten languages"
+value = { count = 10, atLeast = true }
+replaces = true
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "language"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+quote = "model.transcribe(\"meeting.wav\", language=\"en\")"
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "keyterms"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+quote = "Bias recognition toward names and rare terms (**Pro models only**)"
+value = { supported = false, note = "Only in the commercial Pro models." }
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "timestampGranularities"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+quote = "Per-word start/end times from supervised cross-attention alignment"
+value = { field = { path = "word_timestamps" }, values = ["word"] }
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "noVerbatim"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+quote = "clean = model.transcribe(\"meeting.wav\", language=\"en\", mode=\"intended\")"
+value = { field = { path = "mode" }, note = "Set mode to \"intended\"." }
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+quote = "# Verbatim transcription (default): every filler, repetition, stutter,\n# false start, and vocal event"
+value = { field = { path = "mode" }, note = "In verbatim mode, the default." }
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "numbersFormat"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+quote = "the clean version the speaker meant, with numbers, dates,"
+value = { field = { path = "mode" }, note = "Set mode to \"intended\"." }
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "confidence"
+source = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+quote = "Pass `word_confidence=True` (implies `word_timestamps=True`)"
+value = { field = { path = "word_confidence" } }
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "onDevice"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+quote = "# Pure PyTorch: runs anywhere torch does (macOS, Windows, CPU)"
+value = { note = "Runs on macOS, Windows and CPUs." }

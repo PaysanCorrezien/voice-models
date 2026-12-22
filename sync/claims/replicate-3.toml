@@ -1,0 +1,45 @@
+provider = "replicate"
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "confidence"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b", "incredibly-fast-whisper", "whisper-large-v3", "whisperx"]
+field = "languageCount"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "prompt"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+quote = "llm_prompt (optional): Optional LLM analysis prompt (string)"
+value = { field = { path = "llm_prompt" }, note = "The parameter is an LLM analysis prompt." }
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "diarize"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "confidence"
+source = "https://replicate.com/openai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "languageCount"
+source = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+documented = false
+
+[[claims]]
+models = ["xtts-v2"]
+field = "voice"
+source = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+quote = "speaker (required): Original speaker audio (wav, mp3, m4a, ogg, or flv) (string)"
+value = { field = { path = "speaker" } }

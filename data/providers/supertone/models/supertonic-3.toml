@@ -14,3 +14,43 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 31
 codes = ["en", "ko", "ja", "ar", "bg", "cs", "da", "de", "el", "es", "et", "fi", "fr", "hi", "hr", "hu", "id", "it", "lt", "lv", "nl", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "tr", "uk", "vi"]
 source = "https://huggingface.co/Supertone/supertonic-3"
+
+[undocumented]
+price = "https://huggingface.co/Supertone/supertonic-3"
+speed = "https://huggingface.co/Supertone/supertonic-3"
+instructions = "https://huggingface.co/Supertone/supertonic-3"
+timestamps = "https://huggingface.co/Supertone/supertonic-3"
+stream = "https://huggingface.co/Supertone/supertonic-3"
+seed = "https://huggingface.co/Supertone/supertonic-3"
+pronunciation = "https://huggingface.co/Supertone/supertonic-3"
+voiceDesign = "https://huggingface.co/Supertone/supertonic-3"
+multiSpeaker = "https://huggingface.co/Supertone/supertonic-3"
+streamInput = "https://huggingface.co/Supertone/supertonic-3"
+ssml = "https://huggingface.co/Supertone/supertonic-3"
+
+[features.voiceCloning]
+supported = false
+source = "https://raw.githubusercontent.com/supertone-inc/supertonic/main/README.md"
+
+[features.sampleRate]
+values = ["44100"]
+always = true
+source = "https://raw.githubusercontent.com/supertone-inc/supertonic/main/README.md"
+
+[features.outputFormat]
+values = ["wav"]
+always = true
+source = "https://raw.githubusercontent.com/supertone-inc/supertonic/main/README.md"
+
+[features.voice]
+field = { path = "voice_style" }
+note = "Choose the preset by name with get_voice_style(voice_name=...)."
+source = "https://huggingface.co/Supertone/supertonic-3"
+
+[features.language]
+field = { path = "lang" }
+source = "https://huggingface.co/Supertone/supertonic-3"
+
+[features.emotion]
+field = { syntax = "insert expression tags such as <laugh>, <breath>, and <sigh> in text" }
+source = "https://huggingface.co/Supertone/supertonic-3"

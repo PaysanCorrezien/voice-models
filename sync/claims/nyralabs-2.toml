@@ -1,0 +1,91 @@
+provider = "nyralabs"
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "price"
+source = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "languages"
+source = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "prompt"
+source = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "diarize"
+source = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "numSpeakers"
+source = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "diarizationThreshold"
+source = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "entityDetection"
+source = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "entityRedaction"
+source = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "entityRedactionMode"
+source = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "useMultiChannel"
+source = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "languageDetection"
+source = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "codeSwitching"
+source = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "translation"
+source = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "interimResults"
+source = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large", "crisperwhisper-2.0-turbo"]
+field = "turnDetection"
+source = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+documented = false

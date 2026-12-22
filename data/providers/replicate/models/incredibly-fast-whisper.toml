@@ -31,6 +31,7 @@ codeSwitching = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.t
 confidence = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
 interimResults = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
 turnDetection = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+languageCount = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 
 [features.language]
 field = { path = "language" }

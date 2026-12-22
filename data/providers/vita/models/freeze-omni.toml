@@ -7,3 +7,31 @@ checked = "2026-12-22"
 source = "artificial-analysis-s2s"
 openWeights = true
 synced = ["model", "openWeights"]
+released = "2024-11-04"
+
+[undocumented]
+price = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+languageCount = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+tools = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+instructions = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
+voice = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
+voiceCloning = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+language = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
+inputTranscript = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+outputTranscript = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+imageInput = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+reasoning = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
+translation = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+webrtc = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+sip = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+sessionResume = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+
+[features.turnDetection]
+note = "A separate voice activity detector starts a turn."
+source = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
+
+[features.fullDuplex]
+source = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
+
+[features.interruption]
+source = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"

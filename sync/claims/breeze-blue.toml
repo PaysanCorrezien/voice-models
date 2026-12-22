@@ -1,0 +1,118 @@
+provider = "breeze-blue"
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "price"
+source = "https://docs.breezeblue.ai/concepts/pricing"
+quote = "Top-ups provide 10,000 credits for $3"
+value = { amount = 30, unit = "million_characters", official = "$3 per 10,000 credits, 1 credit per 10 characters", note = "Chinese, Japanese and Korean characters count twice." }
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "voice"
+source = "https://docs.breezeblue.ai/api-reference/text-to-speech/convert-text-to-speech"
+quote = "\"voice_id\""
+value = { field = { path = "voice_id" } }
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "language"
+source = "https://docs.breezeblue.ai/api-reference/text-to-speech/convert-text-to-speech"
+quote = "\"language_code\""
+value = { field = { path = "language_code" } }
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "speed"
+source = "https://docs.breezeblue.ai/guides/text-to-speech"
+quote = "speed and volume are HTTP-only; both default to 1.0 ."
+value = { field = { path = "voice_settings.speed" } }
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "instructions"
+source = "https://docs.breezeblue.ai/api-reference/text-to-speech/convert-text-to-speech"
+quote = "\"instructions\": \"Say it softly and emotionally, with a hurt, disappointed tone, as if bringing him here broke your trust.\""
+value = { field = { path = "instructions" } }
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "emotion"
+source = "https://docs.breezeblue.ai/guides/text-to-speech"
+quote = "Audio tags add vocal actions and non-speech sounds at specific points in the input."
+value = { field = { path = "text" } }
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "voiceCloning"
+source = "https://docs.breezeblue.ai/api-reference/voice-previews/create-clone-preview"
+quote = "reference_audio"
+value = { field = { path = "reference_audio" } }
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "timestamps"
+source = "https://docs.breezeblue.ai/api-reference/text-to-speech/convert-with-timestamps"
+quote = "word_timestamps"
+value = {}
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "stream"
+source = "https://docs.breezeblue.ai/concepts/streaming"
+quote = "Low-latency streaming text to speech."
+value = {}
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "outputFormat"
+source = "https://docs.breezeblue.ai/concepts/output-format"
+quote = "output_format selects the encoding of the generated audio."
+value = { field = { path = "output_format" } }
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "sampleRate"
+source = "https://docs.breezeblue.ai/concepts/output-format"
+quote = "BreezeBlue generates native 24 kHz mono audio."
+value = { field = { path = "output_format" } }
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "seed"
+source = "https://huggingface.co/BreezeBlue/Breeze-TTS-2/raw/main/README.md"
+quote = "-F \"seed=42\" \\"
+value = { field = { path = "seed" } }
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "pronunciation"
+source = "https://huggingface.co/BreezeBlue/Breeze-TTS-2"
+documented = false
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "voiceDesign"
+source = "https://docs.breezeblue.ai/api-reference/voice-previews/create-design-previews"
+quote = "\"voice_description\": \"Warm, intimate narrator with crisp diction.\""
+value = { field = { path = "voice_description" } }
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "multiSpeaker"
+source = "https://docs.breezeblue.ai/guides/text-to-speech"
+quote = "For dialogue, send one request per line and concatenate the audio. This keeps responses small, allows parallel calls, and limits retries to fail"
+value = { supported = false }
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "streamInput"
+source = "https://docs.breezeblue.ai/concepts/streaming"
+quote = "Use one WebSocket connection across conversation turns for the lowest TTFA path."
+value = {}
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "ssml"
+source = "https://huggingface.co/BreezeBlue/Breeze-TTS-2"
+documented = false

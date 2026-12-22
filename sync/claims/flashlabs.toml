@@ -1,0 +1,108 @@
+provider = "flashlabs"
+
+[[claims]]
+models = ["chroma-4b"]
+field = "imageInput"
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+documented = false
+
+[[claims]]
+models = ["chroma-4b"]
+field = "language"
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+quote = "Language(s): English"
+value = { supported = false }
+
+[[claims]]
+models = ["chroma-4b"]
+field = "price"
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+documented = false
+
+[[claims]]
+models = ["chroma-4b"]
+field = "fullDuplex"
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+documented = false
+
+[[claims]]
+models = ["chroma-4b"]
+field = "interruption"
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+documented = false
+
+[[claims]]
+models = ["chroma-4b"]
+field = "turnDetection"
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+documented = false
+
+[[claims]]
+models = ["chroma-4b"]
+field = "tools"
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+documented = false
+
+[[claims]]
+models = ["chroma-4b"]
+field = "instructions"
+source = "https://raw.githubusercontent.com/FlashLabs-AI-Corp/FlashLabs-Chroma/main/README.md"
+quote = "system_prompt = ("
+value = { field = { path = "conversation[0].content" } }
+
+[[claims]]
+models = ["chroma-4b"]
+field = "voice"
+source = "https://raw.githubusercontent.com/FlashLabs-AI-Corp/FlashLabs-Chroma/main/README.md"
+quote = "prompt_audio=prompt_audio,\nprompt_text=prompt_text"
+value = { field = { path = "prompt_audio" } }
+
+[[claims]]
+models = ["chroma-4b"]
+field = "voiceCloning"
+source = "https://raw.githubusercontent.com/FlashLabs-AI-Corp/FlashLabs-Chroma/main/README.md"
+quote = "Voice Cloning: utilizing reference audio prompts to guide speech generation style."
+value = { field = { path = "prompt_audio" } }
+
+[[claims]]
+models = ["chroma-4b"]
+field = "inputTranscript"
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+documented = false
+
+[[claims]]
+models = ["chroma-4b"]
+field = "outputTranscript"
+source = "https://raw.githubusercontent.com/FlashLabs-AI-Corp/FlashLabs-Chroma/main/README.md"
+quote = "respond with both text and synthesized speech"
+value = {}
+
+[[claims]]
+models = ["chroma-4b"]
+field = "reasoning"
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+documented = false
+
+[[claims]]
+models = ["chroma-4b"]
+field = "translation"
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+documented = false
+
+[[claims]]
+models = ["chroma-4b"]
+field = "webrtc"
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+documented = false
+
+[[claims]]
+models = ["chroma-4b"]
+field = "sip"
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+documented = false
+
+[[claims]]
+models = ["chroma-4b"]
+field = "sessionResume"
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+documented = false

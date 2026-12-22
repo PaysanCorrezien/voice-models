@@ -1,0 +1,112 @@
+provider = "k2-fsa"
+
+[[claims]]
+models = ["omnivoice"]
+field = "sampleRate"
+source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
+quote = "with shape (T,) at 24 kHz."
+value = { values = ["24000"], always = true }
+
+[[claims]]
+models = ["omnivoice"]
+field = "price"
+source = "https://huggingface.co/k2-fsa/OmniVoice"
+documented = false
+
+[[claims]]
+models = ["omnivoice"]
+field = "voice"
+source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
+quote = "ref_audio=\"ref.wav\","
+value = { field = { path = "ref_audio" }, note = "The reference audio supplies the voice to clone." }
+
+[[claims]]
+models = ["omnivoice"]
+field = "language"
+source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
+quote = "language_id=\"en\""
+value = { field = { path = "language_id" } }
+
+[[claims]]
+models = ["omnivoice"]
+field = "speed"
+source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
+quote = "speed=1.0,     # speed factor (>1.0 faster, <1.0 slower)"
+value = { field = { path = "speed" } }
+
+[[claims]]
+models = ["omnivoice"]
+field = "instructions"
+source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
+quote = "instruct=\"female, low pitch, british accent\","
+value = { field = { path = "instruct" } }
+
+[[claims]]
+models = ["omnivoice"]
+field = "emotion"
+source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
+quote = "audio = model.generate(text=\"[laughter] You really got me. I didn't see that coming at all.\")"
+value = { field = { syntax = "inline tags such as [laughter], [sigh], and [surprise-ah] in text" } }
+
+[[claims]]
+models = ["omnivoice"]
+field = "voiceCloning"
+source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
+quote = "Clone a voice from a short reference audio. Provide `ref_audio` and `ref_text`:"
+value = { field = { path = "ref_audio" } }
+
+[[claims]]
+models = ["omnivoice"]
+field = "timestamps"
+source = "https://huggingface.co/k2-fsa/OmniVoice"
+documented = false
+
+[[claims]]
+models = ["omnivoice"]
+field = "stream"
+source = "https://huggingface.co/k2-fsa/OmniVoice"
+documented = false
+
+[[claims]]
+models = ["omnivoice"]
+field = "outputFormat"
+source = "https://huggingface.co/k2-fsa/OmniVoice"
+documented = false
+
+[[claims]]
+models = ["omnivoice"]
+field = "seed"
+source = "https://huggingface.co/k2-fsa/OmniVoice"
+documented = false
+
+[[claims]]
+models = ["omnivoice"]
+field = "pronunciation"
+source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
+quote = "OmniVoice supports inline **non-verbal symbols** and **pronunciation correction** within the input text."
+value = { field = { syntax = "Chinese pinyin with tone numbers or uppercase CMU phonemes in square brackets" } }
+
+[[claims]]
+models = ["omnivoice"]
+field = "voiceDesign"
+source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
+quote = "Describe the desired voice with speaker attributes — no reference audio needed."
+value = { field = { path = "instruct" } }
+
+[[claims]]
+models = ["omnivoice"]
+field = "multiSpeaker"
+source = "https://huggingface.co/k2-fsa/OmniVoice"
+documented = false
+
+[[claims]]
+models = ["omnivoice"]
+field = "streamInput"
+source = "https://huggingface.co/k2-fsa/OmniVoice"
+documented = false
+
+[[claims]]
+models = ["omnivoice"]
+field = "ssml"
+source = "https://huggingface.co/k2-fsa/OmniVoice"
+documented = false

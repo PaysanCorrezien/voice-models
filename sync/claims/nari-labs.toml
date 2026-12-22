@@ -1,0 +1,110 @@
+provider = "nari-labs"
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "sampleRate"
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+quote = "sf.write( \"simple.mp3\" , output, 44100 )"
+value = { values = ["44100"], always = true }
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "price"
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+documented = false
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "voice"
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+quote = "Voice cloning. See example/voice_clone.py for more information."
+value = { field = { syntax = "audio prompt with its transcript before the generation text" } }
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "language"
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+documented = false
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "speed"
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+documented = false
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "instructions"
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+documented = false
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "emotion"
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+quote = "You can condition the output on audio, enabling emotion and tone control."
+value = { field = { syntax = "condition the output on an audio prompt" } }
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "voiceCloning"
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+quote = "Voice cloning. See example/voice_clone.py for more information."
+value = { field = { syntax = "audio prompt and its transcript before the generation text" } }
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "timestamps"
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+documented = false
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "stream"
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+documented = false
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "outputFormat"
+source = "https://raw.githubusercontent.com/nari-labs/dia/main/README.md"
+quote = "processor.save_audio(outputs, \"example.mp3\")"
+value = { field = { syntax = "save generated output to an .mp3 filename" } }
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "seed"
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+quote = "You can keep speaker consistency by either adding an audio prompt (a guide coming VERY soon - try it with the second example on Gradio for now), or fixing the seed."
+value = { field = { syntax = "set the random seed before generation" } }
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "pronunciation"
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+documented = false
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "voiceDesign"
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+documented = false
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "multiSpeaker"
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+quote = "Generate dialogue via [S1] and [S2] tag"
+value = { field = { syntax = "alternate [S1] and [S2] tags in the input text" } }
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "streamInput"
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+documented = false
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "ssml"
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+documented = false

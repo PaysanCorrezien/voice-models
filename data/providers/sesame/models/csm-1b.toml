@@ -8,7 +8,7 @@ source = "https://openrouter.ai/sesame/csm-1b"
 released = "2025-03-06"
 openWeights = true
 weights = "https://huggingface.co/sesame/csm-1b"
-synced = ["model", "released", "openWeights", "weights", "languages", "price"]
+synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
 count = 1
@@ -19,3 +19,30 @@ source = "https://huggingface.co/sesame/csm-1b"
 amount = 7
 unit = "million_characters"
 source = "https://openrouter.ai/sesame/csm-1b"
+
+[undocumented]
+price = "https://huggingface.co/sesame/csm-1b"
+speed = "https://huggingface.co/sesame/csm-1b"
+instructions = "https://huggingface.co/sesame/csm-1b"
+emotion = "https://huggingface.co/sesame/csm-1b"
+voiceCloning = "https://huggingface.co/sesame/csm-1b"
+timestamps = "https://huggingface.co/sesame/csm-1b"
+stream = "https://huggingface.co/sesame/csm-1b"
+outputFormat = "https://huggingface.co/sesame/csm-1b"
+sampleRate = "https://huggingface.co/sesame/csm-1b"
+seed = "https://huggingface.co/sesame/csm-1b"
+pronunciation = "https://huggingface.co/sesame/csm-1b"
+voiceDesign = "https://huggingface.co/sesame/csm-1b"
+streamInput = "https://huggingface.co/sesame/csm-1b"
+ssml = "https://huggingface.co/sesame/csm-1b"
+
+[features.language]
+supported = false
+source = "https://raw.githubusercontent.com/SesameAILabs/csm/main/README.md"
+
+[features.voice]
+field = { path = "speaker" }
+source = "https://raw.githubusercontent.com/SesameAILabs/csm/main/README.md"
+
+[features.multiSpeaker]
+source = "https://raw.githubusercontent.com/SesameAILabs/csm/main/README.md"

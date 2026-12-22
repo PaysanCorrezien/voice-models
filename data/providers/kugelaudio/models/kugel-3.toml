@@ -8,3 +8,67 @@ source = "artificial-analysis-tts"
 released = "2026-06-06"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+
+[price]
+amount = 0.07
+unit = "minute"
+estimated = true
+official = "€0.07 per minute of generated audio"
+note = "Converted at the ECB rate of 22 December 2026, $1.069 per euro."
+source = "https://docs.elbic.com/pricing"
+
+[languages]
+count = 39
+source = "https://docs.elbic.com/models"
+
+[undocumented]
+seed = "https://docs.elbic.com/api-reference/tts/generate"
+voiceDesign = "https://docs.elbic.com/api-reference/tts/generate"
+instructions = "https://docs.elbic.com/api-reference/tts/generate"
+emotion = "https://docs.elbic.com/api-reference/tts/generate"
+
+[features.voice]
+field = { path = "voice_id" }
+source = "https://docs.elbic.com/api-reference/tts/generate"
+
+[features.language]
+field = { path = "language" }
+source = "https://docs.elbic.com/api-reference/tts/generate"
+
+[features.speed]
+field = { path = "speed" }
+source = "https://docs.elbic.com/api-reference/tts/generate"
+
+[features.voiceCloning]
+source = "https://docs.elbic.com/models"
+
+[features.timestamps]
+supported = true
+note = "WebSocket endpoints only."
+source = "https://docs.elbic.com/api-reference/tts/generate"
+
+[features.stream]
+always = true
+source = "https://docs.elbic.com/api-reference/tts/generate"
+
+[features.outputFormat]
+field = { path = "output_format" }
+source = "https://docs.elbic.com/api-reference/tts/generate"
+
+[features.sampleRate]
+field = { path = "sample_rate" }
+source = "https://docs.elbic.com/api-reference/tts/generate"
+
+[features.pronunciation]
+source = "https://docs.elbic.com/models"
+
+[features.multiSpeaker]
+note = "Multiple independent speaker contexts use the multi-context WebSocket endpoint."
+source = "https://docs.elbic.com/api-reference/tts/multi-context"
+
+[features.streamInput]
+source = "https://docs.elbic.com/models"
+
+[features.ssml]
+field = { syntax = "<break>, <spell>, and <prosody rate> tags" }
+source = "https://docs.elbic.com/api-reference/tts/generate"

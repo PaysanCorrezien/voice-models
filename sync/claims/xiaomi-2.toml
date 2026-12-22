@@ -1,0 +1,111 @@
+provider = "xiaomi"
+
+[[claims]]
+models = ["mimo-v2.5-tts"]
+field = "pronunciation"
+source = "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/audio/speech-synthesis-v2.5"
+documented = false
+
+[[claims]]
+models = ["mimo-v2.5-tts"]
+field = "languageCount"
+source = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+documented = false
+
+[[claims]]
+models = ["mimo-v2.5-tts"]
+field = "voice"
+source = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+quote = "mimo-v2.5-tts : This field is optional and only supports using built-in voices, with the default value being mimo_default"
+value = { field = { path = "audio.voice" } }
+
+[[claims]]
+models = ["mimo-v2.5-tts"]
+field = "language"
+source = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+documented = false
+
+[[claims]]
+models = ["mimo-v2.5-tts"]
+field = "speed"
+source = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+documented = false
+
+[[claims]]
+models = ["mimo-v2.5-tts"]
+field = "instructions"
+source = "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/audio/speech-synthesis-v2.5"
+quote = "Through natural language description, enable the model to understand and generate speech in the corresponding style. The content is placed in the messages field of role: user in the content field."
+value = { field = { path = "messages[].content" } }
+
+[[claims]]
+models = ["mimo-v2.5-tts"]
+field = "emotion"
+source = "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/audio/speech-synthesis-v2.5"
+quote = "By embedding style tags and audio tags in the text, fine-grained control over speech can be directly achieved."
+value = { field = { path = "messages[].content" } }
+
+[[claims]]
+models = ["mimo-v2.5-tts"]
+field = "voiceCloning"
+source = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+quote = "mimo-v2.5-tts : This field is optional and only supports using built-in voices, with the default value being mimo_default"
+value = { supported = false }
+
+[[claims]]
+models = ["mimo-v2.5-tts"]
+field = "timestamps"
+source = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+documented = false
+
+[[claims]]
+models = ["mimo-v2.5-tts"]
+field = "stream"
+source = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+quote = "If set to true, the model response data will be streamed to the client as it is generated using server-sent events."
+value = { field = { path = "stream" } }
+
+[[claims]]
+models = ["mimo-v2.5-tts"]
+field = "outputFormat"
+source = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+quote = "Specifies the output audio format. Default: wav , or pcm when you set stream: true . Passing in pcm or pcm16 both indicate specifying the use of the pcm16 format. Available options: wav , mp3 , pcm , pcm16"
+value = { field = { path = "audio.format" }, values = ["wav", "mp3", "pcm", "pcm16"] }
+
+[[claims]]
+models = ["mimo-v2.5-tts"]
+field = "sampleRate"
+source = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+documented = false
+
+[[claims]]
+models = ["mimo-v2.5-tts"]
+field = "seed"
+source = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+documented = false
+
+[[claims]]
+models = ["mimo-v2.5-tts"]
+field = "voiceDesign"
+source = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+quote = "Available options: mimo-v2.5-tts , mimo-v2.5-tts-voicedesign , mimo-v2.5-tts-voiceclone"
+value = { supported = false }
+
+[[claims]]
+models = ["mimo-v2.5-tts"]
+field = "multiSpeaker"
+source = "https://mimo.mi.com/models/en-US/mimo-v2.5-tts"
+quote = "In multi-character dialogue, it identifies and switches between distinct voices naturally."
+value = { field = { path = "messages[].content" } }
+
+[[claims]]
+models = ["mimo-v2.5-tts"]
+field = "streamInput"
+source = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+documented = false
+
+[[claims]]
+models = ["mimo-v2.5-tts"]
+field = "ssml"
+source = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+documented = false

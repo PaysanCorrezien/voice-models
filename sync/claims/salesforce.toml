@@ -1,0 +1,114 @@
+provider = "salesforce"
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "turnDetection"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+quote = "The model responds once a user turn is complete. Barge-in and overlapping speech are handled by the surrounding harness, not the model."
+value = { supported = false }
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "inputTranscript"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+quote = "SOV-Omni-1-Mini removes the transcription step"
+value = { supported = false }
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "price"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+documented = false
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "fullDuplex"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+quote = "Turn-based, not full-duplex. The model responds once a user turn is complete."
+value = { supported = false }
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "interruption"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+quote = "Barge-in and overlapping speech are handled by the surrounding harness, not the model."
+value = { supported = false }
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "tools"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+quote = "Takes spoken user turns directly and produces either a reply or a structured tool call"
+value = { supported = true, field = { path = "tools" } }
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "instructions"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+quote = "{\"role\": \"system\", \"content\": \"You are a helpful support agent for Acme. Verify the customer's email before looking up orders.\"}"
+value = { field = { path = "messages[0].content" } }
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "voice"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+quote = "The model does not generate audio; pair it with a text-to-speech system to speak replies."
+value = { supported = false }
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "voiceCloning"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+quote = "The model does not generate audio; pair it with a text-to-speech system to speak replies."
+value = { supported = false }
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "language"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+quote = "English only. All speech training data was English. A multilingual checkpoint is coming soon."
+value = { supported = false }
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "outputTranscript"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+quote = "print(message.tool_calls or message.content)"
+value = { field = { path = "choices[0].message.content" } }
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "imageInput"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+documented = false
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "reasoning"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+quote = "The router decides one thing per turn: whether to set `enable_thinking` on the request."
+value = { field = { path = "chat_template_kwargs.enable_thinking" } }
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "translation"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+documented = false
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "webrtc"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+documented = false
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "sip"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+documented = false
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "sessionResume"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+documented = false

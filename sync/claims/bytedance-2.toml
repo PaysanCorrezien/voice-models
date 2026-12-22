@@ -1,0 +1,361 @@
+provider = "bytedance"
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "language"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+documented = false
+
+[[claims]]
+models = ["megatts3"]
+field = "language"
+source = "https://huggingface.co/ByteDance/MegaTTS3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["megatts3"]
+field = "price"
+source = "https://huggingface.co/ByteDance/MegaTTS3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "languageCount"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+quote = "Supports `English` `Chinese` `Japanese` `Korean` `Mexican Spanish` `Indonesian` `German` `Brazilian` `Portuguese` `French` `Thai` `Vietnamese` `Malay` `Filipino` `Italian` `Russian` `Dutch` `Polish` `Turkish` `Swedish` `Castilian Spanish`"
+value = { count = 19 }
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "voiceDesign"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+quote = "lets you describe the desired sound effects, timbre, and more in natural language"
+value = { field = { path = "text_prompt" } }
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "price"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/TTS_Billing"
+quote = "Pay-as-you-go | $20 | USD / million characters"
+value = { amount = 20, unit = "million_characters" }
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "price"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/audiopricing"
+quote = "Pay-as-you-go | - | 0.15 | minute"
+value = { amount = 0.15, unit = "minute" }
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "voice"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+quote = "An authorized voice ID. URL\\-encode the ID as one path segment. See the [Voice List](https://docs.byteplus.com/en/docs/byteplusvoice/voicelist-3-0) for supported preset voices."
+value = { field = { path = "voice_id" } }
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "voice"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+quote = "Speaker ID. You can use a [TTS2.0](https://docs.byteplus.com/en/docs/byteplusvoice/voicelist) voice or a cloned voice."
+value = { field = { path = "speaker" } }
+
+[[claims]]
+models = ["megatts3"]
+field = "voice"
+source = "https://huggingface.co/ByteDance/MegaTTS3/raw/main/README.md"
+quote = "If you want to synthesize speech for speaker A, you need \"A.wav\" and \"A.npy\" in the same directory."
+value = { field = { syntax = "--input_wav" } }
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "language"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+quote = "The default is `auto`. Choose a language or dialect code from [Supported Languages](https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-language-support). A dialect code also selects the accent of the synthesized speech."
+value = { field = { path = "language_code" } }
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "speed"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+quote = "The speech rate multiplier ranges from 0.5 to 2.0."
+value = { field = { path = "voice_settings.speed" }, limits = { min = 0.5, max = 2.0 } }
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "speed"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+quote = "Range [-50, 100]: 100 means 2.0x speed, -50 means 0.5x speed."
+value = { field = { path = "audio_config.speech_rate" }, note = "Range -50 to 100; 100 is 2.0x, -50 is 0.5x." }
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "instructions"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+quote = "Supply delivery instructions as an array of strings, for example [\"Warm and natural\"]."
+value = { field = { path = "voice_settings.instructions" } }
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "instructions"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+quote = "The prompt used to synthesize audio, or the text to be synthesized. Up to 3000 characters."
+value = { field = { path = "text_prompt" }, note = "Natural-language synthesis instructions are supplied as text_prompt." }
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "emotion"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/audiotags"
+quote = "Add emotion and paralinguistic tags to the input text to control vocal expression."
+value = { field = { syntax = "Audio Tags embedded in the input text" } }
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "voiceCloning"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-voice-cloning-register"
+quote = "Upload a speech sample to train a voice for synthesis."
+value = { field = { path = "audio.data" } }
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "voiceCloning"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+quote = "Reference-audio generation: Pass audio references to generate audio from both the reference audio and the prompt in text_prompt."
+value = { field = { path = "references" } }
+
+[[claims]]
+models = ["megatts3"]
+field = "voiceCloning"
+source = "https://huggingface.co/ByteDance/MegaTTS3/raw/main/README.md"
+quote = "If you want to synthesize speech for speaker A, you need \"A.wav\" and \"A.npy\" in the same directory."
+value = { field = { syntax = "--input_wav" } }
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "timestamps"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+quote = "Set to `true` to receive word-level subtitle timestamps in `alignment` events."
+value = { field = { path = "enable_subtitle", whenTrue = true }, values = ["word"] }
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "timestamps"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+quote = "Whether to enable the subtitle service.  When enabled, the response includes word-level timestamps."
+value = { field = { path = "audio_config.enable_subtitle", whenTrue = true }, values = ["word"] }
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "stream"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+quote = "The server streams audio and optional subtitle timestamps over HTTP as newline-delimited JSON (JSONL) events."
+value = { supported = true }
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "outputFormat"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+quote = "The default is mp3. Available values are mp3, pcm, and ogg_opus."
+value = { field = { path = "output_format.format" }, values = ["mp3", "pcm", "ogg_opus"] }
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "outputFormat"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+quote = "Output format: `wav`/`mp3`/`pcm`/`ogg_opus`."
+value = { field = { path = "audio_config.format" }, values = ["wav", "mp3", "pcm", "ogg_opus"] }
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "sampleRate"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+quote = "Available values are `8000`, `16000`, `22050`, `24000`, `32000`, `44100`, and `48000` Hz."
+value = { field = { path = "output_format.sample_rate" }, values = ["8000", "16000", "22050", "24000", "32000", "44100", "48000"] }
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "sampleRate"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+quote = "Values: [`8000`, `16000`, `24000`, `32000`, `44100`, `48000`]."
+value = { field = { path = "audio_config.sample_rate" }, values = ["8000", "16000", "24000", "32000", "44100", "48000"] }
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "seed"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+documented = false
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "seed"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+documented = false
+
+[[claims]]
+models = ["megatts3"]
+field = "seed"
+source = "https://huggingface.co/ByteDance/MegaTTS3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "pronunciation"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+quote = "Pronunciation correction uses term/(pinyin syllable). Put each syllable in its own parentheses, as in 北京/(bei3)(jing1)."
+value = { field = { path = "pronunciation_dictionary.tone" } }
+
+[[claims]]
+models = ["megatts3"]
+field = "voiceDesign"
+source = "https://huggingface.co/ByteDance/MegaTTS3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "voiceDesign"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+documented = false
+
+[[claims]]
+models = ["megatts3"]
+field = "multiSpeaker"
+source = "https://huggingface.co/ByteDance/MegaTTS3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "multiSpeaker"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+documented = false
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "multiSpeaker"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+documented = false
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "streamInput"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-websocket"
+quote = "Send incremental text and receive audio concurrently over one WebSocket, with batch submission and interruption."
+value = { supported = true, field = { path = "content" }, note = "Send text events on the bidirectional WebSocket." }
+
+[[claims]]
+models = ["megatts3"]
+field = "streamInput"
+source = "https://huggingface.co/ByteDance/MegaTTS3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "streamInput"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+documented = false
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "ssml"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+quote = "Optional complete SSML input, mutually exclusive with text. Confirm the supported tags for your target version."
+value = { field = { path = "ssml" } }
+
+[[claims]]
+models = ["megatts3"]
+field = "ssml"
+source = "https://huggingface.co/ByteDance/MegaTTS3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "ssml"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+documented = false
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "languageCount"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-language-support"
+quote = "SeedTTS 3.0 supports 100+ languages and dialects for speech synthesis and voice cloning."
+value = { count = 100, atLeast = true }
+
+[[claims]]
+models = ["seed-audio-1-5"]
+field = "released"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio1-5colaunch"
+quote = "Seed Audio 1.5 will officially launch on December 2, 2026."
+value = "2026-12-02"
+
+[[claims]]
+models = ["megatts3"]
+field = "speed"
+source = "https://huggingface.co/ByteDance/MegaTTS3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["megatts3"]
+field = "instructions"
+source = "https://huggingface.co/ByteDance/MegaTTS3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["megatts3"]
+field = "emotion"
+source = "https://huggingface.co/ByteDance/MegaTTS3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["megatts3"]
+field = "timestamps"
+source = "https://huggingface.co/ByteDance/MegaTTS3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["megatts3"]
+field = "stream"
+source = "https://huggingface.co/ByteDance/MegaTTS3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["megatts3"]
+field = "outputFormat"
+source = "https://huggingface.co/ByteDance/MegaTTS3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["megatts3"]
+field = "sampleRate"
+source = "https://huggingface.co/ByteDance/MegaTTS3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["megatts3"]
+field = "pronunciation"
+source = "https://huggingface.co/ByteDance/MegaTTS3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "emotion"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+documented = false
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "stream"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+quote = "A non-streaming audio generation API based on HTTP."
+value = { supported = false }
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "pronunciation"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+documented = false
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "streamInput"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+quote = "A non-streaming audio generation API based on HTTP."
+value = { supported = false }

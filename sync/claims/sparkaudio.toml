@@ -1,0 +1,107 @@
+provider = "sparkaudio"
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "voiceDesign"
+source = "https://raw.githubusercontent.com/SparkAudio/Spark-TTS/main/README.md"
+quote = "Supports creating virtual speakers by adjusting parameters such as gender, pitch, and speaking rate."
+value = { note = "Set gender, pitch and speaking rate." }
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "speed"
+source = "https://raw.githubusercontent.com/SparkAudio/Spark-TTS/main/README.md"
+quote = "Supports creating virtual speakers by adjusting parameters such as gender, pitch, and speaking rate."
+value = { note = "When creating a virtual speaker." }
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "price"
+source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+documented = false
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "voice"
+source = "https://raw.githubusercontent.com/SparkAudio/Spark-TTS/main/README.md"
+quote = "Supports creating virtual speakers by adjusting parameters such as gender, pitch, and speaking rate."
+value = {}
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "language"
+source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+documented = false
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "instructions"
+source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+documented = false
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "emotion"
+source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+documented = false
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "voiceCloning"
+source = "https://raw.githubusercontent.com/SparkAudio/Spark-TTS/main/README.md"
+quote = "Supports zero-shot voice cloning, which means it can replicate a speaker’s voice even without specific training data for that voice."
+value = { field = { path = "prompt_speech_path" } }
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "timestamps"
+source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+documented = false
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "stream"
+source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+documented = false
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "outputFormat"
+source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+documented = false
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "sampleRate"
+source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+documented = false
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "seed"
+source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+documented = false
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "pronunciation"
+source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+documented = false
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "multiSpeaker"
+source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+documented = false
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "streamInput"
+source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+documented = false
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "ssml"
+source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+documented = false

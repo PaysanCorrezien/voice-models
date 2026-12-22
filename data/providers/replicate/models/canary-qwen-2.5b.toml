@@ -32,8 +32,16 @@ codeSwitching = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 translation = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 interimResults = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 turnDetection = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+confidence = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+languageCount = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+diarize = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 
 [features.timestampGranularities]
 values = ["segment"]
 field = { path = "include_timestamps" }
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+
+[features.prompt]
+field = { path = "llm_prompt" }
+note = "The parameter is an LLM analysis prompt."
 source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"

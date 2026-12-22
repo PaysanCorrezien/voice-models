@@ -1,0 +1,8 @@
+provider = "vuilabs"
+
+[[claims]]
+models = ["luna-tts"]
+field = "price"
+source = "https://www.vuilabs.ai/pricing"
+quote = "Price — $15 / 1,000,000 characters, billed by weighted characters."
+value = { amount = 15, unit = "million_characters" }

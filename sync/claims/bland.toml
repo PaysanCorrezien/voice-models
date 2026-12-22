@@ -1,0 +1,101 @@
+provider = "bland"
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "price"
+source = "https://docs.bland.ai/api-v2/post/tts"
+quote = "Text-to-speech is currently billed at $0.015 per 1,000 characters"
+value = { amount = 15, unit = "million_characters", official = "$0.015 per 1,000 characters", note = "Limited-time launch price; the standard price is $0.04 per 1,000 characters." }
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "languageCount"
+source = "https://docs.bland.ai/tts/voices"
+quote = "Both engines are single-sample by design and cover 17+ languages. BTTS_V3 is the default"
+value = { count = 17, atLeast = true }
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "voice"
+source = "https://docs.bland.ai/api-v2/post/tts"
+quote = "Voice UUID. Names are not accepted."
+value = { field = { path = "voice" } }
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "speed"
+source = "https://docs.bland.ai/api-v2/post/audio-speech"
+quote = "Only 1.0 is accepted. Other values return 400 because Bland does not currently expose speed control on this endpoint."
+value = { supported = false }
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "instructions"
+source = "https://docs.bland.ai/api-v2/post/audio-speech"
+quote = "Accepted and ignored. This OpenAI field has no Bland equivalent."
+value = { supported = false }
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "emotion"
+source = "https://docs.bland.ai/api-v2/post/tts"
+documented = false
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "voiceCloning"
+source = "https://docs.bland.ai/api-v1/post/clone"
+quote = "Create a custom voice clone from audio samples."
+value = {}
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "timestamps"
+source = "https://docs.bland.ai/api-v2/post/tts"
+documented = false
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "stream"
+source = "https://docs.bland.ai/api-v2/post/tts"
+quote = "It returns a streaming raw response or a complete WAV file in one HTTP request."
+value = { always = true }
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "outputFormat"
+source = "https://docs.bland.ai/api-v2/post/tts"
+quote = "Audio codec."
+value = { field = { path = "audio.encoding" } }
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "sampleRate"
+source = "https://docs.bland.ai/api-v2/post/tts"
+quote = "Output sample rate in Hz: `8000`, `16000`, `24000`, `44100`, or `48000`."
+value = { field = { path = "audio.sample_rate" } }
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "seed"
+source = "https://docs.bland.ai/api-v2/post/tts"
+documented = false
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "voiceDesign"
+source = "https://docs.bland.ai/api-v2/post/tts"
+documented = false
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "streamInput"
+source = "https://docs.bland.ai/api-v2/post/tts-ws"
+quote = "Stream LLM text into one realtime session and receive speech as binary audio frames."
+value = { always = true, note = "Realtime Speech WebSocket only." }
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "ssml"
+source = "https://docs.bland.ai/api-v2/post/tts"
+documented = false

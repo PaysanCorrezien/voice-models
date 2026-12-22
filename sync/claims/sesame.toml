@@ -1,0 +1,106 @@
+provider = "sesame"
+
+[[claims]]
+models = ["csm-1b"]
+field = "language"
+source = "https://raw.githubusercontent.com/SesameAILabs/csm/main/README.md"
+quote = "The model has some capacity for non-English languages due to data contamination in the training data, but it likely won't do well."
+value = { supported = false }
+
+[[claims]]
+models = ["csm-1b"]
+field = "price"
+source = "https://huggingface.co/sesame/csm-1b"
+documented = false
+
+[[claims]]
+models = ["csm-1b"]
+field = "voice"
+source = "https://raw.githubusercontent.com/SesameAILabs/csm/main/README.md"
+quote = "audio = generator.generate(\n    text=\"Hello from Sesame.\",\n    speaker=0,\n    context=[],\n    max_audio_length_ms=10_000,\n)"
+value = { field = { path = "speaker" } }
+
+[[claims]]
+models = ["csm-1b"]
+field = "speed"
+source = "https://huggingface.co/sesame/csm-1b"
+documented = false
+
+[[claims]]
+models = ["csm-1b"]
+field = "instructions"
+source = "https://huggingface.co/sesame/csm-1b"
+documented = false
+
+[[claims]]
+models = ["csm-1b"]
+field = "emotion"
+source = "https://huggingface.co/sesame/csm-1b"
+documented = false
+
+[[claims]]
+models = ["csm-1b"]
+field = "voiceCloning"
+source = "https://huggingface.co/sesame/csm-1b"
+documented = false
+
+[[claims]]
+models = ["csm-1b"]
+field = "timestamps"
+source = "https://huggingface.co/sesame/csm-1b"
+documented = false
+
+[[claims]]
+models = ["csm-1b"]
+field = "stream"
+source = "https://huggingface.co/sesame/csm-1b"
+documented = false
+
+[[claims]]
+models = ["csm-1b"]
+field = "outputFormat"
+source = "https://huggingface.co/sesame/csm-1b"
+documented = false
+
+[[claims]]
+models = ["csm-1b"]
+field = "sampleRate"
+source = "https://huggingface.co/sesame/csm-1b"
+documented = false
+
+[[claims]]
+models = ["csm-1b"]
+field = "seed"
+source = "https://huggingface.co/sesame/csm-1b"
+documented = false
+
+[[claims]]
+models = ["csm-1b"]
+field = "pronunciation"
+source = "https://huggingface.co/sesame/csm-1b"
+documented = false
+
+[[claims]]
+models = ["csm-1b"]
+field = "voiceDesign"
+source = "https://huggingface.co/sesame/csm-1b"
+documented = false
+
+[[claims]]
+models = ["csm-1b"]
+field = "multiSpeaker"
+source = "https://raw.githubusercontent.com/SesameAILabs/csm/main/README.md"
+quote = "This script will generate a conversation between 2 characters, using a prompt for each character."
+value = {}
+
+[[claims]]
+models = ["csm-1b"]
+field = "streamInput"
+source = "https://huggingface.co/sesame/csm-1b"
+documented = false
+
+[[claims]]
+models = ["csm-1b"]
+field = "ssml"
+source = "https://huggingface.co/sesame/csm-1b"
+documented = false

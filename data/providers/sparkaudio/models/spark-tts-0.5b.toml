@@ -14,3 +14,33 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 2
 codes = ["en", "zh"]
 source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+
+[undocumented]
+price = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+language = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+instructions = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+emotion = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+timestamps = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+stream = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+outputFormat = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+sampleRate = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+seed = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+pronunciation = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+multiSpeaker = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+streamInput = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+ssml = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+
+[features.voiceDesign]
+note = "Set gender, pitch and speaking rate."
+source = "https://raw.githubusercontent.com/SparkAudio/Spark-TTS/main/README.md"
+
+[features.speed]
+note = "When creating a virtual speaker."
+source = "https://raw.githubusercontent.com/SparkAudio/Spark-TTS/main/README.md"
+
+[features.voice]
+source = "https://raw.githubusercontent.com/SparkAudio/Spark-TTS/main/README.md"
+
+[features.voiceCloning]
+field = { path = "prompt_speech_path" }
+source = "https://raw.githubusercontent.com/SparkAudio/Spark-TTS/main/README.md"

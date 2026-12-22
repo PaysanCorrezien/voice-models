@@ -1,0 +1,122 @@
+provider = "adventists-ai"
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "language"
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B/raw/main/README.md"
+quote = "`session.extra_body.language`: `\"en\"` or `\"zh\"`"
+value = { field = { path = "session.extra_body.language" }, values = ["en", "zh"] }
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "turnDetection"
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B/raw/main/README.md"
+quote = "`session.turn_detection` (`{\"type\": \"server_vad\"}` by default, `null` for half duplex)"
+value = { field = { path = "session.turn_detection" } }
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "inputTranscript"
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+quote = "It transcribes what the user says with Qwen3-ASR-0.6B"
+value = { note = "From a separate transcription model in live mode." }
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "reasoning"
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+quote = "think in the background on every turn. 0.7 : let the model skip thinking on easy turns."
+value = { note = "Server setting TH, not per request." }
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "released"
+source = "https://raw.githubusercontent.com/adventists-ai/sophon-realtime/main/README.md"
+quote = "**2026-12-08 · Sophon-Realtime v2:**"
+value = "2026-12-08"
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "price"
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+documented = false
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "fullDuplex"
+source = "https://raw.githubusercontent.com/adventists-ai/sophon-realtime/main/README.md"
+quote = "Sophon-Realtime v2 is an open full-duplex voice model."
+value = {}
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "interruption"
+source = "https://raw.githubusercontent.com/adventists-ai/sophon-realtime/main/README.md"
+quote = "Stops for **100%** of interruptions."
+value = {}
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "tools"
+source = "https://raw.githubusercontent.com/adventists-ai/sophon-realtime/main/README.md"
+quote = "Tool calling works on the v2 gateway itself (OpenAI Realtime function calling, and `tools` in chat completions)"
+value = { field = { path = "tools" } }
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "instructions"
+source = "https://raw.githubusercontent.com/adventists-ai/sophon-realtime/main/README.md"
+quote = "Put the character in `session.update` → `instructions`."
+value = { field = { path = "instructions" } }
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "voice"
+source = "https://raw.githubusercontent.com/adventists-ai/sophon-realtime/main/README.md"
+quote = "sophon-realtime serve                           # then set \"voice\": \"alice\""
+value = { field = { path = "voice" } }
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "voiceCloning"
+source = "https://raw.githubusercontent.com/adventists-ai/sophon-realtime/main/README.md"
+quote = "Give Sophon a few seconds of someone's voice and it talks to you in that voice, in real time."
+value = { field = { path = "voice" } }
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "outputTranscript"
+source = "https://raw.githubusercontent.com/adventists-ai/sophon-realtime/main/README.md"
+quote = "Every reply comes with an auditable transcript."
+value = {}
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "imageInput"
+source = "https://raw.githubusercontent.com/adventists-ai/sophon-realtime/main/README.md"
+quote = "await ws.send(json.dumps({\"type\": \"input_image_buffer.append\", \"image\": base64_jpeg}))"
+value = { field = { path = "input_image_buffer.append" } }
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "translation"
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+documented = false
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "webrtc"
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+documented = false
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "sip"
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+documented = false
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "sessionResume"
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+documented = false

@@ -40,3 +40,7 @@ source = "https://replicate.com/lucataco/xtts-v2/llms.txt"
 [features.voiceCloning]
 field = { path = "speaker" }
 source = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+
+[features.voice]
+field = { path = "speaker" }
+source = "https://replicate.com/lucataco/xtts-v2/llms.txt"

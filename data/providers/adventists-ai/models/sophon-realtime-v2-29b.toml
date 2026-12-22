@@ -5,12 +5,65 @@ status = "ga"
 description = "Open weights speech to speech model from Adventists AI."
 checked = "2026-12-22"
 source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
-released = "2026-12-05"
+released = "2026-12-08"
 openWeights = true
 weights = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
-synced = ["model", "released", "openWeights", "weights", "languages"]
+synced = ["model", "openWeights", "weights", "languages"]
 
 [languages]
 count = 14
 codes = ["en", "zh", "ja", "ko", "de", "fr", "es", "ru", "it", "pt", "vi", "th", "ar", "yue"]
 source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+
+[undocumented]
+price = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+translation = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+webrtc = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+sip = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+sessionResume = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+
+[features.language]
+field = { path = "session.extra_body.language" }
+values = ["en", "zh"]
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B/raw/main/README.md"
+
+[features.turnDetection]
+field = { path = "session.turn_detection" }
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B/raw/main/README.md"
+
+[features.inputTranscript]
+note = "From a separate transcription model in live mode."
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+
+[features.reasoning]
+note = "Server setting TH, not per request."
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+
+[features.fullDuplex]
+source = "https://raw.githubusercontent.com/adventists-ai/sophon-realtime/main/README.md"
+
+[features.interruption]
+source = "https://raw.githubusercontent.com/adventists-ai/sophon-realtime/main/README.md"
+
+[features.tools]
+field = { path = "tools" }
+source = "https://raw.githubusercontent.com/adventists-ai/sophon-realtime/main/README.md"
+
+[features.instructions]
+field = { path = "instructions" }
+source = "https://raw.githubusercontent.com/adventists-ai/sophon-realtime/main/README.md"
+
+[features.voice]
+field = { path = "voice" }
+source = "https://raw.githubusercontent.com/adventists-ai/sophon-realtime/main/README.md"
+
+[features.voiceCloning]
+field = { path = "voice" }
+source = "https://raw.githubusercontent.com/adventists-ai/sophon-realtime/main/README.md"
+
+[features.outputTranscript]
+source = "https://raw.githubusercontent.com/adventists-ai/sophon-realtime/main/README.md"
+
+[features.imageInput]
+field = { path = "input_image_buffer.append" }
+source = "https://raw.githubusercontent.com/adventists-ai/sophon-realtime/main/README.md"

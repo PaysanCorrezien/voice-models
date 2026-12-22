@@ -13,3 +13,47 @@ synced = ["model", "released", "openWeights", "price"]
 amount = 0.0702
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/whisper"
+
+[languages]
+count = 99
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+
+[undocumented]
+languages = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+keyterms = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+prompt = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+diarize = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+numSpeakers = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+diarizationThreshold = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+noVerbatim = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+tagAudioEvents = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+entityDetection = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+entityRedaction = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+entityRedactionMode = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+useMultiChannel = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+numbersFormat = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+codeSwitching = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+confidence = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+turnDetection = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+
+[features.language]
+field = { path = "language" }
+values = ["en", "af", "am", "ar", "as", "az", "ba", "be", "bg", "bn", "bo", "br", "bs", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fo", "fr", "gl", "gu", "ha", "haw", "he", "hi", "hr", "ht", "hu", "hy", "id", "is", "it", "ja", "jw", "ka", "kk", "km", "kn", "ko", "la", "lb", "ln", "lo", "lt", "lv", "mg", "mi", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "nn", "no", "oc", "pa", "pl", "ps", "pt", "ro", "ru", "sa", "sd", "si", "sk", "sl", "sn", "so", "sq", "sr", "su", "sv", "sw", "ta", "te", "tg", "th", "tk", "tl", "tr", "tt", "uk", "ur", "uz", "vi", "yi", "yo", "zh"]
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+
+[features.timestampGranularities]
+field = { path = "chunk_level" }
+values = ["segment"]
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+
+[features.languageDetection]
+field = { path = "language" }
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+
+[features.translation]
+field = { path = "task" }
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+
+[features.interimResults]
+supported = false
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"

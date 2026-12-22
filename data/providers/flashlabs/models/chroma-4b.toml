@@ -14,3 +14,36 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 1
 codes = ["en"]
 source = "https://huggingface.co/FlashLabs/Chroma-4B"
+
+[undocumented]
+imageInput = "https://huggingface.co/FlashLabs/Chroma-4B"
+price = "https://huggingface.co/FlashLabs/Chroma-4B"
+fullDuplex = "https://huggingface.co/FlashLabs/Chroma-4B"
+interruption = "https://huggingface.co/FlashLabs/Chroma-4B"
+turnDetection = "https://huggingface.co/FlashLabs/Chroma-4B"
+tools = "https://huggingface.co/FlashLabs/Chroma-4B"
+inputTranscript = "https://huggingface.co/FlashLabs/Chroma-4B"
+reasoning = "https://huggingface.co/FlashLabs/Chroma-4B"
+translation = "https://huggingface.co/FlashLabs/Chroma-4B"
+webrtc = "https://huggingface.co/FlashLabs/Chroma-4B"
+sip = "https://huggingface.co/FlashLabs/Chroma-4B"
+sessionResume = "https://huggingface.co/FlashLabs/Chroma-4B"
+
+[features.language]
+supported = false
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+
+[features.instructions]
+field = { path = "conversation[0].content" }
+source = "https://raw.githubusercontent.com/FlashLabs-AI-Corp/FlashLabs-Chroma/main/README.md"
+
+[features.voice]
+field = { path = "prompt_audio" }
+source = "https://raw.githubusercontent.com/FlashLabs-AI-Corp/FlashLabs-Chroma/main/README.md"
+
+[features.voiceCloning]
+field = { path = "prompt_audio" }
+source = "https://raw.githubusercontent.com/FlashLabs-AI-Corp/FlashLabs-Chroma/main/README.md"
+
+[features.outputTranscript]
+source = "https://raw.githubusercontent.com/FlashLabs-AI-Corp/FlashLabs-Chroma/main/README.md"

@@ -1,0 +1,135 @@
+provider = "ai-sage"
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "timestampGranularities"
+source = "https://raw.githubusercontent.com/salute-developers/GigaAM/main/README.md"
+quote = "result = model.transcribe(audio_path, word_timestamps=True)"
+value = { values = ["word"], field = { path = "word_timestamps" } }
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "interimResults"
+source = "https://raw.githubusercontent.com/salute-developers/GigaAM/main/README.md"
+quote = "stream = gigaam.load_model(\"v4_rnnt\", streaming=True, future_context_ms=160)\nfor packet in audio.split(16000):\n    partial = stream.transcribe_partial(packet)\n    print({head: result.text for head, result in partial.items()})"
+value = { field = { path = "streaming" }, note = "Streaming partial transcripts are supported through the local streaming API." }
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "price"
+source = "https://huggingface.co/ai-sage/GigaAM-v4"
+documented = false
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "language"
+source = "https://huggingface.co/ai-sage/GigaAM-v4"
+documented = false
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "languages"
+source = "https://huggingface.co/ai-sage/GigaAM-v4"
+documented = false
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "keyterms"
+source = "https://huggingface.co/ai-sage/GigaAM-v4"
+documented = false
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "prompt"
+source = "https://huggingface.co/ai-sage/GigaAM-v4"
+documented = false
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "diarize"
+source = "https://huggingface.co/ai-sage/GigaAM-v4"
+documented = false
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "numSpeakers"
+source = "https://huggingface.co/ai-sage/GigaAM-v4"
+documented = false
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/ai-sage/GigaAM-v4"
+documented = false
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "noVerbatim"
+source = "https://huggingface.co/ai-sage/GigaAM-v4"
+documented = false
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/ai-sage/GigaAM-v4"
+documented = false
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "entityDetection"
+source = "https://huggingface.co/ai-sage/GigaAM-v4"
+documented = false
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "entityRedaction"
+source = "https://huggingface.co/ai-sage/GigaAM-v4"
+documented = false
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/ai-sage/GigaAM-v4"
+documented = false
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "useMultiChannel"
+source = "https://huggingface.co/ai-sage/GigaAM-v4"
+documented = false
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "numbersFormat"
+source = "https://huggingface.co/ai-sage/GigaAM-v4"
+documented = false
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "languageDetection"
+source = "https://huggingface.co/ai-sage/GigaAM-v4"
+documented = false
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "codeSwitching"
+source = "https://huggingface.co/ai-sage/GigaAM-v4"
+documented = false
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "confidence"
+source = "https://huggingface.co/ai-sage/GigaAM-v4"
+documented = false
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "translation"
+source = "https://huggingface.co/ai-sage/GigaAM-v4"
+documented = false
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "turnDetection"
+source = "https://huggingface.co/ai-sage/GigaAM-v4"
+documented = false

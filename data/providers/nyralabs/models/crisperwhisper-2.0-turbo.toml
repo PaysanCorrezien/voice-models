@@ -1,0 +1,70 @@
+name = "CrisperWhisper 2.0 Turbo"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from Nyra Labs."
+checked = "2026-12-22"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo"
+released = "2026-07-15"
+openWeights = true
+weights = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo"
+synced = ["model", "released", "openWeights", "weights"]
+
+[languages]
+count = 10
+atLeast = true
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+
+[onDevice]
+note = "Runs on macOS, Windows and CPUs."
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+
+[undocumented]
+price = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+languages = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+prompt = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+diarize = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+numSpeakers = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+diarizationThreshold = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+entityDetection = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+entityRedaction = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+entityRedactionMode = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+useMultiChannel = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+languageDetection = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+codeSwitching = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+translation = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+interimResults = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+turnDetection = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"
+
+[features.language]
+field = { path = "language" }
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+
+[features.keyterms]
+supported = false
+note = "Only in the commercial Pro models."
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+
+[features.timestampGranularities]
+field = { path = "word_timestamps" }
+values = ["word"]
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+
+[features.noVerbatim]
+field = { path = "mode" }
+note = "Set mode to \"intended\"."
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+
+[features.tagAudioEvents]
+field = { path = "mode" }
+note = "In verbatim mode, the default."
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+
+[features.numbersFormat]
+field = { path = "mode" }
+note = "Set mode to \"intended\"."
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+
+[features.confidence]
+field = { path = "word_confidence" }
+source = "https://raw.githubusercontent.com/nyrahealth/CrisperWhisper/main/DOCS.md"

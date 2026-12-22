@@ -7,12 +7,22 @@ checked = "2026-12-22"
 source = "artificial-analysis-tts"
 released = "2026-07-01"
 openWeights = false
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
-amount = 6.58
+amount = 10
 unit = "million_characters"
-source = "artificial-analysis-tts"
+official = "$10 per 1M characters; $8 on Pro, $6 on Scale"
+source = "https://docs.speechify.ai/build/changelog"
+
+[languages]
+count = 1
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/models"
+
+[undocumented]
+seed = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
+instructions = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
+voiceDesign = "https://docs.speechify.ai/build/api-reference/v1/audio/models"
 
 [features.voice]
 source = "https://docs.speechify.ai/build/api-reference/v1/audio/stream/with-timestamps.md"
@@ -53,3 +63,11 @@ field = { path = "pronunciations" }
 
 [features.voiceCloning]
 source = "https://docs.speechify.ai/build/guides/concepts/models.md"
+
+[features.sampleRate]
+field = { path = "output_format" }
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
+
+[features.multiSpeaker]
+supported = false
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/models"

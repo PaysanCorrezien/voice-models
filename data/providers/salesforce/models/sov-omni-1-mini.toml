@@ -14,3 +14,56 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 1
 codes = ["en"]
 source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+
+[undocumented]
+price = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+imageInput = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+translation = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+webrtc = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+sip = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+sessionResume = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+
+[features.turnDetection]
+supported = false
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+
+[features.inputTranscript]
+supported = false
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+
+[features.fullDuplex]
+supported = false
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+
+[features.interruption]
+supported = false
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+
+[features.tools]
+supported = true
+field = { path = "tools" }
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+
+[features.instructions]
+field = { path = "messages[0].content" }
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+
+[features.voice]
+supported = false
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+
+[features.voiceCloning]
+supported = false
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+
+[features.language]
+supported = false
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+
+[features.outputTranscript]
+field = { path = "choices[0].message.content" }
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+
+[features.reasoning]
+field = { path = "chat_template_kwargs.enable_thinking" }
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"

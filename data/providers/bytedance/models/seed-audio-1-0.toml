@@ -6,3 +6,65 @@ description = "ByteDance text to speech model."
 checked = "2026-12-22"
 source = "https://openrouter.ai/bytedance-seed/seed-audio-1-0"
 synced = ["model"]
+
+[languages]
+count = 19
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+
+[price]
+amount = 0.15
+unit = "minute"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/audiopricing"
+
+[undocumented]
+language = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+seed = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+multiSpeaker = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+ssml = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+emotion = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+pronunciation = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+
+[features.voiceDesign]
+field = { path = "text_prompt" }
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+
+[features.voice]
+field = { path = "speaker" }
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+
+[features.speed]
+field = { path = "audio_config.speech_rate" }
+note = "Range -50 to 100; 100 is 2.0x, -50 is 0.5x."
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+
+[features.instructions]
+field = { path = "text_prompt" }
+note = "Natural-language synthesis instructions are supplied as text_prompt."
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+
+[features.voiceCloning]
+field = { path = "references" }
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+
+[features.timestamps]
+field = { path = "audio_config.enable_subtitle", whenTrue = true }
+values = ["word"]
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+
+[features.outputFormat]
+field = { path = "audio_config.format" }
+values = ["wav", "mp3", "pcm", "ogg_opus"]
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+
+[features.sampleRate]
+field = { path = "audio_config.sample_rate" }
+values = ["8000", "16000", "24000", "32000", "44100", "48000"]
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+
+[features.stream]
+supported = false
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+
+[features.streamInput]
+supported = false
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"

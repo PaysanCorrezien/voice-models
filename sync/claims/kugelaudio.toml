@@ -1,0 +1,123 @@
+provider = "kugelaudio"
+
+[[claims]]
+models = ["kugel-3"]
+field = "price"
+source = "https://docs.elbic.com/pricing"
+quote = "Kugel 3 Text to speech\n€0.07 per minute of generated audio\n€700.00 a month at 10k minutes"
+value = { amount = 0.07, unit = "minute", estimated = true, official = "€0.07 per minute of generated audio", note = "Converted at the ECB rate of 22 December 2026, $1.069 per euro." }
+
+[[claims]]
+models = ["kugel-3"]
+field = "languageCount"
+source = "https://docs.elbic.com/models"
+quote = "Multilingual TTS 39 languages, single multilingual model"
+value = { count = 39 }
+
+[[claims]]
+models = ["kugel-3"]
+field = "voice"
+source = "https://docs.elbic.com/api-reference/tts/generate"
+quote = "The numeric voice ID or the voice handle. Required: there is no default voice."
+value = { field = { path = "voice_id" } }
+
+[[claims]]
+models = ["kugel-3"]
+field = "language"
+source = "https://docs.elbic.com/api-reference/tts/generate"
+quote = "ISO 639-1 language code for text normalization (e.g., 'de', 'en', 'fr')."
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["kugel-3"]
+field = "speed"
+source = "https://docs.elbic.com/api-reference/tts/generate"
+quote = "Playback speed multiplier. Range: 0.8 (20% slower) to 1.2 (20% faster)."
+value = { field = { path = "speed" } }
+
+[[claims]]
+models = ["kugel-3"]
+field = "voiceCloning"
+source = "https://docs.elbic.com/models"
+quote = "Voice cloning (zero-shot) Supported"
+value = {}
+
+[[claims]]
+models = ["kugel-3"]
+field = "timestamps"
+source = "https://docs.elbic.com/api-reference/tts/generate"
+quote = "WebSocket endpoints only. Enable word-level timestamp alignment. See Word timestamps. Not accepted by this REST endpoint: requests are strictly validated, so sending it here returns 400 Bad Request."
+value = { supported = true, note = "WebSocket endpoints only." }
+
+[[claims]]
+models = ["kugel-3"]
+field = "stream"
+source = "https://docs.elbic.com/api-reference/tts/generate"
+quote = "Generate audio from text. The response streams raw audio bytes as they are produced."
+value = { always = true }
+
+[[claims]]
+models = ["kugel-3"]
+field = "outputFormat"
+source = "https://docs.elbic.com/api-reference/tts/generate"
+quote = "Combined codec + rate token (e.g. ulaw_8000) for non-PCM output such as G.711 telephony codecs."
+value = { field = { path = "output_format" } }
+
+[[claims]]
+models = ["kugel-3"]
+field = "sampleRate"
+source = "https://docs.elbic.com/api-reference/tts/generate"
+quote = "Output sample rate in Hz. Options: 8000, 16000, 22050, 24000, 44100."
+value = { field = { path = "sample_rate" } }
+
+[[claims]]
+models = ["kugel-3"]
+field = "seed"
+source = "https://docs.elbic.com/api-reference/tts/generate"
+documented = false
+
+[[claims]]
+models = ["kugel-3"]
+field = "pronunciation"
+source = "https://docs.elbic.com/models"
+quote = "IPA custom pronunciation Supported"
+value = {}
+
+[[claims]]
+models = ["kugel-3"]
+field = "voiceDesign"
+source = "https://docs.elbic.com/api-reference/tts/generate"
+documented = false
+
+[[claims]]
+models = ["kugel-3"]
+field = "multiSpeaker"
+source = "https://docs.elbic.com/api-reference/tts/multi-context"
+quote = "Useful for multi-speaker conversations, pre-buffering, and interleaved audio."
+value = { note = "Multiple independent speaker contexts use the multi-context WebSocket endpoint." }
+
+[[claims]]
+models = ["kugel-3"]
+field = "streamInput"
+source = "https://docs.elbic.com/models"
+quote = "Input text streaming Supported"
+value = {}
+
+[[claims]]
+models = ["kugel-3"]
+field = "ssml"
+source = "https://docs.elbic.com/api-reference/tts/generate"
+quote = "Supports inline <break>, <spell>, and <prosody rate> tags."
+value = { field = { syntax = "<break>, <spell>, and <prosody rate> tags" } }
+
+[[claims]]
+models = ["kugel-3"]
+field = "instructions"
+source = "https://docs.elbic.com/api-reference/tts/generate"
+documented = false
+
+[[claims]]
+models = ["kugel-3"]
+field = "emotion"
+source = "https://docs.elbic.com/api-reference/tts/generate"
+documented = false

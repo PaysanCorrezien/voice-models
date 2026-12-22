@@ -1,0 +1,211 @@
+provider = "indexteam"
+
+[[claims]]
+models = ["indextts-2"]
+field = "pronunciation"
+source = "https://raw.githubusercontent.com/index-tts/index-tts/main/README.md"
+quote = "To activate Pinyin control, provide text with specific Pinyin annotations."
+value = { note = "Chinese Pinyin only." }
+
+[[claims]]
+models = ["indextts-2", "indextts-2.5"]
+field = "emotion"
+source = "https://raw.githubusercontent.com/index-tts/index-tts/main/README.md"
+quote = "You can omit the emotional reference audio and instead provide an 8-float list"
+value = { field = { path = "emo_vector" }, note = "Also from reference audio or a text description." }
+
+[[claims]]
+models = ["indextts-2", "indextts-2.5"]
+field = "instructions"
+source = "https://raw.githubusercontent.com/index-tts/index-tts/main/README.md"
+quote = "Provide a specific text emotion description via `emo_text`"
+value = { field = { path = "emo_text" }, note = "Emotion only." }
+
+[[claims]]
+models = ["indextts-2"]
+field = "speed"
+source = "https://raw.githubusercontent.com/index-tts/index-tts/main/README.md"
+quote = "Speaking speed control via `duration_factor` (0.5x–2.0x duration)."
+value = { supported = false }
+
+[[claims]]
+models = ["indextts-2.5"]
+field = "voice"
+source = "https://raw.githubusercontent.com/index-tts/index-tts/main/README.md"
+quote = "clones a voice from a single reference audio clip"
+value = { field = { path = "spk_audio_prompt" } }
+
+[[claims]]
+models = ["indextts-2.5"]
+field = "voiceCloning"
+source = "https://raw.githubusercontent.com/index-tts/index-tts/main/README.md"
+quote = "clones a voice from a single reference audio clip"
+value = { field = { path = "spk_audio_prompt" } }
+
+[[claims]]
+models = ["indextts-2.5"]
+field = "language"
+source = "https://raw.githubusercontent.com/index-tts/index-tts/main/README.md"
+quote = "# IndexTTS2.5 (multilingual, with language selection)"
+value = { field = { path = "lang" } }
+
+[[claims]]
+models = ["indextts-2.5"]
+field = "speed"
+source = "https://raw.githubusercontent.com/index-tts/index-tts/main/README.md"
+quote = "Speaking speed control via `duration_factor` (0.5x–2.0x duration)."
+value = { field = { path = "duration_factor" }, note = "Above 1 is slower: it scales the duration." }
+
+[[claims]]
+models = ["indextts-2.5"]
+field = "pronunciation"
+source = "https://raw.githubusercontent.com/index-tts/index-tts/main/README.md"
+quote = "IndexTTS2.5 supports these character replacements"
+value = { note = "Pinyin, CMU phonemes or Japanese Kana, as <word|reading>." }
+
+[[claims]]
+models = ["indextts-2.5"]
+field = "released"
+source = "https://raw.githubusercontent.com/index-tts/index-tts/main/README.md"
+quote = "`2026/08/10` 🔥 We release **IndexTTS-2.5**"
+value = "2026-08-10"
+
+[[claims]]
+models = ["indextts-2.5"]
+field = "price"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["indextts-2.5"]
+field = "timestamps"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["indextts-2.5"]
+field = "stream"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["indextts-2.5"]
+field = "outputFormat"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["indextts-2.5"]
+field = "sampleRate"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["indextts-2.5"]
+field = "seed"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["indextts-2.5"]
+field = "voiceDesign"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["indextts-2.5"]
+field = "multiSpeaker"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["indextts-2.5"]
+field = "streamInput"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["indextts-2.5"]
+field = "ssml"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["indextts-2"]
+field = "price"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2"
+documented = false
+
+[[claims]]
+models = ["indextts-2"]
+field = "voice"
+source = "https://raw.githubusercontent.com/index-tts/index-tts/main/README.md"
+quote = "IndexTTS is a zero-shot text-to-speech system that clones a voice from a single reference audio clip."
+value = { field = { path = "spk_audio_prompt" } }
+
+[[claims]]
+models = ["indextts-2"]
+field = "language"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2"
+documented = false
+
+[[claims]]
+models = ["indextts-2"]
+field = "voiceCloning"
+source = "https://raw.githubusercontent.com/index-tts/index-tts/main/README.md"
+quote = "IndexTTS is a zero-shot text-to-speech system that clones a voice from a single reference audio clip."
+value = { field = { path = "spk_audio_prompt" } }
+
+[[claims]]
+models = ["indextts-2"]
+field = "timestamps"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2"
+documented = false
+
+[[claims]]
+models = ["indextts-2"]
+field = "stream"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2"
+documented = false
+
+[[claims]]
+models = ["indextts-2"]
+field = "outputFormat"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2"
+documented = false
+
+[[claims]]
+models = ["indextts-2"]
+field = "sampleRate"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2"
+documented = false
+
+[[claims]]
+models = ["indextts-2"]
+field = "seed"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2"
+documented = false
+
+[[claims]]
+models = ["indextts-2"]
+field = "voiceDesign"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2"
+documented = false
+
+[[claims]]
+models = ["indextts-2"]
+field = "multiSpeaker"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2"
+documented = false
+
+[[claims]]
+models = ["indextts-2"]
+field = "streamInput"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2"
+documented = false
+
+[[claims]]
+models = ["indextts-2"]
+field = "ssml"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2"
+documented = false

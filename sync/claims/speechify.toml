@@ -1,0 +1,68 @@
+provider = "speechify"
+
+[[claims]]
+models = ["simba-3.0", "simba-3.2"]
+field = "price"
+source = "https://docs.speechify.ai/build/changelog"
+quote = "simba-3.0 and simba-3.2: $10, $8 and $6."
+value = { amount = 10, unit = "million_characters", official = "$10 per 1M characters; $8 on Pro, $6 on Scale" }
+
+[[claims]]
+models = ["simba-3.5"]
+field = "price"
+source = "https://docs.speechify.ai/build/changelog"
+quote = "$15 per 1M characters on Free and Starter, $12 on Pro and $10 on Scale"
+value = { amount = 15, unit = "million_characters", official = "$15 per 1M characters; $12 on Pro, $10 on Scale" }
+
+[[claims]]
+models = ["simba-3.0"]
+field = "languageCount"
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/models"
+quote = "Streaming-native model serving both English and multilingual synthesis under one id: English, German, Spanish, French, Italian and Portuguese, routed by the request `language`."
+value = { count = 6 }
+
+[[claims]]
+models = ["simba-3.2"]
+field = "languageCount"
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/models"
+quote = "Streaming-native English model."
+value = { count = 1 }
+
+[[claims]]
+models = ["simba-3.5"]
+field = "languageCount"
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/models"
+quote = "Streaming-native model covering 48 languages under one id, English included, routed by the request `language`."
+value = { count = 48 }
+
+[[claims]]
+models = ["simba-3.0", "simba-3.2", "simba-3.5"]
+field = "sampleRate"
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
+quote = "The output audio format as a codec_sampleRate_bitrate string. Takes precedence over audio_format when set."
+value = { field = { path = "output_format" } }
+
+[[claims]]
+models = ["simba-3.0", "simba-3.2", "simba-3.5"]
+field = "seed"
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
+documented = false
+
+[[claims]]
+models = ["simba-3.0", "simba-3.2", "simba-3.5"]
+field = "instructions"
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
+documented = false
+
+[[claims]]
+models = ["simba-3.0", "simba-3.2", "simba-3.5"]
+field = "voiceDesign"
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/models"
+documented = false
+
+[[claims]]
+models = ["simba-3.0", "simba-3.2", "simba-3.5"]
+field = "multiSpeaker"
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/models"
+quote = "Multi-speaker models arrive in a separate dialogue_models array because they are valid only on POST /v1/audio/dialogue."
+value = { supported = false }

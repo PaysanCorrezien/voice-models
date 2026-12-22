@@ -14,3 +14,34 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 2
 codes = ["zh", "en"]
 source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+
+[undocumented]
+price = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+language = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+languages = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+keyterms = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+prompt = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+diarize = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+numSpeakers = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+diarizationThreshold = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+noVerbatim = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+tagAudioEvents = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+entityDetection = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+entityRedaction = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+entityRedactionMode = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+useMultiChannel = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+numbersFormat = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+languageDetection = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+confidence = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+translation = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+interimResults = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+turnDetection = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+
+[features.timestampGranularities]
+values = ["segment"]
+field = { path = "return_timestamps" }
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25/raw/main/README.md"
+
+[features.codeSwitching]
+always = true
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"

@@ -14,3 +14,35 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 2
 codes = ["ru", "en"]
 source = "https://huggingface.co/ai-sage/GigaAM-v4"
+
+[undocumented]
+price = "https://huggingface.co/ai-sage/GigaAM-v4"
+language = "https://huggingface.co/ai-sage/GigaAM-v4"
+languages = "https://huggingface.co/ai-sage/GigaAM-v4"
+keyterms = "https://huggingface.co/ai-sage/GigaAM-v4"
+prompt = "https://huggingface.co/ai-sage/GigaAM-v4"
+diarize = "https://huggingface.co/ai-sage/GigaAM-v4"
+numSpeakers = "https://huggingface.co/ai-sage/GigaAM-v4"
+diarizationThreshold = "https://huggingface.co/ai-sage/GigaAM-v4"
+noVerbatim = "https://huggingface.co/ai-sage/GigaAM-v4"
+tagAudioEvents = "https://huggingface.co/ai-sage/GigaAM-v4"
+entityDetection = "https://huggingface.co/ai-sage/GigaAM-v4"
+entityRedaction = "https://huggingface.co/ai-sage/GigaAM-v4"
+entityRedactionMode = "https://huggingface.co/ai-sage/GigaAM-v4"
+useMultiChannel = "https://huggingface.co/ai-sage/GigaAM-v4"
+numbersFormat = "https://huggingface.co/ai-sage/GigaAM-v4"
+languageDetection = "https://huggingface.co/ai-sage/GigaAM-v4"
+codeSwitching = "https://huggingface.co/ai-sage/GigaAM-v4"
+confidence = "https://huggingface.co/ai-sage/GigaAM-v4"
+translation = "https://huggingface.co/ai-sage/GigaAM-v4"
+turnDetection = "https://huggingface.co/ai-sage/GigaAM-v4"
+
+[features.timestampGranularities]
+values = ["word"]
+field = { path = "word_timestamps" }
+source = "https://raw.githubusercontent.com/salute-developers/GigaAM/main/README.md"
+
+[features.interimResults]
+field = { path = "streaming" }
+note = "Streaming partial transcripts are supported through the local streaming API."
+source = "https://raw.githubusercontent.com/salute-developers/GigaAM/main/README.md"

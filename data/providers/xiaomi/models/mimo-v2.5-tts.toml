@@ -7,3 +7,47 @@ checked = "2026-12-22"
 source = "artificial-analysis-tts"
 openWeights = false
 synced = ["model", "openWeights"]
+
+[undocumented]
+pronunciation = "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/audio/speech-synthesis-v2.5"
+languageCount = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+language = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+speed = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+timestamps = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+sampleRate = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+seed = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+streamInput = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+ssml = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+
+[features.voice]
+field = { path = "audio.voice" }
+source = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+
+[features.instructions]
+field = { path = "messages[].content" }
+source = "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/audio/speech-synthesis-v2.5"
+
+[features.emotion]
+field = { path = "messages[].content" }
+source = "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/audio/speech-synthesis-v2.5"
+
+[features.voiceCloning]
+supported = false
+source = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+
+[features.stream]
+field = { path = "stream" }
+source = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+
+[features.outputFormat]
+field = { path = "audio.format" }
+values = ["wav", "mp3", "pcm", "pcm16"]
+source = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+
+[features.voiceDesign]
+supported = false
+source = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+
+[features.multiSpeaker]
+field = { path = "messages[].content" }
+source = "https://mimo.mi.com/models/en-US/mimo-v2.5-tts"

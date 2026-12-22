@@ -1,0 +1,95 @@
+provider = "kokoro"
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "pronunciation"
+source = "https://raw.githubusercontent.com/hexgrad/kokoro/main/README.md"
+quote = "[Kokoro](/kˈOkəɹO/) is an open-weight TTS model"
+value = { note = "Phonemes in the text, as [word](/phonemes/)." }
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "sampleRate"
+source = "https://raw.githubusercontent.com/hexgrad/kokoro/main/README.md"
+quote = "sf.write(f'{i}.wav', audio, 24000)"
+value = { values = ["24000"], always = true }
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "outputFormat"
+source = "https://raw.githubusercontent.com/hexgrad/kokoro/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "language"
+source = "https://raw.githubusercontent.com/hexgrad/kokoro/main/README.md"
+quote = "pipeline = KPipeline(lang_code='a')"
+value = { field = { path = "lang_code" } }
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "speed"
+source = "https://raw.githubusercontent.com/hexgrad/kokoro/main/README.md"
+quote = "    speed=1, split_pattern=r'\\n+'"
+value = { field = { path = "speed" } }
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "instructions"
+source = "https://huggingface.co/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "emotion"
+source = "https://huggingface.co/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "voiceCloning"
+source = "https://huggingface.co/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "timestamps"
+source = "https://huggingface.co/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "stream"
+source = "https://huggingface.co/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "seed"
+source = "https://huggingface.co/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "voiceDesign"
+source = "https://huggingface.co/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "multiSpeaker"
+source = "https://huggingface.co/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "streamInput"
+source = "https://huggingface.co/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "ssml"
+source = "https://huggingface.co/hexgrad/Kokoro-82M"
+documented = false

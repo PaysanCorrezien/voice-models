@@ -1,0 +1,110 @@
+provider = "canopylabs"
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "speed"
+source = "https://raw.githubusercontent.com/canopyai/Orpheus-TTS/main/README.md"
+quote = "Increasing `repetition_penalty` and `temperature` makes the model speak faster."
+value = { supported = false, note = "No speed setting; raising repetition_penalty and temperature makes it speak faster." }
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "sampleRate"
+source = "https://raw.githubusercontent.com/canopyai/Orpheus-TTS/main/README.md"
+quote = "wf.setframerate(24000)"
+value = { values = ["24000"], always = true }
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "emotion"
+source = "https://raw.githubusercontent.com/canopyai/Orpheus-TTS/main/README.md"
+quote = "You can additionally add the following emotive tags"
+value = { note = "Tags in the text, such as <laugh> and <sigh>." }
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "voice"
+source = "https://raw.githubusercontent.com/canopyai/Orpheus-TTS/main/README.md"
+quote = "The options for name in order of conversational realism"
+value = { note = "A voice name before the text." }
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "price"
+source = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+documented = false
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "language"
+source = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+documented = false
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "instructions"
+source = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+documented = false
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "voiceCloning"
+source = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+quote = "Zero-Shot Voice Cloning : Clone voices without prior fine-tuning"
+value = {}
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "timestamps"
+source = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+documented = false
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "stream"
+source = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+quote = "This model has been finetuned to deliver human-level speech synthesis, achieving exceptional clarity, expressiveness, and real-time streaming performances."
+value = {}
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "outputFormat"
+source = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+documented = false
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "seed"
+source = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+documented = false
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "pronunciation"
+source = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+documented = false
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "voiceDesign"
+source = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+documented = false
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "multiSpeaker"
+source = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+documented = false
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "streamInput"
+source = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+quote = "Low Latency : ~200ms streaming latency for realtime applications, reducible to ~100ms with input streaming"
+value = {}
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "ssml"
+source = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+documented = false

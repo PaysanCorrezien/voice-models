@@ -1,0 +1,301 @@
+provider = "fermionresearch"
+
+[[claims]]
+models = ["phonon-2", "phonon-2.5"]
+field = "language"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+quote = "The OpenAI fields `language` and `temperature` are accepted but not implemented"
+value = { supported = false }
+
+[[claims]]
+models = ["phonon-2", "phonon-2.5"]
+field = "prompt"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+quote = "The OpenAI field, read as a vocabulary list"
+value = { supported = false, note = "The prompt field is read as a list of names and terms." }
+
+[[claims]]
+models = ["phonon-2"]
+field = "keyterms"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+quote = "Names and terms to favour for this request"
+value = { field = { path = "hotwords" }, limits = { maxItems = 25 } }
+
+[[claims]]
+models = ["phonon-2", "phonon-2.5"]
+field = "timestampGranularities"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+quote = "`word`, `segment`, or both"
+value = { field = { path = "timestamp_granularities" }, values = ["word", "segment"] }
+
+[[claims]]
+models = ["phonon-2"]
+field = "confidence"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+quote = "are 0 (the decoder does not report them"
+value = { supported = false }
+
+[[claims]]
+models = ["phonon-2", "phonon-2.5"]
+field = "useMultiChannel"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+quote = "any rate/channels; resampled to 16 kHz mono"
+value = { supported = false }
+
+[[claims]]
+models = ["phonon-2", "phonon-2.5"]
+field = "interimResults"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+quote = "The current whole hypothesis for the in-flight phrase."
+value = { note = "On the WebSocket endpoint /v1/audio/stream." }
+
+[[claims]]
+models = ["phonon-2", "phonon-2.5"]
+field = "turnDetection"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+quote = "A segment finalized (after ~0.7 s of silence, or at the 30 s segment cap)."
+value = { note = "Closes a segment after about 0.7 seconds of silence." }
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "languageDetection"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/README.md"
+quote = "25 languages, detected from the audio"
+value = { always = true }
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "onDevice"
+source = "https://huggingface.co/FermionResearch/Phonon-2.5/raw/main/README.md"
+quote = "The same file runs on Apple silicon and on Linux and Windows CPUs, with no GPU needed."
+value = { note = "Runs on Macs and on Linux and Windows CPUs." }
+
+[[claims]]
+models = ["phonon-nano"]
+field = "onDevice"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+quote = "weights in the browser as single-threaded WebAssembly. Audio is processed on the device."
+value = { note = "Runs in the browser; 8.4 MB." }
+
+[[claims]]
+models = ["phonon-nano"]
+field = "timestampGranularities"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+quote = "start and end time of every word and sentence-sized segments"
+value = { values = ["word", "segment"] }
+
+[[claims]]
+models = ["phonon-2", "phonon-2.5"]
+field = "price"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2", "phonon-2.5"]
+field = "languages"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2", "phonon-2.5"]
+field = "codeSwitching"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2", "phonon-2.5"]
+field = "diarize"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2", "phonon-2.5"]
+field = "numSpeakers"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2", "phonon-2.5"]
+field = "diarizationThreshold"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2", "phonon-2.5"]
+field = "noVerbatim"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2", "phonon-2.5"]
+field = "tagAudioEvents"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2", "phonon-2.5"]
+field = "entityDetection"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2", "phonon-2.5"]
+field = "entityRedaction"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2", "phonon-2.5"]
+field = "entityRedactionMode"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2", "phonon-2.5"]
+field = "numbersFormat"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2", "phonon-2.5"]
+field = "translation"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2"]
+field = "languageDetection"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "confidence"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "price"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "language"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "languages"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "keyterms"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "prompt"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "useMultiChannel"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "languageDetection"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "codeSwitching"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "confidence"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "interimResults"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "turnDetection"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "diarize"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "numSpeakers"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "noVerbatim"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "entityDetection"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "entityRedaction"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "numbersFormat"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "translation"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false

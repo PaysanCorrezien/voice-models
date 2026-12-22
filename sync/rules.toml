@@ -284,6 +284,10 @@ rhasspy = "piper"
 "T2A-01-HD" = false
 "T2A-01-Turbo" = false
 
+[names.nyralabs]
+"CrisperWhisper2.0_large" = "CrisperWhisper 2.0 Large"
+"CrisperWhisper2.0_turbo" = "CrisperWhisper 2.0 Turbo"
+
 [names.piper]
 "piper-voices" = "Piper"
 
@@ -302,7 +306,7 @@ stt = [
   "mistralai/Voxtral-Mini-4B-Realtime-2602", "mistralai/Voxtral-Small-24B-2507", "mistralai/Voxtral-Mini-3B-2507",
   "facebook/seamless-m4t-v2-large", "facebook/mms-1b-all", "distil-whisper/distil-large-v3", "zai-org/GLM-ASR-Nano-2512", "google/medasr",
   "moondream/parakeet-ultra", "moondream/parakeet-redux", "ai4bharat/indic-conformer-600m-multilingual", "ibm-granite/granite-speech-4.1-2b", "ibm-granite/granite-4.0-1b-speech", "ibm-granite/granite-speech-5.0-2b", "ibm-granite/granite-speech-5.0-470m-turboctc", "OpenMOSS-Team/MOSS-Transcribe-preview-2B",
-  "ai-sage/GigaAM-v4", "Reson8/Rumble-2-Flash", "OpenMOSS-Team/MOSS-Transcribe-Diarize", "FermionResearch/Phonon-2", "nyralabs/CrisperWhisper", "MediaTek-Research/Breeze-ASR-25",
+  "ai-sage/GigaAM-v4", "Reson8/Rumble-2-Flash", "OpenMOSS-Team/MOSS-Transcribe-Diarize", "FermionResearch/Phonon-2", "nyralabs/CrisperWhisper2.0_large", "nyralabs/CrisperWhisper2.0_turbo", "FermionResearch/Phonon-2.5", "FermionResearch/Phonon-Nano", "MediaTek-Research/Breeze-ASR-25",
   "moonshine-ai/moonshine-streaming-medium", "moonshine-ai/moonshine-streaming-small", "moonshine-ai/moonshine-streaming-tiny", "kyutai/stt-1b-en_fr", "kyutai/stt-2.6b-en", "nvidia/parakeet-unified-en-0.6b", "nvidia/parakeet_realtime_eou_120m-v1", "nvidia/canary-180m-flash", "google/gemma-4-E2B-it", "google/gemma-4-E4B-it",
 ]
 tts = [
@@ -310,7 +314,7 @@ tts = [
   "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice", "Qwen/Qwen3-TTS-12Hz-0.6B-Base", "ResembleAI/chatterbox", "ResembleAI/chatterbox-turbo", "k2-fsa/OmniVoice",
   "openbmb/VoxCPM2", "SWivid/F5-TTS", "Zyphra/Zonos-v0.1-hybrid", "Zyphra/ZONOS3-Mini", "Supertone/supertonic-3", "BreezeBlue/Breeze-TTS-2", "mistralai/Voxtral-4B-TTS-2603",
   "maya-research/maya1", "neuphonic/neutts-air", "bosonai/higgs-tts-3-4b", "fishaudio/s2-pro", "fishaudio/drama-3", "ai4bharat/indic-parler-tts",
-  "IndexTeam/IndexTTS-2", "canopylabs/orpheus-3b-0.1-ft", "SparkAudio/Spark-TTS-0.5B", "FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
+  "IndexTeam/IndexTTS-2", "IndexTeam/IndexTTS-2.5", "canopylabs/orpheus-3b-0.1-ft", "SparkAudio/Spark-TTS-0.5B", "FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
   "myshell-ai/MeloTTS-English", "OpenMOSS-Team/MOSS-TTS", "zai-org/GLM-TTS", "kyutai/tts-1.6b-en_fr", "ByteDance/MegaTTS3", "tencent/AuK",
   "rhasspy/piper-voices", "KittenML/kitten-tts-2", "KittenML/kitten-tts-2-nano", "kyutai/pocket-tts", "gradium/phonon-31m-en", "gradium/phonon-40m-multilingual", "neuphonic/neutts-mini-1", "neuphonic/neutts-2e", "ResembleAI/chatterbox-nano", "OpenMOSS-Team/MOSS-TTS-Nano-100M", "OpenMOSS-Team/MOSS-TTS-v1.5", "pnnbao-ump/VieNeu-TTS-v3-Turbo", "ampixa/sanoTTS", "nineninesix/gepard-1.0",
 ]

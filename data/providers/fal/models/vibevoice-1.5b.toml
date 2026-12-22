@@ -8,3 +8,40 @@ source = "artificial-analysis-tts"
 released = "2025-08-26"
 openWeights = true
 synced = ["model", "released", "openWeights"]
+
+[price]
+amount = 0.04
+unit = "minute"
+source = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+
+[undocumented]
+languageCount = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+language = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+speed = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+instructions = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+emotion = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+voiceCloning = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+timestamps = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+stream = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+outputFormat = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+pronunciation = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+voiceDesign = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+streamInput = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+ssml = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+
+[features.sampleRate]
+values = ["24000"]
+always = true
+source = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+
+[features.voice]
+field = { path = "speakers" }
+source = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+
+[features.seed]
+field = { path = "seed" }
+source = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+
+[features.multiSpeaker]
+field = { path = "script" }
+source = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"

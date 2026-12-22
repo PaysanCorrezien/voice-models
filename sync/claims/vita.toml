@@ -1,0 +1,119 @@
+provider = "vita"
+
+[[claims]]
+models = ["freeze-omni"]
+field = "turnDetection"
+source = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
+quote = "when a user's VAD was triggered, the speech would be sent to the server in the form of chunks"
+value = { note = "A separate voice activity detector starts a turn." }
+
+[[claims]]
+models = ["freeze-omni"]
+field = "price"
+source = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["freeze-omni"]
+field = "languageCount"
+source = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["freeze-omni"]
+field = "released"
+source = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
+quote = "**`2024.11.4`** 🌟 We are very proud to launch Freeze-Omni, a speech-to-speech dialogue model"
+value = "2024-11-04"
+
+[[claims]]
+models = ["freeze-omni"]
+field = "fullDuplex"
+source = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
+quote = "These states will determine whether or not the user interrupts the dialogue to achieve a duplex dialogue for the user and the bot."
+value = {}
+
+[[claims]]
+models = ["freeze-omni"]
+field = "interruption"
+source = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
+quote = "These states will determine whether or not the user interrupts the dialogue"
+value = {}
+
+[[claims]]
+models = ["freeze-omni"]
+field = "tools"
+source = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["freeze-omni"]
+field = "instructions"
+source = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
+documented = false
+
+[[claims]]
+models = ["freeze-omni"]
+field = "voice"
+source = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
+documented = false
+
+[[claims]]
+models = ["freeze-omni"]
+field = "voiceCloning"
+source = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["freeze-omni"]
+field = "language"
+source = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
+documented = false
+
+[[claims]]
+models = ["freeze-omni"]
+field = "inputTranscript"
+source = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["freeze-omni"]
+field = "outputTranscript"
+source = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["freeze-omni"]
+field = "imageInput"
+source = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["freeze-omni"]
+field = "reasoning"
+source = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
+documented = false
+
+[[claims]]
+models = ["freeze-omni"]
+field = "translation"
+source = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["freeze-omni"]
+field = "webrtc"
+source = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["freeze-omni"]
+field = "sip"
+source = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["freeze-omni"]
+field = "sessionResume"
+source = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+documented = false

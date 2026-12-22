@@ -1,0 +1,115 @@
+provider = "higurashi-ai"
+
+[[claims]]
+models = ["haru-4b"]
+field = "released"
+source = "https://raw.githubusercontent.com/higurashi-ai/Haru/main/README.md"
+quote = "Haru-4B is out"
+value = "2026-11-13"
+
+[[claims]]
+models = ["haru-4b"]
+field = "price"
+source = "https://huggingface.co/higurashi-ai/Haru-4B"
+documented = false
+
+[[claims]]
+models = ["haru-4b"]
+field = "fullDuplex"
+source = "https://raw.githubusercontent.com/higurashi-ai/Haru/main/README.md"
+quote = "Haru is a low-latency and multilingual full-duplex spoken dialogue model: it\nlistens and speaks at the same time, the way people do on a phone call."
+value = {}
+
+[[claims]]
+models = ["haru-4b"]
+field = "interruption"
+source = "https://raw.githubusercontent.com/higurashi-ai/Haru/main/README.md"
+documented = false
+
+[[claims]]
+models = ["haru-4b"]
+field = "turnDetection"
+source = "https://raw.githubusercontent.com/higurashi-ai/Haru/main/README.md"
+documented = false
+
+[[claims]]
+models = ["haru-4b"]
+field = "tools"
+source = "https://raw.githubusercontent.com/higurashi-ai/Haru/main/README.md"
+documented = false
+
+[[claims]]
+models = ["haru-4b"]
+field = "instructions"
+source = "https://raw.githubusercontent.com/higurashi-ai/Haru/main/README.md"
+quote = "session = DuplexSession(model, system_prompt=card, reference=voice)"
+value = { field = { path = "system_prompt" } }
+
+[[claims]]
+models = ["haru-4b"]
+field = "voice"
+source = "https://raw.githubusercontent.com/higurashi-ai/Haru/main/README.md"
+quote = "In Python, pass it as `reference`."
+value = { field = { path = "reference" } }
+
+[[claims]]
+models = ["haru-4b"]
+field = "voiceCloning"
+source = "https://raw.githubusercontent.com/higurashi-ai/Haru/main/README.md"
+quote = "They can imitate the voice of a reference clip; only use voices you have the right to use."
+value = {}
+
+[[claims]]
+models = ["haru-4b"]
+field = "language"
+source = "https://huggingface.co/higurashi-ai/Haru-4B"
+documented = false
+
+[[claims]]
+models = ["haru-4b"]
+field = "inputTranscript"
+source = "https://huggingface.co/higurashi-ai/Haru-4B"
+documented = false
+
+[[claims]]
+models = ["haru-4b"]
+field = "outputTranscript"
+source = "https://raw.githubusercontent.com/higurashi-ai/Haru/main/README.md"
+quote = "frame = session.start()                  # the model's first 133 ms: frame.audio, frame.text"
+value = {}
+
+[[claims]]
+models = ["haru-4b"]
+field = "imageInput"
+source = "https://huggingface.co/higurashi-ai/Haru-4B"
+documented = false
+
+[[claims]]
+models = ["haru-4b"]
+field = "reasoning"
+source = "https://huggingface.co/higurashi-ai/Haru-4B"
+documented = false
+
+[[claims]]
+models = ["haru-4b"]
+field = "translation"
+source = "https://huggingface.co/higurashi-ai/Haru-4B"
+documented = false
+
+[[claims]]
+models = ["haru-4b"]
+field = "webrtc"
+source = "https://huggingface.co/higurashi-ai/Haru-4B"
+documented = false
+
+[[claims]]
+models = ["haru-4b"]
+field = "sip"
+source = "https://huggingface.co/higurashi-ai/Haru-4B"
+documented = false
+
+[[claims]]
+models = ["haru-4b"]
+field = "sessionResume"
+source = "https://huggingface.co/higurashi-ai/Haru-4B"
+documented = false
