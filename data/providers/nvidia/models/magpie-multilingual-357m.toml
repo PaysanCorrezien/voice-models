@@ -8,3 +8,45 @@ source = "artificial-analysis-tts"
 released = "2026-02-27"
 openWeights = true
 synced = ["model", "released", "openWeights"]
+
+[languages]
+count = 12
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+
+[undocumented]
+speed = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+instructions = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+emotion = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+timestamps = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+stream = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+seed = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+voiceDesign = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+multiSpeaker = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+streamInput = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+ssml = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+
+[features.voice]
+field = { path = "speaker_index" }
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+
+[features.language]
+field = { path = "language" }
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+
+[features.pronunciation]
+field = { syntax = "IPA between | characters" }
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+
+[features.voiceCloning]
+supported = false
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+
+[features.outputFormat]
+always = true
+values = ["wav"]
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+
+[features.sampleRate]
+always = true
+values = ["22050"]
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"

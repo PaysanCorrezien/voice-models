@@ -15,6 +15,19 @@ official = "$0.0001667 per second"
 note = "US East, first 250,000 minutes a month."
 source = "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/transcribe/current/us-east-1/index.json"
 
+[languages]
+count = 98
+source = "https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html"
+
+[undocumented]
+prompt = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+numSpeakers = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+diarizationThreshold = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+noVerbatim = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+tagAudioEvents = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+translation = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+turnDetection = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+
 [features.language]
 source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
 field = { path = "LanguageCode" }
@@ -65,4 +78,12 @@ always = true
 
 [features.entityRedactionMode]
 field = { path = "ContentRedactionType", whenTrue = "PII" }
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+
+[features.languages]
+field = { path = "LanguageOptions", as = "list" }
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+
+[features.numbersFormat]
+field = { path = "TranscriptFormat" }
 source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"

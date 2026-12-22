@@ -14,3 +14,10 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 2
 codes = ["en", "zh"]
 source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+
+[undocumented]
+sip = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+sessionResume = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+
+[features.tools]
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"

@@ -14,3 +14,29 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 1
 codes = ["en"]
 source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+
+[undocumented]
+turnDetection = "https://huggingface.co/nvidia/personaplex-7b-v1"
+tools = "https://huggingface.co/nvidia/personaplex-7b-v1"
+language = "https://huggingface.co/nvidia/personaplex-7b-v1"
+imageInput = "https://huggingface.co/nvidia/personaplex-7b-v1"
+reasoning = "https://huggingface.co/nvidia/personaplex-7b-v1"
+translation = "https://huggingface.co/nvidia/personaplex-7b-v1"
+webrtc = "https://huggingface.co/nvidia/personaplex-7b-v1"
+sip = "https://huggingface.co/nvidia/personaplex-7b-v1"
+sessionResume = "https://huggingface.co/nvidia/personaplex-7b-v1"
+
+[features.fullDuplex]
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+
+[features.interruption]
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+
+[features.instructions]
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+
+[features.voice]
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+
+[features.outputTranscript]
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"

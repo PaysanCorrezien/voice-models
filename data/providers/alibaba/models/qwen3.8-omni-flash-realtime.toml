@@ -10,9 +10,19 @@ source = "https://www.alibabacloud.com/help/en/model-studio/realtime"
 amount = 0.93
 outputAmount = 1.87
 unit = "million_tokens"
-tokensPerMinute = { input = 750, output = 750 }
+tokensPerMinute = { input = 420, output = 750 }
 source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
 note = "Singapore region, audio tokens only."
+
+[languages]
+count = 36
+source = "https://www.alibabacloud.com/help/en/model-studio/omni-voice-list.md"
+
+[undocumented]
+sip = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
+sessionResume = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
+reasoning = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+language = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
 
 [features.voice]
 source = "https://www.alibabacloud.com/help/en/model-studio/realtime"
@@ -29,3 +39,24 @@ source = "https://www.alibabacloud.com/help/en/model-studio/realtime"
 
 [features.webrtc]
 source = "https://www.alibabacloud.com/help/en/model-studio/realtime"
+
+[features.imageInput]
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
+
+[features.instructions]
+field = { path = "session.instructions" }
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
+
+[features.voiceCloning]
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-omni-voice-cloning-user-guide.md"
+
+[features.interruption]
+source = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+
+[features.inputTranscript]
+field = { path = "session.input_audio_transcription" }
+source = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+
+[features.outputTranscript]
+always = true
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"

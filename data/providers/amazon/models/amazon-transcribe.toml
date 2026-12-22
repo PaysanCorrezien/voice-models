@@ -16,6 +16,21 @@ official = "$0.0001 per second"
 note = "US East, first 250,000 minutes a month."
 source = "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/transcribe/current/us-east-1/index.json"
 
+[languages]
+count = 112
+source = "https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html"
+
+[undocumented]
+prompt = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+diarizationThreshold = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+noVerbatim = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+tagAudioEvents = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+translation = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+entityRedactionMode = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+entityDetection = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+interimResults = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+turnDetection = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+
 [features.language]
 source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
 field = { path = "LanguageCode" }

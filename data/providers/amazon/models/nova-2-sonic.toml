@@ -15,6 +15,18 @@ unit = "million_tokens"
 note = "Speech tokens in US East. Text tokens cost less."
 source = "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-east-1/index.json"
 
+[languages]
+count = 10
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-language-support.html"
+
+[undocumented]
+voiceCloning = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-input-events.html"
+imageInput = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-input-events.html"
+reasoning = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-input-events.html"
+translation = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-language-support.html"
+webrtc = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-getting-started.html"
+sip = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-getting-started.html"
+
 [features.tools]
 source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/using-conversational-speech.html"
 
@@ -28,3 +40,20 @@ always = true
 [features.voice]
 source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-language-support.html"
 field = { path = "voiceId" }
+
+[features.turnDetection]
+field = { path = "turnDetectionConfiguration.endpointingSensitivity" }
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-turn-taking.html"
+
+[features.instructions]
+field = { path = "role", whenTrue = "SYSTEM" }
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-input-events.html"
+
+[features.inputTranscript]
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-output-events.html"
+
+[features.outputTranscript]
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-output-events.html"
+
+[features.sessionResume]
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-getting-started.html"

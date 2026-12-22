@@ -12,7 +12,19 @@ synced = ["model", "released", "openWeights"]
 [price]
 amount = 0.5
 unit = "hour"
+note = "Pre-recorded self-serve rate"
 source = "https://www.speechmatics.com/pricing"
+
+[languages]
+count = 55
+atLeast = true
+source = "https://www.speechmatics.com/pricing"
+
+[undocumented]
+interimResults = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+turnDetection = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+numSpeakers = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+prompt = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
 
 [features.language]
 source = "https://docs.speechmatics.com/openapi/batch.yaml"
@@ -57,3 +69,24 @@ always = true
 [features.entityDetection]
 source = "https://docs.speechmatics.com/openapi/batch.yaml"
 field = { path = "transcription_config.enable_entities" }
+
+[features.languages]
+field = { path = "transcription_config.language_hints", as = "list" }
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+
+[features.entityRedaction]
+addOn = { perHour = 0.12 }
+field = { path = "transcription_config.redaction_config.entity_classes", as = "list", whenUnset = { "transcription_config.enable_redaction" = true } }
+source = "https://docs.speechmatics.com/speech-to-text/features/pii-redaction"
+
+[features.diarizationThreshold]
+field = { path = "transcription_config.speaker_diarization_config.speaker_sensitivity" }
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+
+[features.numbersFormat]
+always = true
+source = "https://docs.speechmatics.com/speech-to-text/formatting"
+
+[features.entityRedactionMode]
+note = "Replacements are fixed labels based on the entity class."
+source = "https://docs.speechmatics.com/speech-to-text/features/pii-redaction"

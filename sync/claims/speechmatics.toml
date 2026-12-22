@@ -1,0 +1,592 @@
+provider = "speechmatics"
+
+[[claims]]
+models = ["enhanced", "standard"]
+field = "languages"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+quote = "List of languages expected to be present in the audio, specified as ISO language codes. This is used to guide the transcription process, particularly for multilingual audio."
+value = { field = { path = "transcription_config.language_hints", as = "list" } }
+
+[[claims]]
+models = ["enhanced", "melia", "oak-1", "standard"]
+field = "entityRedaction"
+source = "https://docs.speechmatics.com/speech-to-text/features/pii-redaction"
+quote = "PII Redaction Remove personal, health, and payment card information from Batch transcripts. Available in: Batch. Not available in Realtime or Agent STT."
+value = { addOn = { perHour = 0.12 }, field = { path = "transcription_config.redaction_config.entity_classes", as = "list", whenUnset = { "transcription_config.enable_redaction" = true } } }
+
+[[claims]]
+models = ["enhanced", "standard"]
+field = "interimResults"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+documented = false
+
+[[claims]]
+models = ["enhanced", "standard"]
+field = "turnDetection"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+documented = false
+
+[[claims]]
+models = ["melia", "oak-1"]
+field = "language"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "Set \"model\": \"melia-1\" and \"language\": \"multi\""
+value = { field = { path = "transcription_config.language" } }
+
+[[claims]]
+models = ["melia", "oak-1"]
+field = "languages"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+quote = "List of languages expected to be present in the audio, specified as ISO language codes."
+value = { field = { path = "transcription_config.language_hints", as = "list" } }
+
+[[claims]]
+models = ["melia", "oak-1"]
+field = "diarize"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "On Batch, Melia 1 and Oak 1 match the Enhanced and Standard models for core transcription features, including diarization, word timings"
+value = { field = { path = "transcription_config.diarization", whenTrue = "speaker" } }
+
+[[claims]]
+models = ["melia", "oak-1"]
+field = "timestampGranularities"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "including diarization, word timings, punctuation, notifications, and output locale"
+value = { always = true, values = ["word"] }
+
+[[claims]]
+models = ["oak-1"]
+field = "languageDetection"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "It does not require you to select a language pack"
+value = { always = true }
+
+[[claims]]
+models = ["oak-1", "oak-1-realtime"]
+field = "codeSwitching"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "including speakers who switch language mid-conversation"
+value = { always = true }
+
+[[claims]]
+models = ["melia", "oak-1"]
+field = "keyterms"
+source = "https://docs.speechmatics.com/speech-to-text/features/custom-dictionary"
+quote = "Melia 1 and Oak 1 support the custom dictionary on Batch."
+value = { field = { path = "transcription_config.additional_vocab", as = "list" } }
+
+[[claims]]
+models = ["melia", "melia-realtime", "oak-1", "oak-1-realtime"]
+field = "confidence"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "Confidence scores ✅ ✅ Not yet Not yet"
+value = { supported = false }
+
+[[claims]]
+models = ["melia", "oak-1"]
+field = "translation"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "They do not yet support the following features, which are available with the Enhanced and Standard models: Custom vocabulary and formatting: find and replace, spoken form output, profanity tagging Output detail: confidence scores, smart formatting entities ( enable_entities without Entity Detection ), audio filtering Speaker identification Speech intelligence: audio events, translation, summarization, chapters, topics, sentiment"
+value = { supported = false }
+
+[[claims]]
+models = ["melia", "oak-1"]
+field = "tagAudioEvents"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "They do not yet support the following features, which are available with the Enhanced and Standard models: Custom vocabulary and formatting: find and replace, spoken form output, profanity tagging Output detail: confidence scores, smart formatting entities ( enable_entities without Entity Detection ), audio filtering Speaker identification Speech intelligence: audio events, translation, summarization, chapters, topics, sentiment"
+value = { supported = false }
+
+[[claims]]
+models = ["melia-realtime", "oak-1-realtime"]
+field = "diarize"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "Melia 1 and Oak 1 on Realtime support Partials and Finals, speaker diarization, channel diarization, word timings"
+value = { field = { path = "transcription_config.diarization", whenTrue = "speaker" } }
+
+[[claims]]
+models = ["melia-realtime", "oak-1-realtime"]
+field = "timestampGranularities"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "Melia 1 and Oak 1 on Realtime support Partials and Finals, speaker diarization, channel diarization, word timings"
+value = { always = true, values = ["word"] }
+
+[[claims]]
+models = ["melia-realtime", "oak-1-realtime", "standard-realtime"]
+field = "interimResults"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "Partials will only be sent if transcription_config.enable_partials is set to true in the StartRecognition message."
+value = { field = { path = "transcription_config.enable_partials" } }
+
+[[claims]]
+models = ["melia-realtime", "oak-1-realtime"]
+field = "keyterms"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "They do not yet support the following Realtime features, which are available with the Enhanced and Standard models: Automatic silence-based end of utterance detection. Both models reject end_of_utterance_silence_trigger in conversation_config. Speaker identification max_delay and max_delay_mode latency control. Custom dictionary (coming soon) Smart formatting entities ( enable_entities ) and punctuation overrides Disfluency removal, profanity tagging, and audio filtering Translation and audio events"
+value = { supported = false }
+
+[[claims]]
+models = ["melia-realtime", "oak-1-realtime"]
+field = "noVerbatim"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "They do not yet support the following Realtime features, which are available with the Enhanced and Standard models: Automatic silence-based end of utterance detection. Both models reject end_of_utterance_silence_trigger in conversation_config. Speaker identification max_delay and max_delay_mode latency control. Custom dictionary (coming soon) Smart formatting entities ( enable_entities ) and punctuation overrides Disfluency removal, profanity tagging, and audio filtering Translation and audio events"
+value = { supported = false }
+
+[[claims]]
+models = ["melia-realtime", "oak-1-realtime"]
+field = "translation"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "They do not yet support the following Realtime features, which are available with the Enhanced and Standard models: Automatic silence-based end of utterance detection. Both models reject end_of_utterance_silence_trigger in conversation_config. Speaker identification max_delay and max_delay_mode latency control. Custom dictionary (coming soon) Smart formatting entities ( enable_entities ) and punctuation overrides Disfluency removal, profanity tagging, and audio filtering Translation and audio events"
+value = { supported = false }
+
+[[claims]]
+models = ["melia-realtime", "oak-1-realtime"]
+field = "tagAudioEvents"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "They do not yet support the following Realtime features, which are available with the Enhanced and Standard models: Automatic silence-based end of utterance detection. Both models reject end_of_utterance_silence_trigger in conversation_config. Speaker identification max_delay and max_delay_mode latency control. Custom dictionary (coming soon) Smart formatting entities ( enable_entities ) and punctuation overrides Disfluency removal, profanity tagging, and audio filtering Translation and audio events"
+value = { supported = false }
+
+[[claims]]
+models = ["linden-1"]
+field = "language"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+quote = "Language model to process the audio input, normally specified as an ISO language code."
+value = { field = { path = "transcription_config.language" } }
+
+[[claims]]
+models = ["linden-1"]
+field = "keyterms"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+quote = "List of custom words or phrases that should be recognized. Alternative pronunciations can be specified to aid recognition."
+value = { field = { path = "transcription_config.additional_vocab", as = "list" } }
+
+[[claims]]
+models = ["linden-1"]
+field = "diarize"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+quote = "Specify whether speaker labels are added to the transcript."
+value = { field = { path = "transcription_config.diarization", whenTrue = "speaker" } }
+
+[[claims]]
+models = ["linden-1"]
+field = "numSpeakers"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+quote = "Specifies the maximum number of speakers allowed in a single audio stream."
+value = { field = { path = "transcription_config.speaker_diarization_config.max_speakers" } }
+
+[[claims]]
+models = ["linden-1"]
+field = "diarizationThreshold"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+quote = "Controls the number of unique speakers detected; a higher value is likely to result in more unique speakers being identified in the output."
+value = { field = { path = "transcription_config.speaker_diarization_config.speaker_sensitivity" } }
+
+[[claims]]
+models = ["linden-1"]
+field = "noVerbatim"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+quote = "If true, words that are identified as disfluencies will be removed from the transcript."
+value = { field = { path = "transcription_config.transcript_filtering_config.remove_disfluencies" } }
+
+[[claims]]
+models = ["linden-1"]
+field = "interimResults"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+quote = "Whether or not to send partials as well as finals."
+value = { field = { path = "transcription_config.enable_partials" } }
+
+[[claims]]
+models = ["linden-1"]
+field = "timestampGranularities"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+quote = "Segment end, in seconds from session start."
+value = { always = true, values = ["segment"] }
+
+[[claims]]
+models = ["linden-1"]
+field = "confidence"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+documented = false
+
+[[claims]]
+models = ["enhanced"]
+field = "price"
+source = "https://www.speechmatics.com/pricing"
+quote = "Enhanced Feature-rich $0.50 / hr"
+value = { amount = 0.5, unit = "hour", note = "Pre-recorded self-serve rate" }
+replaces = true
+
+[[claims]]
+models = ["standard"]
+field = "price"
+source = "https://www.speechmatics.com/pricing"
+quote = "Standard Cost-effective $0.30 / hr"
+value = { amount = 0.3, unit = "hour", note = "Pre-recorded self-serve rate" }
+replaces = true
+
+[[claims]]
+models = ["enhanced-realtime"]
+field = "price"
+source = "https://www.speechmatics.com/pricing"
+quote = "Enhanced Feature-rich $0.54 / hr"
+value = { amount = 0.54, unit = "hour", note = "Real-time self-serve rate" }
+replaces = true
+
+[[claims]]
+models = ["standard-realtime"]
+field = "price"
+source = "https://www.speechmatics.com/pricing"
+quote = "Standard Cost-effective $0.30 / hr"
+value = { amount = 0.3, unit = "hour", note = "Real-time self-serve rate" }
+replaces = true
+
+[[claims]]
+models = ["melia"]
+field = "price"
+source = "https://www.speechmatics.com/pricing"
+quote = "Melia 1 New New Multilingual $0.16 / hr"
+value = { amount = 0.16, unit = "hour", note = "Pre-recorded self-serve rate" }
+replaces = true
+
+[[claims]]
+models = ["melia-realtime"]
+field = "price"
+source = "https://www.speechmatics.com/pricing"
+quote = "Melia 1 New New Multilingual $0.27 / hr"
+value = { amount = 0.27, unit = "hour", note = "Real-time self-serve rate" }
+replaces = true
+
+[[claims]]
+models = ["oak-1"]
+field = "price"
+source = "https://www.speechmatics.com/pricing"
+quote = "Oak 1 Medical specific $0.20 / hr"
+value = { amount = 0.2, unit = "hour", note = "Pre-recorded self-serve rate" }
+replaces = true
+
+[[claims]]
+models = ["oak-1-realtime"]
+field = "price"
+source = "https://www.speechmatics.com/pricing"
+quote = "Oak 1 New New Medical specific $0.31 / hr"
+value = { amount = 0.31, unit = "hour", note = "Real-time self-serve rate" }
+replaces = true
+
+[[claims]]
+models = ["linden-1"]
+field = "price"
+source = "https://www.speechmatics.com/pricing"
+quote = "Linden 1 Real-time only Responsive $0.20 / hr"
+value = { amount = 0.2, unit = "hour", note = "Real-time self-serve rate" }
+replaces = true
+
+[[claims]]
+models = ["standard-realtime"]
+field = "language"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "Language model to process the audio input, normally specified as an ISO language code."
+value = { field = { path = "transcription_config.language" } }
+
+[[claims]]
+models = ["standard-realtime"]
+field = "keyterms"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "Configure custom dictionary . Default is an empty list."
+value = { field = { path = "transcription_config.additional_vocab", as = "list" } }
+
+[[claims]]
+models = ["standard-realtime"]
+field = "diarize"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "Set to speaker to apply Speaker Diarization to the audio."
+value = { field = { path = "transcription_config.diarization", whenTrue = "speaker" } }
+
+[[claims]]
+models = ["melia-realtime", "oak-1-realtime", "standard-realtime"]
+field = "numSpeakers"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "Configure the maximum number of speakers to detect."
+value = { field = { path = "transcription_config.speaker_diarization_config.max_speakers" } }
+
+[[claims]]
+models = ["enhanced-realtime", "melia-realtime", "oak-1-realtime", "standard-realtime"]
+field = "diarizationThreshold"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "speaker_sensitivity"
+value = { field = { path = "transcription_config.speaker_diarization_config.speaker_sensitivity" } }
+
+[[claims]]
+models = ["standard-realtime"]
+field = "noVerbatim"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "When set to true , removes disfluencies from the transcript."
+value = { field = { path = "transcription_config.transcript_filtering_config.remove_disfluencies" } }
+
+[[claims]]
+models = ["standard-realtime"]
+field = "timestampGranularities"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "start_time"
+value = { always = true, values = ["word"] }
+
+[[claims]]
+models = ["standard-realtime"]
+field = "confidence"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "Confidence scores ✅ ✅ Not yet Not yet"
+value = { always = true }
+
+[[claims]]
+models = ["standard-realtime"]
+field = "translation"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "Specifies various configuration values for translation. All fields except target_languages are optional, using default values when omitted."
+value = { field = { path = "translation_config.target_languages", as = "list" } }
+
+[[claims]]
+models = ["standard-realtime"]
+field = "tagAudioEvents"
+source = "https://docs.speechmatics.com/speech-to-text/features/audio-events"
+quote = "Available in: Batch, Realtime. Not available in Agent STT."
+value = { field = { path = "transcription_config.audio_events" } }
+
+[[claims]]
+models = ["enhanced-realtime", "standard-realtime"]
+field = "languageDetection"
+source = "https://docs.speechmatics.com/speech-to-text/languages"
+quote = "Automatic auto Automatically detect the language using the Language Identification feature. Currently supported with Batch transcription only."
+value = { supported = false }
+
+[[claims]]
+models = ["enhanced-realtime", "standard-realtime"]
+field = "useMultiChannel"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "channel_and_speaker"
+value = { field = { path = "transcription_config.diarization", whenTrue = "channel" } }
+
+[[claims]]
+models = ["standard-realtime"]
+field = "turnDetection"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "Enhanced and Standard support automatic silence-based detection"
+value = { field = { path = "conversation_config.end_of_utterance_silence_trigger" } }
+
+[[claims]]
+models = ["enhanced", "enhanced-realtime", "standard", "standard-realtime"]
+field = "languageCount"
+source = "https://www.speechmatics.com/pricing"
+quote = "55+ languages The total number of individual languages Speechmatics supports."
+value = { count = 55, atLeast = true }
+
+[[claims]]
+models = ["enhanced", "melia", "oak-1", "standard"]
+field = "numSpeakers"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+documented = false
+
+[[claims]]
+models = ["enhanced", "melia", "oak-1", "standard"]
+field = "diarizationThreshold"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+quote = "speaker_sensitivity"
+value = { field = { path = "transcription_config.speaker_diarization_config.speaker_sensitivity" } }
+
+[[claims]]
+models = ["enhanced-realtime", "melia-realtime", "oak-1-realtime", "standard-realtime"]
+field = "languages"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "language_hints"
+value = { field = { path = "transcription_config.language_hints", as = "list" } }
+
+[[claims]]
+models = ["melia-realtime", "oak-1-realtime"]
+field = "turnDetection"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "For these models, your client must detect when the speaker has finished, for example using voice activity detection, and send ForceEndOfUtterance."
+value = { supported = false }
+
+[[claims]]
+models = ["melia", "oak-1"]
+field = "noVerbatim"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+quote = "If true, words that are identified as disfluencies will be removed from the transcript."
+value = { field = { path = "transcription_config.transcript_filtering_config.remove_disfluencies" } }
+
+[[claims]]
+models = ["enhanced", "enhanced-realtime", "melia", "melia-realtime", "oak-1", "oak-1-realtime", "standard", "standard-realtime"]
+field = "numbersFormat"
+source = "https://docs.speechmatics.com/speech-to-text/formatting"
+quote = "Smart formatting is applied by default on all models, including Melia 1 and Oak 1."
+value = { always = true }
+
+[[claims]]
+models = ["linden-1"]
+field = "numbersFormat"
+source = "https://docs.speechmatics.com/speech-to-text/formatting"
+quote = "Smart formatting converts spoken numbers, dates, currencies, and other entities into properly formatted text."
+value = { always = true }
+
+[[claims]]
+models = ["enhanced", "melia", "oak-1", "standard"]
+field = "entityRedactionMode"
+source = "https://docs.speechmatics.com/speech-to-text/features/pii-redaction"
+quote = "PII Redaction Remove personal, health, and payment card information from Batch transcripts. Available in: Batch. Not available in Realtime or Agent STT."
+value = { note = "Replacements are fixed labels based on the entity class." }
+
+[[claims]]
+models = ["enhanced", "standard"]
+field = "prompt"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+documented = false
+
+[[claims]]
+models = ["enhanced-realtime", "melia-realtime", "oak-1-realtime", "standard-realtime"]
+field = "prompt"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+documented = false
+
+[[claims]]
+models = ["melia", "oak-1"]
+field = "prompt"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+documented = false
+
+[[claims]]
+models = ["enhanced-realtime", "linden-1", "melia-realtime", "oak-1-realtime", "standard-realtime"]
+field = "entityRedaction"
+source = "https://docs.speechmatics.com/speech-to-text/features/pii-redaction"
+quote = "PII Redaction Remove personal, health, and payment card information from Batch transcripts. Available in: Batch. Not available in Realtime or Agent STT."
+value = { supported = false }
+
+[[claims]]
+models = ["linden-1"]
+field = "translation"
+source = "https://docs.speechmatics.com/speech-to-text/languages"
+quote = "Translation is not available."
+value = { supported = false }
+
+[[claims]]
+models = ["linden-1"]
+field = "prompt"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+documented = false
+
+[[claims]]
+models = ["linden-1"]
+field = "languages"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+documented = false
+
+[[claims]]
+models = ["linden-1"]
+field = "useMultiChannel"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+documented = false
+
+[[claims]]
+models = ["melia-realtime", "oak-1-realtime"]
+field = "language"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "Set \"model\": \"melia-1\" and \"language\": \"multi\""
+value = { field = { path = "transcription_config.language" } }
+
+[[claims]]
+models = ["melia-realtime"]
+field = "useMultiChannel"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "channel_and_speaker"
+value = { field = { path = "transcription_config.diarization", whenTrue = "channel" } }
+
+[[claims]]
+models = ["oak-1-realtime"]
+field = "useMultiChannel"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "channel diarization"
+value = { field = { path = "transcription_config.diarization", whenTrue = "channel" } }
+
+[[claims]]
+models = ["oak-1"]
+field = "useMultiChannel"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+quote = "Specify whether speaker or channel labels are added to the transcript."
+value = { field = { path = "transcription_config.diarization", whenTrue = "channel" } }
+
+[[claims]]
+models = ["melia", "oak-1"]
+field = "entityDetection"
+source = "https://docs.speechmatics.com/speech-to-text/features/entity-detection"
+quote = "To enable Entity Detection, set enable_entities to true and entities_config.detect_advanced_entities to true"
+value = { field = { path = "transcription_config.entities_config.detect_advanced_entities" } }
+
+[[claims]]
+models = ["melia", "oak-1"]
+field = "interimResults"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+documented = false
+
+[[claims]]
+models = ["melia", "oak-1"]
+field = "turnDetection"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+documented = false
+
+[[claims]]
+models = ["linden-1"]
+field = "languageDetection"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+documented = false
+
+[[claims]]
+models = ["linden-1"]
+field = "codeSwitching"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+documented = false
+
+[[claims]]
+models = ["standard-realtime"]
+field = "entityDetection"
+source = "https://docs.speechmatics.com/speech-to-text/features/entity-detection"
+quote = "Entity Detection Find and label personal, health, and payment card information in Batch transcripts. Available in: Batch. Not available in Realtime or Agent STT."
+value = { supported = false }
+
+[[claims]]
+models = ["enhanced-realtime"]
+field = "entityDetection"
+source = "https://docs.speechmatics.com/speech-to-text/features/entity-detection"
+quote = "Entity Detection Find and label personal, health, and payment card information in Batch transcripts. Available in: Batch. Not available in Realtime or Agent STT."
+value = { supported = false }
+replaces = true
+
+[[claims]]
+models = ["enhanced-realtime", "standard-realtime", "melia-realtime", "oak-1-realtime", "linden-1"]
+field = "entityRedactionMode"
+source = "https://docs.speechmatics.com/speech-to-text/features/pii-redaction"
+quote = "PII Redaction Remove personal, health, and payment card information from Batch transcripts. Available in: Batch. Not available in Realtime or Agent STT."
+value = { supported = false }
+
+[[claims]]
+models = ["linden-1"]
+field = "tagAudioEvents"
+source = "https://docs.speechmatics.com/speech-to-text/features/audio-events"
+quote = "Audio events Learn how to utilize the Audio Events feature in your media processing workflows Available in: Batch, Realtime. Not available in Agent STT."
+value = { supported = false }
+
+[[claims]]
+models = ["oak-1-realtime"]
+field = "languageDetection"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "Oak 1 is a multilingual model tuned for healthcare audio, such as ambient scribes and dictation tools. Like Melia 1, it transcribes audio that contains more than one language, including speakers who switch language mid-conversation, and returns a single continuous transcript. It does not require you to select a language pack."
+value = { always = true }
+
+[[claims]]
+models = ["melia-realtime", "oak-1-realtime", "linden-1"]
+field = "entityDetection"
+source = "https://docs.speechmatics.com/speech-to-text/features/entity-detection"
+quote = "Entity Detection Find and label personal, health, and payment card information in Batch transcripts. Available in: Batch. Not available in Realtime or Agent STT."
+value = { supported = false }
+
+[[claims]]
+models = ["melia"]
+field = "useMultiChannel"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+quote = "Specify whether speaker or channel labels are added to the transcript."
+value = { field = { path = "transcription_config.diarization", whenTrue = "channel" } }

@@ -14,3 +14,46 @@ outputAmount = 24
 unit = "million_tokens"
 note = "Singapore International realtime table. The four columns are input text, input audio, output text, and output audio; amount and outputAmount record the audio token rates."
 source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+
+[undocumented]
+sip = "https://www.alibabacloud.com/help/en/model-studio/audio-realtime-websocket-access.md"
+sessionResume = "https://www.alibabacloud.com/help/en/model-studio/audio-realtime-websocket-access.md"
+reasoning = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+imageInput = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+
+[features.turnDetection]
+field = { path = "session.turn_detection" }
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-realtime-websocket-access.md"
+
+[features.tools]
+field = { path = "session.tools" }
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+
+[features.voiceCloning]
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-realtime-voice-cloning-api.md"
+
+[features.webrtc]
+source = "https://www.alibabacloud.com/help/en/model-studio/voice-conversation-api-references.md"
+
+[features.interruption]
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-realtime-websocket-access.md"
+
+[features.voice]
+field = { path = "session.voice" }
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+
+[features.instructions]
+field = { path = "session.instructions" }
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+
+[features.inputTranscript]
+field = { path = "session.input_audio_transcription" }
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+
+[features.outputTranscript]
+always = true
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
+
+[features.language]
+supported = false
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"

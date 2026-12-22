@@ -21,9 +21,20 @@ outputAmount = 0.99
 unit = "hour"
 source = "artificial-analysis-s2s"
 
+[undocumented]
+sip = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+sessionResume = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+
 [features.voice]
 source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct/raw/main/README.md"
 field = { path = "speaker" }
 
 [features.imageInput]
 source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct/raw/main/README.md"
+
+[features.tools]
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+
+[features.instructions]
+field = { syntax = "System prompt text" }
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"

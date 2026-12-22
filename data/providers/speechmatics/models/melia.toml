@@ -11,7 +11,14 @@ synced = ["model", "released"]
 [price]
 amount = 0.16
 unit = "hour"
+note = "Pre-recorded self-serve rate"
 source = "https://www.speechmatics.com/pricing"
+
+[undocumented]
+numSpeakers = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+prompt = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+interimResults = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+turnDetection = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
 
 [features.codeSwitching]
 source = "https://www.speechmatics.com/pricing"
@@ -19,3 +26,65 @@ source = "https://www.speechmatics.com/pricing"
 [features.languageDetection]
 source = "https://www.speechmatics.com/pricing"
 always = true
+
+[features.entityRedaction]
+addOn = { perHour = 0.12 }
+field = { path = "transcription_config.redaction_config.entity_classes", as = "list", whenUnset = { "transcription_config.enable_redaction" = true } }
+source = "https://docs.speechmatics.com/speech-to-text/features/pii-redaction"
+
+[features.language]
+field = { path = "transcription_config.language" }
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.languages]
+field = { path = "transcription_config.language_hints", as = "list" }
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+
+[features.diarize]
+field = { path = "transcription_config.diarization", whenTrue = "speaker" }
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.timestampGranularities]
+always = true
+values = ["word"]
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.keyterms]
+field = { path = "transcription_config.additional_vocab", as = "list" }
+source = "https://docs.speechmatics.com/speech-to-text/features/custom-dictionary"
+
+[features.confidence]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.translation]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.tagAudioEvents]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.diarizationThreshold]
+field = { path = "transcription_config.speaker_diarization_config.speaker_sensitivity" }
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+
+[features.noVerbatim]
+field = { path = "transcription_config.transcript_filtering_config.remove_disfluencies" }
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+
+[features.numbersFormat]
+always = true
+source = "https://docs.speechmatics.com/speech-to-text/formatting"
+
+[features.entityRedactionMode]
+note = "Replacements are fixed labels based on the entity class."
+source = "https://docs.speechmatics.com/speech-to-text/features/pii-redaction"
+
+[features.entityDetection]
+field = { path = "transcription_config.entities_config.detect_advanced_entities" }
+source = "https://docs.speechmatics.com/speech-to-text/features/entity-detection"
+
+[features.useMultiChannel]
+field = { path = "transcription_config.diarization", whenTrue = "channel" }
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"

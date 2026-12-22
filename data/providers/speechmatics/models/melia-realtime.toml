@@ -9,7 +9,11 @@ source = "https://www.speechmatics.com/pricing"
 [price]
 amount = 0.27
 unit = "hour"
+note = "Real-time self-serve rate"
 source = "https://www.speechmatics.com/pricing"
+
+[undocumented]
+prompt = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
 
 [features.codeSwitching]
 source = "https://www.speechmatics.com/pricing"
@@ -18,3 +22,76 @@ always = true
 [features.languageDetection]
 source = "https://www.speechmatics.com/pricing"
 always = true
+
+[features.confidence]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.diarize]
+field = { path = "transcription_config.diarization", whenTrue = "speaker" }
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.timestampGranularities]
+always = true
+values = ["word"]
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.interimResults]
+field = { path = "transcription_config.enable_partials" }
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+
+[features.keyterms]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.noVerbatim]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.translation]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.tagAudioEvents]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.numSpeakers]
+field = { path = "transcription_config.speaker_diarization_config.max_speakers" }
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+
+[features.diarizationThreshold]
+field = { path = "transcription_config.speaker_diarization_config.speaker_sensitivity" }
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+
+[features.languages]
+field = { path = "transcription_config.language_hints", as = "list" }
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+
+[features.turnDetection]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.numbersFormat]
+always = true
+source = "https://docs.speechmatics.com/speech-to-text/formatting"
+
+[features.entityRedaction]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/features/pii-redaction"
+
+[features.language]
+field = { path = "transcription_config.language" }
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.useMultiChannel]
+field = { path = "transcription_config.diarization", whenTrue = "channel" }
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+
+[features.entityRedactionMode]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/features/pii-redaction"
+
+[features.entityDetection]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/features/entity-detection"

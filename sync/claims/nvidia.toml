@@ -1,0 +1,1024 @@
+provider = "nvidia"
+
+[[claims]]
+models = ["personaplex"]
+field = "fullDuplex"
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+quote = "Personaplex is a real-time speech-to-speech conversational model that jointly performs streaming speech understanding and speech generation."
+value = {}
+
+[[claims]]
+models = ["personaplex"]
+field = "interruption"
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+quote = "Incoming user audio is incrementally encoded and fed to the model while Personaplex simultaneously generates its own outgoing speech, enabling natural conversational dynamics such as interruptions, barge-ins, overlaps, and rapid turn-taking."
+value = {}
+
+[[claims]]
+models = ["personaplex"]
+field = "turnDetection"
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+documented = false
+
+[[claims]]
+models = ["personaplex"]
+field = "tools"
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+documented = false
+
+[[claims]]
+models = ["personaplex"]
+field = "instructions"
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+quote = "The text prompt specifies persona attributes such as role, background, and scenario context."
+value = {}
+
+[[claims]]
+models = ["personaplex"]
+field = "voice"
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+quote = "The voice prompt consists of a sequence of audio tokens that establish the target vocal characteristics and speaking style."
+value = {}
+
+[[claims]]
+models = ["personaplex"]
+field = "language"
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+documented = false
+
+[[claims]]
+models = ["personaplex"]
+field = "outputTranscript"
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+quote = "Output Type(s): Text (agent text), Audio (agent speech)"
+value = {}
+
+[[claims]]
+models = ["personaplex"]
+field = "imageInput"
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+documented = false
+
+[[claims]]
+models = ["personaplex"]
+field = "reasoning"
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+documented = false
+
+[[claims]]
+models = ["personaplex"]
+field = "translation"
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+documented = false
+
+[[claims]]
+models = ["personaplex"]
+field = "webrtc"
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+documented = false
+
+[[claims]]
+models = ["personaplex"]
+field = "sip"
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+documented = false
+
+[[claims]]
+models = ["personaplex"]
+field = "sessionResume"
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+documented = false
+
+[[claims]]
+models = ["canary-1b-flash"]
+field = "language"
+source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+quote = "\"source_lang\": \"en\",  # language of the audio input, set `source_lang`==`target_lang` for ASR, choices=['en','de','es','fr']"
+value = { field = { path = "source_lang" } }
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "language"
+source = "https://huggingface.co/nvidia/canary-1b-v2/raw/main/README.md"
+quote = "output = asr_ast_model.transcribe(['2086-149220-0033.wav'], source_lang='en', target_lang='en')"
+value = { field = { path = "source_lang" } }
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "language"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
+field = "language"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b/raw/main/README.md"
+quote = "This is a prompt-conditioned multilingual model: pass the target language with `target_lang` (e.g. `en-US`, `es-ES`, `de-DE`), or use `target_lang=auto` for automatic language detection."
+value = { field = { path = "target_lang" } }
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "language"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "language"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "language"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "keyterms"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "keyterms"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+quote = "Domain vocabulary | Transcribe with punctuation and capitalization. Context terms: <names and terms>."
+value = {}
+
+[[claims]]
+models = ["canary-1b-flash"]
+field = "prompt"
+source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "prompt"
+source = "https://huggingface.co/nvidia/canary-1b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
+field = "prompt"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "prompt"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+quote = "Text context can supply task instructions and vocabulary hints."
+value = {}
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "prompt"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "prompt"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "prompt"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-flash"]
+field = "diarize"
+source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "diarize"
+source = "https://huggingface.co/nvidia/canary-1b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "diarize"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
+field = "diarize"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "diarize"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "diarize"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "diarize"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-flash"]
+field = "numSpeakers"
+source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "numSpeakers"
+source = "https://huggingface.co/nvidia/canary-1b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "numSpeakers"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
+field = "numSpeakers"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "numSpeakers"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "numSpeakers"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "numSpeakers"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "numSpeakers"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-flash"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/nvidia/canary-1b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-flash"]
+field = "noVerbatim"
+source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "noVerbatim"
+source = "https://huggingface.co/nvidia/canary-1b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "noVerbatim"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
+field = "noVerbatim"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "noVerbatim"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "noVerbatim"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "noVerbatim"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-flash"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/nvidia/canary-1b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+quote = "Depending on the prompt: transcripts, translations, speaker/event tags, language labels, answers, or PII annotations/redactions."
+value = {}
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-flash"]
+field = "entityDetection"
+source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "entityDetection"
+source = "https://huggingface.co/nvidia/canary-1b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "entityDetection"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
+field = "entityDetection"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "entityDetection"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "entityDetection"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "entityDetection"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "entityDetection"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-flash"]
+field = "entityRedaction"
+source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "entityRedaction"
+source = "https://huggingface.co/nvidia/canary-1b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "entityRedaction"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
+field = "entityRedaction"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "entityRedaction"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "entityRedaction"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "entityRedaction"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-flash"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/nvidia/canary-1b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-flash"]
+field = "useMultiChannel"
+source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "useMultiChannel"
+source = "https://huggingface.co/nvidia/canary-1b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "useMultiChannel"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
+field = "useMultiChannel"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "useMultiChannel"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "useMultiChannel"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "useMultiChannel"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "useMultiChannel"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-flash"]
+field = "numbersFormat"
+source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "numbersFormat"
+source = "https://huggingface.co/nvidia/canary-1b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "numbersFormat"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
+field = "numbersFormat"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "numbersFormat"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+quote = "Only the person at the microphone (experimental) | `Transcribe this audio. Include all spoken words and verbal fillers. Write numbers as spoken. No punctuation or capitalization. Transcribe only the speaker nearest to the microphone. Do not transcribe any other voices.`"
+value = {}
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "numbersFormat"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "numbersFormat"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "numbersFormat"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-flash"]
+field = "languageDetection"
+source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "languageDetection"
+source = "https://huggingface.co/nvidia/canary-1b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "languageDetection"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-flash"]
+field = "codeSwitching"
+source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "codeSwitching"
+source = "https://huggingface.co/nvidia/canary-1b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "codeSwitching"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
+field = "codeSwitching"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "codeSwitching"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "codeSwitching"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "codeSwitching"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "confidence"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-flash"]
+field = "interimResults"
+source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "interimResults"
+source = "https://huggingface.co/nvidia/canary-1b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "interimResults"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "interimResults"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+quote = "This is an offline model. Internal audio chunking does not make it a real-time streaming ASR service."
+value = { supported = false }
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "interimResults"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "interimResults"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-flash"]
+field = "turnDetection"
+source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "turnDetection"
+source = "https://huggingface.co/nvidia/canary-1b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "turnDetection"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
+field = "turnDetection"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "turnDetection"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "turnDetection"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "turnDetection"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "turnDetection"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "timestampGranularities"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
+field = "timestampGranularities"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "timestampGranularities"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "translation"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
+field = "translation"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "translation"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "translation"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "translation"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "languageCount"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-flash", "canary-1b-v2", "parakeet-tdt-0.6b-v2", "parakeet-tdt-0.6b-v3", "nemotron-3.5-asr-streaming-0.6b", "nemotron-speech-streaming-en-0.6b"]
+field = "keyterms"
+source = "https://docs.nvidia.com/nemo/speech/nightly/asr/asr_customization/word_boosting.html"
+quote = "GPU-PB is a GPU-accelerated Phrase-Boosting method supported for CTC, RNN-T/TDT, and AED (Canary) models"
+value = { field = { syntax = "boosting_tree.key_phrases_list" }, note = "Through the NeMo decoding scripts." }
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "languageCount"
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+quote = "- **Languages:** ar, de, en, es, fr, hi, it, ja, ko, pt, vi, zh"
+value = { count = 12 }
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "voice"
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+quote = "synthesizes speech using 5 English speaker voices"
+value = { field = { path = "speaker_index" } }
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "language"
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+quote = "`do_tts(transcript: str, language: str, apply_TN: bool, use_cfg: bool, speaker_index: int)`"
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "pronunciation"
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+quote = "Surround the IPA string in a '|' character and add a space token between each IPA character."
+value = { field = { syntax = "IPA between | characters" } }
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "voiceCloning"
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+quote = "This model is not intended for zero-shot voice cloning"
+value = { supported = false }
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "outputFormat"
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+quote = "**Output Format:** WAV"
+value = { always = true, values = ["wav"] }
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "sampleRate"
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+quote = "sampling rate of 22.05 kHz"
+value = { always = true, values = ["22050"] }
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "speed"
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "instructions"
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "emotion"
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "timestamps"
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "stream"
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "seed"
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "voiceDesign"
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "multiSpeaker"
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "streamInput"
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "ssml"
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "released"
+source = "https://huggingface.co/nvidia/canary-1b-v2/raw/main/README.md"
+quote = "Huggingface [08/14/2025]"
+value = "2025-08-14"
+replaces = true
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "released"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
+quote = "Huggingface 07/17/2025"
+value = "2025-07-17"
+replaces = true
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "released"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
+quote = "05/01/2025"
+value = "2025-05-01"
+replaces = true
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "released"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+quote = "Huggingface [08/14/2025]"
+value = "2025-08-14"
+replaces = true
+
+[[claims]]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
+field = "released"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b/raw/main/README.md"
+quote = "Hugging Face [06/04/2026]"
+value = "2026-06-04"
+replaces = true
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "released"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+quote = "Hugging Face 10/28/2026"
+value = "2026-10-28"
+replaces = true

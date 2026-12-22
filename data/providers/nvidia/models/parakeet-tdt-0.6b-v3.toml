@@ -5,10 +5,10 @@ status = "ga"
 description = "Open weights speech to text model from NVIDIA."
 checked = "2026-12-22"
 source = "https://openrouter.ai/nvidia/parakeet-tdt-0.6b-v3"
-released = "2025-08-04"
+released = "2025-08-14"
 openWeights = true
 weights = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
-synced = ["model", "released", "openWeights", "weights", "languages", "price"]
+synced = ["model", "openWeights", "weights", "languages", "price"]
 
 [languages]
 count = 25
@@ -20,6 +20,24 @@ amount = 0.06
 unit = "hour"
 source = "https://openrouter.ai/nvidia/parakeet-tdt-0.6b-v3"
 
+[undocumented]
+language = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+prompt = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+diarize = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+numSpeakers = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+diarizationThreshold = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+noVerbatim = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+tagAudioEvents = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+entityDetection = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+entityRedaction = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+entityRedactionMode = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+useMultiChannel = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+numbersFormat = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+codeSwitching = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+interimResults = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+turnDetection = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+translation = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+
 [features.timestampGranularities]
 source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
 values = ["segment", "word", "character"]
@@ -27,3 +45,8 @@ values = ["segment", "word", "character"]
 [features.languageDetection]
 source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
 always = true
+
+[features.keyterms]
+field = { syntax = "boosting_tree.key_phrases_list" }
+note = "Through the NeMo decoding scripts."
+source = "https://docs.nvidia.com/nemo/speech/nightly/asr/asr_customization/word_boosting.html"

@@ -14,3 +14,10 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 1
 codes = ["en"]
 source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+
+[undocumented]
+sip = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+sessionResume = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+
+[features.imageInput]
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"

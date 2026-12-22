@@ -15,9 +15,35 @@ count = 4
 codes = ["en", "de", "es", "fr"]
 source = "https://huggingface.co/nvidia/canary-1b-flash"
 
+[undocumented]
+prompt = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+diarize = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+numSpeakers = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+diarizationThreshold = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+noVerbatim = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+tagAudioEvents = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+entityDetection = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+entityRedaction = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+entityRedactionMode = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+useMultiChannel = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+numbersFormat = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+languageDetection = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+codeSwitching = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+interimResults = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+turnDetection = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+
 [features.translation]
 source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
 
 [features.timestampGranularities]
 source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
 values = ["word", "segment"]
+
+[features.language]
+field = { path = "source_lang" }
+source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+
+[features.keyterms]
+field = { syntax = "boosting_tree.key_phrases_list" }
+note = "Through the NeMo decoding scripts."
+source = "https://docs.nvidia.com/nemo/speech/nightly/asr/asr_customization/word_boosting.html"

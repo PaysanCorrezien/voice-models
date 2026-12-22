@@ -10,6 +10,24 @@ openWeights = true
 weights = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
 synced = ["model", "released", "openWeights", "weights"]
 
+[undocumented]
+prompt = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+diarize = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+numSpeakers = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+diarizationThreshold = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+noVerbatim = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+tagAudioEvents = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+entityDetection = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+entityRedaction = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+entityRedactionMode = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+useMultiChannel = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+numbersFormat = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+codeSwitching = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+turnDetection = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+timestampGranularities = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+translation = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+languageCount = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+
 [features.languageDetection]
 supported = false
 source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
@@ -18,3 +36,8 @@ note = "English only."
 [features.interimResults]
 source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
 note = "Chunk sizes from 80 ms to 1,120 ms."
+
+[features.keyterms]
+field = { syntax = "boosting_tree.key_phrases_list" }
+note = "Through the NeMo decoding scripts."
+source = "https://docs.nvidia.com/nemo/speech/nightly/asr/asr_customization/word_boosting.html"

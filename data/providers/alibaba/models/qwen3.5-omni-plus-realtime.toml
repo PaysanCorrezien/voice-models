@@ -6,13 +6,25 @@ description = "Alibaba speech to speech model."
 checked = "2026-12-22"
 source = "artificial-analysis-s2s"
 openWeights = false
-synced = ["model", "openWeights", "price"]
+synced = ["model", "openWeights"]
 
 [price]
-amount = 0.162
-outputAmount = 0.816
-unit = "hour"
-source = "artificial-analysis-s2s"
+amount = 16.5
+outputAmount = 62
+unit = "million_tokens"
+tokensPerMinute = { input = 420, output = 750 }
+note = "Singapore region, audio tokens only."
+source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+
+[languages]
+count = 36
+source = "https://www.alibabacloud.com/help/en/model-studio/omni-voice-list.md"
+
+[undocumented]
+sip = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
+sessionResume = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
+reasoning = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+language = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
 
 [features.voice]
 source = "https://www.alibabacloud.com/help/en/model-studio/realtime"
@@ -36,3 +48,12 @@ always = true
 [features.turnDetection]
 source = "https://www.alibabacloud.com/help/en/model-studio/realtime"
 field = { path = "turn_detection" }
+
+[features.tools]
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
+
+[features.imageInput]
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
+
+[features.voiceCloning]
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-omni-voice-cloning-user-guide.md"

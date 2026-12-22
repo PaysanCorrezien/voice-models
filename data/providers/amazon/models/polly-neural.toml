@@ -14,6 +14,17 @@ amount = 16
 unit = "million_characters"
 source = "https://aws.amazon.com/polly/pricing/"
 
+[languages]
+count = 36
+source = "https://docs.aws.amazon.com/polly/latest/dg/neural-voices.html"
+
+[undocumented]
+instructions = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+seed = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+voiceDesign = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+multiSpeaker = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+voiceCloning = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+
 [features.voice]
 source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
 field = { path = "VoiceId" }
@@ -37,3 +48,21 @@ field = { path = "LexiconNames", as = "list" }
 [features.ssml]
 source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
 field = { path = "TextType", whenTrue = "ssml" }
+
+[features.speed]
+field = { syntax = "SSML prosody rate" }
+source = "https://docs.aws.amazon.com/polly/latest/dg/supportedtags.html"
+
+[features.emotion]
+field = { syntax = "SSML amazon:domain name=newscaster" }
+source = "https://docs.aws.amazon.com/polly/latest/dg/neural-voices.html"
+
+[features.timestamps]
+source = "https://docs.aws.amazon.com/polly/latest/dg/neural-voices.html"
+
+[features.stream]
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+
+[features.streamInput]
+supported = false
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_StartSpeechSynthesisStream.html"

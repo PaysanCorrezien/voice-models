@@ -1,0 +1,253 @@
+provider = "alibaba"
+
+[[claims]]
+models = ["qwen3.5-omni-flash-realtime"]
+field = "price"
+source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+quote = "qwen3.5-omni-flash-realtime\nCurrent capabilities are equivalent to qwen3.5-omni-flash-realtime-2026-03-15\nInternational\n$0.55\n$4.5\n$3.3\n$17.7"
+value = { amount = 4.5, outputAmount = 17.7, unit = "million_tokens", tokensPerMinute = { input = 420, output = 750 }, note = "Singapore region, audio tokens only." }
+
+[[claims]]
+models = ["qwen3.5-omni-plus-realtime"]
+field = "price"
+source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+quote = "qwen3.5-omni-plus-realtime\nCurrent capabilities are equivalent to qwen3.5-omni-plus-realtime-2026-03-15\nInternational\n$2.1\n$16.5\n$12.4\n$62"
+value = { amount = 16.5, outputAmount = 62, unit = "million_tokens", tokensPerMinute = { input = 420, output = 750 }, note = "Singapore region, audio tokens only." }
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "turnDetection"
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-realtime-websocket-access.md"
+quote = "The Qwen-Audio-Realtime API supports three interaction modes, configured via `session.turn_detection` in the `session.update` event."
+value = { field = { path = "session.turn_detection" } }
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "tools"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+quote = "Tool definitions for Function Calling."
+value = { field = { path = "session.tools" } }
+
+[[claims]]
+models = ["qwen3.5-omni-flash-realtime", "qwen3.5-omni-plus-realtime"]
+field = "tools"
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
+quote = "Tool calling and web search: Supports custom Function Calling"
+value = {}
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "tools"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+quote = "Speech Function Calling"
+value = {}
+
+[[claims]]
+models = ["qwen3-omni-30b-a3b-instruct"]
+field = "tools"
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+quote = "Audio Function Call"
+value = {}
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "voiceCloning"
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-realtime-voice-cloning-api.md"
+quote = "After creating a cloned voice, use it in a Qwen-Audio-Realtime session"
+value = {}
+
+[[claims]]
+models = ["qwen3.5-omni-flash-realtime", "qwen3.5-omni-plus-realtime", "qwen3.8-omni-flash-realtime"]
+field = "imageInput"
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
+quote = "The model supports full-duplex audio and video interaction, accepts text, image, streaming audio, and video input, and returns text and audio."
+value = {}
+
+[[claims]]
+models = ["qwen2.5-omni-7b"]
+field = "imageInput"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+quote = "including text, images, audio, and video"
+value = {}
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "webrtc"
+source = "https://www.alibabacloud.com/help/en/model-studio/voice-conversation-api-references.md"
+quote = "`qwen-audio-3.0-realtime-plus`, and `qwen-audio-3.0-realtime-flash` support WebSocket, WebRTC, and AOQ."
+value = {}
+
+[[claims]]
+models = ["qwen3.5-omni-flash-realtime", "qwen3.5-omni-plus-realtime", "qwen3.8-omni-flash-realtime"]
+field = "languageCount"
+source = "https://www.alibabacloud.com/help/en/model-studio/omni-voice-list.md"
+quote = "Qwen3.8-Omni-Flash-Realtime supports speech generation in 36 languages and dialects, the same as Qwen3.5-Omni-Realtime."
+value = { count = 36 }
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "sip"
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-realtime-websocket-access.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "sessionResume"
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-realtime-websocket-access.md"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-7b"]
+field = "sip"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-7b"]
+field = "sessionResume"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-omni-30b-a3b-instruct"]
+field = "sip"
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+documented = false
+
+[[claims]]
+models = ["qwen3-omni-30b-a3b-instruct"]
+field = "sessionResume"
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+documented = false
+
+[[claims]]
+models = ["qwen3.5-omni-flash-realtime", "qwen3.5-omni-plus-realtime", "qwen3.8-omni-flash-realtime"]
+field = "sip"
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
+documented = false
+
+[[claims]]
+models = ["qwen3.5-omni-flash-realtime", "qwen3.5-omni-plus-realtime", "qwen3.8-omni-flash-realtime"]
+field = "sessionResume"
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
+documented = false
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "sip"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+documented = false
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "sessionResume"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "interruption"
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-realtime-websocket-access.md"
+quote = "During model playback, if the VAD detects that the user starts speaking, the server cancels the current response"
+value = {}
+
+[[claims]]
+models = ["qwen3.8-omni-flash-realtime"]
+field = "instructions"
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
+quote = "In the `session` object of `session.update`, use `instructions` to set the business context and response requirements."
+value = { field = { path = "session.instructions" } }
+
+[[claims]]
+models = ["qwen3-omni-30b-a3b-instruct"]
+field = "instructions"
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+quote = "Customize behavior via system prompts for fine-grained control and easy adaptation."
+value = { field = { syntax = "System prompt text" } }
+
+[[claims]]
+models = ["qwen3.5-omni-flash-realtime", "qwen3.5-omni-plus-realtime", "qwen3.8-omni-flash-realtime"]
+field = "voiceCloning"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-omni-voice-cloning-user-guide.md"
+quote = "Omni-modal model that drives the voice: - qwen3.8-omni-flash-realtime - qwen3.5-omni-plus-realtime - qwen3.5-omni-flash-realtime"
+value = {}
+
+[[claims]]
+models = ["qwen3.8-omni-flash-realtime"]
+field = "interruption"
+source = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+quote = "this mode detects user speech more readily to interrupt the model response"
+value = {}
+
+[[claims]]
+models = ["qwen3.8-omni-flash-realtime"]
+field = "inputTranscript"
+source = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+quote = "Input audio transcription configuration. Set to `null` to disable it."
+value = { field = { path = "session.input_audio_transcription" } }
+
+[[claims]]
+models = ["qwen3.8-omni-flash-realtime"]
+field = "outputTranscript"
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
+quote = "response.audio_transcript.delta"
+value = { always = true }
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "voice"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+quote = "System voices and cloned voices are supported."
+value = { field = { path = "session.voice" } }
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "instructions"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+quote = "System instructions that define the model's role, response style, and behavioral preferences."
+value = { field = { path = "session.instructions" } }
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "inputTranscript"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+quote = "Input audio transcription configuration."
+value = { field = { path = "session.input_audio_transcription" } }
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "outputTranscript"
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
+quote = "response.audio_transcript.delta"
+value = { always = true }
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "language"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+quote = "Output audio configuration. Applies to `qwen-audio-3.1-realtime-plus` and `qwen-audio-3.1-realtime-flash`."
+value = { supported = false }
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "reasoning"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "imageInput"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3.5-omni-flash-realtime", "qwen3.5-omni-plus-realtime", "qwen3.8-omni-flash-realtime"]
+field = "reasoning"
+source = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3.5-omni-flash-realtime", "qwen3.5-omni-plus-realtime", "qwen3.8-omni-flash-realtime"]
+field = "language"
+source = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+documented = false

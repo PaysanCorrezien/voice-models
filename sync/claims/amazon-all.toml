@@ -1,0 +1,338 @@
+provider = "amazon"
+
+[[claims]]
+models = ["nova-2-sonic"]
+field = "languageCount"
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-language-support.html"
+quote = "The following table lists all available voices and their corresponding language locales:"
+value = { count = 10 }
+
+[[claims]]
+models = ["polly-generative"]
+field = "languageCount"
+source = "https://docs.aws.amazon.com/polly/latest/dg/generative-voices.html"
+quote = "Amazon Polly currently offers 55 voices in a generative variant."
+value = { count = 24 }
+
+[[claims]]
+models = ["polly-long-form"]
+field = "languageCount"
+source = "https://docs.aws.amazon.com/polly/latest/dg/long-form-voices.html"
+quote = "Amazon Polly currently offers four en-US and two es-ES long-form voices."
+value = { count = 2 }
+
+[[claims]]
+models = ["polly-neural"]
+field = "languageCount"
+source = "https://docs.aws.amazon.com/polly/latest/dg/neural-voices.html"
+quote = "Neural voices are available in 36 languages and language variants."
+value = { count = 36 }
+
+[[claims]]
+models = ["polly-standard"]
+field = "languageCount"
+source = "https://docs.aws.amazon.com/polly/latest/dg/standard-voices.html"
+quote = "Amazon Polly currently offers 40 female and 20 male standard voices in 29 language and language variants."
+value = { count = 29 }
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "languageCount"
+source = "https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html"
+quote = "The languages supported by Amazon Transcribe are listed in the following table; also listed are the features that are language-specific."
+value = { count = 98 }
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "languageCount"
+source = "https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html"
+quote = "The languages supported by Amazon Transcribe are listed in the following table; also listed are the features that are language-specific."
+value = { count = 112 }
+
+[[claims]]
+models = ["nova-2-sonic"]
+field = "turnDetection"
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-turn-taking.html"
+quote = "The endpointingSensitivity parameter controls how quickly Amazon Nova 2 Sonic detects the end of a user's turn and begins responding."
+value = { field = { path = "turnDetectionConfiguration.endpointingSensitivity" } }
+
+[[claims]]
+models = ["nova-2-sonic"]
+field = "instructions"
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-input-events.html"
+quote = "SYSTEM : System instructions and prompts"
+value = { field = { path = "role", whenTrue = "SYSTEM" } }
+
+[[claims]]
+models = ["nova-2-sonic"]
+field = "voiceCloning"
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-input-events.html"
+documented = false
+
+[[claims]]
+models = ["nova-2-sonic"]
+field = "inputTranscript"
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-output-events.html"
+quote = "The ASR transcription appears first, delivering the model's understanding of the user's speech"
+value = {}
+
+[[claims]]
+models = ["nova-2-sonic"]
+field = "outputTranscript"
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-output-events.html"
+quote = "Amazon Nova Sonic provides an additional text response that contains a sentence-level transcription of what was actually spoken."
+value = {}
+
+[[claims]]
+models = ["nova-2-sonic"]
+field = "imageInput"
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-input-events.html"
+documented = false
+
+[[claims]]
+models = ["nova-2-sonic"]
+field = "reasoning"
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-input-events.html"
+documented = false
+
+[[claims]]
+models = ["nova-2-sonic"]
+field = "translation"
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-language-support.html"
+documented = false
+
+[[claims]]
+models = ["nova-2-sonic"]
+field = "webrtc"
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-getting-started.html"
+documented = false
+
+[[claims]]
+models = ["nova-2-sonic"]
+field = "sip"
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-getting-started.html"
+documented = false
+
+[[claims]]
+models = ["nova-2-sonic"]
+field = "sessionResume"
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-getting-started.html"
+quote = "There is a connection limit of 8 minutes, with connection renewal and conversation continuation pattern available on GitHub."
+value = {}
+
+[[claims]]
+models = ["polly-generative", "polly-long-form", "polly-neural", "polly-standard"]
+field = "speed"
+source = "https://docs.aws.amazon.com/polly/latest/dg/supportedtags.html"
+quote = "Controlling volume, speaking rate, and pitch"
+value = { field = { syntax = "SSML prosody rate" } }
+
+[[claims]]
+models = ["polly-generative", "polly-long-form", "polly-neural", "polly-standard"]
+field = "instructions"
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+documented = false
+
+[[claims]]
+models = ["polly-neural"]
+field = "emotion"
+source = "https://docs.aws.amazon.com/polly/latest/dg/neural-voices.html"
+quote = "Newscaster speaking style."
+value = { field = { syntax = "SSML amazon:domain name=newscaster" } }
+
+[[claims]]
+models = ["polly-standard"]
+field = "emotion"
+source = "https://docs.aws.amazon.com/polly/latest/dg/supportedtags.html"
+quote = "Select neural voices only"
+value = { supported = false }
+
+[[claims]]
+models = ["polly-generative"]
+field = "timestamps"
+source = "https://docs.aws.amazon.com/polly/latest/dg/generative-voices.html"
+quote = "Support for generating speech marks is currently not available."
+value = { supported = false }
+
+[[claims]]
+models = ["polly-long-form"]
+field = "timestamps"
+source = "https://docs.aws.amazon.com/polly/latest/dg/long-form-voices.html"
+quote = "All speech marks."
+value = {}
+
+[[claims]]
+models = ["polly-neural"]
+field = "timestamps"
+source = "https://docs.aws.amazon.com/polly/latest/dg/neural-voices.html"
+quote = "All speech marks."
+value = {}
+
+[[claims]]
+models = ["polly-standard"]
+field = "timestamps"
+source = "https://docs.aws.amazon.com/polly/latest/dg/standard-voices.html"
+quote = "All speech marks."
+value = {}
+
+[[claims]]
+models = ["polly-generative"]
+field = "stream"
+source = "https://docs.aws.amazon.com/polly/latest/dg/generative-voices.html"
+quote = "The Generative engine is the largest Amazon Polly TTS model to-date. It deploys a billion-parameter transformer that converts raw text into speech codes, followed by a convolution-based decoder that converts these speech codes into waveforms in an incremental, streamable manner."
+value = {}
+
+[[claims]]
+models = ["polly-long-form", "polly-neural", "polly-standard"]
+field = "stream"
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+quote = "Synthesizes UTF-8 input, plain text or SSML, to a stream of bytes."
+value = {}
+
+[[claims]]
+models = ["polly-generative", "polly-long-form", "polly-neural", "polly-standard"]
+field = "seed"
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+documented = false
+
+[[claims]]
+models = ["polly-generative", "polly-long-form", "polly-neural", "polly-standard"]
+field = "voiceDesign"
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+documented = false
+
+[[claims]]
+models = ["polly-generative", "polly-long-form", "polly-neural", "polly-standard"]
+field = "multiSpeaker"
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+documented = false
+
+[[claims]]
+models = ["polly-long-form", "polly-neural", "polly-standard"]
+field = "voiceCloning"
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+documented = false
+
+[[claims]]
+models = ["polly-long-form", "polly-neural", "polly-standard"]
+field = "streamInput"
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_StartSpeechSynthesisStream.html"
+quote = "Currently, only the generative engine is supported."
+value = { supported = false }
+
+[[claims]]
+models = ["polly-standard"]
+field = "ssml"
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+quote = "Synthesizes UTF-8 input, plain text or SSML, to a stream of bytes."
+value = { field = { path = "TextType", whenTrue = "ssml" } }
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "prompt"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "prompt"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "languages"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+quote = "Specify two or more language codes that represent the languages you think may be present in your media; including more than five is not recommended."
+value = { field = { path = "LanguageOptions", as = "list" } }
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "numSpeakers"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "diarizationThreshold"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "diarizationThreshold"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "noVerbatim"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "noVerbatim"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "tagAudioEvents"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "tagAudioEvents"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "numbersFormat"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+quote = "Specify how numbers, dates, and other alphanumeric entities are rendered in your transcription results."
+value = { field = { path = "TranscriptFormat" } }
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "translation"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "translation"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "turnDetection"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "entityRedactionMode"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "entityDetection"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "interimResults"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "turnDetection"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+documented = false

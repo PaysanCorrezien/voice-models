@@ -14,6 +14,17 @@ amount = 4
 unit = "million_characters"
 source = "https://aws.amazon.com/polly/pricing/"
 
+[languages]
+count = 29
+source = "https://docs.aws.amazon.com/polly/latest/dg/standard-voices.html"
+
+[undocumented]
+instructions = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+seed = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+voiceDesign = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+multiSpeaker = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+voiceCloning = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+
 [features.voice]
 source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
 field = { path = "VoiceId" }
@@ -33,3 +44,25 @@ field = { path = "SampleRate" }
 [features.pronunciation]
 source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
 field = { path = "LexiconNames", as = "list" }
+
+[features.speed]
+field = { syntax = "SSML prosody rate" }
+source = "https://docs.aws.amazon.com/polly/latest/dg/supportedtags.html"
+
+[features.emotion]
+supported = false
+source = "https://docs.aws.amazon.com/polly/latest/dg/supportedtags.html"
+
+[features.timestamps]
+source = "https://docs.aws.amazon.com/polly/latest/dg/standard-voices.html"
+
+[features.stream]
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+
+[features.streamInput]
+supported = false
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_StartSpeechSynthesisStream.html"
+
+[features.ssml]
+field = { path = "TextType", whenTrue = "ssml" }
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"

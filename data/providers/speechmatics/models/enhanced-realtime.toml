@@ -11,7 +11,16 @@ synced = ["model", "openWeights"]
 [price]
 amount = 0.54
 unit = "hour"
+note = "Real-time self-serve rate"
 source = "https://www.speechmatics.com/pricing"
+
+[languages]
+count = 55
+atLeast = true
+source = "https://www.speechmatics.com/pricing"
+
+[undocumented]
+prompt = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
 
 [features.language]
 source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket.md"
@@ -53,10 +62,38 @@ source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket
 always = true
 
 [features.entityDetection]
-source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket.md"
-field = { path = "transcription_config.enable_entities" }
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/features/entity-detection"
 
 [features.numSpeakers]
 source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket.md"
 field = { path = "transcription_config.speaker_diarization_config.max_speakers" }
 note = "An upper bound."
+
+[features.diarizationThreshold]
+field = { path = "transcription_config.speaker_diarization_config.speaker_sensitivity" }
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+
+[features.languageDetection]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/languages"
+
+[features.useMultiChannel]
+field = { path = "transcription_config.diarization", whenTrue = "channel" }
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+
+[features.languages]
+field = { path = "transcription_config.language_hints", as = "list" }
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+
+[features.numbersFormat]
+always = true
+source = "https://docs.speechmatics.com/speech-to-text/formatting"
+
+[features.entityRedaction]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/features/pii-redaction"
+
+[features.entityRedactionMode]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/features/pii-redaction"
