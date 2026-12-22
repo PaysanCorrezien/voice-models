@@ -1,0 +1,21 @@
+name = "Breeze TTS 2"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from BreezeBlue."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2026-08-23"
+openWeights = true
+weights = "https://huggingface.co/BreezeBlue/Breeze-TTS-2"
+synced = ["model", "released", "openWeights", "weights", "languages", "price"]
+
+[languages]
+count = 2
+codes = ["en", "zh"]
+source = "https://huggingface.co/BreezeBlue/Breeze-TTS-2"
+
+[price]
+amount = 34
+unit = "million_characters"
+source = "artificial-analysis-tts"

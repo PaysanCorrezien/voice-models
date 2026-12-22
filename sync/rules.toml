@@ -1,0 +1,305 @@
+[providers]
+alibaba_cloud = "alibaba"
+qwen = "alibaba"
+funaudiollm = "alibaba"
+amazon_bedrock = "amazon"
+antgroup = "ant-group"
+inclusionai = "ant-group"
+azure = "microsoft"
+microsoft-ai = "microsoft"
+boson = "boson-ai"
+bosonai = "boson-ai"
+breeze_blue = "breeze-blue"
+breezeblue = "breeze-blue"
+bytedance-seed = "bytedance"
+coherelabs = "cohere"
+togetherai = "together"
+fishaudio = "fish-audio"
+hexgrad = "kokoro"
+humeai = "hume"
+mistralai = "mistral"
+mosi = "openmoss"
+openmoss-team = "openmoss"
+murfai = "murf"
+smallestai = "smallest"
+stepfun-ai = "stepfun"
+x-ai = "xai"
+facebook = "meta"
+distil-whisper = "huggingface"
+parler-tts = "huggingface"
+ibm-granite = "ibm"
+resembleai = "resemble"
+sarvamai = "sarvam"
+fixie-ai = "ultravox"
+zai-org = "zai"
+myshell-ai = "myshell"
+hkustaudio = "hkust-audio"
+xiaomimimo = "xiaomi"
+salesforce-sovereign-intelligence = "salesforce"
+vita-mllm = "vita"
+metavoiceio = "metavoice"
+servicenow-ai = "servicenow"
+mediatek-research = "mediatek"
+meituan-longcat = "meituan"
+lingx = false
+
+[names.alibaba]
+"Qwen-Audio-3.1-ASR Flash Filetrans" = "Qwen-Audio-3.1-ASR Flash"
+"Qwen Audio 3.1 ASR Flash Message" = "Qwen-Audio-3.1-ASR Flash Message"
+"Fun-Realtime-ASR-preview, Alibaba" = "Fun-Realtime-ASR Preview"
+"Qwen3.5 Omni Flash" = false
+"Qwen3 Omni 30B A3B Instruct (Realtime)" = "Qwen3-Omni-30B-A3B-Instruct"
+"Qwen3 TTS" = false
+"Fun-CosyVoice3-0.5B-2512" = "CosyVoice3-0.5B"
+"Qwen3-TTS-12Hz-1.7B-CustomVoice" = "Qwen3-TTS-1.7B"
+"Qwen3-TTS-12Hz-0.6B-Base" = "Qwen3-TTS-0.6B"
+
+[names.amazon]
+"Nova 2 Pro" = false
+"Nova 2.0 Sonic" = "Nova 2 Sonic"
+
+[names.assemblyai]
+"Universal" = false
+"Universal-3.6 Pro Realtime - Min Latency" = "Universal-3.6 Pro Realtime"
+"Universal-3.6 Pro Realtime - Max Accuracy" = "Universal-3.6 Pro Realtime"
+
+[names.microsoft]
+"Azure STT Real-time Transcription" = "Azure Speech Realtime"
+"Azure Speech 11-2026" = "Azure Speech"
+
+[names.cartesia]
+"Cartesia Ink-2 (external endpoints)" = "Ink 2"
+"Cartesia Ink-2 (semantic endpoints)" = "Ink 2"
+"Cartesia Ink Preview (external endpoints)" = "Ink Preview"
+"Cartesia Ink Preview (semantic endpoints)" = "Ink Preview"
+
+[names.cohere]
+"cohere-transcribe-2.0" = "Transcribe 2"
+"cohere-transcribe-2.0-nano" = "Transcribe 2 Nano"
+
+[names.deepgram]
+"Deepgram Flux" = "flux-general-en"
+"Deepgram Nova-3 Realtime" = "nova-3-streaming"
+
+[names.deepinfra]
+"Voxtral Small, Deepinfra" = "Voxtral Small 24B 2507"
+"Voxtral Mini, Deepinfra" = "Voxtral Mini 3B 2507"
+"Whisper (L, v3), Deepinfra" = "Whisper Large v3"
+"Kokoro 82M v1.0" = "Kokoro 82M"
+
+[names.elevenlabs]
+"ElevenLabs Scribe v2 Realtime" = "scribe_v2_realtime"
+"ElevenLabs Scribe v3 Live" = "scribe_v3_live"
+"Flash v2.5" = "eleven_flash_v2_5"
+"Multilingual v2" = "eleven_multilingual_v2"
+"Turbo v2.5" = "Eleven Turbo v2.5"
+"v3 Conversational" = "eleven_v3_conversational"
+
+[names.fal]
+"Wizper (L, v3), fal.ai" = "Wizper Large v3"
+"Whisper (L, v3), fal.ai" = "Whisper Large v3"
+
+[names.fish-audio]
+"Fish Audio Drama 3" = "Drama 3"
+"Fish Audio Drama 3 Preview" = "Drama 3"
+"Fish Audio S2 Pro" = "S2 Pro"
+"Fish Audio S2.1 Pro (Oct 2026)" = "S2.1 Pro"
+"Fish Audio S3 Pro" = "S3 Pro"
+"OpenAudio S1" = "S1"
+"realtime1-mini-thinker" = "Realtime1-Mini"
+
+[names.gladia]
+"Gladia Solaria 1 Realtime" = "Solaria-1 Realtime"
+
+[names.google]
+"Gemini 3.1 Pro Preview (High)" = false
+"Gemini 3.1 Pro Preview (Low)" = false
+"Gemini 3 Flash (High)" = false
+"Gemini 2.5 Flash Lite" = false
+"Gemini 3.1 Flash Audio Preview (Mar 2026) - Minimal" = "Gemini 3.1 Flash Live Preview"
+"Gemini 3.1 Flash Audio Preview (Mar 2026) - High" = "Gemini 3.1 Flash Live Preview"
+"Gemini 2.5 Flash Native Audio Dialog" = "Gemini 2.5 Flash Native Audio"
+"Gemini 2.5 Flash Native Audio Dialog Thinking" = "Gemini 2.5 Flash Native Audio"
+"Gemini 2.5 Flash Native Audio Preview (Sep 2025)" = "Gemini 2.5 Flash Native Audio"
+"Gemini 2.5 Flash Native Audio Preview (Dec 2025)" = "Gemini 2.5 Flash Native Audio"
+"Gemini 2.5 Pro (Dec 2025)" = "Gemini 2.5 Pro TTS"
+"Gemini 3.1 Flash TTS Preview" = "Gemini 3.1 Flash TTS"
+"Journey" = "Journey Voices"
+"Neural2" = "Neural2 Voices"
+"Standard" = "Standard Voices"
+"Studio" = "Studio Voices"
+"WaveNet" = "WaveNet Voices"
+
+[names.gradium]
+"Gradium Speech-to-Text" = "Gradium STT"
+
+[names.groq]
+"Whisper (L, v3, Turbo), Groq" = "whisper-large-v3-turbo"
+"Whisper (L, v3), Groq" = "whisper-large-v3"
+
+[names.kokoro]
+"Kokoro 82M" = "Kokoro-82M"
+
+[names.mistral]
+"Voxtral TTS 3" = "Voxtral Mini TTS 3"
+"Voxtral Mini TTS" = "Voxtral Mini TTS 2603"
+"Voxtral Small 24B 2507 STT" = "Voxtral Small 24B 2507"
+"Mistral Voxtral Small Transcribe 3.1" = "voxtral-small-transcribe-3-1"
+"Mistral Voxtral Mini Transcribe 3.1" = "voxtral-mini-transcribe-3-1"
+"Mistral Voxtral Small" = "Voxtral Small 24B 2507"
+"Voxtral Mini Transcribe RT 3 480ms" = "Voxtral Mini Transcribe Realtime 3"
+"Voxtral Mini Transcribe RT 3 960ms" = "Voxtral Mini Transcribe Realtime 3"
+"Mistral Voxtral 3 TTS" = "Voxtral Mini TTS 3"
+"Mistral Voxtral 3.1 TTS" = "voxtral-mini-tts-3-1"
+"Voxtral TTS" = "Voxtral Mini TTS 2603"
+"Voxtral-4B-TTS-2603" = "Voxtral Mini TTS 2603"
+"Voxtral Mini TTS 3.0" = "Voxtral Mini TTS 3"
+"Voxtral Small Transcribe 3.0" = "Voxtral Small Transcribe 3"
+"Voxtral Mini Transcribe 3.0" = "Voxtral Mini Transcribe 3"
+"Voxtral-Small-24B-2507" = "Voxtral Small 24B 2507"
+"Voxtral-Mini-3B-2507" = "Voxtral Mini 3B 2507"
+
+[names.modulate]
+"Modulate STT Batch English VFast" = "Modulate STT English VFast"
+
+[names.murf]
+"Murf Speech Gen 2" = "Speech Gen 2"
+
+[names.nvidia]
+"Nemotron 3 ASR 80ms" = "Nemotron 3 ASR"
+"Nemotron 3 ASR 160ms" = "Nemotron 3 ASR"
+"Nemotron 3 ASR 560ms" = "Nemotron 3 ASR"
+"Nemotron 3 ASR 1120ms" = "Nemotron 3 ASR"
+"Nemotron 3 VoiceChat (V1)" = "Nemotron 3 VoiceChat"
+"Magpie-Multilingual 357M (Feb 2026)" = "Magpie Multilingual 357M"
+"personaplex-7b-v1" = "PersonaPlex"
+"NVIDIA-Nemotron-3.5-Transcribe-30B-A4B" = "Nemotron 3.5 Transcribe 30B"
+
+[names.openai]
+"tts:GPT-Realtime-2" = false
+"OpenAI GPT Realtime Whisper" = "GPT-Realtime-Whisper"
+"GPT-Realtime-2.1 High" = "GPT-Realtime-2.1"
+"GPT-Realtime-2.1 Minimal" = "GPT-Realtime-2.1"
+"GPT-Realtime-2.1 Mini Minimal" = "GPT-Realtime-2.1 Mini"
+"GPT-Realtime-2.1 Mini High" = "GPT-Realtime-2.1 Mini"
+"GPT Realtime (Aug 2025)" = "GPT-Realtime"
+"GPT Realtime Mini (Oct 2025)" = "GPT-Realtime Mini"
+"GPT-Realtime-2 High" = "GPT-Realtime-2"
+"GPT-Realtime-2 Medium" = "GPT-Realtime-2"
+"GPT-Realtime-2 Minimal" = "GPT-Realtime-2"
+"GPT-Live-1 (Astra, medium)" = "GPT-Live-1"
+"GPT-Live-1 (Sol, low)" = "GPT-Live-1"
+"GPT-Live-1.2 (Astra, high)" = "GPT-Live-1.2"
+"GPT-4o mini Realtime (Dec '24)" = "GPT-4o Mini Realtime"
+"GPT-4o Realtime (Dec 2024)" = "GPT-4o Realtime"
+"GPT 4o audio chatcompletions" = false
+
+[names.phonic]
+"Phonic 1.1 (High)" = "Phonic 1.1"
+"Phonic 1 (High)" = "Phonic 1"
+
+[names.replicate]
+"Canary Qwen 2.5B, Replicate" = "Canary Qwen 2.5B"
+"Incredibly Fast, Replicate" = "Incredibly Fast Whisper"
+"Whisper (L, v3), Replicate" = "Whisper Large v3"
+"X, Replicate" = "WhisperX"
+"Whisper (L, v2), Replicate" = "Whisper Large v2"
+"Kokoro 82M v1.0" = "Kokoro 82M"
+
+[names.revai]
+"Rev AI" = "Rev AI Reverb"
+"RevAI Streaming" = "Rev AI Streaming"
+
+[names.soniox]
+"Soniox v6 Async" = "stt-async-v6"
+"Soniox v6 Real-Time" = "stt-rt-v6"
+"Soniox TTS Real-Time v2" = "tts-rt-v2"
+
+[names.speechmatics]
+"Speechmatics Realtime Enhanced" = "Enhanced Realtime"
+"Speechmatics Agent STT Linden 1" = "Linden 1"
+
+[names.stepfun]
+"Step-Audio R1.1 (Realtime)" = "Step-Audio-R1.1"
+"Step Audio EditX (Mar 2026)" = "Step Audio EditX"
+"Step TTS 2 (Mar 2026)" = "Step TTS 2"
+"StepAudio 2.5 TTS (Aug 2026)" = "StepAudio 2.5 TTS"
+
+[names.telnyx]
+"Kokoro 82M v1.0" = "Kokoro 82M"
+"Speech 2.8 Turbo" = "MiniMax Speech 2.8 Turbo"
+"Polly Neural" = "Amazon Polly Neural"
+"Polly Standard" = "Amazon Polly Standard"
+
+[names.thinking-machines]
+"Inkling Interaction (Inkling 2)" = "Inkling 2 Interaction"
+
+[names.together]
+"Whisper Large v3, together.ai" = "Whisper Large v3"
+"Nemotron 3 ASR 80ms, Together AI" = "Nemotron 3 ASR"
+
+[names.xai]
+"Grok Voice Transcribe 2.0 (Streaming)" = "grok-voice-transcribe-2.0-streaming"
+"SpaceXAI TTS" = "grok-tts"
+"Grok STT 2.0" = "grok-voice-transcribe-2.0"
+"Grok Voice TTS 1.0" = "grok-tts"
+
+[names.zyphra]
+"Zonos-v0.1-hybrid" = "Zonos-v0.1"
+
+[names.boson-ai]
+"higgs-tts-3-4b" = "Higgs Audio V3 TTS"
+
+[names.breeze-blue]
+"Breeze-TTS-2" = "Breeze TTS 2"
+
+[names.inworld]
+"Inworld STT 1" = "STT-1"
+"Inworld STT 1 Realtime" = "STT-1 Realtime"
+"Realtime TTS-2" = "TTS-2"
+"Realtime TTS-2 Flash" = "TTS-2 Flash"
+
+[names.meta]
+"Muse Voice Transcribe 1.0" = "Muse Voice Transcribe"
+
+[names.krafton]
+"Raon-SpeechChat-9B" = "Raon SpeechChat"
+
+[names.kyutai]
+"moshiko-pytorch-bf16" = "Moshi"
+
+[names.smallest]
+"Smallest AI Pulse" = "Pulse"
+"Smallest AI Pulse Pro" = "Pulse Pro"
+"Smallest Pulse realtime" = "Pulse Realtime"
+
+[huggingface]
+live = [
+  "nvidia/nemotron-3.5-asr-streaming-0.6b", "nvidia/nemotron-speech-streaming-en-0.6b", "mistralai/Voxtral-Mini-4B-Realtime-2602",
+  "microsoft/VibeVoice-ASR-Streaming-7B", "microsoft/VibeVoice-Realtime-0.5B",
+]
+stt = [
+  "openai/whisper-large-v3", "openai/whisper-large-v3-turbo", "openai/whisper-large-v2", "openai/whisper-medium", "openai/whisper-small", "openai/whisper-base", "openai/whisper-tiny",
+  "nvidia/parakeet-tdt-0.6b-v2", "nvidia/parakeet-tdt-0.6b-v3", "nvidia/nemotron-3.5-asr-streaming-0.6b", "nvidia/nemotron-speech-streaming-en-0.6b", "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B", "nvidia/canary-qwen-2.5b", "nvidia/canary-1b-v2", "nvidia/canary-1b-flash",
+  "microsoft/VibeVoice-ASR", "microsoft/VibeVoice-ASR-Streaming-7B",
+  "CohereLabs/cohere-transcribe-2.0", "CohereLabs/cohere-transcribe-2.0-nano", "CohereLabs/cohere-transcribe-03-2026",
+  "Qwen/Qwen3-ASR-1.7B", "Qwen/Qwen3-ASR-0.6B", "FunAudioLLM/SenseVoiceSmall", "FunAudioLLM/Fun-ASR-Nano-2512",
+  "mistralai/Voxtral-Mini-4B-Realtime-2602", "mistralai/Voxtral-Small-24B-2507", "mistralai/Voxtral-Mini-3B-2507",
+  "facebook/seamless-m4t-v2-large", "facebook/mms-1b-all", "distil-whisper/distil-large-v3", "zai-org/GLM-ASR-Nano-2512", "google/medasr",
+  "moondream/parakeet-ultra", "moondream/parakeet-redux", "ai4bharat/indic-conformer-600m-multilingual", "ibm-granite/granite-speech-4.1-2b", "ibm-granite/granite-4.0-1b-speech", "ibm-granite/granite-speech-5.0-2b", "ibm-granite/granite-speech-5.0-470m-turboctc", "OpenMOSS-Team/MOSS-Transcribe-preview-2B",
+  "ai-sage/GigaAM-v4", "Reson8/Rumble-2-Flash", "OpenMOSS-Team/MOSS-Transcribe-Diarize", "FermionResearch/Phonon-2", "nyralabs/CrisperWhisper", "MediaTek-Research/Breeze-ASR-25",
+]
+tts = [
+  "hexgrad/Kokoro-82M", "coqui/XTTS-v2", "nari-labs/Dia-1.6B", "sesame/csm-1b", "microsoft/VibeVoice-1.5B", "microsoft/VibeVoice-Realtime-0.5B",
+  "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice", "Qwen/Qwen3-TTS-12Hz-0.6B-Base", "ResembleAI/chatterbox", "ResembleAI/chatterbox-turbo", "k2-fsa/OmniVoice", "suno/bark",
+  "openbmb/VoxCPM2", "SWivid/F5-TTS", "Zyphra/Zonos-v0.1-hybrid", "Zyphra/ZONOS3-Mini", "Supertone/supertonic-3", "BreezeBlue/Breeze-TTS-2", "mistralai/Voxtral-4B-TTS-2603",
+  "maya-research/maya1", "neuphonic/neutts-air", "bosonai/higgs-tts-3-4b", "fishaudio/s2-pro", "fishaudio/drama-3", "fishaudio/fish-speech-1.5", "ai4bharat/indic-parler-tts",
+  "IndexTeam/IndexTTS-2", "metavoiceio/metavoice-1B-v0.1", "canopylabs/orpheus-3b-0.1-ft", "SparkAudio/Spark-TTS-0.5B", "FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
+  "HKUSTAudio/Llasa-3B", "myshell-ai/OpenVoiceV2", "myshell-ai/MeloTTS-English", "OpenMOSS-Team/MOSS-TTS", "zai-org/GLM-TTS", "kyutai/tts-1.6b-en_fr", "parler-tts/parler_tts_mini_v0.1", "ByteDance/MegaTTS3", "tencent/AuK",
+]
+s2s = [
+  "nvidia/personaplex-7b-v1", "LiquidAI/LFM2.5-Audio-1.5B", "LiquidAI/LFM3-Audio-2B", "openbmb/MiniCPM-o-4_5", "openbmb/MiniCPM-o-2_6", "Qwen/Qwen2.5-Omni-7B", "Qwen/Qwen3-Omni-30B-A3B-Instruct",
+  "inclusionAI/Ming-3.0-audio-flash", "stepfun-ai/Step-Audio-2-mini", "stepfun-ai/Step-Audio-R1.1", "tencent/Covo-Audio-Chat", "gpt-omni/mini-omni2", "higurashi-ai/Haru-4B", "adventists-ai/Sophon-Realtime-v2-29B",
+  "si-pbc/hertz-dev", "fishaudio/realtime1-mini-thinker", "KRAFTON/Raon-SpeechChat-9B", "salesforce-sovereign-intelligence/SOV-Omni-1-Mini", "FlashLabs/Chroma-4B", "FunAudioLLM/Fun-Audio-Chat-8B",
+  "moonshotai/Kimi-Audio-7B-Instruct", "meituan-longcat/LongCat-Flash-Omni", "kyutai/moshiko-pytorch-bf16",
+]

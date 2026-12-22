@@ -1,0 +1,30 @@
+name = "Modulate STT Streaming English"
+type = "stt"
+modes = ["realtime"]
+status = "deprecated"
+description = "Modulate speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/modulate"
+openWeights = false
+synced = ["model", "openWeights", "price"]
+shutdown = "2027-05-24"
+
+[price]
+amount = 0.05
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/modulate"
+
+[features.diarize]
+source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast.md"
+field = { path = "diarize" }
+
+[features.timestampGranularities]
+source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast.md"
+field = { path = "time_stamps", whenTrue = true }
+values = ["word"]
+
+[features.turnDetection]
+source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast.md"
+
+[features.interimResults]
+source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast.md"

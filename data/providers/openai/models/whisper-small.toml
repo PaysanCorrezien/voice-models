@@ -1,0 +1,26 @@
+name = "whisper-small"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from OpenAI."
+checked = "2026-12-22"
+source = "https://huggingface.co/openai/whisper-small"
+released = "2022-09-26"
+openWeights = true
+weights = "https://huggingface.co/openai/whisper-small"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 99
+source = "https://huggingface.co/openai/whisper-small"
+
+[features.translation]
+source = "https://raw.githubusercontent.com/openai/whisper/main/README.md"
+field = { path = "task", whenTrue = "translate" }
+
+[features.languageDetection]
+source = "https://raw.githubusercontent.com/openai/whisper/main/README.md"
+
+[features.language]
+source = "https://raw.githubusercontent.com/openai/whisper/main/README.md"
+field = { path = "language" }

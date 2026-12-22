@@ -1,0 +1,14 @@
+name = "Qwen3 ASR Flash Realtime"
+type = "stt"
+modes = ["realtime"]
+status = "ga"
+description = "Alibaba speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/qwen3-asr"
+openWeights = false
+synced = ["model", "openWeights", "price"]
+
+[price]
+amount = 0.324
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/qwen3-asr"

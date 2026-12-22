@@ -1,0 +1,11 @@
+name = "Maya1"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from Maya Research."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2025-06-25"
+openWeights = true
+weights = "https://huggingface.co/maya-research/maya1"
+synced = ["model", "released", "openWeights", "weights"]

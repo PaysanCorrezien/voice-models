@@ -1,0 +1,16 @@
+name = "supertonic-3"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from Supertone."
+checked = "2026-12-22"
+source = "https://huggingface.co/Supertone/supertonic-3"
+released = "2026-05-06"
+openWeights = true
+weights = "https://huggingface.co/Supertone/supertonic-3"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 31
+codes = ["en", "ko", "ja", "ar", "bg", "cs", "da", "de", "el", "es", "et", "fi", "fr", "hi", "hr", "hu", "id", "it", "lt", "lv", "nl", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "tr", "uk", "vi"]
+source = "https://huggingface.co/Supertone/supertonic-3"

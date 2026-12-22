@@ -5,6 +5,8 @@ modes = ["realtime"]
 description = "The previous live Scribe model."
 checked = "2026-12-22"
 source = "models"
+openWeights = false
+synced = ["openWeights"]
 
 [languages]
 count = 90

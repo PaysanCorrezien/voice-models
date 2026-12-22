@@ -1,0 +1,24 @@
+name = "Voxtral Small 24B 2507"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from Mistral."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/mistral"
+released = "2025-07-01"
+openWeights = true
+weights = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507"
+synced = ["model", "released", "openWeights", "weights", "languages", "price"]
+
+[languages]
+count = 8
+codes = ["en", "fr", "de", "es", "it", "pt", "nl", "hi"]
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507"
+
+[price]
+amount = 0.24
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/mistral"
+
+[features.languageDetection]
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"

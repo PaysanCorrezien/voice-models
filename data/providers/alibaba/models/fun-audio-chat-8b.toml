@@ -1,0 +1,16 @@
+name = "Fun-Audio-Chat-8B"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to speech model from Alibaba."
+checked = "2026-12-22"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+released = "2025-12-23"
+openWeights = true
+weights = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 2
+codes = ["en", "zh"]
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"

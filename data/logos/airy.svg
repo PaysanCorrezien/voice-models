@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <defs>
+    <linearGradient id="a" x1="16" y1="16" x2="16" y2="2.69" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E3FBFF"/>
+      <stop offset=".4" stop-color="#B7EFFA"/>
+      <stop offset=".75" stop-color="#6BD8EE"/>
+      <stop offset="1" stop-color="#1FB6D9"/>
+    </linearGradient>
+    <linearGradient id="b" x1="16" y1="16" x2="16" y2="2.69" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E1F0FF"/>
+      <stop offset=".4" stop-color="#BBDBFB"/>
+      <stop offset=".75" stop-color="#6FADEF"/>
+      <stop offset="1" stop-color="#3C7DE0"/>
+    </linearGradient>
+    <linearGradient id="c" x1="16" y1="16" x2="16" y2="2.69" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ECE7FC"/>
+      <stop offset=".4" stop-color="#D2C6F7"/>
+      <stop offset=".75" stop-color="#A793EC"/>
+      <stop offset="1" stop-color="#7A5FD6"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)" opacity=".18" transform="translate(0 3)">
+    <path d="M16 16C13.41 13 11.59 8.13 16 2.69C20.41 8.13 18.59 13 16 16Z" fill="#5D6BA0"/>
+    <path d="M16 16C13.41 13 11.59 8.13 16 2.69C20.41 8.13 18.59 13 16 16Z" fill="#5D6BA0" transform="rotate(120 16 16)"/>
+    <path d="M16 16C13.41 13 11.59 8.13 16 2.69C20.41 8.13 18.59 13 16 16Z" fill="#5D6BA0" transform="rotate(240 16 16)"/>
+  </g>
+  <g transform="translate(0 2)">
+    <path d="M16 16C13.41 13 11.59 8.13 16 2.69C20.41 8.13 18.59 13 16 16Z" fill="url(#a)"/>
+    <path d="M16 16C13.41 13 11.59 8.13 16 2.69C20.41 8.13 18.59 13 16 16Z" fill="url(#b)" transform="rotate(120 16 16)"/>
+    <path d="M16 16C13.41 13 11.59 8.13 16 2.69C20.41 8.13 18.59 13 16 16Z" fill="url(#c)" transform="rotate(240 16 16)"/>
+  </g>
+</svg>

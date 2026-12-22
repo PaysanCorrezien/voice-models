@@ -1,0 +1,32 @@
+name = "GPT-Live-1.2"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "OpenAI speech to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+openWeights = false
+synced = ["model", "openWeights"]
+
+[price]
+amount = 0.05
+unit = "minute"
+source = "https://developers.openai.com/api/docs/models/gpt-live-1.2.md"
+note = "Active session time. Standby is $0.02 per minute and backend model usage is billed separately."
+
+[features.fullDuplex]
+source = "https://developers.openai.com/api/docs/models/gpt-live-1.2.md"
+always = true
+
+[features.tools]
+source = "https://developers.openai.com/api/docs/models/gpt-live-1.2.md"
+
+[features.imageInput]
+source = "https://developers.openai.com/api/docs/models/gpt-live-1.2.md"
+note = "Live video from the caller's camera."
+
+[features.webrtc]
+source = "https://developers.openai.com/api/docs/models/gpt-live-1.2.md"
+
+[features.sip]
+source = "https://developers.openai.com/api/docs/guides/realtime-sip.md"

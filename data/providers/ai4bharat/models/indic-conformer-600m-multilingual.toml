@@ -1,0 +1,11 @@
+name = "indic-conformer-600m-multilingual"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from AI4Bharat."
+checked = "2026-12-22"
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+released = "2025-03-15"
+openWeights = true
+weights = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+synced = ["model", "released", "openWeights", "weights"]

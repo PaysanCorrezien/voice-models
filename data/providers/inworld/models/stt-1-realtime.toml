@@ -1,0 +1,41 @@
+name = "STT-1 Realtime"
+type = "stt"
+modes = ["realtime"]
+status = "ga"
+description = "Inworld speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/inworld-stt-1"
+openWeights = false
+synced = ["model", "openWeights", "price"]
+
+[price]
+amount = 0.15
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/inworld-stt-1"
+
+[features.diarize]
+source = "https://docs.inworld.ai/stt/speaker-diarization.md"
+field = { path = "transcribeConfig.enableSpeakerDiarization" }
+note = "Experimental, over WebSocket."
+
+[features.timestampGranularities]
+source = "https://docs.inworld.ai/stt/speaker-diarization.md"
+field = { path = "transcribeConfig.includeWordTimestamps", whenTrue = true }
+values = ["word"]
+note = "Over WebSocket."
+
+[features.interimResults]
+source = "https://docs.inworld.ai/stt/turn-detection.md"
+always = true
+
+[features.turnDetection]
+source = "https://docs.inworld.ai/stt/turn-detection.md"
+always = true
+
+[features.keyterms]
+source = "https://docs.inworld.ai/stt/best-practices.md"
+field = { path = "transcribeConfig.prompts", as = "list" }
+
+[features.language]
+source = "https://docs.inworld.ai/stt/best-practices.md"
+field = { path = "transcribeConfig.language" }

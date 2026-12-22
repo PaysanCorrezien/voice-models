@@ -1,0 +1,33 @@
+name = "Gemini 2.5 Flash Native Audio"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Google speech to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+openWeights = false
+synced = ["model", "openWeights", "price"]
+
+[price]
+amount = 0.3456
+outputAmount = 1.3824
+unit = "hour"
+source = "artificial-analysis-s2s"
+
+[features.voice]
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+field = { path = "speech_config.voice_config.voice" }
+
+[features.turnDetection]
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.webrtc]
+supported = false
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.tools]
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.reasoning]
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+field = { path = "thinking_budget" }

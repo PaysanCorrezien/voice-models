@@ -1,0 +1,10 @@
+name = "Maya 2 Global"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Maya Research text to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2026-07-17"
+openWeights = false
+synced = ["model", "released", "openWeights"]

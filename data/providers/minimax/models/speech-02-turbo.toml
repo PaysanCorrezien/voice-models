@@ -1,0 +1,54 @@
+name = "Speech-02-Turbo"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "MiniMax text to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2025-03-31"
+openWeights = false
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 60
+unit = "million_characters"
+source = "artificial-analysis-tts"
+
+[features.voice]
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-http.md"
+field = { path = "voice_setting.voice_id" }
+
+[features.speed]
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-http.md"
+field = { path = "voice_setting.speed" }
+
+[features.emotion]
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-websocket.md"
+field = { path = "voice_setting.emotion" }
+
+[features.language]
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-http.md"
+field = { path = "language_boost" }
+
+[features.pronunciation]
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-http.md"
+field = { path = "pronunciation_dict.tone" }
+
+[features.outputFormat]
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-http.md"
+field = { path = "audio_setting.format" }
+
+[features.sampleRate]
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-http.md"
+field = { path = "audio_setting.sample_rate" }
+
+[features.stream]
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-http.md"
+field = { path = "stream" }
+
+[features.timestamps]
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-http.md"
+field = { path = "subtitle_enable" }
+
+[features.streamInput]
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-websocket.md"

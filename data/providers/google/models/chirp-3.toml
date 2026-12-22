@@ -1,0 +1,37 @@
+name = "Chirp 3"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Google speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/google"
+released = "2025-03-17"
+openWeights = false
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 0.96
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/google"
+
+[features.diarize]
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+
+[features.languageDetection]
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+
+[features.timestampGranularities]
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+values = ["word"]
+note = "Audio up to 20 minutes; may slightly reduce accuracy."
+
+[features.keyterms]
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+
+[features.prompt]
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+note = "Preview."
+
+[features.confidence]
+supported = false
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"

@@ -1,0 +1,32 @@
+name = "Universal-3.6 Pro"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "AssemblyAI speech to text model."
+checked = "2026-12-22"
+source = "https://openrouter.ai/assemblyai/universal-3-6-pro"
+synced = ["model", "price"]
+
+[price]
+amount = 0.3
+unit = "hour"
+source = "https://openrouter.ai/assemblyai/universal-3-6-pro"
+
+[features.language]
+source = "https://www.assemblyai.com/docs/llms-full/sync-stt-1.txt"
+field = { path = "language_codes", as = "list" }
+
+[features.keyterms]
+source = "https://www.assemblyai.com/docs/llms-full/sync-stt-1.txt"
+
+[features.prompt]
+source = "https://www.assemblyai.com/docs/llms-full/sync-stt-1.txt"
+
+[features.timestampGranularities]
+source = "https://www.assemblyai.com/docs/llms-full/sync-stt-1.txt"
+field = { path = "timestamps", whenTrue = true }
+values = ["word"]
+
+[features.confidence]
+source = "https://www.assemblyai.com/docs/llms-full/sync-stt-1.txt"
+always = true

@@ -1,0 +1,26 @@
+name = "VibeVoice-Realtime-0.5B"
+type = "tts"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights text to speech model from Microsoft."
+checked = "2026-12-22"
+source = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
+released = "2025-12-04"
+openWeights = true
+weights = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 1
+codes = ["en"]
+source = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
+
+[features.streamInput]
+source = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B/raw/main/README.md"
+
+[features.stream]
+source = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B/raw/main/README.md"
+
+[features.multiSpeaker]
+supported = false
+source = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B/raw/main/README.md"

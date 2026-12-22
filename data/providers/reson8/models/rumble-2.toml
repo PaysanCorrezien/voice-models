@@ -1,0 +1,15 @@
+name = "Rumble-2"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Reson8 speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/reson8"
+released = "2026-11-10"
+openWeights = false
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 1.34
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/reson8"

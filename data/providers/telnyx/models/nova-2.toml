@@ -1,0 +1,15 @@
+name = "Nova-2"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Telnyx speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/deepgram"
+released = "2023-09-19"
+openWeights = false
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 0.3
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/deepgram"

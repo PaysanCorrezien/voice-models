@@ -1,5 +1,5 @@
-The stylesheet in src/site/style.css and the page structure in src/site/render.tsx
-are adapted from models.dev, under this license:
+The stylesheet in src/site/style.css, the page structure in src/site/render.tsx
+and the client in packages/sdk are adapted from models.dev, under this license:
 
 MIT License
 
@@ -22,3 +22,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Logos in data/logos belong to their owners and are used only to identify them.
+Some files come from lobehub/lobe-icons (MIT License, Copyright (c) LobeHub) and
+simple-icons (CC0 1.0).

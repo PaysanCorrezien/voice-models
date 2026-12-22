@@ -1,0 +1,16 @@
+name = "indic-parler-tts"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from AI4Bharat."
+checked = "2026-12-22"
+source = "https://huggingface.co/ai4bharat/indic-parler-tts"
+released = "2024-10-28"
+openWeights = true
+weights = "https://huggingface.co/ai4bharat/indic-parler-tts"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 18
+codes = ["en", "as", "bn", "gu", "hi", "kn", "ks", "or", "ml", "mr", "ne", "pa", "sa", "sd", "ta", "te", "ur", "om"]
+source = "https://huggingface.co/ai4bharat/indic-parler-tts"

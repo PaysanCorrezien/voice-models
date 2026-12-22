@@ -1,0 +1,29 @@
+name = "Qwen3-Omni-30B-A3B-Instruct"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Alibaba speech to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+released = "2025-09-20"
+openWeights = false
+weights = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+synced = ["model", "released", "openWeights", "weights", "languages", "price"]
+
+[languages]
+count = 1
+codes = ["en"]
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+
+[price]
+amount = 0.654
+outputAmount = 0.99
+unit = "hour"
+source = "artificial-analysis-s2s"
+
+[features.voice]
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct/raw/main/README.md"
+field = { path = "speaker" }
+
+[features.imageInput]
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct/raw/main/README.md"

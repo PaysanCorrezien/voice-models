@@ -5,6 +5,8 @@ modes = ["realtime"]
 description = "Cartesia's newest multilingual live model."
 checked = "2026-12-22"
 source = "ink"
+openWeights = false
+synced = ["openWeights"]
 
 [languages]
 count = 44

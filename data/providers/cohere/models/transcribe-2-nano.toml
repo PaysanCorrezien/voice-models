@@ -1,0 +1,37 @@
+name = "Transcribe 2 Nano"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from Cohere."
+checked = "2026-12-22"
+source = "https://openrouter.ai/cohere/transcribe-2-nano"
+released = "2026-12-04"
+openWeights = true
+weights = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+synced = ["model", "released", "openWeights", "weights", "languages", "price"]
+
+[languages]
+count = 14
+codes = ["ar", "de", "el", "en", "es", "fr", "it", "ja", "ko", "nl", "pl", "pt", "vi", "zh"]
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+
+[price]
+amount = 0.03
+unit = "hour"
+source = "https://openrouter.ai/cohere/transcribe-2-nano"
+
+[features.language]
+source = "https://docs.cohere.com/v2/changelog.md"
+
+[features.languageDetection]
+source = "https://docs.cohere.com/v2/changelog.md"
+field = { path = "language", whenTrue = "auto" }
+
+[features.codeSwitching]
+source = "https://docs.cohere.com/v2/changelog.md"
+always = true
+
+[features.timestampGranularities]
+source = "https://docs.cohere.com/v2/changelog.md"
+field = { path = "timestamp_granularities", as = "list" }
+values = ["word"]

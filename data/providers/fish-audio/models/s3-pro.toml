@@ -1,0 +1,44 @@
+name = "S3 Pro"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Fish Audio text to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2026-12-02"
+openWeights = false
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 15
+unit = "million_characters"
+source = "artificial-analysis-tts"
+
+[features.emotion]
+source = "https://docs.fish.audio/developer-guide/core-features/emotions.md"
+field = { syntax = "[excited] text" }
+
+[features.multiSpeaker]
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/tts-live.md"
+
+[features.streamInput]
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/tts-live.md"
+
+[features.voice]
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech.md"
+field = { path = "reference_id" }
+
+[features.speed]
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech.md"
+field = { path = "prosody.speed" }
+
+[features.outputFormat]
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech.md"
+field = { path = "format" }
+
+[features.voiceCloning]
+source = "https://docs.fish.audio/features/voice-cloning.md"
+
+[features.pronunciation]
+source = "https://docs.fish.audio/developer-guide/core-features/fine-grained-control/pronunciation-dictionaries.md"
+field = { path = "pronunciation_dictionary" }

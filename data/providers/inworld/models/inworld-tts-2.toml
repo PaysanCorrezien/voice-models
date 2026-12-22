@@ -1,0 +1,60 @@
+name = "TTS-2"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Inworld text to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2026-08-31"
+openWeights = false
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 20.83
+unit = "million_characters"
+source = "artificial-analysis-tts"
+
+[features.instructions]
+source = "https://docs.inworld.ai/tts/capabilities/steering.md"
+field = { syntax = "[whisper] text" }
+
+[features.multiSpeaker]
+source = "https://docs.inworld.ai/tts/capabilities/script-synthesis.md"
+field = { path = "script" }
+
+[features.speed]
+source = "https://docs.inworld.ai/tts/capabilities/script-synthesis.md"
+field = { path = "audioConfig.speakingRate" }
+
+[features.outputFormat]
+source = "https://docs.inworld.ai/tts/capabilities/script-synthesis.md"
+field = { path = "audioConfig.audioEncoding" }
+
+[features.voice]
+source = "https://docs.inworld.ai/tts/synthesize-speech-streaming.md"
+field = { path = "voiceId" }
+
+[features.timestamps]
+source = "https://docs.inworld.ai/tts/capabilities/timestamps.md"
+field = { path = "timestampType", whenTrue = "WORD" }
+
+[features.pronunciation]
+source = "https://docs.inworld.ai/tts/capabilities/pronunciation-dictionaries.md"
+field = { path = "enable_custom_pronunciation" }
+
+[features.language]
+source = "https://docs.inworld.ai/tts/capabilities/pronunciation-dictionaries.md"
+field = { path = "language" }
+
+[features.stream]
+source = "https://docs.inworld.ai/tts/synthesize-speech-streaming.md"
+always = true
+
+[features.streamInput]
+source = "https://docs.inworld.ai/tts/synthesize-speech-websocket.md"
+
+[features.voiceCloning]
+source = "https://docs.inworld.ai/tts/instant-voice-cloning.md"
+
+[features.voiceDesign]
+source = "https://docs.inworld.ai/tts/voice-design.md"

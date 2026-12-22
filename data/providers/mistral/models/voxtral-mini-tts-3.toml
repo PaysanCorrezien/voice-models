@@ -1,0 +1,18 @@
+name = "Voxtral Mini TTS 3"
+type = "tts"
+modes = ["batch"]
+status = "preview"
+description = "Mistral text to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2026-10-20"
+openWeights = false
+synced = ["model", "openWeights", "price"]
+
+[price]
+amount = 13
+unit = "million_characters"
+source = "artificial-analysis-tts"
+
+[features.voiceCloning]
+source = "https://docs.mistral.ai/llms/models/voxtral-mini-tts-3-0/llms.txt"

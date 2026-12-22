@@ -1,0 +1,39 @@
+name = "Gemini 3.5 Transcribe Live"
+type = "stt"
+modes = ["realtime"]
+status = "ga"
+description = "Google speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/gemini"
+released = "2026-08-26"
+openWeights = false
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 0.54
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/gemini"
+
+[features.languageDetection]
+source = "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md"
+
+[features.codeSwitching]
+source = "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md"
+
+[features.timestampGranularities]
+supported = false
+source = "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md"
+note = "Not Supported"
+
+[features.diarize]
+supported = false
+source = "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md"
+note = "Not Supported"
+
+[features.keyterms]
+source = "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md"
+limits = { terms = 1000 }
+note = "Best results with up to 100 terms."
+
+[features.noVerbatim]
+source = "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md"

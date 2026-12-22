@@ -1,0 +1,44 @@
+name = "Grok Voice 3.0"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "xAI speech to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+openWeights = false
+synced = ["model", "openWeights"]
+
+[features.voice]
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+field = { path = "voice" }
+
+[features.instructions]
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+field = { path = "instructions" }
+
+[features.turnDetection]
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+field = { path = "turn_detection" }
+
+[features.sessionResume]
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+field = { path = "resumption.enabled" }
+
+[features.inputTranscript]
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+
+[features.outputTranscript]
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+
+[features.voiceCloning]
+source = "https://docs.grok.com/developers/model-capabilities/audio/custom-voices.md"
+
+[features.sip]
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech/sip.md"
+
+[features.webrtc]
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+
+[features.tools]
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+field = { path = "tools" }

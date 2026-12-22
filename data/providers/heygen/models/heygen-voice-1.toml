@@ -1,0 +1,63 @@
+name = "HeyGen Voice"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "HeyGen text to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2026-10-09"
+openWeights = false
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 30
+unit = "million_characters"
+source = "artificial-analysis-tts"
+
+[features.voice]
+source = "https://developers.heygen.com/docs/voices/heygen-voice-speech.md#request-fields"
+field = { path = "voice_id" }
+
+[features.language]
+source = "https://developers.heygen.com/docs/voices/heygen-voice-speech.md#request-fields"
+field = { path = "language" }
+
+[features.outputFormat]
+source = "https://developers.heygen.com/docs/voices/heygen-voice-speech.md#request-fields"
+field = { path = "output_format" }
+
+[features.timestamps]
+source = "https://developers.heygen.com/docs/voices/heygen-voice-speech.md#request-fields"
+field = { path = "with_timestamps" }
+
+[features.stream]
+source = "https://developers.heygen.com/docs/voices/heygen-voice-speech.md#request-fields"
+
+[features.streamInput]
+source = "https://developers.heygen.com/docs/voices/heygen-voice-speech.md#request-fields"
+
+[features.seed]
+source = "https://developers.heygen.com/docs/reference/stream-speech.md"
+field = { path = "seed" }
+
+[features.speed]
+source = "https://developers.heygen.com/docs/reference/stream-speech.md"
+field = { path = "speed" }
+
+[features.emotion]
+source = "https://developers.heygen.com/docs/voices/heygen-voice-audio-tags.md"
+field = { syntax = "[excited] text" }
+
+[features.pronunciation]
+source = "https://developers.heygen.com/docs/voices/heygen-voice-pronunciation.md"
+field = { path = "pronunciation_dictionary" }
+
+[features.voiceCloning]
+source = "https://developers.heygen.com/docs/reference/stream-speech.md"
+
+[features.voiceDesign]
+source = "https://developers.heygen.com/docs/voices/overview.md"
+
+[features.ssml]
+supported = false
+source = "https://developers.heygen.com/docs/voices/heygen-voice-speech.md#request-fields"

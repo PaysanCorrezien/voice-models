@@ -1,0 +1,16 @@
+name = "fish-speech-1.5"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from Fish Audio."
+checked = "2026-12-22"
+source = "https://huggingface.co/fishaudio/fish-speech-1.5"
+released = "2024-11-24"
+openWeights = true
+weights = "https://huggingface.co/fishaudio/fish-speech-1.5"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 13
+codes = ["zh", "en", "de", "ja", "fr", "es", "ko", "ar", "nl", "ru", "it", "pl", "pt"]
+source = "https://huggingface.co/fishaudio/fish-speech-1.5"

@@ -1,0 +1,12 @@
+checked = "2026-12-22"
+type = "stt"
+modes = ["realtime"]
+status = "ga"
+name = "Oak 1 (Realtime)"
+description = "Speechmatics real-time medical transcription model."
+source = "https://www.speechmatics.com/pricing"
+
+[price]
+amount = 0.31
+unit = "hour"
+source = "https://www.speechmatics.com/pricing"

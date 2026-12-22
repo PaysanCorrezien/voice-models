@@ -1,0 +1,62 @@
+name = "GPT-Realtime-2.1"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "OpenAI speech to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+openWeights = false
+synced = ["model", "openWeights"]
+
+[price]
+amount = 32
+outputAmount = 64
+unit = "million_tokens"
+tokensPerMinute = { input = 600, output = 1200 }
+source = "https://developers.openai.com/api/docs/pricing.md"
+note = "Audio tokens only. Token rates per minute come from https://developers.openai.com/api/docs/guides/realtime-costs.md"
+
+[features.voice]
+source = "https://developers.openai.com/api/docs/guides/realtime-webrtc.md"
+field = { path = "audio.output.voice" }
+
+[features.instructions]
+source = "https://developers.openai.com/api/docs/guides/realtime-conversations.md"
+field = { path = "instructions" }
+
+[features.tools]
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.1.md"
+field = { path = "tools" }
+
+[features.reasoning]
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.1.md"
+field = { path = "reasoning.effort" }
+
+[features.imageInput]
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.1.md"
+
+[features.turnDetection]
+source = "https://developers.openai.com/api/docs/guides/realtime-conversations.md"
+field = { path = "audio.input.turn_detection.type" }
+
+[features.interruption]
+source = "https://developers.openai.com/api/docs/guides/realtime-vad.md"
+field = { path = "audio.input.turn_detection.interrupt_response" }
+
+[features.inputTranscript]
+source = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
+field = { path = "audio.input.transcription" }
+
+[features.outputTranscript]
+source = "https://developers.openai.com/api/docs/guides/realtime-conversations.md"
+always = true
+
+[features.webrtc]
+source = "https://developers.openai.com/api/docs/guides/realtime-webrtc.md"
+
+[features.sip]
+source = "https://developers.openai.com/api/docs/guides/realtime-sip.md"
+
+[features.voiceCloning]
+source = "https://developers.openai.com/api/docs/guides/realtime-models-prompting.md"
+note = "Approved customers only."

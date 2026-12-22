@@ -1,0 +1,15 @@
+name = "StepAudio 3 TTS"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "StepFun text to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2026-11-19"
+openWeights = false
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 14
+unit = "million_characters"
+source = "artificial-analysis-tts"

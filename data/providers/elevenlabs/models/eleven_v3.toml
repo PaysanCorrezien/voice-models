@@ -5,6 +5,9 @@ modes = ["batch", "realtime"]
 description = "The previous expressive model."
 checked = "2026-12-22"
 source = "models"
+released = "2026-02-02"
+openWeights = false
+synced = ["released", "openWeights"]
 
 [languages]
 count = 70

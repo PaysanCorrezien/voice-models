@@ -1,6 +1,6 @@
 # Voice models
 
-An open-source database of speech-to-text and text-to-speech models: prices, languages, features, and the request field each provider uses for each feature.
+An open-source database of voice models: speech to text, text to speech, and speech to speech. It records prices, languages, features, and the request field each provider uses for each feature.
 
 ## Use it
 
@@ -16,9 +16,11 @@ The same data is available as JSON:
 | File | Content |
 | --- | --- |
 | `/api.json` | Every provider and its models |
-| `/stt.json` | Speech-to-text models only |
-| `/tts.json` | Text-to-speech models only |
+| `/stt.json`, `/tts.json`, `/s2s.json` | The same, for one type of model |
 | `/features.json` | The shared feature names |
+| `/logos/<file>` | Provider logos |
+
+[`packages/sdk`](packages/sdk) is a typed TypeScript client for these files. It is generated from the schemas and the data.
 
 ## Shared feature names
 
@@ -32,22 +34,44 @@ Providers name the same thing differently. Key terms are `keyterm` at Deepgram, 
 }
 ```
 
-`src/mapping.ts` turns shared names into a provider's request fields. It makes no network calls.
+`mapRequest` in the SDK turns shared names into a provider's request fields. It makes no network calls.
+
+To add a feature, add it to `data/features.toml`. The site's filters and the SDK's types follow from that file.
 
 ## Data
 
 ```
-data/features.toml                        shared feature names
+data/features.toml                        shared feature names and filters
 data/providers/<provider>/provider.toml   links, sources and default field names
 data/providers/<provider>/models/*.toml   one file per model and price
+data/logos/                               one logo per provider
 ```
 
 - Every price and feature names its source. If the provider doesn't document something, leave it out. The site shows it as `?`.
 - Use `supported = false` only when the provider says the feature is missing.
 - A model with two prices has two files. `modelId` holds the name to send when it differs from the file name.
 - `addOn` is the extra cost of switching a feature on, per hour or as a percentage.
+- For models found on Hugging Face, `released` is the date the repository was created.
 
-`bun run check` validates the data, checks types and runs the tests.
+### Prices
+
+The site shows one unit per type, and marks converted prices with `≈`:
+
+- Speech to text: dollars per hour of audio.
+- Text to speech: dollars per million characters. Prices per minute are converted at 1,000 characters a minute.
+- Speech to speech: dollars per hour of conversation, with the user and the model each speaking half the time.
+
+## Sync
+
+```sh
+bun run sync
+```
+
+This finds new models on Artificial Analysis, OpenRouter and Hugging Face, fills in missing dates, prices, languages and weights, and downloads missing logos. It never replaces a value written by hand: `synced` in a model file lists the fields it may update. `sync/rules.toml` maps each source's names to ours and lists the Hugging Face repositories to follow.
+
+Features are not synced, because no source publishes them. They come from each provider's documentation.
+
+`bun run check` regenerates the SDK, validates the data, checks types, runs the tests, and builds the site and the SDK.
 
 ## Credits
 

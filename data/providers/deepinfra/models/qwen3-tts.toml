@@ -1,0 +1,15 @@
+name = "Qwen3 TTS"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "DeepInfra text to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2026-01-22"
+openWeights = false
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 20
+unit = "million_characters"
+source = "artificial-analysis-tts"

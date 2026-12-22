@@ -1,0 +1,21 @@
+name = "canary-qwen-2.5b"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from NVIDIA."
+checked = "2026-12-22"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+released = "2025-06-26"
+openWeights = true
+weights = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 1
+codes = ["en"]
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+
+[features.languageDetection]
+supported = false
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
+note = "English only."

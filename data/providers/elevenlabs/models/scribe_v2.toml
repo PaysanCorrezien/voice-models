@@ -5,6 +5,9 @@ modes = ["batch"]
 description = "The previous Scribe model for recorded audio."
 checked = "2026-12-22"
 source = "models"
+released = "2026-01-09"
+openWeights = false
+synced = ["released", "openWeights"]
 
 [languages]
 count = 90

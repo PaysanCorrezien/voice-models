@@ -1,0 +1,15 @@
+name = "OmniVoice"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from k2-fsa."
+checked = "2026-12-22"
+source = "https://huggingface.co/k2-fsa/OmniVoice"
+released = "2026-03-30"
+openWeights = true
+weights = "https://huggingface.co/k2-fsa/OmniVoice"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 646
+source = "https://huggingface.co/k2-fsa/OmniVoice"

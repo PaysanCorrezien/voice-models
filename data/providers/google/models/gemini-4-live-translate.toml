@@ -1,0 +1,23 @@
+checked = "2026-12-22"
+modes = ["realtime"]
+status = "ga"
+type = "s2s"
+name = "Gemini 4 Live Translate"
+description = "Google live speech translation model."
+source = "https://aistudio.google.com/docs/models/gemini-4-live-translate.md"
+
+[languages]
+count = 70
+atLeast = true
+source = "https://aistudio.google.com/docs/models/gemini-4-live-translate.md"
+
+[price]
+amount = 0.0053
+outputAmount = 0.0315
+unit = "minute"
+estimated = true
+source = "https://aistudio.google.com/docs/models/gemini-4-live-translate.md"
+
+[features.translation]
+always = true
+source = "https://aistudio.google.com/docs/models/gemini-4-live-translate.md"

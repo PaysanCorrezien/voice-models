@@ -1,0 +1,12 @@
+checked = "2026-12-22"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+name = "Oak 1"
+description = "Speechmatics medical transcription model."
+source = "https://www.speechmatics.com/pricing"
+
+[price]
+amount = 0.2
+unit = "hour"
+source = "https://www.speechmatics.com/pricing"

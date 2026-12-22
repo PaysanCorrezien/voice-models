@@ -1,0 +1,21 @@
+name = "Melia"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Speechmatics speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/speechmatics"
+released = "2026-06-16"
+synced = ["model", "released"]
+
+[price]
+amount = 0.16
+unit = "hour"
+source = "https://www.speechmatics.com/pricing"
+
+[features.codeSwitching]
+source = "https://www.speechmatics.com/pricing"
+
+[features.languageDetection]
+source = "https://www.speechmatics.com/pricing"
+always = true

@@ -1,0 +1,55 @@
+name = "Solaria-1"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Gladia speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/gladia"
+released = "2025-04-02"
+openWeights = false
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 0.301
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/gladia"
+
+[features.diarize]
+source = "https://docs.gladia.io/chapters/audio-intelligence/speaker-diarization.md"
+field = { path = "diarization" }
+
+[features.numSpeakers]
+source = "https://docs.gladia.io/chapters/audio-intelligence/speaker-diarization.md"
+field = { path = "diarization_config.number_of_speakers" }
+
+[features.keyterms]
+source = "https://docs.gladia.io/chapters/audio-intelligence/custom-vocabulary.md"
+field = { path = "custom_vocabulary_config.vocabulary", as = "list" }
+
+[features.entityRedaction]
+source = "https://docs.gladia.io/chapters/audio-intelligence/pii-redaction.md"
+field = { path = "pii_redaction" }
+
+[features.entityDetection]
+source = "https://docs.gladia.io/chapters/audio-intelligence/named-entity-recognition.md"
+field = { path = "named_entity_recognition" }
+
+[features.translation]
+source = "https://docs.gladia.io/api-reference/v2/transcription/list.md"
+field = { path = "translation" }
+
+[features.timestampGranularities]
+source = "https://www.gladia.io/pricing"
+always = true
+values = ["word"]
+
+[features.languageDetection]
+source = "https://docs.gladia.io/chapters/language/language-detection.md"
+
+[features.codeSwitching]
+source = "https://docs.gladia.io/chapters/language/language-detection.md"
+field = { path = "language_config.code_switching" }
+
+[features.languages]
+source = "https://docs.gladia.io/chapters/language/language-detection.md"
+field = { path = "language_config.languages", as = "list" }

@@ -1,0 +1,23 @@
+checked = "2026-12-22"
+type = "stt"
+modes = ["batch"]
+status = "preview"
+name = "Transcribe 2 Pro"
+description = "Fish Audio speech to text model for recordings."
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text.md"
+
+[features.language]
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text.md"
+field = { path = "language" }
+
+[features.keyterms]
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text.md"
+field = { path = "keyterms" }
+
+[features.noVerbatim]
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text.md"
+field = { path = "verbatim", as = "inverted" }
+
+[features.diarize]
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text.md"
+always = true

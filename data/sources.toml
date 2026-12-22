@@ -1,0 +1,8 @@
+artificial-analysis-stt = "https://artificialanalysis.ai/speech-to-text"
+artificial-analysis-stt-streaming = "https://artificialanalysis.ai/speech-to-text/streaming"
+artificial-analysis-tts = "https://artificialanalysis.ai/text-to-speech"
+artificial-analysis-s2s = "https://artificialanalysis.ai/speech-to-speech"
+openrouter = "https://openrouter.ai/api/v1/models?output_modalities=all"
+voice-arena-stt = "https://voicearena.com/"
+voice-arena-tts = "https://voicearena.com/tts-leaderboard"
+huggingface = "https://huggingface.co/models"

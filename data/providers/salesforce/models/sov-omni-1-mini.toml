@@ -1,0 +1,16 @@
+name = "SOV-Omni-1-Mini"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to speech model from Salesforce."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+released = "2026-11-30"
+openWeights = true
+weights = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 1
+codes = ["en"]
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"

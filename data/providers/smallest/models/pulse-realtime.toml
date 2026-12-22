@@ -1,0 +1,14 @@
+name = "Pulse Realtime"
+type = "stt"
+modes = ["realtime"]
+status = "ga"
+description = "Smallest AI speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/smallestai"
+openWeights = false
+synced = ["model", "openWeights", "price"]
+
+[price]
+amount = 0.24
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/smallestai"

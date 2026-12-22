@@ -1,0 +1,15 @@
+name = "Nemotron 3.5 Transcribe"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from DeepInfra."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/nvidia"
+released = "2026-10-28"
+openWeights = true
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 0.12
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/nvidia"

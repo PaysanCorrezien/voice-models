@@ -1,0 +1,26 @@
+checked = "2026-12-22"
+modes = ["realtime"]
+status = "ga"
+type = "s2s"
+name = "GPT-Live-1.1"
+description = "OpenAI full-duplex voice model."
+source = "https://developers.openai.com/api/docs/models/gpt-live-1.1.md"
+
+[price]
+amount = 0.05
+unit = "minute"
+source = "https://developers.openai.com/api/docs/models/gpt-live-1.1.md"
+note = "Active session time. Standby is $0.02 per minute and backend model usage is billed separately."
+
+[features.fullDuplex]
+source = "https://developers.openai.com/api/docs/models/gpt-live-1.1.md"
+always = true
+
+[features.tools]
+source = "https://developers.openai.com/api/docs/models/gpt-live-1.1.md"
+
+[features.webrtc]
+source = "https://developers.openai.com/api/docs/models/gpt-live-1.1.md"
+
+[features.sip]
+source = "https://developers.openai.com/api/docs/guides/realtime-sip.md"

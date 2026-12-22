@@ -1,0 +1,15 @@
+name = "Qwen Audio 3.0 Realtime Plus"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Alibaba speech to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+openWeights = false
+synced = ["model", "openWeights", "price"]
+
+[price]
+amount = 0.0331247
+outputAmount = 0.177148
+unit = "hour"
+source = "artificial-analysis-s2s"

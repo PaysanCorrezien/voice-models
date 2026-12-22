@@ -1,0 +1,17 @@
+name = "Step-Audio-R1.1"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "StepFun speech to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+released = "2026-01-14"
+openWeights = false
+weights = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+synced = ["model", "released", "openWeights", "weights", "price"]
+
+[price]
+amount = 0.063996
+outputAmount = 1.69
+unit = "hour"
+source = "artificial-analysis-s2s"

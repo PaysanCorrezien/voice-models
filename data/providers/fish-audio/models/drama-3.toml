@@ -1,0 +1,32 @@
+name = "Drama 3"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from Fish Audio."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2026-10-01"
+openWeights = true
+weights = "https://huggingface.co/fishaudio/drama-3"
+synced = ["model", "released", "openWeights", "weights", "languages", "price"]
+
+[languages]
+count = 83
+source = "https://huggingface.co/fishaudio/drama-3"
+
+[price]
+amount = 15
+unit = "million_characters"
+source = "artificial-analysis-tts"
+
+[features.emotion]
+source = "https://docs.fish.audio/developer-guide/core-features/emotions.md"
+field = { syntax = "[excited] text" }
+
+[features.voice]
+source = "https://docs.fish.audio/features/text-to-speech/drama-3.md"
+field = { path = "reference_id" }
+
+[features.pronunciation]
+source = "https://docs.fish.audio/features/text-to-speech/drama-3.md"
+field = { syntax = "phoneme tags" }

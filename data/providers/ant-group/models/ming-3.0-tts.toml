@@ -1,0 +1,10 @@
+name = "Ming-3.0-tts"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from Ant Group."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2026-10-19"
+openWeights = true
+synced = ["model", "released", "openWeights"]

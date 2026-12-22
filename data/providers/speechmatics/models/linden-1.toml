@@ -1,0 +1,18 @@
+name = "Linden 1"
+type = "stt"
+modes = ["realtime"]
+status = "ga"
+description = "Speechmatics speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/speechmatics-agent-stt"
+released = "2026-09-16"
+openWeights = false
+synced = ["model", "released", "openWeights"]
+
+[price]
+amount = 0.2
+unit = "hour"
+source = "https://www.speechmatics.com/pricing"
+
+[features.turnDetection]
+source = "https://www.speechmatics.com/pricing"

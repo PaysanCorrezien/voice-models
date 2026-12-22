@@ -5,6 +5,9 @@ modes = ["batch", "realtime"]
 description = "Faster, cheaper v4 for live use."
 checked = "2026-12-22"
 source = "models"
+released = "2026-09-28"
+openWeights = false
+synced = ["released", "openWeights"]
 
 [languages]
 count = 90

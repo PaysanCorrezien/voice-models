@@ -1,0 +1,16 @@
+name = "CrisperWhisper"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from Nyra Labs."
+checked = "2026-12-22"
+source = "https://huggingface.co/nyralabs/CrisperWhisper"
+released = "2024-08-29"
+openWeights = true
+weights = "https://huggingface.co/nyralabs/CrisperWhisper"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 2
+codes = ["de", "en"]
+source = "https://huggingface.co/nyralabs/CrisperWhisper"

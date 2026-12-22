@@ -1,0 +1,27 @@
+name = "Deepslate Opal"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Deepslate speech to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+openWeights = false
+synced = ["model", "openWeights"]
+
+[features.tools]
+source = "https://docs.deepslate.eu/websocket.md"
+
+[features.interruption]
+source = "https://docs.deepslate.eu/websocket.md"
+
+[features.turnDetection]
+source = "https://docs.deepslate.eu/api-reference/realtime.md"
+
+[features.voiceCloning]
+source = "https://docs.deepslate.eu/voice-cloning.md"
+
+[features.webrtc]
+source = "https://docs.deepslate.eu/webrtc.md"
+
+[features.sip]
+source = "https://docs.deepslate.eu/api-reference/sip-credentials/update.md"

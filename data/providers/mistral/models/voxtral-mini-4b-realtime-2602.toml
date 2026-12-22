@@ -1,0 +1,16 @@
+name = "Voxtral-Mini-4B-Realtime-2602"
+type = "stt"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to text model from Mistral."
+checked = "2026-12-22"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+released = "2026-01-21"
+openWeights = true
+weights = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 13
+codes = ["en", "fr", "es", "de", "ru", "zh", "ja", "it", "pt", "nl", "ar", "hi", "ko"]
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"

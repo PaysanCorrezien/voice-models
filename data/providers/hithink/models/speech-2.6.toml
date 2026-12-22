@@ -1,0 +1,10 @@
+name = "Speech 2.6"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "HiThink text to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2026-07-05"
+openWeights = false
+synced = ["model", "released", "openWeights"]

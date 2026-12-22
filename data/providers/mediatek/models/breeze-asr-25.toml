@@ -1,0 +1,16 @@
+name = "Breeze-ASR-25"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from MediaTek Research."
+checked = "2026-12-22"
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+released = "2025-06-06"
+openWeights = true
+weights = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 2
+codes = ["zh", "en"]
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"

@@ -1,0 +1,46 @@
+name = "Azure Speech"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Microsoft speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/azure"
+openWeights = false
+synced = ["model", "openWeights", "price"]
+
+[price]
+amount = 0.36
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/azure"
+
+[features.diarize]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+field = { path = "definition.diarization.enabled" }
+
+[features.numSpeakers]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+field = { path = "definition.diarization.maxSpeakers" }
+note = "An upper bound."
+
+[features.keyterms]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+field = { path = "definition.phraseList.phrases", as = "list" }
+
+[features.language]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+field = { path = "definition.locales", as = "list" }
+
+[features.languageDetection]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+
+[features.useMultiChannel]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+
+[features.confidence]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+always = true
+
+[features.timestampGranularities]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+always = true
+values = ["word"]

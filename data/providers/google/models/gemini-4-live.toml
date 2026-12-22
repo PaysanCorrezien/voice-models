@@ -1,0 +1,49 @@
+name = "Gemini 4 Live"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Google speech to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+openWeights = false
+synced = ["model", "openWeights"]
+
+[price]
+amount = 0.005
+outputAmount = 0.018
+unit = "minute"
+source = "https://aistudio.google.com/docs/models/gemini-4-live.md"
+estimated = true
+
+[features.interruption]
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.fullDuplex]
+supported = false
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+note = "Turn-based with barge-in."
+
+[features.reasoning]
+source = "https://aistudio.google.com/docs/models/gemini-4-live.md"
+field = { path = "thinking_level" }
+
+[features.tools]
+source = "https://aistudio.google.com/docs/models/gemini-4-live.md"
+
+[features.turnDetection]
+source = "https://aistudio.google.com/docs/models/gemini-4-live.md"
+
+[features.imageInput]
+source = "https://aistudio.google.com/docs/models/gemini-4-live.md"
+
+[features.voiceCloning]
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+note = "Tier 3 projects only."
+
+[features.voice]
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+field = { path = "speech_config.voice_config.voice" }
+
+[features.webrtc]
+supported = false
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"

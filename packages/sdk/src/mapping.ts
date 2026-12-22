@@ -1,9 +1,16 @@
-import type { CatalogModel } from "./schema.ts";
+import type { ModelType, RequestOptions, Support } from "./generated.ts";
+
+export interface MappableModel<T extends ModelType = ModelType> {
+  readonly type: T;
+  readonly request?: Record<string, unknown>;
+  readonly features: { readonly [id: string]: Support | undefined };
+}
 
 export interface MappedRequest {
   request: Record<string, unknown>;
   inText: string[];
   alwaysOn: string[];
+  unmapped: string[];
   unsupported: string[];
 }
 
@@ -22,15 +29,16 @@ function assignAll(target: Record<string, unknown>, values: Record<string, unkno
   for (const [path, value] of Object.entries(values)) assign(target, path, value);
 }
 
-export function mapRequest(model: CatalogModel, options: Record<string, unknown>): MappedRequest {
-  const result: MappedRequest = { request: {}, inText: [], alwaysOn: [], unsupported: [] };
+export function mapRequest<T extends ModelType>(model: MappableModel<T>, options: RequestOptions[T]): MappedRequest {
+  const result: MappedRequest = { request: {}, inText: [], alwaysOn: [], unmapped: [], unsupported: [] };
   assignAll(result.request, model.request);
   for (const [id, support] of Object.entries(model.features)) {
-    if (!(id in options) && support.field && "path" in support.field) {
+    if (!(id in options) && support?.field && "path" in support.field) {
       assignAll(result.request, support.field.whenUnset);
     }
   }
   for (const [id, value] of Object.entries(options)) {
+    if (value === undefined) continue;
     const support = model.features[id];
     const accepted = support?.values;
     if (!support?.supported || (accepted && [value].flat().some((item) => !accepted.includes(String(item))))) {
@@ -38,7 +46,7 @@ export function mapRequest(model: CatalogModel, options: Record<string, unknown>
       continue;
     }
     if (!support.field) {
-      result.alwaysOn.push(id);
+      result[support.always ? "alwaysOn" : "unmapped"].push(id);
       continue;
     }
     const { field } = support;

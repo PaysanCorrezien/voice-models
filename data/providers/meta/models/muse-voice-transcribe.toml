@@ -1,0 +1,13 @@
+name = "Muse Voice Transcribe"
+type = "stt"
+modes = ["batch", "realtime"]
+status = "ga"
+description = "Meta speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/meta"
+synced = ["model", "price"]
+
+[price]
+amount = 0.18
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/meta"

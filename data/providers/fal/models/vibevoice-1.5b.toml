@@ -1,0 +1,10 @@
+name = "VibeVoice 1.5B"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from fal."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2025-08-26"
+openWeights = true
+synced = ["model", "released", "openWeights"]

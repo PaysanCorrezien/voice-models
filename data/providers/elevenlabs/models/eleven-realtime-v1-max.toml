@@ -1,0 +1,26 @@
+name = "Eleven Realtime v1 Max"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "ElevenLabs speech to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+openWeights = false
+synced = ["model", "openWeights"]
+
+[price]
+amount = 0.08
+unit = "minute"
+source = "https://elevenlabs.io/pricing/api"
+note = "Connected audio. Language model tokens are billed separately."
+
+[features.interruption]
+source = "https://elevenlabs.io/docs/overview/models.md"
+always = true
+
+[features.turnDetection]
+source = "https://elevenlabs.io/docs/overview/models.md"
+always = true
+
+[features.tools]
+source = "https://elevenlabs.io/docs/overview/models.md"

@@ -1,0 +1,11 @@
+name = "MiniCPM-o-4_5"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to speech model from OpenBMB."
+checked = "2026-12-22"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+released = "2026-02-03"
+openWeights = true
+weights = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+synced = ["model", "released", "openWeights", "weights"]

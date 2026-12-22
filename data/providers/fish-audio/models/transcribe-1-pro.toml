@@ -1,0 +1,30 @@
+name = "Transcribe 1 Pro"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Fish Audio speech to text model."
+checked = "2026-12-22"
+source = "https://openrouter.ai/fish-audio/transcribe-1-pro"
+synced = ["model", "price"]
+
+[price]
+amount = 0.36
+unit = "hour"
+source = "https://openrouter.ai/fish-audio/transcribe-1-pro"
+
+[features.language]
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text.md"
+field = { path = "language" }
+
+[features.timestampGranularities]
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text.md"
+field = { path = "ignore_timestamps", whenTrue = false }
+values = ["word"]
+
+[features.diarize]
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text.md"
+field = { path = "diarize" }
+
+[features.tagAudioEvents]
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text.md"
+field = { path = "tag_audio_events" }

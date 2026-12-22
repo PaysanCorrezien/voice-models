@@ -5,6 +5,9 @@ modes = ["batch"]
 description = "Google's transcription model for recorded audio."
 checked = "2026-12-22"
 source = "transcribe"
+released = "2026-12-10"
+openWeights = false
+synced = ["released", "openWeights"]
 
 [languages]
 count = 93
@@ -45,3 +48,9 @@ values = ["word"]
 
 [features.noVerbatim]
 source = "transcription"
+
+[features.languageDetection]
+source = "https://aistudio.google.com/docs/models/gemini-transcribe-1.md"
+
+[features.codeSwitching]
+source = "https://aistudio.google.com/docs/models/gemini-transcribe-1.md"

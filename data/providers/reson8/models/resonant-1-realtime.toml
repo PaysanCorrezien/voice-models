@@ -1,0 +1,14 @@
+name = "Resonant-1 Realtime"
+type = "stt"
+modes = ["realtime"]
+status = "ga"
+description = "Reson8 speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/reson8"
+openWeights = false
+synced = ["model", "openWeights", "price"]
+
+[price]
+amount = 1.34
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/reson8"

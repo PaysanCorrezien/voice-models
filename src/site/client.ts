@@ -18,8 +18,10 @@ function sortBy(header: HTMLTableCellElement, direction: string) {
   }
   const key = (row: HTMLTableRowElement) => row.cells[column]!.dataset.sort ?? row.cells[column]!.textContent ?? "";
   const body = table.tBodies[0]!;
+  const unknown = (row: HTMLTableRowElement) => Number(["", "?"].includes(key(row)));
   body.append(...[...body.rows].sort((a, b) =>
-    sign * (numeric ? Number(key(a)) - Number(key(b)) : key(a).localeCompare(key(b), "en", { numeric: true }))));
+    unknown(a) - unknown(b)
+    || sign * (numeric ? Number(key(a)) - Number(key(b)) : key(a).localeCompare(key(b), "en", { numeric: true }))));
 }
 
 function applyFilters(form: HTMLFormElement) {
@@ -27,15 +29,22 @@ function applyFilters(form: HTMLFormElement) {
   const choices = new FormData(form);
   const needed = choices.getAll("with").map(String);
   const mode = String(choices.get("mode") ?? "");
+  const provider = choices.get("provider");
+  const words = String(choices.get("q")).toLowerCase().split(/\s+/).filter(Boolean);
+  for (const cell of section.querySelectorAll<HTMLElement>("[data-extra]")) cell.hidden = !needed.includes(cell.dataset.extra!);
   let shown = 0;
   for (const row of section.querySelectorAll<HTMLTableRowElement>("tbody tr")) {
     const costs: Record<string, AddOn | null> = JSON.parse(row.dataset.costs!);
     row.hidden = !(
       needed.every((id) => id in costs) &&
       (!mode || row.dataset.modes!.split(" ").includes(mode)) &&
+      (!provider || row.dataset.provider === provider) &&
+      (!choices.has("open") || "open" in row.dataset) &&
+      words.every((word) => row.cells[0]!.textContent.toLowerCase().includes(word) || row.dataset.provider!.includes(word)) &&
       (choices.has("deprecated") || row.dataset.status !== "deprecated")
     );
     if (!row.hidden) shown++;
+    if (row.dataset.base === undefined) continue;
     const total = totalPrice(Number(row.dataset.base), needed.flatMap((id) => costs[id] ?? []));
     const cell = row.querySelector<HTMLTableCellElement>("[data-price]")!;
     cell.textContent = formatPrice(total, "estimated" in row.dataset);
@@ -52,10 +61,14 @@ function applyFilters(form: HTMLFormElement) {
 const form = document.querySelector<HTMLFormElement>("form.filters");
 if (form) {
   const query = new URLSearchParams(location.search);
-  for (const input of form.querySelectorAll("input")) {
-    if (query.has(input.name)) input.checked = query.getAll(input.name).includes(input.value);
+  for (const field of form.querySelectorAll<HTMLInputElement | HTMLSelectElement>("input, select")) {
+    const values = query.getAll(field.name);
+    if (!values.length) continue;
+    if (field.type === "checkbox" || field.type === "radio") (field as HTMLInputElement).checked = values.includes(field.value);
+    else field.value = values[0]!;
   }
-  form.addEventListener("change", () => applyFilters(form));
+  form.addEventListener("input", () => applyFilters(form));
+  form.addEventListener("submit", (event) => event.preventDefault());
   applyFilters(form);
 }
 

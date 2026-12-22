@@ -1,0 +1,31 @@
+checked = "2026-12-22"
+modes = ["realtime"]
+status = "ga"
+type = "s2s"
+name = "Qwen3.8-Omni-Flash-Realtime"
+description = "Alibaba real-time multimodal voice model."
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime"
+
+[price]
+amount = 0.93
+outputAmount = 1.87
+unit = "million_tokens"
+tokensPerMinute = { input = 750, output = 750 }
+source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+note = "Singapore region, audio tokens only."
+
+[features.voice]
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime"
+field = { path = "session.voice" }
+
+[features.fullDuplex]
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime"
+
+[features.tools]
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime"
+
+[features.turnDetection]
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime"
+
+[features.webrtc]
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime"

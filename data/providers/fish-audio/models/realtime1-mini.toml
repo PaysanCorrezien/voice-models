@@ -1,0 +1,47 @@
+name = "Realtime1-Mini"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to speech model from Fish Audio."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+released = "2026-12-11"
+openWeights = true
+weights = "https://huggingface.co/fishaudio/realtime1-mini-thinker"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 2
+codes = ["en", "zh"]
+source = "https://huggingface.co/fishaudio/realtime1-mini-thinker"
+
+[features.voice]
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md"
+field = { path = "voice" }
+
+[features.instructions]
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md"
+field = { path = "instructions" }
+
+[features.tools]
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md"
+field = { path = "tools" }
+
+[features.turnDetection]
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md"
+field = { path = "turn_detection" }
+
+[features.inputTranscript]
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md"
+field = { path = "input_audio_transcription" }
+
+[features.outputTranscript]
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md"
+
+[features.reasoning]
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md"
+field = { path = "thinking" }
+
+[features.fullDuplex]
+source = "https://docs.fish.audio/agents/concepts.md"
+always = true

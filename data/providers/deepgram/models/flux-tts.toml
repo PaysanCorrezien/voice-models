@@ -6,6 +6,9 @@ modes = ["batch", "realtime"]
 description = "Deepgram's newest voices. The voice name is the model."
 checked = "2026-12-22"
 source = "flux-voices"
+released = "2026-08-12"
+openWeights = false
+synced = ["released", "openWeights"]
 
 [languages]
 count = 42

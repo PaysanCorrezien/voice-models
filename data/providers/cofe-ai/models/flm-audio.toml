@@ -1,0 +1,9 @@
+name = "FLM-Audio"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to speech model from Cofe AI."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+openWeights = true
+synced = ["model", "openWeights"]

@@ -1,0 +1,16 @@
+name = "MegaTTS3"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from ByteDance."
+checked = "2026-12-22"
+source = "https://huggingface.co/ByteDance/MegaTTS3"
+released = "2025-03-28"
+openWeights = true
+weights = "https://huggingface.co/ByteDance/MegaTTS3"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 2
+codes = ["en", "zh"]
+source = "https://huggingface.co/ByteDance/MegaTTS3"

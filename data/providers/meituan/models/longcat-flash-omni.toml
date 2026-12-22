@@ -1,0 +1,11 @@
+name = "LongCat-Flash-Omni"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to speech model from Meituan LongCat."
+checked = "2026-12-22"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+released = "2025-10-23"
+openWeights = true
+weights = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+synced = ["model", "released", "openWeights", "weights"]

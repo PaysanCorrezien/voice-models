@@ -1,0 +1,16 @@
+name = "granite-speech-4.1-2b"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from IBM."
+checked = "2026-12-22"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+released = "2026-04-16"
+openWeights = true
+weights = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 6
+codes = ["en", "fr", "de", "es", "pt", "ja"]
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"

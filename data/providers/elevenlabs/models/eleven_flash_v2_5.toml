@@ -5,6 +5,9 @@ modes = ["batch", "realtime"]
 description = "Low-latency model."
 checked = "2026-12-22"
 source = "models"
+released = "2024-12-18"
+openWeights = false
+synced = ["released", "openWeights"]
 
 [languages]
 count = 32

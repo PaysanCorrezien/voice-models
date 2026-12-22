@@ -1,0 +1,16 @@
+name = "Sophon-Realtime-v2-29B"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to speech model from Adventists AI."
+checked = "2026-12-22"
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+released = "2026-12-05"
+openWeights = true
+weights = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 14
+codes = ["en", "zh", "ja", "ko", "de", "fr", "es", "ru", "it", "pt", "vi", "th", "ar", "yue"]
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"

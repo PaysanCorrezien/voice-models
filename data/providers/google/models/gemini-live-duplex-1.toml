@@ -1,0 +1,59 @@
+name = "Gemini Live Duplex 1"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Google speech to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+openWeights = false
+synced = ["model", "openWeights"]
+
+[price]
+amount = 0.09
+unit = "minute"
+source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
+estimated = true
+
+[features.fullDuplex]
+source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
+always = true
+
+[features.voice]
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.voiceCloning]
+supported = false
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.sessionResume]
+supported = false
+source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
+
+[features.turnDetection]
+supported = false
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+note = "Turn-taking is automatic and cannot be configured."
+
+[features.interruption]
+source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
+
+[features.webrtc]
+source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
+
+[features.inputTranscript]
+source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
+always = true
+
+[features.outputTranscript]
+source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
+always = true
+
+[features.imageInput]
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.reasoning]
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+field = { path = "thinking_level" }
+
+[features.tools]
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"

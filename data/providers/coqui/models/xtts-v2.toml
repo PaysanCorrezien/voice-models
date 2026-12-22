@@ -1,0 +1,11 @@
+name = "XTTS-v2"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from Coqui."
+checked = "2026-12-22"
+source = "https://huggingface.co/coqui/XTTS-v2"
+released = "2023-10-31"
+openWeights = true
+weights = "https://huggingface.co/coqui/XTTS-v2"
+synced = ["model", "released", "openWeights", "weights"]

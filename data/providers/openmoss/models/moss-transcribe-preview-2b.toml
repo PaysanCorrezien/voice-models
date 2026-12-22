@@ -1,0 +1,16 @@
+name = "MOSS-Transcribe-preview-2B"
+type = "stt"
+modes = ["batch"]
+status = "preview"
+description = "Open weights speech to text model from MOSS AI."
+checked = "2026-12-22"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B"
+released = "2026-06-26"
+openWeights = true
+weights = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 1
+codes = ["en"]
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B"

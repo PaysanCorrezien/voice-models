@@ -1,0 +1,24 @@
+name = "Voxtral Mini TTS 2603"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from Mistral."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2025-11-17"
+openWeights = true
+weights = "https://huggingface.co/mistralai/Voxtral-4B-TTS-2603"
+synced = ["model", "released", "openWeights", "weights", "languages", "price"]
+
+[languages]
+count = 9
+codes = ["en", "fr", "es", "pt", "it", "nl", "de", "ar", "hi"]
+source = "https://huggingface.co/mistralai/Voxtral-4B-TTS-2603"
+
+[price]
+amount = 16
+unit = "million_characters"
+source = "artificial-analysis-tts"
+
+[features.voice]
+source = "https://huggingface.co/mistralai/Voxtral-4B-TTS-2603/raw/main/README.md"

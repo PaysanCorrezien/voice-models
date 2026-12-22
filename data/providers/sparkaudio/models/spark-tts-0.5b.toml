@@ -1,0 +1,16 @@
+name = "Spark-TTS-0.5B"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from SparkAudio."
+checked = "2026-12-22"
+source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+released = "2025-02-27"
+openWeights = true
+weights = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 2
+codes = ["en", "zh"]
+source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"

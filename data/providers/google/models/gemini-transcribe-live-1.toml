@@ -5,6 +5,9 @@ modes = ["realtime"]
 description = "Google's live transcription model."
 checked = "2026-12-22"
 source = "live"
+released = "2026-12-10"
+openWeights = false
+synced = ["released", "openWeights"]
 
 [languages]
 count = 88
@@ -44,3 +47,6 @@ source = "live"
 [features.timestampGranularities]
 supported = false
 source = "live"
+
+[features.interimResults]
+source = "https://aistudio.google.com/docs/models/gemini-transcribe-live-1.md"

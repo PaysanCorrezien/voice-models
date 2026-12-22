@@ -1,0 +1,16 @@
+name = "parakeet-ultra"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from Moondream."
+checked = "2026-12-22"
+source = "https://huggingface.co/moondream/parakeet-ultra"
+released = "2026-09-22"
+openWeights = true
+weights = "https://huggingface.co/moondream/parakeet-ultra"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 25
+codes = ["en", "de", "fr", "es", "it", "pt", "ru", "uk", "hr", "sl", "lv", "lt", "et", "fi", "sv", "da", "nl", "pl", "cs", "sk", "hu", "ro", "bg", "el", "mt"]
+source = "https://huggingface.co/moondream/parakeet-ultra"

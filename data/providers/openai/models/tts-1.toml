@@ -6,6 +6,9 @@ description = "OpenAI's fast first-generation voices."
 shutdown = "2027-01-06"
 checked = "2026-12-22"
 source = "tts"
+released = "2023-11-06"
+openWeights = false
+synced = ["released", "openWeights"]
 
 [price]
 amount = 15

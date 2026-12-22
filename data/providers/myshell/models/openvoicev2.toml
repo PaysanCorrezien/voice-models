@@ -1,0 +1,16 @@
+name = "OpenVoiceV2"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from MyShell."
+checked = "2026-12-22"
+source = "https://huggingface.co/myshell-ai/OpenVoiceV2"
+released = "2024-04-23"
+openWeights = true
+weights = "https://huggingface.co/myshell-ai/OpenVoiceV2"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 2
+codes = ["en", "zh"]
+source = "https://huggingface.co/myshell-ai/OpenVoiceV2"

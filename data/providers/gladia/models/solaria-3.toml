@@ -1,0 +1,32 @@
+name = "Solaria-3"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Gladia speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/gladia-solaria"
+released = "2026-06-10"
+synced = ["model", "released", "price"]
+
+[price]
+amount = 0.179
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/gladia-solaria"
+
+[features.diarize]
+source = "https://www.gladia.io/pricing"
+
+[features.entityRedaction]
+source = "https://www.gladia.io/pricing"
+
+[features.entityDetection]
+source = "https://www.gladia.io/pricing"
+
+[features.translation]
+source = "https://docs.gladia.io/api-reference/v2/transcription/list.md"
+field = { path = "translation" }
+
+[features.timestampGranularities]
+source = "https://www.gladia.io/pricing"
+always = true
+values = ["word"]

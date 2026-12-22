@@ -1,0 +1,38 @@
+name = "Qwen3.5 Omni Flash Realtime"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Alibaba speech to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+openWeights = false
+synced = ["model", "openWeights", "price"]
+
+[price]
+amount = 0.162
+outputAmount = 0.816
+unit = "hour"
+source = "artificial-analysis-s2s"
+
+[features.voice]
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime"
+field = { path = "voice" }
+
+[features.instructions]
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime"
+field = { path = "instructions" }
+
+[features.webrtc]
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime"
+
+[features.inputTranscript]
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime"
+field = { path = "input_audio_transcription" }
+
+[features.outputTranscript]
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime"
+always = true
+
+[features.turnDetection]
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime"
+field = { path = "turn_detection" }

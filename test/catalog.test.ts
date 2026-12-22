@@ -3,7 +3,7 @@ import { cp, mkdtemp, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { allModels, DATA_DIR, loadCatalog } from "../src/load.ts";
-import { mapRequest } from "../src/mapping.ts";
+import { mapRequest } from "../packages/sdk/src/mapping.ts";
 import { comparablePrice, priceOn, totalPrice } from "../src/price.ts";
 import { exampleOptions } from "../src/site/render.tsx";
 
@@ -31,6 +31,14 @@ test("rejects a feature that is not in the registry", async () => {
 
 test("rejects a claim without a listed source", async () => {
   await expect(loadWith((text) => text.replace('source = "pricing"', 'source = "blog"'))).rejects.toThrow('unknown source "blog"');
+});
+
+test("rejects a field that sits inside another feature's field", async () => {
+  await expect(loadWith((text) => text.replace(/\[features\.diarize\][^[]*/, `[features.diarize]
+source = "pricing"
+field = { path = "context_bias.speakers" }
+
+`))).rejects.toThrow('sits inside field "context_bias"');
 });
 
 test("key terms and prompt share Mistral's context_bias", () => {
@@ -61,7 +69,7 @@ test("compares prices in one unit and adds feature costs", () => {
 });
 
 test("a scheduled price starts on its date", () => {
-  const { price } = model("google", "gemini-3.8-flash-tts");
+  const price = model("google", "gemini-3.8-flash-tts").price!;
   expect(priceOn(price, "2026-12-31").amount).toBe(price.amount);
   expect(priceOn(price, "2027-01-01").amount).toBe(price.next!.amount);
 });

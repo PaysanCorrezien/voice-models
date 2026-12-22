@@ -1,0 +1,29 @@
+name = "Parakeet TDT 0.6B v3"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from NVIDIA."
+checked = "2026-12-22"
+source = "https://openrouter.ai/nvidia/parakeet-tdt-0.6b-v3"
+released = "2025-08-04"
+openWeights = true
+weights = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+synced = ["model", "released", "openWeights", "weights", "languages", "price"]
+
+[languages]
+count = 25
+codes = ["en", "es", "fr", "de", "bg", "hr", "cs", "da", "nl", "et", "fi", "el", "hu", "it", "lv", "lt", "mt", "pl", "pt", "ro", "sk", "sl", "sv", "ru", "uk"]
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+
+[price]
+amount = 0.06
+unit = "hour"
+source = "https://openrouter.ai/nvidia/parakeet-tdt-0.6b-v3"
+
+[features.timestampGranularities]
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+values = ["segment", "word", "character"]
+
+[features.languageDetection]
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+always = true

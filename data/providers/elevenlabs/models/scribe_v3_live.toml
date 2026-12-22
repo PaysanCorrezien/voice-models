@@ -5,6 +5,9 @@ modes = ["realtime"]
 description = "ElevenLabs' most accurate live model."
 checked = "2026-12-22"
 source = "models"
+released = "2026-11-10"
+openWeights = false
+synced = ["released", "openWeights"]
 
 [languages]
 count = 90

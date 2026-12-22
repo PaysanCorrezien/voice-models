@@ -1,0 +1,30 @@
+checked = "2026-12-22"
+modes = ["realtime"]
+status = "ga"
+type = "s2s"
+name = "Ultravox v0.7"
+description = "Ultravox voice agent model."
+source = "https://docs.ultravox.ai/api-reference/agents/agents-calls-post.md"
+
+[price]
+amount = 0.05
+unit = "minute"
+source = "https://www.ultravox.ai/pricing"
+
+[features.voice]
+source = "https://docs.ultravox.ai/api-reference/agents/agents-scheduled-batches-created-calls-list.md"
+field = { path = "voice" }
+
+[features.instructions]
+source = "https://docs.ultravox.ai/api-reference/agents/agents-scheduled-batches-created-calls-list.md"
+field = { path = "systemPrompt" }
+
+[features.language]
+source = "https://docs.ultravox.ai/api-reference/agents/agents-scheduled-batches-created-calls-list.md"
+field = { path = "languageHint" }
+
+[features.tools]
+source = "https://docs.ultravox.ai/tutorials/clienttools.md"
+
+[features.webrtc]
+source = "https://docs.ultravox.ai/api-reference/agents/agents-scheduled-batches-scheduled-calls-list.md"

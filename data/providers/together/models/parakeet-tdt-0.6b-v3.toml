@@ -1,0 +1,15 @@
+name = "Parakeet TDT 0.6B V3"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from Together AI."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/nvidia"
+released = "2025-08-14"
+openWeights = true
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 0.09
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/nvidia"

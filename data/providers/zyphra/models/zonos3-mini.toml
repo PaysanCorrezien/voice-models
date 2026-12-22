@@ -1,0 +1,16 @@
+name = "ZONOS3-Mini"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from Zyphra."
+checked = "2026-12-22"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+released = "2026-11-09"
+openWeights = true
+weights = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 43
+codes = ["en", "fr", "es", "de", "it", "pt", "nl", "pl", "ru", "sv", "tr", "uk", "cs", "da", "fi", "el", "hu", "no", "ro", "sk", "bg", "zh", "ja", "ko", "ar", "he", "vi", "id", "th", "tl", "ms", "ka", "hi", "bn", "ta", "te", "mr", "gu", "kn", "ml", "pa", "or", "ur"]
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"

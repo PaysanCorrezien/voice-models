@@ -1,0 +1,13 @@
+name = "Seed-TTS 3.0"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "ByteDance text to speech model."
+checked = "2026-12-22"
+source = "https://openrouter.ai/bytedance-seed/seed-tts-3-0"
+synced = ["model", "price"]
+
+[price]
+amount = 20
+unit = "million_characters"
+source = "https://openrouter.ai/bytedance-seed/seed-tts-3-0"

@@ -1,0 +1,16 @@
+name = "Step-Audio-2-mini"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to speech model from StepFun."
+checked = "2026-12-22"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+released = "2025-08-28"
+openWeights = true
+weights = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 2
+codes = ["en", "zh"]
+source = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"

@@ -1,0 +1,15 @@
+name = "MiniMax Speech 2.8 Turbo"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Telnyx text to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2026-02-14"
+openWeights = false
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 34
+unit = "million_characters"
+source = "artificial-analysis-tts"

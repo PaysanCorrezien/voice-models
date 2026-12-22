@@ -1,0 +1,43 @@
+name = "Gradium TTS"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Gradium text to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2026-08-31"
+openWeights = false
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 47.78
+unit = "million_characters"
+source = "artificial-analysis-tts"
+
+[features.voice]
+source = "https://docs.gradium.ai/api-reference/endpoint/tts-websocket.md"
+field = { path = "voice_id" }
+
+[features.outputFormat]
+source = "https://docs.gradium.ai/api-reference/endpoint/tts-websocket.md"
+field = { path = "output_format" }
+
+[features.streamInput]
+source = "https://docs.gradium.ai/api-reference/endpoint/tts-websocket.md"
+
+[features.timestamps]
+source = "https://docs.gradium.ai/guides/text-to-speech.md"
+always = true
+
+[features.voiceCloning]
+source = "https://docs.gradium.ai/api-reference/endpoint/create-voice.md"
+
+[features.voiceDesign]
+source = "https://docs.gradium.ai/guides/voices/voice-design.md"
+
+[features.pronunciation]
+source = "https://docs.gradium.ai/api-reference/endpoint/create-pronunciation.md"
+
+[features.ssml]
+supported = false
+source = "https://docs.gradium.ai/guides/voices/voice-design.md"

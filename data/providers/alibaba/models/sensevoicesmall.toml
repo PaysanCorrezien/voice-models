@@ -1,0 +1,26 @@
+name = "SenseVoiceSmall"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from Alibaba."
+checked = "2026-12-22"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+released = "2024-07-03"
+openWeights = true
+weights = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 5
+codes = ["zh", "en", "ja", "ko", "yue"]
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+
+[features.tagAudioEvents]
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+
+[features.languageDetection]
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+
+[features.numbersFormat]
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+field = { path = "use_itn" }

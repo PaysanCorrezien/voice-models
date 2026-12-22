@@ -1,0 +1,39 @@
+name = "Nemotron 3.5 Transcribe 30B"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from NVIDIA."
+checked = "2026-12-22"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+released = "2026-10-07"
+openWeights = true
+weights = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 40
+codes = ["cs", "nl", "en", "fr", "de", "hi", "it", "ko", "pl", "pt", "ru", "sk", "es", "bg", "hr", "da", "et", "fi", "hu", "ja", "lv", "lt", "ro", "sl", "sv", "th", "tr", "uk", "ar", "bn", "zh", "el", "he", "id", "mt", "mr", "tl", "ta", "te", "vi"]
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+
+[features.timestampGranularities]
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+values = ["word"]
+
+[features.diarize]
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+
+[features.translation]
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+note = "To and from English."
+
+[features.codeSwitching]
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+
+[features.entityRedaction]
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+
+[features.languageDetection]
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+
+[features.noVerbatim]
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"

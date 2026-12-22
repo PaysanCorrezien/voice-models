@@ -1,0 +1,13 @@
+name = "Eleven Flash v2"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "ElevenLabs text to speech model."
+checked = "2026-12-22"
+source = "https://openrouter.ai/elevenlabs/eleven-flash-v2"
+synced = ["model", "price"]
+
+[price]
+amount = 40
+unit = "million_characters"
+source = "https://openrouter.ai/elevenlabs/eleven-flash-v2"

@@ -5,6 +5,8 @@ modes = ["realtime"]
 description = "OpenAI's live transcription model."
 checked = "2026-12-22"
 source = "live"
+openWeights = false
+synced = ["openWeights"]
 
 [price]
 amount = 0.017

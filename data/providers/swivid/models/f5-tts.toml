@@ -1,0 +1,11 @@
+name = "F5-TTS"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from SWivid."
+checked = "2026-12-22"
+source = "https://huggingface.co/SWivid/F5-TTS"
+released = "2024-10-07"
+openWeights = true
+weights = "https://huggingface.co/SWivid/F5-TTS"
+synced = ["model", "released", "openWeights", "weights"]

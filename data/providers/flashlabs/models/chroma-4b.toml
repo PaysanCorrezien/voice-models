@@ -1,0 +1,16 @@
+name = "Chroma-4B"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to speech model from FlashLabs."
+checked = "2026-12-22"
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+released = "2025-11-28"
+openWeights = true
+weights = "https://huggingface.co/FlashLabs/Chroma-4B"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 1
+codes = ["en"]
+source = "https://huggingface.co/FlashLabs/Chroma-4B"

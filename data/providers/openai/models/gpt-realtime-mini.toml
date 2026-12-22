@@ -1,0 +1,30 @@
+name = "GPT-Realtime Mini"
+type = "s2s"
+modes = ["realtime"]
+status = "deprecated"
+description = "OpenAI speech to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+openWeights = false
+synced = ["model", "openWeights"]
+
+[price]
+amount = 10
+outputAmount = 20
+unit = "million_tokens"
+tokensPerMinute = { input = 600, output = 1200 }
+source = "https://developers.openai.com/api/docs/pricing.md"
+note = "Audio tokens only. Token rates per minute come from https://developers.openai.com/api/docs/guides/realtime-costs.md"
+
+[features.tools]
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-mini.md"
+field = { path = "tools" }
+
+[features.imageInput]
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-mini.md"
+
+[features.webrtc]
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-mini.md"
+
+[features.sip]
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-mini.md"

@@ -27,3 +27,9 @@ field = { path = "session.context_bias", as = "list" }
 [features.diarize]
 source = "realtime"
 field = { path = "session.diarize" }
+
+[features.turnDetection]
+source = "https://docs.mistral.ai/llms/models/voxtral-mini-transcribe-realtime-3-1/llms.txt"
+
+[features.languages]
+source = "https://docs.mistral.ai/llms/models/voxtral-mini-transcribe-realtime-3-1/llms.txt"

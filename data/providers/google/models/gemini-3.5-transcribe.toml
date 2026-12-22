@@ -1,0 +1,39 @@
+name = "Gemini 3.5 Transcribe"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Google speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/gemini"
+released = "2026-08-26"
+openWeights = false
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 0.3
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/gemini"
+
+[features.languageDetection]
+source = "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md"
+
+[features.codeSwitching]
+source = "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md"
+
+[features.timestampGranularities]
+source = "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md"
+values = ["word"]
+note = "Lowers accuracy; cannot be combined with custom vocabulary."
+
+[features.keyterms]
+source = "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md"
+limits = { terms = 1000 }
+note = "Best results with up to 100 terms; cannot be combined with diarization or timestamps."
+
+[features.diarize]
+source = "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md"
+limits = { speakers = 8 }
+note = "Attribution for 3 or more speakers is experimental."
+
+[features.noVerbatim]
+source = "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md"

@@ -1,0 +1,19 @@
+{
+  "name": "@voice-models/sdk",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Typed client, offline snapshot and request mapping for the voice-models catalogue",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "engines": { "node": ">=18" },
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./snapshot": { "types": "./dist/snapshot.d.ts", "default": "./dist/snapshot.js" }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "generate": "bun script/generate.ts",
+    "build": "bun script/build.ts"
+  }
+}

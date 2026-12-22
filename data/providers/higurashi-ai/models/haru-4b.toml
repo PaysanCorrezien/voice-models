@@ -1,0 +1,16 @@
+name = "Haru-4B"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to speech model from Higurashi AI."
+checked = "2026-12-22"
+source = "https://huggingface.co/higurashi-ai/Haru-4B"
+released = "2026-11-12"
+openWeights = true
+weights = "https://huggingface.co/higurashi-ai/Haru-4B"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 9
+codes = ["en", "es", "pt", "de", "fr", "zh", "ja", "ru", "ko"]
+source = "https://huggingface.co/higurashi-ai/Haru-4B"

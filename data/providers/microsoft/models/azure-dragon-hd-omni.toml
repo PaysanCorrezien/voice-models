@@ -1,0 +1,14 @@
+name = "Azure Dragon HD Omni"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Microsoft text to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2026-07-19"
+openWeights = false
+synced = ["model", "released", "openWeights"]
+
+[features.emotion]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
+field = { syntax = "<mstts:express-as style=\"excited\">text</mstts:express-as>" }

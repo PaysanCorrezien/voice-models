@@ -1,0 +1,31 @@
+name = "CosyVoice3-0.5B"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from Alibaba."
+checked = "2026-12-22"
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+released = "2025-12-11"
+openWeights = true
+weights = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 9
+codes = ["zh", "en", "fr", "es", "ja", "ko", "it", "ru", "de"]
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+
+[features.voiceCloning]
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512/raw/main/README.md"
+
+[features.pronunciation]
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512/raw/main/README.md"
+
+[features.streamInput]
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512/raw/main/README.md"
+
+[features.stream]
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512/raw/main/README.md"
+
+[features.instructions]
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512/raw/main/README.md"

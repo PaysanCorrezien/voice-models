@@ -1,0 +1,39 @@
+name = "Rev AI Reverb"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Rev AI speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/revai"
+released = "2022-01-14"
+openWeights = false
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 0.2
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/revai"
+
+[features.diarize]
+source = "https://docs.rev.ai/api/features.md"
+
+[features.confidence]
+source = "https://docs.rev.ai/api/features.md"
+always = true
+
+[features.timestampGranularities]
+source = "https://docs.rev.ai/api/features.md"
+always = true
+values = ["word"]
+
+[features.noVerbatim]
+source = "https://docs.rev.ai/changelog.md"
+field = { path = "remove_disfluencies" }
+
+[features.useMultiChannel]
+source = "https://docs.rev.ai/changelog.md"
+field = { path = "speaker_channels_count" }
+note = "Takes the number of channels."
+
+[features.translation]
+source = "https://docs.rev.ai/changelog.md"

@@ -1,0 +1,15 @@
+name = "StepAudio 2.5 ASR"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "StepFun speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/stepaudio"
+released = "2026-04-22"
+openWeights = false
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 0.022
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/stepaudio"

@@ -1,0 +1,15 @@
+name = "mms-1b-all"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from Meta."
+checked = "2026-12-22"
+source = "https://huggingface.co/facebook/mms-1b-all"
+released = "2023-05-27"
+openWeights = true
+weights = "https://huggingface.co/facebook/mms-1b-all"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 158
+source = "https://huggingface.co/facebook/mms-1b-all"

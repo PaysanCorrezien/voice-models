@@ -1,0 +1,24 @@
+name = "Moshi"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to speech model from Kyutai."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+released = "2024-09-11"
+openWeights = true
+weights = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 1
+codes = ["en"]
+source = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"
+
+[features.fullDuplex]
+source = "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md"
+always = true
+
+[features.outputTranscript]
+source = "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md"
+always = true

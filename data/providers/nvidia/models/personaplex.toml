@@ -1,0 +1,16 @@
+name = "PersonaPlex"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to speech model from NVIDIA."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+released = "2025-12-31"
+openWeights = true
+weights = "https://huggingface.co/nvidia/personaplex-7b-v1"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 1
+codes = ["en"]
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"

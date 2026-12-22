@@ -1,8 +1,8 @@
 import { cp, mkdir, rm } from "node:fs/promises";
 import path from "node:path";
-import { allModels, loadCatalog } from "./load.ts";
+import { allModels, DATA_DIR, loadCatalog } from "./load.ts";
 import type { Catalog, ModelType } from "./schema.ts";
-import { CatalogPage, FeaturesPage, ModelPage, modelHref, ProviderPage, ProvidersPage, providerHref, searchEntries } from "./site/render.tsx";
+import { CatalogPage, FeaturesPage, ModelPage, modelHref, ProviderPage, ProvidersPage, providerHref, searchEntries, typeHref, TYPES } from "./site/render.tsx";
 
 export const DIST_DIR = path.join(import.meta.dir, "..", "dist");
 const SITE_DIR = path.join(import.meta.dir, "site");
@@ -18,8 +18,7 @@ export async function build() {
   const catalog = await loadCatalog();
   const models = allModels(catalog);
   const pages: [string, unknown][] = [
-    ["/", CatalogPage({ catalog, models, type: "stt" })],
-    ["/tts/", CatalogPage({ catalog, models, type: "tts" })],
+    ...TYPES.map((type): [string, unknown] => [typeHref[type], CatalogPage({ catalog, models, type })]),
     ["/features/", FeaturesPage({ catalog })],
     ["/providers/", ProvidersPage({ catalog })],
     ...Object.values(catalog.providers).map((provider): [string, unknown] => [providerHref(provider.id), ProviderPage({ catalog, provider })]),
@@ -27,8 +26,7 @@ export async function build() {
   ];
   const json: Record<string, unknown> = {
     "api.json": catalog.providers,
-    "stt.json": onlyType(catalog, "stt"),
-    "tts.json": onlyType(catalog, "tts"),
+    ...Object.fromEntries(TYPES.map((type) => [`${type}.json`, onlyType(catalog, type)])),
     "features.json": catalog.features,
     "search.json": searchEntries(catalog),
   };
@@ -39,6 +37,7 @@ export async function build() {
   await Promise.all([
     ...pages.map(([url, page]) => Bun.write(path.join(DIST_DIR, url, "index.html"), `<!doctype html>${page}`)),
     ...Object.entries(json).map(([file, value]) => Bun.write(path.join(DIST_DIR, file), JSON.stringify(value))),
+    cp(path.join(DATA_DIR, "logos"), path.join(DIST_DIR, "logos"), { recursive: true }),
     Bun.write(path.join(DIST_DIR, "client.js"), client.outputs[0]!),
     ...["style.css", "favicon.svg"].map((file) => cp(path.join(SITE_DIR, file), path.join(DIST_DIR, file))),
   ]);

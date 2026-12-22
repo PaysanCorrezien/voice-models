@@ -1,0 +1,16 @@
+name = "GLM-TTS"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from Z.ai."
+checked = "2026-12-22"
+source = "https://huggingface.co/zai-org/GLM-TTS"
+released = "2025-12-10"
+openWeights = true
+weights = "https://huggingface.co/zai-org/GLM-TTS"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 2
+codes = ["zh", "en"]
+source = "https://huggingface.co/zai-org/GLM-TTS"

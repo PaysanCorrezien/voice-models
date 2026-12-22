@@ -2,16 +2,19 @@
   "name": "voice-models",
   "version": "0.0.0",
   "private": true,
-  "description": "An open-source database of speech-to-text and text-to-speech models",
+  "description": "An open-source database of voice models: speech to text, text to speech and speech to speech",
   "license": "MIT",
   "type": "module",
+  "workspaces": ["packages/*"],
   "scripts": {
+    "sync": "bun sync/run.ts && bun sync/logos.ts",
     "validate": "bun src/validate.ts",
     "build": "bun src/build.ts",
     "dev": "bun --watch src/serve.ts",
     "typecheck": "tsc --noEmit",
     "test": "bun test",
-    "check": "bun run typecheck && bun run validate && bun test && bun run build"
+    "generate": "bun packages/sdk/script/generate.ts",
+    "check": "bun run generate && bun run typecheck && bun run validate && bun test && bun run build && bun run --cwd packages/sdk build"
   },
   "dependencies": {
     "hono": "^5.0.5",

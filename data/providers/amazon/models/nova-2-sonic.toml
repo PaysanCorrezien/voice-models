@@ -1,0 +1,29 @@
+name = "Nova 2 Sonic"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Amazon speech to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+openWeights = false
+synced = ["model", "openWeights", "price"]
+
+[price]
+amount = 0.27
+outputAmount = 1.08
+unit = "hour"
+source = "artificial-analysis-s2s"
+
+[features.tools]
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/using-conversational-speech.html"
+
+[features.interruption]
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/using-conversational-speech.html"
+
+[features.language]
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/using-conversational-speech.html"
+always = true
+
+[features.voice]
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-language-support.html"
+field = { path = "voiceId" }

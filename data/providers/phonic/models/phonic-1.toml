@@ -1,0 +1,34 @@
+name = "Phonic 1"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Phonic speech to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+openWeights = false
+synced = ["model", "openWeights"]
+
+[price]
+amount = 0.07
+unit = "minute"
+source = "https://phonic.co/pricing"
+note = "Starter plan."
+
+[features.voice]
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+field = { path = "voice_id" }
+
+[features.language]
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+field = { path = "default_language" }
+
+[features.instructions]
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+field = { path = "system_prompt" }
+
+[features.tools]
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+field = { path = "tools" }
+
+[features.sip]
+source = "https://docs.phonic.ai/api-reference/conversations/sip-outbound-call.md"

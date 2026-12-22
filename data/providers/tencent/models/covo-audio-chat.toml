@@ -1,0 +1,16 @@
+name = "Covo-Audio-Chat"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to speech model from Tencent."
+checked = "2026-12-22"
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+released = "2026-03-16"
+openWeights = true
+weights = "https://huggingface.co/tencent/Covo-Audio-Chat"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 2
+codes = ["en", "zh"]
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"

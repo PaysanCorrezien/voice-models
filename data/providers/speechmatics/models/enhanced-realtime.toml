@@ -1,0 +1,62 @@
+name = "Enhanced Realtime"
+type = "stt"
+modes = ["realtime"]
+status = "ga"
+description = "Speechmatics speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/speechmatics-realtime-enhanced"
+openWeights = false
+synced = ["model", "openWeights"]
+
+[price]
+amount = 0.54
+unit = "hour"
+source = "https://www.speechmatics.com/pricing"
+
+[features.language]
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket.md"
+field = { path = "transcription_config.language" }
+
+[features.keyterms]
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket.md"
+field = { path = "transcription_config.additional_vocab", as = "list" }
+
+[features.diarize]
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket.md"
+field = { path = "transcription_config.diarization", whenTrue = "speaker" }
+
+[features.noVerbatim]
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket.md"
+field = { path = "transcription_config.transcript_filtering_config.remove_disfluencies" }
+
+[features.translation]
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket.md"
+field = { path = "translation_config.target_languages", as = "list" }
+
+[features.tagAudioEvents]
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket.md"
+
+[features.interimResults]
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket.md"
+field = { path = "transcription_config.enable_partials" }
+
+[features.turnDetection]
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket.md"
+
+[features.timestampGranularities]
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket.md"
+always = true
+values = ["word"]
+
+[features.confidence]
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket.md"
+always = true
+
+[features.entityDetection]
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket.md"
+field = { path = "transcription_config.enable_entities" }
+
+[features.numSpeakers]
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket.md"
+field = { path = "transcription_config.speaker_diarization_config.max_speakers" }
+note = "An upper bound."

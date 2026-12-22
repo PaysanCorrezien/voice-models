@@ -1,0 +1,24 @@
+name = "chatterbox-turbo"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from Resemble AI."
+checked = "2026-12-22"
+source = "https://huggingface.co/ResembleAI/chatterbox-turbo"
+released = "2025-12-02"
+openWeights = true
+weights = "https://huggingface.co/ResembleAI/chatterbox-turbo"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 1
+codes = ["en"]
+source = "https://huggingface.co/ResembleAI/chatterbox-turbo"
+
+[features.voiceCloning]
+source = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+field = { path = "audio_prompt_path" }
+
+[features.emotion]
+source = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+field = { syntax = "[chuckle]" }

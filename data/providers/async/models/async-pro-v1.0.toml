@@ -1,0 +1,46 @@
+name = "Async Pro v1.0"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Async text to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2026-05-25"
+openWeights = false
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 20.2
+unit = "million_characters"
+source = "artificial-analysis-tts"
+
+[features.voice]
+source = "https://docs.async.com/text-to-speech-with-word-timestamps-18761064e0.md"
+field = { path = "voice.id" }
+
+[features.language]
+source = "https://docs.async.com/text-to-speech-with-word-timestamps-18761064e0.md"
+field = { path = "language" }
+
+[features.outputFormat]
+source = "https://docs.async.com/text-to-speech-with-word-timestamps-18761064e0.md"
+field = { path = "output_format.encoding" }
+
+[features.sampleRate]
+source = "https://docs.async.com/text-to-speech-with-word-timestamps-18761064e0.md"
+field = { path = "output_format.sample_rate" }
+
+[features.timestamps]
+source = "https://docs.async.com/text-to-speech-with-word-timestamps-18761064e0.md"
+
+[features.pronunciation]
+source = "https://docs.async.com/models-2161359m0.md"
+
+[features.voiceCloning]
+source = "https://docs.async.com/clone-voice-16699697e0.md"
+
+[features.streamInput]
+source = "https://docs.async.com/text-to-speech-websocket-3477526w0.md"
+
+[features.stream]
+source = "https://docs.async.com/text-to-speech-stream-16699696e0.md"

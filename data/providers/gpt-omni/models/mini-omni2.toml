@@ -1,0 +1,11 @@
+name = "mini-omni2"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to speech model from gpt-omni."
+checked = "2026-12-22"
+source = "https://huggingface.co/gpt-omni/mini-omni2"
+released = "2024-10-15"
+openWeights = true
+weights = "https://huggingface.co/gpt-omni/mini-omni2"
+synced = ["model", "released", "openWeights", "weights"]

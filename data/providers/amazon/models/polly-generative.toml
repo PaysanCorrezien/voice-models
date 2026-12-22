@@ -1,0 +1,46 @@
+name = "Polly Generative"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Amazon text to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2024-05-08"
+openWeights = false
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 30
+unit = "million_characters"
+source = "artificial-analysis-tts"
+
+[features.voice]
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+field = { path = "VoiceId" }
+
+[features.language]
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+field = { path = "LanguageCode" }
+
+[features.outputFormat]
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+field = { path = "OutputFormat" }
+
+[features.sampleRate]
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+field = { path = "SampleRate" }
+
+[features.pronunciation]
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+field = { path = "LexiconNames", as = "list" }
+
+[features.ssml]
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+field = { path = "TextType", whenTrue = "ssml" }
+
+[features.streamInput]
+source = "https://docs.aws.amazon.com/polly/latest/dg/generative-voices.html"
+
+[features.voiceCloning]
+source = "https://docs.aws.amazon.com/polly/latest/dg/generative-voices.html"
+note = "Preview."

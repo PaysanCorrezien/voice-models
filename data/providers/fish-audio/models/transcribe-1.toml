@@ -1,0 +1,23 @@
+name = "Transcribe 1"
+type = "stt"
+modes = ["batch"]
+status = "deprecated"
+description = "Fish Audio speech to text model."
+checked = "2026-12-22"
+source = "https://openrouter.ai/fish-audio/transcribe-1"
+synced = ["model", "price"]
+shutdown = "2026-12-31"
+
+[price]
+amount = 0.36
+unit = "hour"
+source = "https://openrouter.ai/fish-audio/transcribe-1"
+
+[features.language]
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text.md"
+field = { path = "language" }
+
+[features.timestampGranularities]
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text.md"
+field = { path = "ignore_timestamps", whenTrue = false }
+values = ["word"]

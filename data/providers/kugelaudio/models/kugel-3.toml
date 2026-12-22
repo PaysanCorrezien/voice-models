@@ -1,0 +1,10 @@
+name = "Kugel 3"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "KugelAudio text to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2026-06-06"
+openWeights = false
+synced = ["model", "released", "openWeights"]

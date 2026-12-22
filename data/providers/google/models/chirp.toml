@@ -1,0 +1,15 @@
+name = "Chirp"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Google speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/google"
+released = "2023-05-01"
+openWeights = false
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 0.96
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/google"

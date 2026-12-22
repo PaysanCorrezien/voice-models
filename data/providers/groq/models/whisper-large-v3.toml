@@ -5,6 +5,9 @@ modes = ["batch"]
 description = "Open Whisper model on Groq's fast hardware."
 checked = "2026-12-22"
 source = "whisper"
+released = "2023-11-06"
+openWeights = true
+synced = ["released", "openWeights"]
 
 [languages]
 count = 99

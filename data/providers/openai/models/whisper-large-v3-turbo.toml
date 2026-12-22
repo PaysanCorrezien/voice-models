@@ -1,0 +1,30 @@
+name = "whisper-large-v3-turbo"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from OpenAI."
+checked = "2026-12-22"
+source = "https://huggingface.co/openai/whisper-large-v3-turbo"
+released = "2024-10-01"
+openWeights = true
+weights = "https://huggingface.co/openai/whisper-large-v3-turbo"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 99
+source = "https://huggingface.co/openai/whisper-large-v3-turbo"
+
+[features.languageDetection]
+source = "https://huggingface.co/openai/whisper-large-v3/raw/main/README.md"
+
+[features.language]
+source = "https://huggingface.co/openai/whisper-large-v3/raw/main/README.md"
+field = { path = "language" }
+
+[features.timestampGranularities]
+source = "https://huggingface.co/openai/whisper-large-v3/raw/main/README.md"
+values = ["segment", "word"]
+
+[features.translation]
+supported = false
+source = "https://raw.githubusercontent.com/openai/whisper/main/README.md"

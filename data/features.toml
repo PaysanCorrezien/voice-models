@@ -126,6 +126,58 @@ value = "string"
 example = "digits"
 
 [[features]]
+id = "languageDetection"
+type = "stt"
+name = "Language detection"
+description = "Find out by itself which language is spoken."
+value = "boolean"
+example = true
+filter = { label = "Language detection" }
+
+[[features]]
+id = "codeSwitching"
+type = "stt"
+name = "Mixed languages"
+description = "Follow several languages in one recording."
+value = "boolean"
+example = true
+filter = { label = "Mixed languages" }
+
+[[features]]
+id = "confidence"
+type = "stt"
+name = "Confidence scores"
+description = "Return how sure the model is of each word or segment."
+value = "boolean"
+example = true
+filter = { label = "Confidence scores" }
+
+[[features]]
+id = "translation"
+type = "stt"
+name = "Translation"
+description = "Return the transcript in another language."
+value = "capability"
+filter = { label = "Translation" }
+
+[[features]]
+id = "interimResults"
+type = "stt"
+name = "Partial results"
+description = "Send words while the speaker is still talking."
+value = "boolean"
+example = true
+filter = { label = "Partial results" }
+
+[[features]]
+id = "turnDetection"
+type = "stt"
+name = "Turn detection"
+description = "Detect when the speaker has finished."
+value = "capability"
+filter = { label = "Turn detection" }
+
+[[features]]
 id = "voice"
 type = "tts"
 name = "Voice"
@@ -192,7 +244,7 @@ name = "Streaming"
 description = "Receive audio while it is still being generated."
 value = "capability"
 example = true
-filter = { label = "Streaming" }
+filter = { label = "Streamed audio" }
 
 [[features]]
 id = "outputFormat"
@@ -223,4 +275,163 @@ id = "pronunciation"
 type = "tts"
 name = "Pronunciation"
 description = "Control how specific words are said."
+value = "capability"
+filter = { label = "Pronunciation" }
+
+[[features]]
+id = "voiceDesign"
+type = "tts"
+name = "Voice design"
+description = "Create a new voice from a written description."
+value = "capability"
+filter = { label = "Voice design" }
+
+[[features]]
+id = "multiSpeaker"
+type = "tts"
+name = "Several speakers"
+description = "Speak a dialogue with more than one voice in one request."
+value = "capability"
+filter = { label = "Several speakers" }
+
+[[features]]
+id = "streamInput"
+type = "tts"
+name = "Text streaming"
+description = "Send text piece by piece on one connection."
+value = "capability"
+filter = { label = "Text streaming" }
+
+[[features]]
+id = "ssml"
+type = "tts"
+name = "SSML"
+description = "Accept SSML markup in the text."
+value = "capability"
+filter = { label = "SSML" }
+
+[[features]]
+id = "fullDuplex"
+type = "s2s"
+name = "Full duplex"
+description = "Listen and speak at the same time in one model."
+value = "capability"
+filter = { label = "Full duplex" }
+
+[[features]]
+id = "interruption"
+type = "s2s"
+name = "Interruption"
+description = "The user can cut in while the model speaks."
+value = "capability"
+filter = { label = "Interruption" }
+
+[[features]]
+id = "turnDetection"
+type = "s2s"
+name = "Turn detection"
+description = "Detect when the user has finished speaking."
+value = "capability"
+filter = { label = "Turn detection" }
+
+[[features]]
+id = "tools"
+type = "s2s"
+name = "Tool calls"
+description = "Call functions during the conversation."
+value = "capability"
+filter = { label = "Tool calls" }
+
+[[features]]
+id = "instructions"
+type = "s2s"
+name = "Instructions"
+description = "Set the model's role and behaviour in plain words."
+value = "string"
+example = "Answer briefly and politely."
+
+[[features]]
+id = "voice"
+type = "s2s"
+name = "Voice"
+description = "The voice that speaks."
+value = "string"
+example = "voice-id"
+
+[[features]]
+id = "voiceCloning"
+type = "s2s"
+name = "Voice cloning"
+description = "Speak with a voice made from a recording."
+value = "capability"
+filter = { label = "Voice cloning" }
+
+[[features]]
+id = "language"
+type = "s2s"
+name = "Language"
+description = "The language of the conversation."
+value = "string"
+example = "fr"
+
+[[features]]
+id = "inputTranscript"
+type = "s2s"
+name = "User transcript"
+description = "Return the text of what the user said."
+value = "capability"
+filter = { label = "User transcript" }
+
+[[features]]
+id = "outputTranscript"
+type = "s2s"
+name = "Reply transcript"
+description = "Return the text of what the model said."
+value = "capability"
+
+[[features]]
+id = "imageInput"
+type = "s2s"
+name = "Image input"
+description = "See images or video during the conversation."
+value = "capability"
+filter = { label = "Image input" }
+
+[[features]]
+id = "reasoning"
+type = "s2s"
+name = "Reasoning level"
+description = "Choose how long the model thinks before it answers."
+value = "capability"
+filter = { label = "Reasoning level" }
+
+[[features]]
+id = "translation"
+type = "s2s"
+name = "Live translation"
+description = "Speak a translation of what the user says."
+value = "capability"
+filter = { label = "Live translation" }
+
+[[features]]
+id = "webrtc"
+type = "s2s"
+name = "WebRTC"
+description = "Connect a browser or app over WebRTC."
+value = "capability"
+filter = { label = "WebRTC" }
+
+[[features]]
+id = "sip"
+type = "s2s"
+name = "Phone calls"
+description = "Connect phone calls over SIP."
+value = "capability"
+filter = { label = "Phone calls" }
+
+[[features]]
+id = "sessionResume"
+type = "s2s"
+name = "Session resume"
+description = "Continue a conversation after the connection drops."
 value = "capability"

@@ -1,0 +1,14 @@
+name = "Rhythm Realtime"
+type = "stt"
+modes = ["realtime"]
+status = "ga"
+description = "Sprag speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/sprag"
+openWeights = false
+synced = ["model", "openWeights", "price"]
+
+[price]
+amount = 0.3
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/sprag"

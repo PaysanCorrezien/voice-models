@@ -1,0 +1,18 @@
+name = "seamless-m4t-v2-large"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from Meta."
+checked = "2026-12-22"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+released = "2023-11-29"
+openWeights = true
+weights = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 96
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+
+[features.translation]
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"

@@ -6,6 +6,8 @@ modes = ["realtime"]
 description = "Deepgram's general-purpose model, one language at a time."
 checked = "2026-12-22"
 source = "models"
+openWeights = false
+synced = ["openWeights"]
 
 [languages]
 count = 99

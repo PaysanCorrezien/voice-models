@@ -1,0 +1,16 @@
+name = "MOSS-Transcribe-Diarize"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from MOSS AI."
+checked = "2026-12-22"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
+released = "2026-05-19"
+openWeights = true
+weights = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 2
+codes = ["en", "zh"]
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"

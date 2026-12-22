@@ -5,6 +5,9 @@ modes = ["batch", "realtime"]
 description = "xAI's voices. The endpoint takes no model id."
 checked = "2026-12-22"
 source = "tts"
+released = "2026-03-16"
+openWeights = false
+synced = ["released", "openWeights"]
 
 [languages]
 count = 20

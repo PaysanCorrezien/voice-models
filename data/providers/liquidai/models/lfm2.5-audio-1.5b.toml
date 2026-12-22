@@ -1,0 +1,16 @@
+name = "LFM2.5-Audio-1.5B"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to speech model from Liquid AI."
+checked = "2026-12-22"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+released = "2025-12-18"
+openWeights = true
+weights = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 1
+codes = ["en"]
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"

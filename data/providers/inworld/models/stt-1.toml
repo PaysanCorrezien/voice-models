@@ -1,0 +1,22 @@
+name = "STT-1"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Inworld speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/inworld"
+openWeights = false
+synced = ["model", "openWeights", "price"]
+
+[price]
+amount = 0.15
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/inworld"
+
+[features.language]
+source = "https://docs.inworld.ai/stt/best-practices.md"
+field = { path = "transcribeConfig.language" }
+
+[features.keyterms]
+source = "https://docs.inworld.ai/stt/best-practices.md"
+field = { path = "transcribeConfig.prompts", as = "list" }

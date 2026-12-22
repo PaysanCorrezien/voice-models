@@ -1,0 +1,14 @@
+name = "Conv 2.0 Streaming"
+type = "stt"
+modes = ["realtime"]
+status = "ga"
+description = "Lokutor speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/lokutor"
+openWeights = false
+synced = ["model", "openWeights", "price"]
+
+[price]
+amount = 0.084
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/lokutor"

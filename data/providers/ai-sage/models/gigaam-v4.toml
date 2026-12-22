@@ -1,0 +1,16 @@
+name = "GigaAM-v4"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from ai-sage."
+checked = "2026-12-22"
+source = "https://huggingface.co/ai-sage/GigaAM-v4"
+released = "2026-11-26"
+openWeights = true
+weights = "https://huggingface.co/ai-sage/GigaAM-v4"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 2
+codes = ["ru", "en"]
+source = "https://huggingface.co/ai-sage/GigaAM-v4"

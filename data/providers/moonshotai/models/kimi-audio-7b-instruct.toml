@@ -1,0 +1,16 @@
+name = "Kimi-Audio-7B-Instruct"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to speech model from Moonshot AI."
+checked = "2026-12-22"
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+released = "2025-04-25"
+openWeights = true
+weights = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 2
+codes = ["en", "zh"]
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"

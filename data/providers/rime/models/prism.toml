@@ -1,0 +1,25 @@
+checked = "2026-12-22"
+modes = ["realtime"]
+status = "ga"
+type = "s2s"
+name = "Prism"
+description = "Rime speech to speech model for calls."
+source = "https://docs.rime.ai/docs/prism/overview.md"
+
+[price]
+amount = 0.064
+unit = "minute"
+source = "https://rime.ai/pricing"
+note = "Scale plan."
+
+[features.voice]
+source = "https://docs.rime.ai/api-reference/prism/websocket.md"
+field = { path = "session.voice" }
+
+[features.instructions]
+source = "https://docs.rime.ai/api-reference/prism/websocket.md"
+field = { path = "session.instructions" }
+
+[features.tools]
+source = "https://docs.rime.ai/api-reference/prism/websocket.md"
+field = { path = "session.tools" }

@@ -1,0 +1,16 @@
+name = "VibeVoice-ASR-Streaming-7B"
+type = "stt"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to text model from Microsoft."
+checked = "2026-12-22"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+released = "2026-09-02"
+openWeights = true
+weights = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 10
+codes = ["en", "zh", "es", "pt", "de", "ja", "ko", "fr", "ru", "it"]
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"

@@ -1,0 +1,14 @@
+name = "Alebex STT"
+type = "stt"
+modes = ["realtime"]
+status = "ga"
+description = "Alebex speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/alebex-stt"
+openWeights = false
+synced = ["model", "openWeights", "price"]
+
+[price]
+amount = 0.0858
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/alebex-stt"

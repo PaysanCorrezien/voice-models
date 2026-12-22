@@ -1,0 +1,30 @@
+name = "Rev AI Streaming"
+type = "stt"
+modes = ["realtime"]
+status = "ga"
+description = "Rev AI speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/revai"
+openWeights = false
+synced = ["model", "openWeights", "price"]
+
+[price]
+amount = 0.2
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/revai"
+
+[features.language]
+source = "https://docs.rev.ai/api/streaming/requests.md"
+field = { path = "language" }
+
+[features.keyterms]
+source = "https://docs.rev.ai/api/streaming/requests.md"
+note = "Through a vocabulary created beforehand."
+
+[features.noVerbatim]
+source = "https://docs.rev.ai/api/streaming/requests.md"
+field = { path = "remove_disfluencies" }
+
+[features.interimResults]
+source = "https://docs.rev.ai/api/streaming/requests.md"
+always = true

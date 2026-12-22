@@ -1,0 +1,16 @@
+name = "Cohere Transcribe 03-2026"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from Cohere."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/cohere-transcribe"
+released = "2026-03-01"
+openWeights = true
+weights = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 14
+codes = ["ar", "de", "el", "en", "es", "fr", "it", "ja", "ko", "nl", "pl", "pt", "vi", "zh"]
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"

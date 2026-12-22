@@ -1,0 +1,60 @@
+name = "Amazon Transcribe Streaming"
+type = "stt"
+modes = ["realtime"]
+status = "ga"
+description = "Amazon speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/aws"
+openWeights = false
+synced = ["model", "openWeights", "price"]
+
+[price]
+amount = 0.6
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/aws"
+
+[features.language]
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+field = { path = "LanguageCode" }
+
+[features.languageDetection]
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+field = { path = "IdentifyLanguage" }
+
+[features.codeSwitching]
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+field = { path = "IdentifyMultipleLanguages" }
+
+[features.diarize]
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+field = { path = "ShowSpeakerLabel" }
+
+[features.useMultiChannel]
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+field = { path = "EnableChannelIdentification" }
+
+[features.entityRedaction]
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+field = { path = "ContentRedactionType", whenTrue = "PII" }
+
+[features.entityDetection]
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+field = { path = "ContentIdentificationType", whenTrue = "PII" }
+note = "Personal data only."
+
+[features.interimResults]
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+always = true
+
+[features.keyterms]
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+note = "Through a custom vocabulary created beforehand."
+
+[features.timestampGranularities]
+source = "https://docs.aws.amazon.com/transcribe/latest/dg/how-it-works.html"
+always = true
+values = ["word"]
+
+[features.confidence]
+source = "https://docs.aws.amazon.com/transcribe/latest/dg/how-it-works.html"
+always = true

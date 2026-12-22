@@ -1,0 +1,19 @@
+name = "GPT-Realtime"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "OpenAI speech to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+openWeights = false
+synced = ["model", "openWeights", "price"]
+
+[price]
+amount = 1.152
+outputAmount = 4.608
+unit = "hour"
+source = "artificial-analysis-s2s"
+
+[features.tools]
+source = "https://developers.openai.com/api/docs/models/gpt-realtime.md"
+field = { path = "tools" }

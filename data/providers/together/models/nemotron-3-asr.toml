@@ -1,0 +1,9 @@
+name = "Nemotron 3 ASR"
+type = "stt"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to text model from Together AI."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/nvidia-nemotron-asr-streaming"
+openWeights = true
+synced = ["model", "openWeights"]

@@ -1,0 +1,59 @@
+name = "Enhanced"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Speechmatics speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/speechmatics"
+released = "2023-03-07"
+openWeights = false
+synced = ["model", "released", "openWeights"]
+
+[price]
+amount = 0.5
+unit = "hour"
+source = "https://www.speechmatics.com/pricing"
+
+[features.language]
+source = "https://docs.speechmatics.com/openapi/batch.yaml"
+field = { path = "transcription_config.language" }
+
+[features.keyterms]
+source = "https://docs.speechmatics.com/openapi/batch.yaml"
+field = { path = "transcription_config.additional_vocab", as = "list" }
+
+[features.diarize]
+source = "https://docs.speechmatics.com/openapi/batch.yaml"
+field = { path = "transcription_config.diarization", whenTrue = "speaker" }
+
+[features.languageDetection]
+source = "https://docs.speechmatics.com/openapi/batch.yaml"
+field = { path = "transcription_config.language", whenTrue = "auto" }
+
+[features.noVerbatim]
+source = "https://docs.speechmatics.com/openapi/batch.yaml"
+field = { path = "transcription_config.transcript_filtering_config.remove_disfluencies" }
+
+[features.translation]
+source = "https://docs.speechmatics.com/openapi/batch.yaml"
+field = { path = "translation_config.target_languages", as = "list" }
+
+[features.tagAudioEvents]
+source = "https://docs.speechmatics.com/openapi/batch.yaml"
+
+[features.useMultiChannel]
+source = "https://docs.speechmatics.com/openapi/batch.yaml"
+field = { path = "transcription_config.diarization", whenTrue = "channel" }
+
+[features.timestampGranularities]
+source = "https://docs.speechmatics.com/openapi/batch.yaml"
+always = true
+values = ["word"]
+
+[features.confidence]
+source = "https://docs.speechmatics.com/openapi/batch.yaml"
+always = true
+
+[features.entityDetection]
+source = "https://docs.speechmatics.com/openapi/batch.yaml"
+field = { path = "transcription_config.enable_entities" }

@@ -1,0 +1,14 @@
+name = "Azure Speech Realtime"
+type = "stt"
+modes = ["realtime"]
+status = "ga"
+description = "Microsoft speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/azure"
+openWeights = false
+synced = ["model", "openWeights", "price"]
+
+[price]
+amount = 1
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/azure"

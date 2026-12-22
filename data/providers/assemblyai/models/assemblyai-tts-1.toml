@@ -5,6 +5,9 @@ modes = ["batch", "realtime"]
 description = "The first AssemblyAI voice model."
 checked = "2026-12-22"
 source = "tts"
+released = "2026-10-28"
+openWeights = false
+synced = ["released", "openWeights"]
 
 [languages]
 count = 6

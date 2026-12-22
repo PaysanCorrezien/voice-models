@@ -1,0 +1,18 @@
+name = "Qwen-Audio-3.1-TTS-Plus"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Alibaba text to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2026-10-21"
+openWeights = false
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 19.31
+unit = "million_characters"
+source = "artificial-analysis-tts"
+
+[features.emotion]
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts"

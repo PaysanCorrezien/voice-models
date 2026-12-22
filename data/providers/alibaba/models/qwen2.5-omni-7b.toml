@@ -1,0 +1,16 @@
+name = "Qwen2.5-Omni-7B"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to speech model from Alibaba."
+checked = "2026-12-22"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+released = "2025-03-22"
+openWeights = true
+weights = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 1
+codes = ["en"]
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"

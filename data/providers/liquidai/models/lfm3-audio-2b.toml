@@ -1,0 +1,16 @@
+name = "LFM3-Audio-2B"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to speech model from Liquid AI."
+checked = "2026-12-22"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+released = "2026-09-08"
+openWeights = true
+weights = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 18
+codes = ["en", "ar", "da", "de", "el", "fi", "fr", "he", "it", "ja", "ko", "nl", "pl", "pt", "es", "sv", "tr", "zh"]
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"

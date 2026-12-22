@@ -5,6 +5,9 @@ modes = ["batch", "realtime"]
 description = "Low-latency expressive voices."
 checked = "2026-12-22"
 source = "sonic"
+released = "2026-08-17"
+openWeights = false
+synced = ["released", "openWeights"]
 
 [languages]
 count = 44
@@ -52,3 +55,7 @@ source = "tts-api"
 [features.pronunciation]
 source = "tts-api"
 note = "Through a pronunciation dictionary."
+
+[features.streamInput]
+source = "https://docs.cartesia.ai/build-with-cartesia/capability-guides/stream-inputs-using-continuations.md"
+field = { path = "continue" }

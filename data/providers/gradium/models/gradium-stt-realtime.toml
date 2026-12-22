@@ -1,0 +1,33 @@
+name = "Gradium STT Realtime"
+type = "stt"
+modes = ["realtime"]
+status = "ga"
+description = "Gradium speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/gradium"
+openWeights = false
+synced = ["model", "openWeights", "price"]
+
+[price]
+amount = 0.78
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/gradium"
+
+[features.language]
+source = "https://docs.gradium.ai/guides/speech-to-text-overview.md"
+field = { path = "json_config.language" }
+
+[features.languageDetection]
+source = "https://docs.gradium.ai/guides/speech-to-text-overview.md"
+
+[features.keyterms]
+source = "https://docs.gradium.ai/guides/transcription-settings.md"
+field = { path = "json_config.keywords", as = "list" }
+
+[features.turnDetection]
+source = "https://docs.gradium.ai/guides/speech-to-text.md"
+always = true
+
+[features.interimResults]
+source = "https://docs.gradium.ai/api-reference/endpoint/stt-post.md"
+always = true

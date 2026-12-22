@@ -1,0 +1,23 @@
+name = "canary-1b-flash"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from NVIDIA."
+checked = "2026-12-22"
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+released = "2025-03-07"
+openWeights = true
+weights = "https://huggingface.co/nvidia/canary-1b-flash"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 4
+codes = ["en", "de", "es", "fr"]
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+
+[features.translation]
+source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+
+[features.timestampGranularities]
+source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+values = ["word", "segment"]

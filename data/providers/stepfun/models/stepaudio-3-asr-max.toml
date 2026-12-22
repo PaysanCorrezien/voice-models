@@ -1,0 +1,13 @@
+name = "StepAudio 3 ASR Max"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "StepFun speech to text model."
+checked = "2026-12-22"
+source = "https://openrouter.ai/stepfun/stepaudio-3-asr-max"
+synced = ["model", "price"]
+
+[price]
+amount = 0.6001
+unit = "hour"
+source = "https://openrouter.ai/stepfun/stepaudio-3-asr-max"

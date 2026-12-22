@@ -1,0 +1,45 @@
+name = "Solaria-1 Realtime"
+type = "stt"
+modes = ["realtime"]
+status = "ga"
+description = "Gladia speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/gladia-solaria"
+openWeights = false
+synced = ["model", "openWeights", "price"]
+
+[price]
+amount = 0.759
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/gladia-solaria"
+
+[features.keyterms]
+source = "https://docs.gladia.io/chapters/audio-intelligence/custom-vocabulary.md"
+field = { path = "realtime_processing.custom_vocabulary_config.vocabulary", as = "list" }
+
+[features.interimResults]
+source = "https://docs.gladia.io/chapters/live-stt/features/partial-transcripts.md"
+field = { path = "messages_config.receive_partial_transcripts" }
+
+[features.turnDetection]
+source = "https://docs.gladia.io/chapters/live-stt/recommended-parameters.md"
+
+[features.timestampGranularities]
+source = "https://docs.gladia.io/api-reference/v2/live/websocket.md"
+always = true
+values = ["word"]
+
+[features.confidence]
+source = "https://docs.gladia.io/api-reference/v2/live/websocket.md"
+always = true
+
+[features.useMultiChannel]
+source = "https://docs.gladia.io/chapters/live-stt/quickstart.md"
+
+[features.languages]
+source = "https://docs.gladia.io/chapters/language/language-detection.md"
+field = { path = "language_config.languages", as = "list" }
+
+[features.codeSwitching]
+source = "https://docs.gladia.io/chapters/language/language-detection.md"
+field = { path = "language_config.code_switching" }

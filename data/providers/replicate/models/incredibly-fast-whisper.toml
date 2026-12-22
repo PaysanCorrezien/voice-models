@@ -1,0 +1,15 @@
+name = "Incredibly Fast Whisper"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from Replicate."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/whisper"
+released = "2023-11-06"
+openWeights = true
+synced = ["model", "released", "openWeights", "price"]
+
+[price]
+amount = 0.166
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/whisper"

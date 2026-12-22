@@ -1,0 +1,20 @@
+name = "S1"
+type = "tts"
+modes = ["batch"]
+status = "deprecated"
+description = "Fish Audio text to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+released = "2025-06-03"
+openWeights = false
+synced = ["model", "released", "openWeights", "price"]
+shutdown = "2026-12-31"
+
+[price]
+amount = 15
+unit = "million_characters"
+source = "artificial-analysis-tts"
+
+[features.emotion]
+source = "https://docs.fish.audio/developer-guide/core-features/emotions.md"
+field = { syntax = "(excited) text" }

@@ -1433,3 +1433,27 @@ table.compact {
     max-width: 12.5rem;
   }
 }
+
+.filters .filter-text,
+.filters select {
+  height: 28px;
+  padding: 0 8px;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background: transparent;
+  color: var(--color-text);
+  font: inherit;
+  font-size: 13px;
+}
+.filters .filter-text { width: 160px; }
+.filters select { max-width: 180px; }
+.filters select option { background: var(--color-background); }
+td.date { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.provider-logo img {
+  color-scheme: light;
+  display: block;
+  border-radius: 3px;
+}
+@media (prefers-color-scheme: dark) {
+  .provider-logo img { background: #FFF; }
+}

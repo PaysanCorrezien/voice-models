@@ -1,0 +1,16 @@
+name = "distil-large-v3"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from Hugging Face."
+checked = "2026-12-22"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+released = "2024-03-21"
+openWeights = true
+weights = "https://huggingface.co/distil-whisper/distil-large-v3"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 1
+codes = ["en"]
+source = "https://huggingface.co/distil-whisper/distil-large-v3"

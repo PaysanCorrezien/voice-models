@@ -1,20 +1,23 @@
 import type { Child } from "hono/jsx";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { DATA_DIR } from "../load.ts";
-import { mapRequest } from "../mapping.ts";
+import type { RequestOptions } from "../../packages/sdk/src/generated.ts";
+import { mapRequest } from "../../packages/sdk/src/mapping.ts";
 import { CHARACTERS_PER_MINUTE, comparablePrice, formatPrice, isEstimate, priceOn } from "../price.ts";
-import type { AddOn, Catalog, CatalogModel, CatalogProvider, Feature, FieldMapping, ModelType, Price, Support } from "../schema.ts";
+import { type AddOn, type Catalog, type CatalogModel, type CatalogProvider, type Feature, type FieldMapping, ModelType, type Price, type Support } from "../schema.ts";
 
 type Section = ModelType | "features" | "providers";
 
-const TYPE_NAME = { stt: "Speech to text", tts: "Text to speech" } as const;
-const UNIT = { stt: "hour", tts: "1M characters" } as const;
-const PRICE_UNIT = { minute: "minute", hour: "hour", million_characters: "1M characters" } as const;
-const MODE_NAME = { batch: "Recorded", realtime: "Live" } as const;
+export const TYPES = ModelType.options;
+export const typeHref = { stt: "/", tts: "/tts/", s2s: "/s2s/" } as const;
+const TYPE_NAME = { stt: "Speech to text", tts: "Text to speech", s2s: "Speech to speech" } as const;
+const UNIT = { stt: "hour", tts: "1M characters", s2s: "hour" } as const;
+const PRICE_UNIT = { minute: "minute", hour: "hour", million_characters: "1M characters", million_tokens: "1M tokens" } as const;
+const MODE_NAME = { batch: "Batch", realtime: "Streaming" } as const;
+const DEFAULT_COLUMNS = 7;
 const NAV: [Section, string, string][] = [
-  ["stt", "/", "Speech to text"],
-  ["tts", "/tts/", "Text to speech"],
+  ...TYPES.map((type): [Section, string, string] => [type, typeHref[type], TYPE_NAME[type]]),
   ["features", "/features/", "Features"],
   ["providers", "/providers/", "Providers"],
 ];
@@ -22,18 +25,20 @@ const NAV: [Section, string, string][] = [
 export const modelHref = (model: CatalogModel) => `/models/${model.provider}/${model.id}/`;
 export const providerHref = (id: string) => `/providers/${id}/`;
 
+const LOGO_DIR = path.join(DATA_DIR, "logos");
+const logoFiles = new Map(readdirSync(LOGO_DIR).map((file) => [path.parse(file).name, file]));
 const logos = new Map<string, string>();
 function logo(provider: Pick<CatalogProvider, "id" | "name">): string {
-  let svg = logos.get(provider.id);
-  if (!svg) {
-    try {
-      svg = readFileSync(path.join(DATA_DIR, "logos", `${provider.id}.svg`), "utf8");
-    } catch {
-      svg = `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect x="1" y="1" width="22" height="22" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="12" y="16.5" text-anchor="middle" font-size="13" font-weight="600" fill="currentColor">${provider.name[0]}</text></svg>`;
-    }
-    logos.set(provider.id, svg);
+  let html = logos.get(provider.id);
+  if (!html) {
+    const file = logoFiles.get(provider.id);
+    const svg = file?.endsWith(".svg") ? readFileSync(path.join(LOGO_DIR, file), "utf8") : "";
+    html = svg.includes("currentColor") ? svg
+      : file ? `<img src="/logos/${file}" width="16" height="16" alt="" loading="lazy">`
+      : `<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect x="1" y="1" width="22" height="22" rx="4" fill="none" stroke="currentColor" stroke-width="1.5"/><text x="12" y="16.5" text-anchor="middle" font-size="13" font-weight="600" fill="currentColor">${provider.name[0]}</text></svg>`;
+    logos.set(provider.id, html);
   }
-  return svg;
+  return html;
 }
 
 function Icon(props: { size?: number; children: Child }) {
@@ -134,7 +139,7 @@ function SearchDialog() {
 }
 
 function HelpDialog() {
-  const endpoints = ["/api.json", "/stt.json", "/tts.json", "/features.json"];
+  const endpoints = ["/api.json", ...TYPES.map((type) => `/${type}.json`), "/features.json"];
   return (
     <dialog id="modal" aria-label="How to use">
       <DialogHeader title="How to use" />
@@ -142,6 +147,7 @@ function HelpDialog() {
         <p>Pick the features you need above a table. Models without them disappear, and each price becomes the total with those features switched on.</p>
         <h2>Prices</h2>
         <p>Speech to text is compared per hour of audio, and text to speech per million characters. ≈ marks a converted price. Voices billed by audio length are converted at {CHARACTERS_PER_MINUTE.toLocaleString("en")} characters per minute.</p>
+        <p>Speech to speech is compared per hour of conversation, with each side speaking half the time. Real cost can be higher, because many providers bill earlier turns again. — means we found no public price.</p>
         <h2>Marks</h2>
         <p>✓ means the provider documents the feature. ✕ means the provider documents that it is missing. ? means we found no statement.</p>
         <h2>API</h2>
@@ -176,11 +182,11 @@ function Source(props: { url: string }) {
   return <a href={props.url} target="_blank" rel="noopener noreferrer">{new URL(props.url).hostname.replace(/^www\./, "")}</a>;
 }
 
-function SortableTh(props: { class?: string; type?: "text" | "number"; sort?: "ascending" | "descending"; children: Child }) {
+function SortableTh(props: { class?: string; extra?: string; type?: "text" | "number"; sort?: "ascending" | "descending"; children: Child }) {
   const type = props.type ?? "text";
   const indicator = <span class="sort-indicator" aria-hidden="true">{props.sort === "ascending" ? "↑" : ""}</span>;
   return (
-    <th class={`sortable ${props.class ?? ""}`} data-type={type} scope="col" aria-sort={props.sort}>
+    <th class={`sortable ${props.class ?? ""}`} data-type={type} data-extra={props.extra} hidden={!!props.extra} scope="col" aria-sort={props.sort}>
       <button type="button" class="sort-button">
         {type === "number" && indicator}
         {props.children}
@@ -219,7 +225,12 @@ function markRank(feature: Feature, support?: Support): number {
   return meetsFilter(feature, support) ? 2 : support ? 0 : 1;
 }
 
-const officialPrice = (price: Price) => price.official ?? `$${price.amount} per ${PRICE_UNIT[price.unit]}`;
+function officialPrice(price: Price): string {
+  if (price.official) return price.official;
+  const amount = price.outputAmount === undefined ? `$${price.amount}` : `$${price.amount} in, $${price.outputAmount} out,`;
+  return `${amount} per ${PRICE_UNIT[price.unit]}`;
+}
+const modeText = (model: CatalogModel) => (model.type === "s2s" ? "Live conversation" : model.modes.map((mode) => MODE_NAME[mode]).join(", "));
 const today = () => new Date().toISOString().slice(0, 10);
 const languageCount = (model: CatalogModel) =>
   model.languages ? `${model.languages.count}${model.languages.atLeast ? "+" : ""}` : "?";
@@ -227,12 +238,16 @@ const languageCount = (model: CatalogModel) =>
 function ModelTable(props: { catalog: Catalog; models: CatalogModel[]; type: ModelType; title: string; filters?: boolean }) {
   const { catalog, type } = props;
   const columns = catalog.features.filter((feature) => feature.type === type && feature.filter);
+  const documented = (feature: Feature) => props.models.filter((model) => model.features[feature.id]).length;
+  const visible = new Set([...columns].sort((a, b) => documented(b) - documented(a)).slice(0, DEFAULT_COLUMNS));
+  const providers = [...new Set(props.models.map((model) => model.provider))].map((id) => catalog.providers[id]!)
+    .sort((a, b) => a.name.localeCompare(b.name));
   const rows = props.models
     .map((model) => {
-      const price = priceOn(model.price, today());
-      return { model, price, base: comparablePrice(type, price), estimated: isEstimate(type, price) };
+      const price = model.price && priceOn(model.price, today());
+      return { model, price, base: comparablePrice(type, price), estimated: !!price && isEstimate(type, price) };
     })
-    .sort((a, b) => a.base - b.base);
+    .sort((a, b) => (a.base ?? Infinity) - (b.base ?? Infinity) || a.model.name.localeCompare(b.model.name));
   return (
     <section class="table-section" data-model-table={type}>
       <div class="section-heading">
@@ -241,16 +256,22 @@ function ModelTable(props: { catalog: Catalog; models: CatalogModel[]; type: Mod
       </div>
       {props.filters && (
         <form class="filters" aria-label="Filter models">
-          {type === "stt" && (
+          <input type="search" name="q" class="filter-text" placeholder="Filter by name" aria-label="Filter by name" autocomplete="off" />
+          <select name="provider" aria-label="Provider">
+            <option value="">All providers</option>
+            {providers.map((provider) => <option value={provider.id}>{provider.name}</option>)}
+          </select>
+          {type !== "s2s" && (
             <fieldset class="segmented">
-              <legend class="sr-only">Audio</legend>
-              {[["", "Any audio"], ["batch", "Recorded"], ["realtime", "Live"]].map(([value, label]) => (
+              <legend class="sr-only">Mode</legend>
+              {[["", "Any mode"], ...Object.entries(MODE_NAME)].map(([value, label]) => (
                 <label><input type="radio" name="mode" value={value} checked={value === ""} /><span>{label}</span></label>
               ))}
             </fieldset>
           )}
           <fieldset class="chips">
             <legend class="sr-only">Features you need</legend>
+            <label title="The model weights can be downloaded."><input type="checkbox" name="open" value="1" /><span>Open weights</span></label>
             {columns.map((feature) => (
               <label title={feature.description}><input type="checkbox" name="with" value={feature.id} /><span>{feature.filter?.label}</span></label>
             ))}
@@ -265,9 +286,10 @@ function ModelTable(props: { catalog: Catalog; models: CatalogModel[]; type: Mod
               <SortableTh>Model</SortableTh>
               {props.filters && <SortableTh>Provider</SortableTh>}
               <SortableTh type="number" sort="ascending">{`$ / ${UNIT[type]}`}</SortableTh>
-              {type === "stt" && <SortableTh>Audio</SortableTh>}
+              {type !== "s2s" && <SortableTh>Mode</SortableTh>}
               <SortableTh type="number">Languages</SortableTh>
-              {columns.map((feature) => <SortableTh class="feature-column">{feature.filter?.label}</SortableTh>)}
+              <SortableTh>Released</SortableTh>
+              {columns.map((feature) => <SortableTh class="feature-column" extra={visible.has(feature) ? undefined : feature.id}>{feature.filter?.label}</SortableTh>)}
             </tr>
           </thead>
           <tbody>
@@ -277,16 +299,17 @@ function ModelTable(props: { catalog: Catalog; models: CatalogModel[]; type: Mod
                 return meetsFilter(feature, support) ? [[feature.id, support?.addOn ?? null]] : [];
               }));
               return (
-                <tr data-modes={model.modes.join(" ")} data-status={model.status} data-base={base} data-estimated={estimated ? "1" : undefined} data-costs={JSON.stringify(costs)} hidden={props.filters && model.status === "deprecated"}>
+                <tr data-modes={model.modes.join(" ")} data-status={model.status} data-provider={model.provider} data-open={model.openWeights ? "1" : undefined} data-base={base} data-estimated={estimated ? "1" : undefined} data-costs={JSON.stringify(costs)} hidden={props.filters && model.status === "deprecated"}>
                   <td data-sort={model.name}>
                     <a class="primary-link" href={modelHref(model)}>{model.name}</a> <StatusBadge model={model} />
                   </td>
                   {props.filters && <td data-sort={catalog.providers[model.provider]!.name}><ProviderLink provider={catalog.providers[model.provider]!} /></td>}
-                  <td class="numeric" data-price data-sort={base} title={[officialPrice(price), price.note].filter(Boolean).join(". ")}>{formatPrice(base, estimated)}</td>
-                  {type === "stt" && <td>{model.modes.map((mode) => MODE_NAME[mode]).join(", ")}</td>}
+                  <td class="numeric" data-price data-sort={base} title={price ? [officialPrice(price), price.note].filter(Boolean).join(". ") : "No public price found"}>{formatPrice(base, estimated)}</td>
+                  {type !== "s2s" && <td>{modeText(model)}</td>}
                   <td class="numeric" data-sort={model.languages?.count ?? 0}>{languageCount(model)}</td>
+                  <td class="date">{model.released ?? "?"}</td>
                   {columns.map((feature) => (
-                    <td data-sort={markRank(feature, model.features[feature.id])}><Mark feature={feature} support={model.features[feature.id]} /></td>
+                    <td data-extra={visible.has(feature) ? undefined : feature.id} hidden={!visible.has(feature)} data-sort={markRank(feature, model.features[feature.id])}><Mark feature={feature} support={model.features[feature.id]} /></td>
                   ))}
                 </tr>
               );
@@ -294,7 +317,7 @@ function ModelTable(props: { catalog: Catalog; models: CatalogModel[]; type: Mod
           </tbody>
         </table>
       </div>
-      <p class="empty-message">No model has all of these features.</p>
+      <p class="empty-message">No model matches these filters.</p>
     </section>
   );
 }
@@ -324,9 +347,9 @@ export function FeaturesPage(props: { catalog: Catalog }) {
         <h2>Features</h2>
         <p>One name for each feature, and what every provider calls it.</p>
       </section>
-      {(["stt", "tts"] as const).map((type) => {
+      {TYPES.map((type) => {
         const features = props.catalog.features.filter((feature) => feature.type === type);
-        const columns = providers.filter((provider) => Object.values(provider.models).some((model) => model.type === type));
+        const columns = providers.filter((provider) => Object.values(provider.models).some((model) => model.type === type && Object.keys(model.features).length > 0));
         return (
           <section class="table-section feature-names">
             <div class="section-heading"><h3>{TYPE_NAME[type]}</h3><span>{features.length}</span></div>
@@ -362,17 +385,17 @@ export function ProvidersPage(props: { catalog: Catalog }) {
   const providers = Object.values(props.catalog.providers);
   const count = (provider: CatalogProvider, type: ModelType) => Object.values(provider.models).filter((model) => model.type === type).length;
   return (
-    <Layout active="providers" title="Voice model providers" description="Companies that offer speech to text and text to speech models.">
+    <Layout active="providers" title="Voice model providers" description="Companies that offer speech to text, text to speech and speech to speech models.">
       <section class="table-section">
         <div class="section-heading"><h3>Providers</h3><span>{providers.length}</span></div>
         <div class="table-wrap">
           <table class="compact">
-            <thead><tr><SortableTh sort="ascending">Provider</SortableTh><SortableTh type="number">Speech to text</SortableTh><SortableTh type="number">Text to speech</SortableTh><th scope="col">Documentation</th></tr></thead>
+            <thead><tr><SortableTh sort="ascending">Provider</SortableTh>{TYPES.map((type) => <SortableTh type="number">{TYPE_NAME[type]}</SortableTh>)}<th scope="col">Documentation</th></tr></thead>
             <tbody>
               {providers.map((provider) => (
                 <tr>
                   <td data-sort={provider.name}><ProviderLink provider={provider} /></td>
-                  {(["stt", "tts"] as const).map((type) => <td class="numeric" data-sort={count(provider, type)}>{count(provider, type)}</td>)}
+                  {TYPES.map((type) => <td class="numeric" data-sort={count(provider, type)}>{count(provider, type)}</td>)}
                   <td><Source url={provider.docs} /></td>
                 </tr>
               ))}
@@ -394,7 +417,7 @@ export function ProviderPage(props: { catalog: Catalog; provider: CatalogProvide
         <h2>{provider.name}</h2>
         <p><a href={provider.website} target="_blank" rel="noopener noreferrer">Website</a> · <a href={provider.docs} target="_blank" rel="noopener noreferrer">Documentation</a></p>
       </section>
-      {(["stt", "tts"] as const).map((type) => {
+      {TYPES.map((type) => {
         const ofType = models.filter((model) => model.type === type);
         return ofType.length > 0 && <ModelTable catalog={props.catalog} models={ofType} type={type} title={TYPE_NAME[type]} />;
       })}
@@ -406,7 +429,7 @@ const words = (key: string) => key.replace(/([A-Z])/g, " $1").toLowerCase();
 const limitText = (limits: Record<string, number | string>) =>
   Object.entries(limits).map(([key, value]) => `${words(key)}: ${typeof value === "number" ? value.toLocaleString("en") : value}`).join(", ");
 
-export function exampleOptions(catalog: Catalog, model: CatalogModel): Record<string, unknown> {
+export function exampleOptions(catalog: Catalog, model: CatalogModel): RequestOptions[ModelType] {
   const blocked = new Set(model.conflicts.flatMap((conflict) => conflict.features.slice(1)));
   return Object.fromEntries(catalog.features.flatMap((feature) => {
     const support = model.features[feature.id];
@@ -423,30 +446,32 @@ export function exampleOptions(catalog: Catalog, model: CatalogModel): Record<st
 export function ModelPage(props: { catalog: Catalog; model: CatalogModel }) {
   const { catalog, model } = props;
   const provider = catalog.providers[model.provider]!;
-  const price = priceOn(model.price, today());
-  const base = comparablePrice(model.type, price);
+  const price = model.price && priceOn(model.price, today());
+  const next = model.price?.next;
   const features = catalog.features.filter((feature) => feature.type === model.type);
   const options = exampleOptions(catalog, model);
   const mapped = mapRequest(model, options);
   const facts: [string, Child][] = [
     ["Provider", <ProviderLink provider={provider} />],
-    [`Price per ${UNIT[model.type]}`, formatPrice(base, isEstimate(model.type, price))],
-    ["Provider’s price", officialPrice(price)],
-    ["Audio", model.type === "stt" ? model.modes.map((mode) => MODE_NAME[mode]).join(", ") : "Speech"],
+    [`Price per ${UNIT[model.type]}`, formatPrice(comparablePrice(model.type, price), !!price && isEstimate(model.type, price))],
+    ["Provider’s price", price ? <>{officialPrice(price)} <Source url={price.source} /></> : "Not public"],
+    ["Mode", modeText(model)],
     ["Languages", languageCount(model)],
-    ["Checked", model.checked],
+    ["Released", model.released ?? "?"],
+    ["Weights", model.weights ? <a href={model.weights} target="_blank" rel="noopener noreferrer">Open</a> : model.openWeights === undefined ? "?" : model.openWeights ? "Open" : "Closed"],
+    ["Checked", <>{model.checked} <Source url={model.source} /></>],
   ];
   const notes = [
     model.shutdown && `The provider shuts this model down on ${model.shutdown}.`,
-    price.note,
-    model.price.next && price.amount !== model.price.next.amount && `From ${model.price.next.from} the price is ${formatPrice(comparablePrice(model.type, { ...price, amount: model.price.next.amount }), true)} per ${UNIT[model.type]}.`,
+    price?.note,
+    price && next && price.amount !== next.amount && `From ${next.from} the price is ${formatPrice(comparablePrice(model.type, { ...price, amount: next.amount }), true)} per ${UNIT[model.type]}.`,
     Object.keys(model.limits).length > 0 && `Limits: ${limitText(model.limits)}.`,
     ...model.conflicts.map((conflict) => conflict.note),
   ].filter((note): note is string => !!note);
   return (
     <Layout active={model.type} title={`${model.name} by ${provider.name}`} description={model.description}>
       <section class="detail-header">
-        <div class="breadcrumbs"><a href={model.type === "stt" ? "/" : "/tts/"}>{TYPE_NAME[model.type]}</a><span>/</span><a href={providerHref(provider.id)}>{provider.name}</a></div>
+        <div class="breadcrumbs"><a href={typeHref[model.type]}>{TYPE_NAME[model.type]}</a><span>/</span><a href={providerHref(provider.id)}>{provider.name}</a></div>
         <h2>{model.name} <StatusBadge model={model} /></h2>
         <p>{model.description}</p>
         <div class="code-line"><code>{model.modelId ?? model.id}</code><CopyButton value={model.modelId ?? model.id} /></div>

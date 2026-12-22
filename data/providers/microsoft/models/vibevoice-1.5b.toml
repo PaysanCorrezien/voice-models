@@ -1,0 +1,19 @@
+name = "VibeVoice-1.5B"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from Microsoft."
+checked = "2026-12-22"
+source = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+released = "2025-08-25"
+openWeights = true
+weights = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 2
+codes = ["en", "zh"]
+source = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+
+[features.multiSpeaker]
+source = "https://huggingface.co/microsoft/VibeVoice-1.5B/raw/main/README.md"

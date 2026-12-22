@@ -1,0 +1,16 @@
+name = "granite-speech-5.0-470m-turboctc"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from IBM."
+checked = "2026-12-22"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+released = "2026-08-04"
+openWeights = true
+weights = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 7
+codes = ["en", "fr", "de", "es", "pt", "it", "ja"]
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"

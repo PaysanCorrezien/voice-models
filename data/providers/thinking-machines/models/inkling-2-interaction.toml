@@ -1,0 +1,9 @@
+name = "Inkling 2 Interaction"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Thinking Machines speech to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+openWeights = false
+synced = ["model", "openWeights"]

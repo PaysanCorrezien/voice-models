@@ -1,0 +1,9 @@
+name = "MiMo-V2.5-TTS"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Xiaomi text to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-tts"
+openWeights = false
+synced = ["model", "openWeights"]

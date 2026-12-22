@@ -1,0 +1,9 @@
+name = "Muse Realtime Voice"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Meta speech to speech model."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+openWeights = false
+synced = ["model", "openWeights"]

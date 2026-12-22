@@ -1,0 +1,11 @@
+name = "Raon SpeechChat"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to speech model from Krafton AI."
+checked = "2026-12-22"
+source = "artificial-analysis-s2s"
+released = "2026-04-01"
+openWeights = true
+weights = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+synced = ["model", "released", "openWeights", "weights"]

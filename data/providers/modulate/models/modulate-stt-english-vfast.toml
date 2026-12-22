@@ -1,0 +1,25 @@
+name = "Modulate STT English VFast"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Modulate speech to text model."
+checked = "2026-12-22"
+source = "https://artificialanalysis.ai/speech-to-text/models/modulate"
+synced = ["model", "price"]
+
+[price]
+amount = 0.025
+unit = "hour"
+source = "https://artificialanalysis.ai/speech-to-text/models/modulate"
+
+[features.diarize]
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+field = { path = "speaker_diarization" }
+
+[features.timestampGranularities]
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+field = { path = "time_stamps", whenTrue = true }
+values = ["word"]
+
+[features.confidence]
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
