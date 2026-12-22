@@ -6,12 +6,27 @@ description = "Gladia speech to text model."
 checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/gladia-solaria"
 released = "2026-06-10"
-synced = ["model", "released", "price"]
+synced = ["model", "released"]
 
 [price]
-amount = 0.179
+amount = 0.182
 unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/gladia-solaria"
+estimated = true
+official = "€0.17 per hour"
+note = "Converted at the ECB rate of 22 December 2026, $1.069 per euro."
+source = "https://www.gladia.io/pricing"
+
+[languages]
+count = 29
+source = "https://www.gladia.io/pricing"
+
+[undocumented]
+prompt = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+diarizationThreshold = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+noVerbatim = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+tagAudioEvents = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+numbersFormat = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+interimResults = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
 
 [features.diarize]
 source = "https://www.gladia.io/pricing"
@@ -30,3 +45,40 @@ field = { path = "translation" }
 source = "https://www.gladia.io/pricing"
 always = true
 values = ["word"]
+
+[features.language]
+field = { path = "language_config.languages", as = "first" }
+source = "https://docs.gladia.io/chapters/introduction/models"
+
+[features.languages]
+field = { path = "language_config.languages", as = "list" }
+source = "https://docs.gladia.io/chapters/introduction/models"
+
+[features.keyterms]
+field = { path = "custom_vocabulary_config.vocabulary", as = "list" }
+source = "https://docs.gladia.io/chapters/audio-intelligence/custom-vocabulary"
+
+[features.numSpeakers]
+field = { path = "diarization_config.number_of_speakers" }
+source = "https://docs.gladia.io/chapters/audio-intelligence/speaker-diarization"
+
+[features.entityRedactionMode]
+field = { path = "pii_redaction_config.processed_text_type" }
+source = "https://docs.gladia.io/chapters/audio-intelligence/pii-redaction"
+
+[features.useMultiChannel]
+source = "https://docs.gladia.io/chapters/limits-and-specifications/multiple-channels"
+
+[features.languageDetection]
+source = "https://docs.gladia.io/chapters/language/language-detection"
+
+[features.codeSwitching]
+supported = false
+source = "https://docs.gladia.io/chapters/introduction/models"
+
+[features.confidence]
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/get"
+
+[features.turnDetection]
+supported = false
+source = "https://www.gladia.io/pricing"

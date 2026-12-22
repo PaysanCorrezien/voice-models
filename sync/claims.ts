@@ -5,7 +5,7 @@ import { DATA_DIR, FACTS, loadCatalog, parse } from "../src/load.ts";
 import { Model, type ModelInput, Support } from "../src/schema.ts";
 import { modelToml } from "../src/toml.ts";
 
-const CACHE = path.join(import.meta.dir, "..", ".cache", "pages");
+const CACHE = path.join(import.meta.dir, "..", ".cache");
 
 const Claim = z.strictObject({
   models: z.array(z.string()).min(1),
@@ -19,10 +19,11 @@ const Claims = z.strictObject({ provider: z.string(), docs: z.url().optional(), 
 
 const ENTITIES: Record<string, string> = { lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", amp: "&" };
 const letters = (text: string) => text.toLowerCase().replace(/[^\p{L}\p{N}$%.]+/gu, "");
-const plain = (html: string) => letters(html
+const strip = (html: string) => html
   .replace(/<[^>]{0,2000}>/g, " ")
   .replace(/&(lt|gt|quot|apos|nbsp|amp);/g, (_, name: string) => ENTITIES[name]!)
-  .replace(/&#(\d+);/g, (_, code: string) => String.fromCodePoint(Number(code))));
+  .replace(/&#(\d+);/g, (_, code: string) => String.fromCodePoint(Number(code)));
+const plain = (html: string) => letters(strip(html));
 
 const factKey = (field: string) => (field in FACTS ? FACTS[field as keyof typeof FACTS] : undefined);
 const answered = (model: Pick<ModelInput, "features" | "price" | "languages" | "released">, field: string) => {
@@ -32,7 +33,7 @@ const answered = (model: Pick<ModelInput, "features" | "price" | "languages" | "
 
 const pages = new Map<string, Promise<string>>();
 async function read(url: string): Promise<string> {
-  const file = Bun.file(path.join(CACHE, Bun.hash(url).toString(16)));
+  const file = Bun.file(path.join(CACHE, "pages", Bun.hash(url).toString(16)));
   if (await file.exists()) return file.text();
   const response = await fetch(url, { signal: AbortSignal.timeout(30_000), headers: { "user-agent": "Mozilla/5.0" } });
   if (!response.ok) throw new Error(`${url}: ${response.status}`);
@@ -76,7 +77,7 @@ function write(model: ModelInput, claim: z.infer<typeof Claim>): ModelInput {
   };
 }
 
-async function apply(file: string): Promise<number> {
+async function apply(file: string, dryRun: boolean): Promise<number> {
   const { provider, docs, claims } = await parse(file, Claims);
   const root = path.join(DATA_DIR, "providers", provider);
   const problems: string[] = [];
@@ -104,7 +105,7 @@ async function apply(file: string): Promise<number> {
       else problems.push(`${provider} claim ${index + 1}: ${z.prettifyError(checked.error)}`);
     }
   }
-  if (problems.length === 0) {
+  if (problems.length === 0 && !dryRun) {
     const today = new Date().toISOString().slice(0, 10);
     for (const [at, model] of edited) await Bun.write(at, modelToml({ ...model, checked: today }));
     if (docs) {
@@ -112,8 +113,38 @@ async function apply(file: string): Promise<number> {
       await Bun.write(at, (await Bun.file(at).text()).replace(/^docs = .*$/m, `docs = ${JSON.stringify(docs)}`));
     }
   }
-  console.log(problems.length ? `${problems.join("\n")}\nNothing written for ${provider}.` : `${provider}: ${claims.length} claims, ${edited.size} models`);
+  console.log(problems.length ? `${problems.join("\n")}\n${problems.length} rejected, nothing written for ${provider}.` : `${provider}: ${claims.length} claims, ${edited.size} models`);
   return problems.length;
+}
+
+const readable = (text: string) =>
+  /<html|<!doctype/i.test(text.slice(0, 2000))
+    ? strip(text
+        .replace(/<(script|style|svg|noscript)\b[\s\S]*?<\/\1>/gi, " ")
+        .replace(/<\/?(p|div|li|tr|h[1-6]|br|section|pre|table|ul|ol|dt|dd)\b[^>]*>/gi, "\n"))
+        .replace(/[ \t]+/g, " ")
+        .replace(/\s*\n\s*/g, "\n")
+    : text;
+
+async function mirror(provider: string, urls: string[]) {
+  const dir = path.join(CACHE, "docs", provider);
+  const at = path.join(dir, "INDEX.tsv");
+  const index = new Map((await Bun.file(at).text().catch(() => "")).split("\n").filter(Boolean).map((line) => line.split("\t") as [string, string]));
+  const queue = [...new Set(urls)];
+  await Promise.all(Array.from({ length: 6 }, async () => {
+    for (let url = queue.shift(); url; url = queue.shift()) {
+      const text = await read(url).then(readable, (error: Error) => error);
+      if (text instanceof Error) console.log(`skipped: ${text.message}`);
+      else if (text.length < 500) console.log(`skipped: ${url}: almost no text`);
+      else {
+        const name = `${Bun.hash(url).toString(16)}.txt`;
+        await Bun.write(path.join(dir, name), text);
+        index.set(url, name);
+      }
+    }
+  }));
+  await Bun.write(at, [...index].map((entry) => entry.join("\t")).join("\n") + "\n");
+  console.log(`${provider}: ${index.size} pages in ${dir}`);
 }
 
 async function gaps(only: string[]) {
@@ -135,9 +166,10 @@ async function gaps(only: string[]) {
 if (import.meta.main) {
   const [command, ...rest] = process.argv.slice(2);
   if (command === "gaps") await gaps(rest);
-  else if (command === "apply" && rest.length) {
+  else if (command === "mirror" && rest.length > 1) await mirror(rest[0]!, rest.slice(1));
+  else if ((command === "apply" || command === "check") && rest.length) {
     let failed = 0;
-    for (const file of rest) failed += await apply(path.resolve(file));
+    for (const file of rest) failed += await apply(path.resolve(file), command === "check");
     if (failed) process.exitCode = 1;
-  } else throw new Error("Usage: bun run claims gaps [provider...] | apply <file...>");
+  } else throw new Error("Usage: bun run claims gaps [provider...] | mirror <provider> <url...> | check <file...> | apply <file...>");
 }

@@ -7,12 +7,27 @@ checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/gladia"
 released = "2025-04-02"
 openWeights = false
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
-amount = 0.301
+amount = 0.299
 unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/gladia"
+estimated = true
+official = "€0.28 per hour"
+note = "Converted at the ECB rate of 22 December 2026, $1.069 per euro."
+source = "https://www.gladia.io/pricing"
+
+[languages]
+count = 100
+atLeast = true
+source = "https://docs.gladia.io/chapters/introduction/models"
+
+[undocumented]
+diarizationThreshold = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+noVerbatim = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+tagAudioEvents = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+numbersFormat = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+interimResults = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
 
 [features.diarize]
 source = "https://docs.gladia.io/chapters/audio-intelligence/speaker-diarization.md"
@@ -53,3 +68,21 @@ field = { path = "language_config.code_switching" }
 [features.languages]
 source = "https://docs.gladia.io/chapters/language/language-detection.md"
 field = { path = "language_config.languages", as = "list" }
+
+[features.language]
+field = { path = "language_config.languages", as = "first" }
+source = "https://docs.gladia.io/chapters/language/language-detection"
+
+[features.entityRedactionMode]
+field = { path = "pii_redaction_config.processed_text_type" }
+source = "https://docs.gladia.io/chapters/audio-intelligence/pii-redaction"
+
+[features.useMultiChannel]
+source = "https://docs.gladia.io/chapters/limits-and-specifications/multiple-channels"
+
+[features.confidence]
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/get"
+
+[features.turnDetection]
+supported = false
+source = "https://www.gladia.io/pricing"

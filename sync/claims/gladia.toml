@@ -1,0 +1,282 @@
+provider = "gladia"
+docs = "https://docs.gladia.io"
+
+# Solaria-1 realtime
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "languageCount"
+source = "https://docs.gladia.io/chapters/introduction/models"
+quote = "100+ languages"
+value = { count = 100, atLeast = true }
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "language"
+source = "https://docs.gladia.io/chapters/language/language-detection"
+quote = "You can either omit language_config.languages to search across all supported languages, or pass a constrained list:"
+value = { field = { path = "language_config.languages", as = "first" } }
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "prompt"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "diarizationThreshold"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "noVerbatim"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "tagAudioEvents"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "entityDetection"
+source = "https://docs.gladia.io/chapters/audio-intelligence/named-entity-recognition"
+quote = "To enable named entity recognition simply set the appropriate flag:"
+value = { field = { path = "realtime_processing.named_entity_recognition" } }
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "numbersFormat"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "languageDetection"
+source = "https://docs.gladia.io/chapters/language/language-detection"
+quote = "Automatic language detection identifies the spoken language in audio so transcription can use the appropriate language."
+value = {}
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "translation"
+source = "https://docs.gladia.io/chapters/audio-intelligence/translation"
+quote = "To enable translation, set translation to true on your request, and add a translation_config object:"
+value = { field = { path = "realtime_processing.translation" } }
+
+# Solaria-1 batch
+[[claims]]
+models = ["solaria-1"]
+field = "languageCount"
+source = "https://docs.gladia.io/chapters/introduction/models"
+quote = "100+ languages"
+value = { count = 100, atLeast = true }
+
+[[claims]]
+models = ["solaria-1"]
+field = "language"
+source = "https://docs.gladia.io/chapters/language/language-detection"
+quote = "You can either omit language_config.languages to search across all supported languages, or pass a constrained list:"
+value = { field = { path = "language_config.languages", as = "first" } }
+
+[[claims]]
+models = ["solaria-1"]
+field = "diarizationThreshold"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1"]
+field = "noVerbatim"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1"]
+field = "tagAudioEvents"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1"]
+field = "entityRedactionMode"
+source = "https://docs.gladia.io/chapters/audio-intelligence/pii-redaction"
+quote = "You can customize the behavior with pii_redaction_config:"
+value = { field = { path = "pii_redaction_config.processed_text_type" } }
+
+[[claims]]
+models = ["solaria-1"]
+field = "useMultiChannel"
+source = "https://docs.gladia.io/chapters/limits-and-specifications/multiple-channels"
+quote = "Gladia supports multi-channel audio for both pre-recorded files and live streams."
+value = {}
+
+[[claims]]
+models = ["solaria-1"]
+field = "numbersFormat"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1"]
+field = "confidence"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/get"
+quote = '"confidence": 123'
+value = {}
+
+[[claims]]
+models = ["solaria-1"]
+field = "interimResults"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false
+
+[[claims]]
+models = ["solaria-3"]
+field = "languageCount"
+source = "https://www.gladia.io/pricing"
+quote = "29 languages with Solaria-3"
+value = { count = 29 }
+
+[[claims]]
+models = ["solaria-3"]
+field = "language"
+source = "https://docs.gladia.io/chapters/introduction/models"
+quote = "You can pass languages in language_config.languages (for example [\"fr\"], or several from EN/FR/DE/ES/IT) so the model can pick among those covered languages."
+value = { field = { path = "language_config.languages", as = "first" } }
+
+[[claims]]
+models = ["solaria-3"]
+field = "languages"
+source = "https://docs.gladia.io/chapters/introduction/models"
+quote = "You can pass languages in language_config.languages (for example [\"fr\"], or several from EN/FR/DE/ES/IT) so the model can pick among those covered languages."
+value = { field = { path = "language_config.languages", as = "list" } }
+
+[[claims]]
+models = ["solaria-3"]
+field = "keyterms"
+source = "https://docs.gladia.io/chapters/audio-intelligence/custom-vocabulary"
+quote = "custom_vocabulary_config"
+value = { field = { path = "custom_vocabulary_config.vocabulary", as = "list" } }
+
+[[claims]]
+models = ["solaria-3"]
+field = "prompt"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false
+
+[[claims]]
+models = ["solaria-3"]
+field = "numSpeakers"
+source = "https://docs.gladia.io/chapters/audio-intelligence/speaker-diarization"
+quote = "Provide speaker-count hints with diarization_config.number_of_speakers, diarization_config.min_speakers and diarization_config.max_speakers."
+value = { field = { path = "diarization_config.number_of_speakers" } }
+
+[[claims]]
+models = ["solaria-3"]
+field = "diarizationThreshold"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false
+
+[[claims]]
+models = ["solaria-3"]
+field = "noVerbatim"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false
+
+[[claims]]
+models = ["solaria-3"]
+field = "tagAudioEvents"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false
+
+[[claims]]
+models = ["solaria-3"]
+field = "entityRedactionMode"
+source = "https://docs.gladia.io/chapters/audio-intelligence/pii-redaction"
+quote = "You can customize the behavior with pii_redaction_config:"
+value = { field = { path = "pii_redaction_config.processed_text_type" } }
+
+[[claims]]
+models = ["solaria-3"]
+field = "useMultiChannel"
+source = "https://docs.gladia.io/chapters/limits-and-specifications/multiple-channels"
+quote = "Gladia supports multi-channel audio for both pre-recorded files and live streams."
+value = {}
+
+[[claims]]
+models = ["solaria-3"]
+field = "numbersFormat"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false
+
+[[claims]]
+models = ["solaria-3"]
+field = "languageDetection"
+source = "https://docs.gladia.io/chapters/language/language-detection"
+quote = "Automatic language detection identifies the spoken language in audio so transcription can use the appropriate language."
+value = {}
+
+[[claims]]
+models = ["solaria-3"]
+field = "codeSwitching"
+source = "https://docs.gladia.io/chapters/introduction/models"
+quote = "With \"solaria-3\", there is no code switching."
+value = { supported = false }
+
+[[claims]]
+models = ["solaria-3"]
+field = "confidence"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/get"
+quote = '"confidence": 123'
+value = {}
+
+[[claims]]
+models = ["solaria-3"]
+field = "interimResults"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "diarize"
+source = "https://www.gladia.io/pricing"
+quote = "Add-ons such as translation, PII redaction, or live diarization on real-time are billed per hour only when you enable them"
+value = { note = "The API reference shows no request field for it yet." }
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "entityRedaction"
+source = "https://www.gladia.io/pricing"
+quote = "Live PII redaction"
+value = { note = "Pro plan only." }
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "turnDetection"
+source = "https://www.gladia.io/pricing"
+quote = "End-of-turn detection Real-time only"
+value = { supported = false }
+
+[[claims]]
+models = ["solaria-1"]
+field = "price"
+source = "https://www.gladia.io/pricing"
+quote = "0 - 100 hours 0.28€/hr 0.17€/hr"
+value = { amount = 0.299, unit = "hour", estimated = true, official = "€0.28 per hour", note = "Converted at the ECB rate of 22 December 2026, $1.069 per euro." }
+
+[[claims]]
+models = ["solaria-3"]
+field = "price"
+source = "https://www.gladia.io/pricing"
+quote = "0 - 100 hours 0.28€/hr 0.17€/hr"
+value = { amount = 0.182, unit = "hour", estimated = true, official = "€0.17 per hour", note = "Converted at the ECB rate of 22 December 2026, $1.069 per euro." }
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "price"
+source = "https://www.gladia.io/pricing"
+quote = "0 - 100 hours 0.43€/hr 0.35€/hr"
+value = { amount = 0.46, unit = "hour", estimated = true, official = "€0.43 per hour", note = "Converted at the ECB rate of 22 December 2026, $1.069 per euro." }

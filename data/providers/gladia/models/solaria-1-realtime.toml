@@ -6,12 +6,27 @@ description = "Gladia speech to text model."
 checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/gladia-solaria"
 openWeights = false
-synced = ["model", "openWeights", "price"]
+synced = ["model", "openWeights"]
 
 [price]
-amount = 0.759
+amount = 0.46
 unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/gladia-solaria"
+estimated = true
+official = "€0.43 per hour"
+note = "Converted at the ECB rate of 22 December 2026, $1.069 per euro."
+source = "https://www.gladia.io/pricing"
+
+[languages]
+count = 100
+atLeast = true
+source = "https://docs.gladia.io/chapters/introduction/models"
+
+[undocumented]
+prompt = "https://docs.gladia.io/api-reference/v2/live/init"
+diarizationThreshold = "https://docs.gladia.io/api-reference/v2/live/init"
+noVerbatim = "https://docs.gladia.io/api-reference/v2/live/init"
+tagAudioEvents = "https://docs.gladia.io/api-reference/v2/live/init"
+numbersFormat = "https://docs.gladia.io/api-reference/v2/live/init"
 
 [features.keyterms]
 source = "https://docs.gladia.io/chapters/audio-intelligence/custom-vocabulary.md"
@@ -43,3 +58,26 @@ field = { path = "language_config.languages", as = "list" }
 [features.codeSwitching]
 source = "https://docs.gladia.io/chapters/language/language-detection.md"
 field = { path = "language_config.code_switching" }
+
+[features.language]
+field = { path = "language_config.languages", as = "first" }
+source = "https://docs.gladia.io/chapters/language/language-detection"
+
+[features.entityDetection]
+field = { path = "realtime_processing.named_entity_recognition" }
+source = "https://docs.gladia.io/chapters/audio-intelligence/named-entity-recognition"
+
+[features.languageDetection]
+source = "https://docs.gladia.io/chapters/language/language-detection"
+
+[features.translation]
+field = { path = "realtime_processing.translation" }
+source = "https://docs.gladia.io/chapters/audio-intelligence/translation"
+
+[features.diarize]
+note = "The API reference shows no request field for it yet."
+source = "https://www.gladia.io/pricing"
+
+[features.entityRedaction]
+note = "Pro plan only."
+source = "https://www.gladia.io/pricing"
