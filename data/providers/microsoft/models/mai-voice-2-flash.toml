@@ -1,7 +1,7 @@
 name = "MAI-Voice-2-Flash"
 type = "tts"
 modes = ["batch"]
-status = "ga"
+status = "preview"
 description = "Microsoft text to speech model."
 checked = "2026-12-22"
 source = "https://openrouter.ai/microsoft/mai-voice-2-flash"
@@ -23,3 +23,11 @@ source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rel
 [features.voiceCloning]
 note = "Gated access."
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes"
+
+[features.ssml]
+field = { syntax = "<speak>…</speak>" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
+
+[features.outputFormat]
+field = { path = "X-Microsoft-OutputFormat" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"

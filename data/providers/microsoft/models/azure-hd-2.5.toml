@@ -15,6 +15,10 @@ unit = "million_characters"
 note = "Azure lists one price for its HD voices."
 source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
 
+[undocumented]
+seed = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+voiceDesign = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
 [features.voice]
 field = { path = "voice.name" }
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
@@ -48,8 +52,17 @@ field = { path = "Content-Type" }
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
 
 [features.emotion]
+field = { syntax = "[ecstatic] text" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
+
+[features.voiceCloning]
 supported = false
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
 
-[features.voiceCloning]
+[features.stream]
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.multiSpeaker]
+field = { syntax = "<mstts:turn speaker=\"andrew\">text</mstts:turn>" }
+note = "Only with the multi-talker voices."
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"

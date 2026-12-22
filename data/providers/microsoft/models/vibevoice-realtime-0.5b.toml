@@ -25,6 +25,8 @@ seed = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
 pronunciation = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
 voiceDesign = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
 ssml = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
+language = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
+emotion = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
 
 [features.streamInput]
 source = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B/raw/main/README.md"
@@ -37,8 +39,7 @@ supported = false
 source = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B/raw/main/README.md"
 
 [features.voice]
-supported = false
-note = "English only."
+field = { path = "speaker_name" }
 source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-realtime-0.5b.md"
 
 [features.voiceCloning]

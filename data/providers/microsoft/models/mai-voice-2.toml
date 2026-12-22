@@ -12,3 +12,23 @@ amount = 22
 unit = "million_characters"
 note = "Azure lists one price for MAI-Voice."
 source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
+
+[languages]
+count = 15
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support"
+
+[features.voice]
+field = { syntax = "<voice name=\"en-US-Harper:MAI-Voice-2\">" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support"
+
+[features.ssml]
+field = { syntax = "<speak>…</speak>" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
+
+[features.outputFormat]
+field = { path = "X-Microsoft-OutputFormat" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
+
+[features.voiceCloning]
+note = "Gated access."
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"

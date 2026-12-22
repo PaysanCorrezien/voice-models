@@ -1,0 +1,167 @@
+provider = "microsoft"
+
+[[claims]]
+models = ["azure-hd-2.5"]
+field = "emotion"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
+quote = "The following Styles and Paralinguistic tags are supported in HD voices"
+value = { field = { syntax = "[ecstatic] text" } }
+replaces = true
+
+[[claims]]
+models = ["azure-hd-2.5", "azure-dragon-hd-omni"]
+field = "voiceCloning"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "<mstts:ttsembedding>\nSpecifies the speakerProfileId property for a personal voice.\nNo\nNo"
+value = { supported = false }
+replaces = true
+
+[[claims]]
+models = ["vibevoice-realtime-0.5b"]
+field = "voice"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-realtime-0.5b.md"
+quote = "--speaker_name Carter"
+value = { field = { path = "speaker_name" } }
+replaces = true
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "numbersFormat"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+quote = "To enforce lexical formatting, include: Output must be in lexical format."
+value = { field = { path = "enhancedMode.prompt", as = "list" } }
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "language"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "languages"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "turnDetection"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+documented = false
+
+[[claims]]
+models = ["azure-dragon-hd-omni"]
+field = "timestamps"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "Dragon HD Omni supports word boundary events, so you can get precise word-level timing"
+value = { field = { syntax = "WordBoundary event" } }
+
+[[claims]]
+models = ["azure-hd-2.5"]
+field = "stream"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "Real-time or batch synthesis\nReal-time only\nReal-time and batch synthesis\nReal-time and batch synthesis"
+value = {}
+
+[[claims]]
+models = ["azure-hd-2.5"]
+field = "multiSpeaker"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
+quote = "<mstts:turn speaker=\"andrew\">"
+value = { field = { syntax = "<mstts:turn speaker=\"andrew\">text</mstts:turn>" }, note = "Only with the multi-talker voices." }
+
+[[claims]]
+models = ["azure-hd-2.5"]
+field = "seed"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+documented = false
+
+[[claims]]
+models = ["azure-hd-2.5", "azure-dragon-hd-omni"]
+field = "voiceDesign"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+documented = false
+
+[[claims]]
+models = ["mai-voice-2"]
+field = "voice"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support"
+quote = "en-US-Harper:MAI-Voice-2"
+value = { field = { syntax = "<voice name=\"en-US-Harper:MAI-Voice-2\">" } }
+
+[[claims]]
+models = ["mai-voice-2"]
+field = "languageCount"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support"
+quote = "en-US-Harper:MAI-Voice-2"
+value = { count = 15 }
+
+[[claims]]
+models = ["mai-voice-2", "mai-voice-2-flash"]
+field = "ssml"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
+quote = "MAI-Voice models use the same Azure Speech API and SDK as other Azure neural and HD voices."
+value = { field = { syntax = "<speak>…</speak>" } }
+
+[[claims]]
+models = ["mai-voice-2", "mai-voice-2-flash"]
+field = "outputFormat"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
+quote = "X-Microsoft-OutputFormat"
+value = { field = { path = "X-Microsoft-OutputFormat" } }
+
+[[claims]]
+models = ["mai-voice-2"]
+field = "voiceCloning"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
+quote = "All MAI-Voice models support Instant Voice Cloning."
+value = { note = "Gated access." }
+
+[[claims]]
+models = ["mai-voice-2.1", "mai-voice-2.1-flash"]
+field = "seed"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
+documented = false
+
+[[claims]]
+models = ["mai-voice-2.1", "mai-voice-2.1-flash"]
+field = "voiceDesign"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "speed"
+source = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "instructions"
+source = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "streamInput"
+source = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-realtime-0.5b"]
+field = "language"
+source = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-realtime-0.5b"]
+field = "emotion"
+source = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "voiceCloning"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-tts.md"
+quote = "the chosen voice prompt"
+value = {}

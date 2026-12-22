@@ -17,6 +17,7 @@ source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
 
 [undocumented]
 seed = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+voiceDesign = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
 
 [features.emotion]
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
@@ -59,8 +60,13 @@ field = { path = "Content-Type" }
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
 
 [features.voiceCloning]
+supported = false
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
 
 [features.multiSpeaker]
 field = { path = "voice" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.timestamps]
+field = { syntax = "WordBoundary event" }
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"

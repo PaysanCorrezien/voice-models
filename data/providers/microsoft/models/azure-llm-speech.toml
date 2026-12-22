@@ -73,3 +73,7 @@ source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm
 field = { syntax = "enhancedMode.prompt" }
 note = "Filler words are kept only when the prompt asks for verbatim text."
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+
+[features.numbersFormat]
+field = { path = "enhancedMode.prompt", as = "list" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"

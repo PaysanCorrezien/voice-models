@@ -31,6 +31,9 @@ languageDetection = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B
 codeSwitching = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
 confidence = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
 translation = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+language = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+languages = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+turnDetection = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
 
 [features.keyterms]
 source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"

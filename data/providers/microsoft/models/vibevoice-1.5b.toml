@@ -24,9 +24,15 @@ seed = "https://huggingface.co/microsoft/VibeVoice-1.5B"
 pronunciation = "https://huggingface.co/microsoft/VibeVoice-1.5B"
 voiceDesign = "https://huggingface.co/microsoft/VibeVoice-1.5B"
 ssml = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+speed = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+instructions = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+streamInput = "https://huggingface.co/microsoft/VibeVoice-1.5B"
 
 [features.multiSpeaker]
 source = "https://huggingface.co/microsoft/VibeVoice-1.5B/raw/main/README.md"
 
 [features.language]
 source = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+
+[features.voiceCloning]
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-tts.md"
