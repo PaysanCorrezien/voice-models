@@ -7,8 +7,58 @@ checked = "2026-12-22"
 source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
+released = "2026-12-18"
 
 [price]
 amount = 0.125
 unit = "minute"
 source = "https://platform.stepfun.ai/docs/en/pricing/details"
+
+[languages]
+count = 2
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+
+[undocumented]
+language = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+reasoning = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+translation = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+webrtc = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+sip = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+sessionResume = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+
+[features.fullDuplex]
+always = true
+source = "https://platform.stepfun.ai/docs/en/guides/models/audio"
+
+[features.interruption]
+always = true
+source = "https://platform.stepfun.ai/docs/en/guides/models/stepaudio-3-realtime"
+
+[features.turnDetection]
+field = { path = "session.turn_detection" }
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+
+[features.tools]
+field = { path = "session.tools" }
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+
+[features.instructions]
+field = { path = "session.instructions" }
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+
+[features.voice]
+field = { path = "session.voice" }
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+
+[features.voiceCloning]
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+
+[features.inputTranscript]
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+
+[features.outputTranscript]
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+
+[features.imageInput]
+supported = false
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"

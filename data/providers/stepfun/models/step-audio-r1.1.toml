@@ -15,3 +15,19 @@ amount = 0.063996
 outputAmount = 1.69
 unit = "hour"
 source = "artificial-analysis-s2s"
+
+[undocumented]
+fullDuplex = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+interruption = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+turnDetection = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+instructions = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+voice = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+voiceCloning = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+language = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+inputTranscript = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+outputTranscript = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+imageInput = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+translation = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+webrtc = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+sip = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+sessionResume = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"

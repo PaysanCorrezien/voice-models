@@ -1,0 +1,428 @@
+provider = "stepfun"
+
+[[claims]]
+models = ["step-audio-2-mini"]
+field = "fullDuplex"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+documented = false
+
+[[claims]]
+models = ["step-audio-2-mini"]
+field = "interruption"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+documented = false
+
+[[claims]]
+models = ["step-audio-2-mini"]
+field = "turnDetection"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+documented = false
+
+[[claims]]
+models = ["step-audio-2-mini"]
+field = "instructions"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+documented = false
+
+[[claims]]
+models = ["step-audio-2-mini"]
+field = "voice"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+documented = false
+
+[[claims]]
+models = ["step-audio-2-mini"]
+field = "voiceCloning"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+documented = false
+
+[[claims]]
+models = ["step-audio-2-mini"]
+field = "language"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+documented = false
+
+[[claims]]
+models = ["step-audio-2-mini"]
+field = "inputTranscript"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+documented = false
+
+[[claims]]
+models = ["step-audio-2-mini"]
+field = "outputTranscript"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+documented = false
+
+[[claims]]
+models = ["step-audio-2-mini"]
+field = "imageInput"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+documented = false
+
+[[claims]]
+models = ["step-audio-2-mini"]
+field = "webrtc"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+documented = false
+
+[[claims]]
+models = ["step-audio-2-mini"]
+field = "sip"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+documented = false
+
+[[claims]]
+models = ["step-audio-2-mini"]
+field = "sessionResume"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-realtime"]
+field = "fullDuplex"
+source = "https://platform.stepfun.ai/docs/en/guides/models/audio"
+quote = "stepaudio-3-realtime Full-duplex voice interaction with adaptive reasoning Audio or text → Audio + text StepAudio 3 Realtime"
+value = { always = true }
+
+[[claims]]
+models = ["stepaudio-3-realtime"]
+field = "interruption"
+source = "https://platform.stepfun.ai/docs/en/guides/models/stepaudio-3-realtime"
+quote = "Supports natural interruption, backchannel recognition, and turn-taking coordination: the user and the model can speak at the same time"
+value = { always = true }
+
+[[claims]]
+models = ["stepaudio-3-realtime"]
+field = "turnDetection"
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+quote = "Currently supports server_vad; enables server-side VAD when set."
+value = { field = { path = "session.turn_detection" } }
+
+[[claims]]
+models = ["stepaudio-3-realtime"]
+field = "tools"
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+quote = "The list of functions available for tool calling."
+value = { field = { path = "session.tools" } }
+
+[[claims]]
+models = ["stepaudio-3-realtime"]
+field = "instructions"
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+quote = "Default system instructions (i.e. the system message) prepended before the model call."
+value = { field = { path = "session.instructions" } }
+
+[[claims]]
+models = ["stepaudio-3-realtime"]
+field = "voice"
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+quote = "The voice used for generation. See Voices for the available system voices and how to use a cloned voice."
+value = { field = { path = "session.voice" } }
+
+[[claims]]
+models = ["stepaudio-3-realtime"]
+field = "voiceCloning"
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+quote = "For new live conversations, connect with stepaudio-3-realtime. To use a cloned voice, set voice to a voice ID supported by the session model."
+value = {}
+
+[[claims]]
+models = ["step-audio-r1.1"]
+field = "fullDuplex"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+documented = false
+
+[[claims]]
+models = ["step-audio-r1.1"]
+field = "interruption"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+documented = false
+
+[[claims]]
+models = ["step-audio-r1.1"]
+field = "turnDetection"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+documented = false
+
+[[claims]]
+models = ["step-audio-r1.1"]
+field = "instructions"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+documented = false
+
+[[claims]]
+models = ["step-audio-r1.1"]
+field = "voice"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+documented = false
+
+[[claims]]
+models = ["step-audio-r1.1"]
+field = "voiceCloning"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+documented = false
+
+[[claims]]
+models = ["step-audio-r1.1"]
+field = "language"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+documented = false
+
+[[claims]]
+models = ["step-audio-r1.1"]
+field = "inputTranscript"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+documented = false
+
+[[claims]]
+models = ["step-audio-r1.1"]
+field = "outputTranscript"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+documented = false
+
+[[claims]]
+models = ["step-audio-r1.1"]
+field = "imageInput"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+documented = false
+
+[[claims]]
+models = ["step-audio-r1.1"]
+field = "translation"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+documented = false
+
+[[claims]]
+models = ["step-audio-r1.1"]
+field = "webrtc"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+documented = false
+
+[[claims]]
+models = ["step-audio-r1.1"]
+field = "sip"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+documented = false
+
+[[claims]]
+models = ["step-audio-r1.1"]
+field = "sessionResume"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-realtime"]
+field = "language"
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-realtime"]
+field = "inputTranscript"
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+quote = "Input audio transcription completed (conversation.item.input_audio_transcription.completed)"
+value = {}
+
+[[claims]]
+models = ["stepaudio-3-realtime"]
+field = "outputTranscript"
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+quote = "Streams the text transcript of the model’s audio output."
+value = {}
+
+[[claims]]
+models = ["stepaudio-3-realtime"]
+field = "imageInput"
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+quote = "Enables real-time voice conversation. It accepts audio and text input and produces streaming audio (with a matching text transcript) as output, over a single WebSocket connection."
+value = { supported = false }
+
+[[claims]]
+models = ["stepaudio-3-realtime"]
+field = "reasoning"
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-realtime"]
+field = "translation"
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-realtime"]
+field = "webrtc"
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-realtime"]
+field = "sip"
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-realtime"]
+field = "sessionResume"
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-realtime"]
+field = "languageCount"
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+quote = "Real-time voice conversation supports Chinese and English only; other languages are not available on this endpoint."
+value = { count = 2 }
+
+[[claims]]
+models = ["stepaudio-3-realtime"]
+field = "released"
+source = "https://platform.stepfun.ai/docs/en/announcements/stepaudio-3-release"
+quote = "StepAudio 3 Realtime, Chat, Gen, and Music became generally available on December 18, 2026 (UTC+8)."
+value = "2026-12-18"
+
+[[claims]]
+models = ["stepaudio-2.5-tts"]
+field = "price"
+source = "https://platform.stepfun.ai/docs/en/guides/pricing/details"
+quote = "stepaudio-2.5-tts $85.00 / 1M characters"
+value = { amount = 85, unit = "million_characters" }
+replaces = true
+
+[[claims]]
+models = ["stepaudio-3-tts"]
+field = "price"
+source = "https://platform.stepfun.ai/docs/en/guides/pricing/details"
+quote = "stepaudio-3-tts Text-to-speech $14.00 / 1M billable input text characters"
+value = { amount = 14, unit = "million_characters" }
+replaces = true
+
+[[claims]]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
+field = "languageCount"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+quote = "Target language; defaults to English when omitted. Supported values: zh, en, ja, ko, fr, es. Japanese, Korean, French, and Spanish are in preview."
+value = { count = 6 }
+
+[[claims]]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
+field = "voice"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+quote = "The voice to use for generation. Supports both official voices and custom cloned voices."
+value = { field = { path = "voice" } }
+
+[[claims]]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
+field = "language"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+quote = "Target language; defaults to English when omitted. Supported values: zh, en, ja, ko, fr, es. Japanese, Korean, French, and Spanish are in preview."
+value = { field = { path = "language" }, values = ["zh", "en", "ja", "ko", "fr", "es"] }
+
+[[claims]]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
+field = "speed"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+quote = "The speed of the generated audio. Range: 0.5 to 2.0. Default: 1.0. 0.5 means half speed."
+value = { field = { path = "speed" }, limits = { min = 0.5, max = 2.0 } }
+
+[[claims]]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
+field = "instructions"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+quote = "Global natural-language guidance for the stepaudio-2.5-tts and stepaudio-3-tts models. Used to set the overall emotional tone, character persona, etc. for the entire audio."
+value = { field = { path = "instruction" } }
+
+[[claims]]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
+field = "emotion"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+quote = "When using stepaudio-2.5-tts or stepaudio-3-tts, content inside parentheses () will be treated as instructions and will not be spoken."
+value = { field = { syntax = "(excited) text" } }
+
+[[claims]]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
+field = "voiceCloning"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+quote = "The voice to use for generation. Supports both official voices and custom cloned voices."
+value = {}
+
+[[claims]]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
+field = "timestamps"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-tts"]
+field = "stream"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/ws-audio"
+quote = "For pay-as-you-go requests, use stepaudio-3-tts."
+value = {}
+
+[[claims]]
+models = ["stepaudio-2.5-tts"]
+field = "stream"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/ws-audio"
+quote = "The API also supports stepaudio-2.5-tts."
+value = {}
+
+[[claims]]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
+field = "outputFormat"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+quote = "The audio format for the returned output. Supported formats: wav, mp3, flac, opus, pcm. Default: mp3."
+value = { field = { path = "response_format" }, values = ["wav", "mp3", "flac", "opus", "pcm"] }
+
+[[claims]]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
+field = "sampleRate"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+quote = "The sampling rate. Supports 8000, 16000, 22050, 24000, 48000. Default: 24000."
+value = { field = { path = "sample_rate" }, values = ["8000", "16000", "22050", "24000", "48000"] }
+
+[[claims]]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
+field = "seed"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
+field = "pronunciation"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+quote = "Defines a pronunciation rule to annotate or override the reading of specific characters or symbols."
+value = { field = { path = "pronunciation_map" } }
+
+[[claims]]
+models = ["stepaudio-3-tts"]
+field = "voiceDesign"
+source = "https://platform.stepfun.ai/docs/en/guides/pricing/details"
+quote = "stepaudio-3-tts Voice design $1.50 / voice Creates a new voice from a text description."
+value = {}
+
+[[claims]]
+models = ["stepaudio-2.5-tts"]
+field = "voiceDesign"
+source = "https://platform.stepfun.ai/docs/en/guides/pricing/details"
+quote = "stepaudio-2.5-tts Voice cloning, voice design $1.50 / voice"
+value = {}
+
+[[claims]]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
+field = "multiSpeaker"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
+field = "streamInput"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/ws-audio"
+quote = "Send Text tts.text.delta tts.response.audio.delta Sends text increments. The corresponding audio delta is returned and can be played immediately."
+value = {}
+
+[[claims]]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
+field = "ssml"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+documented = false

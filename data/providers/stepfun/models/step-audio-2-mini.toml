@@ -14,3 +14,18 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 2
 codes = ["en", "zh"]
 source = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+
+[undocumented]
+fullDuplex = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+interruption = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+turnDetection = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+instructions = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+voice = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+voiceCloning = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+language = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+inputTranscript = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+outputTranscript = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+imageInput = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+webrtc = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+sip = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
+sessionResume = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
