@@ -26,6 +26,11 @@ const strip = (html: string) => html
   .replace(/<[^>]{0,2000}>/g, " ")
   .replace(/&(lt|gt|quot|apos|nbsp|amp);/g, (_, name: string) => ENTITIES[name]!)
   .replace(/&#(\d+);/g, (_, code: string) => String.fromCodePoint(Number(code)));
+const EMBEDDED = /"MDContent":("(?:\\.|[^"\\])+")/;
+const unwrap = (page: string): string => {
+  const markdown = EMBEDDED.exec(page)?.[1];
+  return markdown ? JSON.parse(markdown) : page;
+};
 const plain = (html: string) => letters(strip(html));
 
 const factKey = (field: string) => (field in FACTS ? FACTS[field as keyof typeof FACTS] : undefined);
@@ -37,13 +42,13 @@ const answered = (model: Pick<ModelInput, "features" | "price" | "languages" | "
 const pages = new Map<string, Promise<string>>();
 async function read(url: string): Promise<string> {
   const file = Bun.file(path.join(CACHE, "pages", Bun.hash(url).toString(16)));
-  if (await file.exists()) return file.text();
+  if (await file.exists()) return unwrap(await file.text());
   const response = await fetch(url, { signal: AbortSignal.timeout(30_000), headers: { "user-agent": "Mozilla/5.0" } });
   if (!response.ok) throw new Error(`${url}: ${response.status}`);
   const text = await response.text();
   if (text.length < 10_000 && /captcha/i.test(text)) throw new Error(`${url}: the site asks for a CAPTCHA`);
   await Bun.write(file, text);
-  return text;
+  return unwrap(text);
 }
 function page(url: string): Promise<string> {
   const known = pages.get(url) ?? read(url).then((text) => plain(text) + letters(text));
