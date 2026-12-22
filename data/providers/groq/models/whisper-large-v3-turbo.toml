@@ -17,6 +17,27 @@ source = "pricing"
 [limits]
 fileSize = "25 MB free, 100 MB on the developer plan"
 
+[languages]
+count = 99
+atLeast = true
+source = "https://console.groq.com/docs/model/whisper-large-v3-turbo"
+
+[undocumented]
+diarize = "https://console.groq.com/docs/speech-to-text"
+numSpeakers = "https://console.groq.com/docs/speech-to-text"
+diarizationThreshold = "https://console.groq.com/docs/speech-to-text"
+noVerbatim = "https://console.groq.com/docs/speech-to-text"
+tagAudioEvents = "https://console.groq.com/docs/speech-to-text"
+entityDetection = "https://console.groq.com/docs/speech-to-text"
+entityRedaction = "https://console.groq.com/docs/speech-to-text"
+entityRedactionMode = "https://console.groq.com/docs/speech-to-text"
+numbersFormat = "https://console.groq.com/docs/speech-to-text"
+languageDetection = "https://console.groq.com/docs/speech-to-text"
+codeSwitching = "https://console.groq.com/docs/speech-to-text"
+interimResults = "https://console.groq.com/docs/speech-to-text"
+turnDetection = "https://console.groq.com/docs/speech-to-text"
+languages = "https://console.groq.com/docs/speech-to-text"
+
 [features.language]
 source = "stt"
 
@@ -27,3 +48,19 @@ limits = { tokens = 224 }
 [features.timestampGranularities]
 source = "stt"
 values = ["word", "segment"]
+
+[features.keyterms]
+field = { path = "prompt" }
+source = "https://console.groq.com/docs/speech-to-text"
+
+[features.useMultiChannel]
+supported = false
+source = "https://console.groq.com/docs/speech-to-text"
+
+[features.confidence]
+field = { path = "response_format", whenTrue = "verbose_json" }
+source = "https://console.groq.com/docs/speech-to-text"
+
+[features.translation]
+supported = false
+source = "https://console.groq.com/docs/speech-to-text"

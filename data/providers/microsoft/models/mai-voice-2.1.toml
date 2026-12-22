@@ -28,3 +28,7 @@ note = "Gated access."
 [features.ssml]
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
 field = { syntax = "<speak>…</speak>" }
+
+[features.voice]
+field = { syntax = "<voice name=\"en-US-Harper:MAI-Voice-2.1\">" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"

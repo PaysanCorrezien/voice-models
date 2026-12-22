@@ -20,6 +20,14 @@ unit = "minute"
 source = "pricing"
 note = "Promotional price; the list price is $0.0077 per minute."
 
+[undocumented]
+prompt = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+numSpeakers = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+diarizationThreshold = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+tagAudioEvents = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+entityRedactionMode = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+translation = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+
 [features.language]
 source = "models"
 
@@ -55,3 +63,23 @@ source = "streaming"
 [features.interimResults]
 field = { path = "interim_results" }
 source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+
+[features.languages]
+supported = false
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+
+[features.codeSwitching]
+supported = false
+source = "https://developers.deepgram.com/docs/nova-3-language-prompting"
+
+[features.confidence]
+always = true
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+
+[features.turnDetection]
+field = { path = "endpointing" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+
+[features.languageDetection]
+supported = false
+source = "https://developers.deepgram.com/docs/language-detection"

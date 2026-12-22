@@ -15,6 +15,22 @@ count = 51
 codes = ["en", "zh", "es", "pt", "de", "ja", "ko", "fr", "ru", "id", "sv", "it", "he", "nl", "pl", "no", "tr", "th", "ar", "hu", "ca", "cs", "da", "fa", "af", "hi", "fi", "et", "aa", "el", "ro", "vi", "bg", "is", "sl", "sk", "lt", "sw", "uk", "kl", "lv", "hr", "ne", "sr", "tl", "yi", "ms", "ur", "mn", "hy", "jv"]
 source = "https://huggingface.co/microsoft/VibeVoice-ASR"
 
+[undocumented]
+numSpeakers = "https://huggingface.co/microsoft/VibeVoice-ASR"
+diarizationThreshold = "https://huggingface.co/microsoft/VibeVoice-ASR"
+noVerbatim = "https://huggingface.co/microsoft/VibeVoice-ASR"
+tagAudioEvents = "https://huggingface.co/microsoft/VibeVoice-ASR"
+entityDetection = "https://huggingface.co/microsoft/VibeVoice-ASR"
+entityRedaction = "https://huggingface.co/microsoft/VibeVoice-ASR"
+entityRedactionMode = "https://huggingface.co/microsoft/VibeVoice-ASR"
+useMultiChannel = "https://huggingface.co/microsoft/VibeVoice-ASR"
+numbersFormat = "https://huggingface.co/microsoft/VibeVoice-ASR"
+confidence = "https://huggingface.co/microsoft/VibeVoice-ASR"
+translation = "https://huggingface.co/microsoft/VibeVoice-ASR"
+turnDetection = "https://huggingface.co/microsoft/VibeVoice-ASR"
+interimResults = "https://huggingface.co/microsoft/VibeVoice-ASR"
+languages = "https://huggingface.co/microsoft/VibeVoice-ASR"
+
 [features.keyterms]
 source = "https://huggingface.co/microsoft/VibeVoice-ASR/raw/main/README.md"
 
@@ -30,3 +46,15 @@ values = ["segment"]
 [features.codeSwitching]
 source = "https://huggingface.co/microsoft/VibeVoice-ASR/raw/main/README.md"
 always = true
+
+[features.language]
+supported = false
+source = "https://huggingface.co/microsoft/VibeVoice-ASR"
+
+[features.languageDetection]
+always = true
+source = "https://huggingface.co/microsoft/VibeVoice-ASR"
+
+[features.prompt]
+note = "Background information goes in the hotwords input."
+source = "https://huggingface.co/microsoft/VibeVoice-ASR"

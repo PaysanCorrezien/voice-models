@@ -16,6 +16,17 @@ source = "pricing"
 [limits]
 fileSize = "25 MB"
 
+[undocumented]
+numSpeakers = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+diarizationThreshold = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+tagAudioEvents = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+entityDetection = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+entityRedaction = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+entityRedactionMode = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+useMultiChannel = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+numbersFormat = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+codeSwitching = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+
 [features.languages]
 source = "stt"
 
@@ -24,3 +35,27 @@ source = "stt"
 
 [features.prompt]
 source = "stt"
+
+[features.diarize]
+supported = false
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+
+[features.languageDetection]
+always = true
+source = "https://developers.openai.com/api/docs/guides/realtime-transcription"
+
+[features.confidence]
+field = { path = "include" }
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+
+[features.translation]
+supported = false
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/translations/methods/create/index.md"
+
+[features.language]
+supported = false
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+
+[features.timestampGranularities]
+supported = false
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"

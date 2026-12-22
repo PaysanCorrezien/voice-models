@@ -13,6 +13,15 @@ amount = 0.017
 unit = "minute"
 source = "pricing"
 
+[undocumented]
+tagAudioEvents = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
+entityDetection = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
+entityRedaction = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
+entityRedactionMode = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
+useMultiChannel = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
+numbersFormat = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
+codeSwitching = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
+
 [features.languages]
 source = "realtime"
 field = { path = "session.audio.input.transcription.languages" }
@@ -24,3 +33,35 @@ field = { path = "session.audio.input.transcription.keywords" }
 [features.prompt]
 source = "realtime"
 field = { path = "session.audio.input.transcription.prompt" }
+
+[features.diarize]
+supported = false
+source = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
+
+[features.timestampGranularities]
+supported = false
+source = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
+
+[features.languageDetection]
+supported = false
+source = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
+
+[features.confidence]
+supported = false
+source = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
+
+[features.translation]
+supported = false
+source = "https://developers.openai.com/api/docs/models/gpt-live-transcribe.md"
+
+[features.interimResults]
+always = true
+source = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
+
+[features.turnDetection]
+supported = false
+source = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
+
+[features.language]
+supported = false
+source = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"

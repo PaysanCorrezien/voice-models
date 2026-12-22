@@ -15,5 +15,38 @@ source = "pricing"
 [limits]
 fileSize = "25 MB"
 
+[undocumented]
+languages = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+keyterms = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+numSpeakers = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+diarizationThreshold = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+tagAudioEvents = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+entityDetection = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+entityRedaction = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+entityRedactionMode = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+useMultiChannel = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+numbersFormat = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+codeSwitching = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+
 [features.diarize]
 source = "stt"
+
+[features.timestampGranularities]
+supported = false
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+
+[features.confidence]
+supported = false
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+
+[features.translation]
+supported = false
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/translations/methods/create/index.md"
+
+[features.language]
+field = { path = "language" }
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+
+[features.prompt]
+supported = false
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"

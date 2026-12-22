@@ -1,0 +1,127 @@
+provider = "groq"
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "languageCount"
+source = "https://console.groq.com/docs/model/whisper-large-v3-turbo"
+quote = "Multilingual support: 99+ languages"
+value = { count = 99, atLeast = true }
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "keyterms"
+source = "https://console.groq.com/docs/speech-to-text"
+quote = "Prompt to guide the model's style or specify how to spell unfamiliar words. (limited to 224 tokens)"
+value = { field = { path = "prompt" } }
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "diarize"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "numSpeakers"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "diarizationThreshold"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "noVerbatim"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "tagAudioEvents"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "entityDetection"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "entityRedaction"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "entityRedactionMode"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "useMultiChannel"
+source = "https://console.groq.com/docs/speech-to-text"
+quote = "Only the first track will be transcribed for files with multiple audio tracks."
+value = { supported = false }
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "numbersFormat"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "languageDetection"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "codeSwitching"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "confidence"
+source = "https://console.groq.com/docs/speech-to-text"
+quote = "avg_logprob (Average Log Probability): -0.097569615 in our example indicates very high confidence."
+value = { field = { path = "response_format", whenTrue = "verbose_json" } }
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "translation"
+source = "https://console.groq.com/docs/speech-to-text"
+quote = "whisper-large-v3-turbo $0.04 Multilingual Yes No 216 12%"
+value = { supported = false }
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "interimResults"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "turnDetection"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "languages"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "translation"
+source = "https://console.groq.com/docs/speech-to-text"
+quote = "Translate audio to English text"
+value = { note = "Separate /audio/translations endpoint. English only." }

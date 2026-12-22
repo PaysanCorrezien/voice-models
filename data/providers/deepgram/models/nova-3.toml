@@ -20,6 +20,14 @@ amount = 0.0043
 unit = "minute"
 source = "pricing"
 
+[undocumented]
+prompt = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+numSpeakers = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+diarizationThreshold = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+tagAudioEvents = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+entityRedactionMode = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+translation = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+
 [features.language]
 source = "models"
 
@@ -51,3 +59,31 @@ source = "prerecorded"
 
 [features.numbersFormat]
 source = "prerecorded"
+
+[features.languages]
+supported = false
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+
+[features.codeSwitching]
+supported = false
+source = "https://developers.deepgram.com/docs/nova-3-language-prompting"
+
+[features.confidence]
+always = true
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+
+[features.interimResults]
+supported = false
+source = "https://developers.deepgram.com/developer-tools/cli/speech-to-text"
+
+[features.turnDetection]
+supported = false
+source = "https://developers.deepgram.com/docs/models-languages-overview"
+
+[features.noVerbatim]
+field = { path = "filler_words", as = "inverted" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+
+[features.languageDetection]
+field = { path = "detect_language" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"

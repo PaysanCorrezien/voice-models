@@ -15,6 +15,42 @@ count = 14
 codes = ["ar", "de", "el", "en", "es", "fr", "it", "ja", "ko", "nl", "pl", "pt", "vi", "zh"]
 source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
 
+[undocumented]
+keyterms = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+prompt = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+numSpeakers = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+diarizationThreshold = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+tagAudioEvents = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+entityDetection = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+entityRedaction = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+entityRedactionMode = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+numbersFormat = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+confidence = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+translation = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+interimResults = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+turnDetection = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+languages = "https://docs.cohere.com/reference/create-audio-transcription"
+
 [features.noVerbatim]
 supported = false
 source = "https://docs.cohere.com/reference/create-audio-transcription"
+
+[features.language]
+field = { path = "language" }
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+
+[features.diarize]
+supported = false
+source = "https://docs.cohere.com/docs/transcribe"
+
+[features.timestampGranularities]
+supported = false
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+
+[features.useMultiChannel]
+supported = false
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+
+[features.languageDetection]
+supported = false
+source = "https://docs.cohere.com/docs/transcribe"

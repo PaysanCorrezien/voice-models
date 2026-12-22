@@ -20,6 +20,17 @@ amount = 0.09
 unit = "hour"
 source = "https://openrouter.ai/cohere/transcribe-2"
 
+[undocumented]
+numSpeakers = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+diarizationThreshold = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+tagAudioEvents = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+entityDetection = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+entityRedaction = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+entityRedactionMode = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+numbersFormat = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+confidence = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+languages = "https://docs.cohere.com/reference/create-audio-transcription"
+
 [features.language]
 source = "https://docs.cohere.com/v2/changelog.md"
 
@@ -56,3 +67,11 @@ source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/READM
 field = { path = "transcript_mode" }
 values = ["verbatim", "clean"]
 source = "https://docs.cohere.com/reference/create-audio-transcription"
+
+[features.translation]
+supported = false
+source = "https://docs.cohere.com/docs/transcribe"
+
+[features.interimResults]
+supported = false
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"

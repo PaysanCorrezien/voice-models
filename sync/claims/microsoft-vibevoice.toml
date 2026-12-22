@@ -1,0 +1,210 @@
+provider = "microsoft"
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "language"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR"
+quote = "It supports over 50 languages, requires no explicit language setting, and natively handles code-switching within and across utterances."
+value = { supported = false }
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "prompt"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "numSpeakers"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "numSpeakers"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "timestampGranularities"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "noVerbatim"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "noVerbatim"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "entityDetection"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "entityDetection"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "entityRedaction"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "entityRedaction"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "useMultiChannel"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "useMultiChannel"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "numbersFormat"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "numbersFormat"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "languageDetection"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "codeSwitching"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "confidence"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "confidence"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "translation"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "translation"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "turnDetection"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "interimResults"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "languageDetection"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR"
+quote = "It supports over 50 languages, requires no explicit language setting, and natively handles code-switching within and across utterances."
+value = { always = true }
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "languages"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "prompt"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR"
+quote = "Users can provide customized hotwords (e.g., specific names, technical terms, or background info) to guide the recognition process"
+value = { note = "Background information goes in the hotwords input." }
+
+[[claims]]
+models = ["mai-voice-2.1"]
+field = "voice"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
+quote = "Use this voice name for MAI-Voice-2.1:"
+value = { field = { syntax = "<voice name=\"en-US-Harper:MAI-Voice-2.1\">" } }
+
+[[claims]]
+models = ["mai-voice-2.1-flash"]
+field = "voice"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
+quote = "Use this voice name for MAI-Voice-2.1-Flash:"
+value = { field = { syntax = "<voice name=\"en-US-Harper:MAI-Voice-2.1-Flash\">" } }

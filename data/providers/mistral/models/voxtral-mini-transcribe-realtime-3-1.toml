@@ -16,6 +16,19 @@ amount = 0.008
 unit = "minute"
 source = "pricing"
 
+[undocumented]
+diarizationThreshold = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+noVerbatim = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+tagAudioEvents = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+entityDetection = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+entityRedaction = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+entityRedactionMode = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+useMultiChannel = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+numbersFormat = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+codeSwitching = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+confidence = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+translation = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+
 [features.language]
 source = "realtime"
 field = { path = "session.language" }
@@ -33,3 +46,21 @@ source = "https://docs.mistral.ai/llms/models/voxtral-mini-transcribe-realtime-3
 
 [features.languages]
 source = "https://docs.mistral.ai/llms/models/voxtral-mini-transcribe-realtime-3-1/llms.txt"
+
+[features.languageDetection]
+always = true
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+
+[features.interimResults]
+always = true
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+
+[features.timestampGranularities]
+values = ["segment"]
+note = "Segments with start and end times are sent when diarize is on."
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+
+[features.prompt]
+field = { path = "session.context_bias", as = "list" }
+note = "Sent as one more context_bias entry."
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/bias-context-and-vocabulary"

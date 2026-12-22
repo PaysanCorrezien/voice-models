@@ -7,9 +7,66 @@ checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/mistral"
 released = "2026-10-20"
 openWeights = false
-synced = ["model", "openWeights", "price"]
+synced = ["model", "openWeights"]
 
 [price]
-amount = 0.48
-unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/mistral"
+amount = 0.008
+unit = "minute"
+source = "https://docs.mistral.ai/inference/pricing"
+
+[languages]
+count = 40
+atLeast = true
+source = "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-0"
+
+[undocumented]
+diarizationThreshold = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+noVerbatim = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+tagAudioEvents = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+entityDetection = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+entityRedaction = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+entityRedactionMode = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+useMultiChannel = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+numbersFormat = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+codeSwitching = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+confidence = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+translation = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+
+[features.language]
+field = { path = "session.language" }
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+
+[features.languages]
+field = { path = "session.languages", as = "list" }
+limits = { languages = 5 }
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+
+[features.keyterms]
+field = { path = "session.context_bias", as = "list" }
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+
+[features.diarize]
+field = { path = "session.diarize" }
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+
+[features.timestampGranularities]
+values = ["segment"]
+note = "Segments with start and end times are sent when diarize is on."
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+
+[features.turnDetection]
+field = { path = "session.turn_detection" }
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+
+[features.interimResults]
+always = true
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+
+[features.languageDetection]
+always = true
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+
+[features.prompt]
+field = { path = "session.context_bias", as = "list" }
+note = "Sent as one more context_bias entry."
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/bias-context-and-vocabulary"

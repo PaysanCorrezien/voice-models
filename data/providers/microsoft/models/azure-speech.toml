@@ -14,6 +14,15 @@ unit = "hour"
 note = "Fast transcription. Batch transcription is $0.18 per hour."
 source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
 
+[undocumented]
+diarizationThreshold = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+tagAudioEvents = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+entityDetection = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+entityRedaction = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+entityRedactionMode = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+interimResults = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+turnDetection = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+
 [features.diarize]
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
 field = { path = "definition.diarization.enabled" }
@@ -53,3 +62,19 @@ source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm
 [features.prompt]
 supported = false
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+
+[features.languages]
+field = { path = "locales", as = "list" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+
+[features.noVerbatim]
+always = true
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/display-text-format"
+
+[features.numbersFormat]
+always = true
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/display-text-format"
+
+[features.codeSwitching]
+note = "Leave out locales to use the multilingual model."
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"

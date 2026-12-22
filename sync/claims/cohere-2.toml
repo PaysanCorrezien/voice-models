@@ -1,0 +1,238 @@
+provider = "cohere"
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "language"
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+quote = "The language of the input audio, supplied in [ISO-639-1](https://en.wikipedia.org/wiki/List_of_ISO_639_Language_codes) format."
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "diarize"
+source = "https://docs.cohere.com/docs/transcribe"
+quote = "Timestamps and speaker diarization : The model doesn’t support either of these."
+value = { supported = false }
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "keyterms"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "prompt"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "numSpeakers"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano"]
+field = "numSpeakers"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+documented = false
+
+[[claims]]
+models = ["transcribe-2"]
+field = "numSpeakers"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+documented = false
+
+[[claims]]
+models = ["transcribe-2"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "timestampGranularities"
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+quote = "Only supported by `cohere-transcribe-2.0`, `cohere-transcribe-2.0-nano`, and newer models."
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-2-nano", "transcribe-2"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "entityDetection"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano"]
+field = "entityDetection"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+documented = false
+
+[[claims]]
+models = ["transcribe-2"]
+field = "entityDetection"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "entityRedaction"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano"]
+field = "entityRedaction"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+documented = false
+
+[[claims]]
+models = ["transcribe-2"]
+field = "entityRedaction"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+documented = false
+
+[[claims]]
+models = ["transcribe-2"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano"]
+field = "useMultiChannel"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+quote = "Files and URLs are resampled to 16 kHz when loaded, and multi-channel audio is averaged to mono."
+value = { supported = false }
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "useMultiChannel"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+quote = "multi-channel (stereo) inputs are averaged to produce a single channel signal."
+value = { supported = false }
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "numbersFormat"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano"]
+field = "numbersFormat"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+documented = false
+
+[[claims]]
+models = ["transcribe-2"]
+field = "numbersFormat"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "languageDetection"
+source = "https://docs.cohere.com/docs/transcribe"
+quote = "It doesn’t detect the language automatically."
+value = { supported = false }
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "confidence"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano"]
+field = "confidence"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+documented = false
+
+[[claims]]
+models = ["transcribe-2"]
+field = "confidence"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano", "transcribe-2"]
+field = "translation"
+source = "https://docs.cohere.com/docs/transcribe"
+quote = "Speech translation : The models transcribe audio in its spoken language and don’t translate it."
+value = { supported = false }
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "translation"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "interimResults"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "turnDetection"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026", "transcribe-2", "transcribe-2-nano"]
+field = "languages"
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+documented = false
+
+[[claims]]
+models = ["transcribe-2"]
+field = "interimResults"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+quote = "No native streaming."
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-2-nano"]
+field = "interimResults"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+quote = "No native streaming."
+value = { supported = false }

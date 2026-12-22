@@ -17,6 +17,15 @@ count = 100
 atLeast = true
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
 
+[undocumented]
+diarizationThreshold = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+tagAudioEvents = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+entityDetection = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+entityRedaction = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+entityRedactionMode = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+interimResults = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+turnDetection = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+
 [features.language]
 field = { path = "locales", as = "first" }
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
@@ -50,4 +59,17 @@ source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
 
 [features.translation]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+
+[features.languages]
+field = { path = "locales", as = "list" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+
+[features.numSpeakers]
+field = { path = "diarization.maxSpeakers" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+
+[features.noVerbatim]
+field = { syntax = "enhancedMode.prompt" }
+note = "Filler words are kept only when the prompt asks for verbatim text."
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"

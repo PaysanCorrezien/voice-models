@@ -1,0 +1,220 @@
+provider = "microsoft"
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "languages"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+quote = "The locales field is optional. Azure LLM Speech is multilingual and automatically detects the languages in your audio when you omit this field."
+value = { field = { path = "locales", as = "list" } }
+
+[[claims]]
+models = ["azure-speech"]
+field = "languages"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+quote = "Set the optional (but recommended) locales property that should match the expected locale of the audio data to transcribe."
+value = { field = { path = "locales", as = "list" } }
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "numSpeakers"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+quote = "\"maxSpeakers\": 2,"
+value = { field = { path = "diarization.maxSpeakers" } }
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "numSpeakers"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-started-stt-diarization"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "diarizationThreshold"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech"]
+field = "diarizationThreshold"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+documented = false
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "diarizationThreshold"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "noVerbatim"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+quote = "To enforce verbatim transcription include: Transcribe verbatim, including all filler words and disfluencies."
+value = { field = { syntax = "enhancedMode.prompt" }, note = "Filler words are kept only when the prompt asks for verbatim text." }
+
+[[claims]]
+models = ["azure-speech-realtime", "azure-speech"]
+field = "noVerbatim"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/display-text-format"
+quote = "Speech to text can recognize such disfluencies and remove them from the display text."
+value = { always = true }
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "tagAudioEvents"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "tagAudioEvents"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech"]
+field = "tagAudioEvents"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "entityDetection"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "entityDetection"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech"]
+field = "entityDetection"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "entityRedaction"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "entityRedaction"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech"]
+field = "entityRedaction"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "entityRedactionMode"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "entityRedactionMode"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech"]
+field = "entityRedactionMode"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+documented = false
+
+[[claims]]
+models = ["azure-speech", "azure-speech-realtime"]
+field = "numbersFormat"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/display-text-format"
+quote = "The speech to text service completes this process and it's not configurable."
+value = { always = true }
+
+[[claims]]
+models = ["azure-llm-speech", "azure-speech"]
+field = "interimResults"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech", "azure-speech"]
+field = "turnDetection"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+documented = false
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "turnDetection"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+quote = "The end of a single utterance is determined by listening for silence at the end or until a maximum of 15 seconds of audio is processed."
+value = { always = true }
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "language"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+quote = "speech_recognition_language is a parameter that takes a string as an argument."
+value = { field = { path = "speech_recognition_language" } }
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "keyterms"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/captioning-concepts"
+quote = "A phrase list is a list of words or phrases that you provide right before starting speech recognition."
+value = { field = { syntax = "Speech SDK PhraseListGrammar" } }
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "prompt"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "diarize"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-started-stt-diarization"
+quote = "The speaker information is included in the result in the speaker ID field."
+value = {}
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "timestampGranularities"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-speech-recognition-results"
+quote = "You must set speechConfig.RequestWordLevelTimestamps() to get word-level timestamps."
+value = { values = ["segment", "word"], field = { syntax = "speechConfig.RequestWordLevelTimestamps()" } }
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "useMultiChannel"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-to-text"
+quote = "Real-time speech to text can transcribe up to two audio channels independently and tag each result with its source channel."
+value = {}
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "confidence"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-speech-recognition-results"
+quote = "bestResults.Confidence, bestResults.Text, bestResults.LexicalForm, bestResults.NormalizedForm, bestResults.MaskedNormalizedForm));"
+value = { always = true }
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "translation"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-translation"
+quote = "In this article, you learn about the benefits and capabilities of translation with Azure Speech in Foundry Tools."
+value = { note = "Uses the Speech SDK translation recognizer." }
+
+[[claims]]
+models = ["azure-speech"]
+field = "codeSwitching"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+quote = "If your audio contains multi-lingual contents that you want to transcribe continuously and accurately, you can use the latest multi-lingual speech transcription model without specifying the locale codes."
+value = { note = "Leave out locales to use the multilingual model." }

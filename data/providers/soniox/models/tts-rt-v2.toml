@@ -21,6 +21,14 @@ source = "pricing"
 estimated = true
 official = "$4 per 1M text tokens in, $21.50 per 1M audio tokens out"
 
+[undocumented]
+instructions = "https://docs.soniox.com/api-reference/tts/websocket-api"
+seed = "https://docs.soniox.com/api-reference/tts/websocket-api"
+voiceDesign = "https://docs.soniox.com/api-reference/tts/websocket-api"
+multiSpeaker = "https://docs.soniox.com/api-reference/tts/websocket-api"
+ssml = "https://docs.soniox.com/api-reference/tts/websocket-api"
+pronunciation = "https://docs.soniox.com/api-reference/tts/websocket-api"
+
 [features.voice]
 source = "voices"
 example = "Adrian"
@@ -51,3 +59,7 @@ values = ["wav", "flac", "mp3", "opus", "aac", "pcm_s16le", "pcm_f32le", "pcm_mu
 
 [features.sampleRate]
 source = "formats"
+
+[features.streamInput]
+always = true
+source = "https://docs.soniox.com/api-reference/tts/websocket-api"

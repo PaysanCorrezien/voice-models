@@ -1,0 +1,178 @@
+provider = "deepgram"
+
+[[claims]]
+models = ["nova-3-multilingual-streaming", "nova-3-multilingual"]
+field = "language"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+quote = "Defaults to en"
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["nova-3-multilingual-streaming", "nova-3-multilingual"]
+field = "languages"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+quote = "Biases language detection toward one or more languages on Nova-3 multilingual (model=nova-3&language=multi); ignored with any other language."
+value = { field = { path = "language_hint" } }
+
+[[claims]]
+models = ["nova-3-streaming", "nova-3"]
+field = "languages"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+quote = "Biases language detection toward one or more languages on Nova-3 multilingual (model=nova-3&language=multi); ignored with any other language."
+value = { supported = false }
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3"]
+field = "prompt"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual-streaming", "nova-3-streaming"]
+field = "prompt"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3"]
+field = "numSpeakers"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual-streaming", "nova-3-streaming"]
+field = "numSpeakers"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3"]
+field = "diarizationThreshold"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual-streaming", "nova-3-streaming"]
+field = "diarizationThreshold"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3"]
+field = "tagAudioEvents"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual-streaming", "nova-3-streaming"]
+field = "tagAudioEvents"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3"]
+field = "entityRedactionMode"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual-streaming", "nova-3-streaming"]
+field = "entityRedactionMode"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual-streaming", "nova-3-multilingual"]
+field = "codeSwitching"
+source = "https://developers.deepgram.com/docs/nova-3-language-prompting"
+quote = "Nova-3 multilingual handles mid-sentence language switches natively."
+value = { always = true }
+
+[[claims]]
+models = ["nova-3-streaming", "nova-3"]
+field = "codeSwitching"
+source = "https://developers.deepgram.com/docs/nova-3-language-prompting"
+quote = "Nova-3 multilingual handles mid-sentence language switches natively."
+value = { supported = false }
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3"]
+field = "confidence"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+quote = "\"confidence\": 0.99"
+value = { always = true }
+
+[[claims]]
+models = ["nova-3-multilingual-streaming", "nova-3-streaming"]
+field = "confidence"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+quote = "\"confidence\": 0.99"
+value = { always = true }
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3"]
+field = "translation"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual-streaming", "nova-3-streaming"]
+field = "translation"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual-streaming"]
+field = "interimResults"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+quote = "interim_results enum Optional Defaults to false"
+value = { field = { path = "interim_results" } }
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3"]
+field = "interimResults"
+source = "https://developers.deepgram.com/developer-tools/cli/speech-to-text"
+quote = "--interim applies to live streaming only."
+value = { supported = false }
+
+[[claims]]
+models = ["nova-3-multilingual-streaming", "nova-3-streaming"]
+field = "turnDetection"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+quote = "Indicates how long Deepgram will wait to detect whether a speaker has finished speaking or pauses for a significant period of time."
+value = { field = { path = "endpointing" } }
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3"]
+field = "turnDetection"
+source = "https://developers.deepgram.com/docs/models-languages-overview"
+quote = "Our highest-performing general-purpose ASR (no turn detection)."
+value = { supported = false }
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3"]
+field = "noVerbatim"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+quote = "Filler Words can help transcribe interruptions in your audio, like \"uh\" and \"um\""
+value = { field = { path = "filler_words", as = "inverted" } }
+
+[[claims]]
+models = ["nova-3"]
+field = "languageDetection"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+quote = "Identifies the dominant language spoken in submitted audio"
+value = { field = { path = "detect_language" } }
+
+[[claims]]
+models = ["nova-3-streaming"]
+field = "languageDetection"
+source = "https://developers.deepgram.com/docs/language-detection"
+quote = "currently supported for streaming."
+value = { supported = false }
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3-multilingual-streaming"]
+field = "languageDetection"
+source = "https://developers.deepgram.com/docs/language-detection"
+quote = "These models can transcribe speech containing multiple languages within the same audio stream without requiring explicit language detection"
+value = { always = true }

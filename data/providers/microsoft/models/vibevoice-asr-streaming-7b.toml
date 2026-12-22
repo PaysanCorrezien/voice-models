@@ -15,6 +15,23 @@ count = 10
 codes = ["en", "zh", "es", "pt", "de", "ja", "ko", "fr", "ru", "it"]
 source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
 
+[undocumented]
+prompt = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+numSpeakers = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+diarizationThreshold = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+timestampGranularities = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+noVerbatim = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+tagAudioEvents = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+entityDetection = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+entityRedaction = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+entityRedactionMode = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+useMultiChannel = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+numbersFormat = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+languageDetection = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+codeSwitching = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+confidence = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+translation = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+
 [features.keyterms]
 source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
 

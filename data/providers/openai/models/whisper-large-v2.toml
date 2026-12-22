@@ -14,6 +14,19 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 99
 source = "https://huggingface.co/openai/whisper-large-v2"
 
+[undocumented]
+languages = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+numSpeakers = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+diarizationThreshold = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+tagAudioEvents = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+entityDetection = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+entityRedaction = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+entityRedactionMode = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+useMultiChannel = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+numbersFormat = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+codeSwitching = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+interimResults = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+
 [features.translation]
 source = "https://raw.githubusercontent.com/openai/whisper/main/README.md"
 field = { path = "task", whenTrue = "translate" }
@@ -24,3 +37,21 @@ source = "https://raw.githubusercontent.com/openai/whisper/main/README.md"
 [features.language]
 source = "https://raw.githubusercontent.com/openai/whisper/main/README.md"
 field = { path = "language" }
+
+[features.keyterms]
+field = { path = "initial_prompt" }
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+
+[features.confidence]
+always = true
+note = "Average log probability per segment."
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+
+[features.prompt]
+field = { path = "initial_prompt" }
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+
+[features.timestampGranularities]
+values = ["segment", "word"]
+field = { path = "word_timestamps" }
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"

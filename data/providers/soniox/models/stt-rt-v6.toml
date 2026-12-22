@@ -21,6 +21,17 @@ source = "pricing"
 estimated = true
 official = "$2 per 1M audio tokens in, $4 per 1M text tokens out"
 
+[undocumented]
+numSpeakers = "https://docs.soniox.com/api-reference/stt/websocket-api"
+diarizationThreshold = "https://docs.soniox.com/api-reference/stt/websocket-api"
+noVerbatim = "https://docs.soniox.com/api-reference/stt/websocket-api"
+tagAudioEvents = "https://docs.soniox.com/api-reference/stt/websocket-api"
+entityDetection = "https://docs.soniox.com/api-reference/stt/websocket-api"
+entityRedaction = "https://docs.soniox.com/api-reference/stt/websocket-api"
+entityRedactionMode = "https://docs.soniox.com/api-reference/stt/websocket-api"
+useMultiChannel = "https://docs.soniox.com/api-reference/stt/websocket-api"
+numbersFormat = "https://docs.soniox.com/api-reference/stt/websocket-api"
+
 [features.language]
 source = "languages"
 note = "A hint; other languages are still recognised."
@@ -46,3 +57,27 @@ always = true
 source = "timestamps"
 values = ["word"]
 note = "Timings come per token, which can be part of a word."
+
+[features.languageDetection]
+field = { path = "enable_language_identification" }
+source = "https://docs.soniox.com/api-reference/stt/websocket-api"
+
+[features.codeSwitching]
+always = true
+source = "https://docs.soniox.com/stt/concepts/language-identification"
+
+[features.confidence]
+always = true
+source = "https://docs.soniox.com/api-reference/stt/websocket-api"
+
+[features.translation]
+field = { path = "translation" }
+source = "https://docs.soniox.com/api-reference/stt/websocket-api"
+
+[features.turnDetection]
+field = { path = "enable_endpoint_detection" }
+source = "https://docs.soniox.com/api-reference/stt/websocket-api"
+
+[features.interimResults]
+always = true
+source = "https://docs.soniox.com/stt/rt/real-time-transcription"

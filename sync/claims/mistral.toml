@@ -1,0 +1,535 @@
+provider = "mistral"
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0"]
+field = "price"
+source = "https://docs.mistral.ai/inference/pricing"
+quote = "Voxtral Mini Transcribe 3 $ 0.0035 /Min - -"
+value = { amount = 0.0035, unit = "minute", source = "https://docs.mistral.ai/inference/pricing" }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3"]
+field = "price"
+source = "https://docs.mistral.ai/inference/pricing"
+quote = "Voxtral Mini Transcribe Realtime 3 $ 0.008 /Min - -"
+value = { amount = 0.008, unit = "minute", source = "https://docs.mistral.ai/inference/pricing" }
+
+[[claims]]
+models = ["voxtral-small-transcribe-3-0"]
+field = "price"
+source = "https://docs.mistral.ai/inference/pricing"
+quote = "Voxtral Small Transcribe 3 $ 0.004 /Min - -"
+value = { amount = 0.004, unit = "minute", source = "https://docs.mistral.ai/inference/pricing" }
+
+[[claims]]
+models = ["voxtral-mini-tts-3"]
+field = "price"
+source = "https://docs.mistral.ai/inference/pricing"
+quote = "Voxtral Mini TTS 3 $ 13 /M Chars - -"
+value = { amount = 13, unit = "million_characters", source = "https://docs.mistral.ai/inference/pricing" }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-small-transcribe-3-0"]
+field = "language"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-files"
+quote = "language Single language of the audio, such as fr or yue . Mutually exclusive with languages . Leave both out to let the model detect it."
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-small-transcribe-3-0"]
+field = "languages"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-files"
+quote = "languages List of 2 to 5 candidate languages that may be spoken in the audio, such as [\"en\", \"zh\"] . Mutually exclusive with language ."
+value = { field = { path = "languages", as = "list" }, limits = { languages = 5 }, note = "Hindi, Urdu, Punjabi, Marathi and Gujarati are not accepted in candidate lists." }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-small-transcribe-3-0"]
+field = "prompt"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-files"
+quote = "context_bias Names and terms the model should spell right, or free-form text that gives context about the recording. Repeat the field once per entry."
+value = { field = { path = "context_bias", as = "list" }, note = "Free-form context is sent as an additional context_bias entry." }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-small-transcribe-3-0"]
+field = "numSpeakers"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-small-transcribe-3-0"]
+field = "diarizationThreshold"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-small-transcribe-3-0"]
+field = "noVerbatim"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-small-transcribe-3-0"]
+field = "tagAudioEvents"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-small-transcribe-3-0"]
+field = "entityDetection"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-small-transcribe-3-0"]
+field = "entityRedaction"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-small-transcribe-3-0"]
+field = "entityRedactionMode"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-small-transcribe-3-0"]
+field = "useMultiChannel"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-small-transcribe-3-0"]
+field = "numbersFormat"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-small-transcribe-3-0"]
+field = "languageDetection"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-files"
+quote = "return_language Set to true to predict the language before transcribing and return it in language . Cannot be combined with language ."
+value = { field = { path = "return_language" } }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-small-transcribe-3-0"]
+field = "codeSwitching"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-small-transcribe-3-0"]
+field = "confidence"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-small-transcribe-3-0"]
+field = "translation"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3"]
+field = "language"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+quote = "language String, an ISO 639-1 code such as \"en\" (or \"yue\" for Cantonese) Not set Pin a single language for the audio."
+value = { field = { path = "session.language" } }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3"]
+field = "languages"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+quote = "languages Array of 2 to 5 language codes, such as [\"en\", \"zh\"] Not set Narrow detection to a shortlist of candidate languages."
+value = { field = { path = "session.languages", as = "list" }, limits = { languages = 5 } }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3"]
+field = "keyterms"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+quote = "context_bias Array of strings [] Help the model spell names and terms."
+value = { field = { path = "session.context_bias", as = "list" } }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3"]
+field = "diarize"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+quote = "diarize Boolean false Label each piece of text with its speaker."
+value = { field = { path = "session.diarize" } }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3"]
+field = "timestampGranularities"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+quote = "transcription.segment text , speaker_id , start , end With diarize on, instead of transcription.text.delta ."
+value = { values = ["segment"], note = "Segments with start and end times are sent when diarize is on." }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3"]
+field = "turnDetection"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+quote = "turn_detection Object Not set Know when the user starts and finishes speaking."
+value = { field = { path = "session.turn_detection" } }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3"]
+field = "interimResults"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+quote = "transcription.text.delta text New text is ready, as the audio flows."
+value = { always = true }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-1"]
+field = "numSpeakers"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-1"]
+field = "diarizationThreshold"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-1"]
+field = "noVerbatim"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-1"]
+field = "tagAudioEvents"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-1"]
+field = "entityDetection"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-1"]
+field = "entityRedaction"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-1"]
+field = "entityRedactionMode"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-1"]
+field = "useMultiChannel"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-1"]
+field = "numbersFormat"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-1"]
+field = "codeSwitching"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-1"]
+field = "confidence"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-1"]
+field = "translation"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-1"]
+field = "turnDetection"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-3-1"]
+field = "streamInput"
+source = "https://docs.mistral.ai/models/voxtral-mini-tts-3-1"
+quote = "Expressive text-to-speech model supporting 39 languages and 50+ dialects, 43 preset voices, instant and professional voice cloning, voice localization, language forcing, emotion, pace and pause tags, phoneme hints, and offline or realtime streaming."
+value = {}
+
+[[claims]]
+models = ["voxtral-mini-tts-3"]
+field = "languageCount"
+source = "https://docs.mistral.ai/models/voxtral-mini-tts-3-0"
+quote = "State-of-the-art expressiveness and instruction following across 35+ languages and 50+ dialects"
+value = { count = 35, atLeast = true }
+
+[[claims]]
+models = ["voxtral-mini-tts-3"]
+field = "voice"
+source = "https://docs.mistral.ai/studio/audio/text-to-speech/generate-speech"
+quote = "voice_id The voice to use: a preset slug such as gb_jane_neutral , or the ID of a voice saved in your workspace."
+value = { field = { path = "voice_id" } }
+
+[[claims]]
+models = ["voxtral-mini-tts-3"]
+field = "language"
+source = "https://docs.mistral.ai/studio/audio/text-to-speech/generate-speech"
+quote = "language Optional base language code (such as en , fr , zh , or yue ) that forces the model to speak that language."
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["voxtral-mini-tts-3"]
+field = "speed"
+source = "https://docs.mistral.ai/studio/audio/text-to-speech/emotion-tags"
+quote = "Change the emotion and the speaking rate of part of the text with inline tags in the speech input."
+value = { field = { syntax = "[pace=...]" } }
+
+[[claims]]
+models = ["voxtral-mini-tts-3"]
+field = "instructions"
+source = "https://docs.mistral.ai/studio/audio/text-to-speech/generate-speech"
+quote = "instruction Style instructions are not available at launch."
+value = { supported = false }
+
+[[claims]]
+models = ["voxtral-mini-tts-3"]
+field = "timestamps"
+source = "https://docs.mistral.ai/api/endpoint/audio/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-3"]
+field = "seed"
+source = "https://docs.mistral.ai/api/endpoint/audio/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-3"]
+field = "voiceDesign"
+source = "https://docs.mistral.ai/api/endpoint/audio/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-3"]
+field = "multiSpeaker"
+source = "https://docs.mistral.ai/api/endpoint/audio/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-3"]
+field = "ssml"
+source = "https://docs.mistral.ai/api/endpoint/audio/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-small-transcribe-3-0"]
+field = "languageCount"
+source = "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-0"
+quote = "Supports multilingual transcription, diarization and context biasing in over 50 languages."
+value = { count = 50, atLeast = true }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-small-transcribe-3-0"]
+field = "turnDetection"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-1"]
+field = "languageDetection"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-files"
+quote = "By default, the model detects the language of the recording."
+value = { always = true }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "languageDetection"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+quote = "Leave both out to let the model detect the language."
+value = { always = true }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3"]
+field = "languageCount"
+source = "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-0"
+quote = "across 40+ languages."
+value = { count = 40, atLeast = true }
+
+[[claims]]
+models = ["voxtral-mini-tts-3"]
+field = "emotion"
+source = "https://docs.mistral.ai/studio/audio/text-to-speech/emotion-tags"
+quote = "Change the emotion and the speaking rate of part of the text with inline tags in the speech input."
+value = { field = { syntax = "[emotion=...]" } }
+
+[[claims]]
+models = ["voxtral-mini-tts-3"]
+field = "stream"
+source = "https://docs.mistral.ai/studio/audio/text-to-speech/generate-speech"
+quote = "stream Set to true to receive the audio in chunks as it&#x27;s generated."
+value = { field = { path = "stream" } }
+
+[[claims]]
+models = ["voxtral-mini-tts-3"]
+field = "outputFormat"
+source = "https://docs.mistral.ai/studio/audio/text-to-speech/generate-speech"
+quote = "Set response_format to mp3 (the default), wav , pcm , flac , or opus ."
+value = { values = ["mp3", "wav", "pcm", "flac", "opus"], field = { path = "response_format" } }
+
+[[claims]]
+models = ["voxtral-mini-tts-3"]
+field = "pronunciation"
+source = "https://docs.mistral.ai/studio/audio/text-to-speech/custom-pronunciation"
+quote = "In phoneme_hints , map a word of input to the list of phonemes to say it with."
+value = { field = { path = "phoneme_hints" } }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1"]
+field = "interimResults"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+quote = "transcription.text.delta text New text is ready, as the audio flows."
+value = { always = true }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "diarizationThreshold"
+source = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "noVerbatim"
+source = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "tagAudioEvents"
+source = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "entityDetection"
+source = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "entityRedaction"
+source = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "entityRedactionMode"
+source = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "useMultiChannel"
+source = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "numbersFormat"
+source = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "codeSwitching"
+source = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "confidence"
+source = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "translation"
+source = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-3-1"]
+field = "speed"
+source = "https://docs.mistral.ai/studio/audio/text-to-speech/emotion-tags"
+quote = "Change the emotion and the speaking rate of part of the text with inline tags in the speech input."
+value = { field = { syntax = "[pace=...]" } }
+
+[[claims]]
+models = ["voxtral-mini-tts-3-1"]
+field = "timestamps"
+source = "https://docs.mistral.ai/api/endpoint/audio/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-3-1"]
+field = "seed"
+source = "https://docs.mistral.ai/api/endpoint/audio/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-3-1"]
+field = "voiceDesign"
+source = "https://docs.mistral.ai/api/endpoint/audio/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-3-1"]
+field = "multiSpeaker"
+source = "https://docs.mistral.ai/api/endpoint/audio/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-3-1"]
+field = "ssml"
+source = "https://docs.mistral.ai/api/endpoint/audio/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1"]
+field = "timestampGranularities"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+quote = "transcription.segment text , speaker_id , start , end With diarize on, instead of transcription.text.delta ."
+value = { values = ["segment"], note = "Segments with start and end times are sent when diarize is on." }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-small-transcribe-3-0", "voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-1"]
+field = "interimResults"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-files"
+quote = "the whole recording is sent first, and only the result arrives in pieces."
+value = { supported = false, note = "stream = true sends the finished transcript in pieces." }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3", "voxtral-mini-transcribe-realtime-3-1"]
+field = "prompt"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/bias-context-and-vocabulary"
+quote = "each one a keyphrase or free-form text that gives context about the recording, in file and realtime"
+value = { field = { path = "session.context_bias", as = "list" }, note = "Sent as one more context_bias entry." }
+
+[[claims]]
+models = ["voxtral-mini-tts-3", "voxtral-mini-tts-3-1"]
+field = "sampleRate"
+source = "https://docs.mistral.ai/studio/audio/specs-and-limits/audio-formats"
+quote = "Generated speech is mono at 24 kHz."
+value = { supported = false }
+
+[[claims]]
+models = ["voxtral-mini-tts-3"]
+field = "streamInput"
+source = "https://docs.mistral.ai/studio/audio/text-to-speech/speak-in-realtime"
+quote = "send text in pieces as it arrives"
+value = {}

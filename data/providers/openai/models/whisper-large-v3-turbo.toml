@@ -14,6 +14,19 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 99
 source = "https://huggingface.co/openai/whisper-large-v3-turbo"
 
+[undocumented]
+languages = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+numSpeakers = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+diarizationThreshold = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+tagAudioEvents = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+entityDetection = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+entityRedaction = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+entityRedactionMode = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+useMultiChannel = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+numbersFormat = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+codeSwitching = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+interimResults = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+
 [features.languageDetection]
 source = "https://huggingface.co/openai/whisper-large-v3/raw/main/README.md"
 
@@ -28,3 +41,16 @@ values = ["segment", "word"]
 [features.translation]
 supported = false
 source = "https://raw.githubusercontent.com/openai/whisper/main/README.md"
+
+[features.keyterms]
+field = { path = "initial_prompt" }
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+
+[features.confidence]
+always = true
+note = "Average log probability per segment."
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+
+[features.prompt]
+field = { path = "initial_prompt" }
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"

@@ -20,6 +20,17 @@ amount = 0.03
 unit = "hour"
 source = "https://openrouter.ai/cohere/transcribe-2-nano"
 
+[undocumented]
+numSpeakers = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+diarizationThreshold = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+tagAudioEvents = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+entityDetection = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+entityRedaction = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+entityRedactionMode = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+numbersFormat = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+confidence = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+languages = "https://docs.cohere.com/reference/create-audio-transcription"
+
 [features.language]
 source = "https://docs.cohere.com/v2/changelog.md"
 
@@ -52,3 +63,15 @@ source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
 [features.diarize]
 supported = false
 source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+
+[features.useMultiChannel]
+supported = false
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+
+[features.translation]
+supported = false
+source = "https://docs.cohere.com/docs/transcribe"
+
+[features.interimResults]
+supported = false
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"

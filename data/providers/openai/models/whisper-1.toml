@@ -19,6 +19,18 @@ source = "pricing"
 [limits]
 fileSize = "25 MB"
 
+[undocumented]
+languages = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+numSpeakers = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+diarizationThreshold = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+tagAudioEvents = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+entityDetection = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+entityRedaction = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+entityRedactionMode = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+useMultiChannel = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+numbersFormat = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+codeSwitching = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+
 [features.language]
 source = "stt"
 
@@ -28,3 +40,24 @@ source = "stt"
 [features.timestampGranularities]
 source = "stt"
 values = ["word", "segment"]
+
+[features.keyterms]
+field = { path = "prompt" }
+source = "https://developers.openai.com/api/docs/guides/speech-to-text.md"
+
+[features.diarize]
+supported = false
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+
+[features.translation]
+note = "Separate /audio/translations endpoint. English only."
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/translations/methods/create/index.md"
+
+[features.interimResults]
+supported = false
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+
+[features.confidence]
+field = { path = "response_format", whenTrue = "verbose_json" }
+note = "Average log probability per segment."
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"

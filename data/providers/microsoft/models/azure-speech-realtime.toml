@@ -13,6 +13,15 @@ amount = 1
 unit = "hour"
 source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
 
+[undocumented]
+numSpeakers = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-started-stt-diarization"
+diarizationThreshold = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+tagAudioEvents = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+entityDetection = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+entityRedaction = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+entityRedactionMode = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+prompt = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+
 [features.interimResults]
 always = true
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-speech-recognition-results"
@@ -27,3 +36,42 @@ source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/lan
 [features.codeSwitching]
 note = "Needs continuous language identification."
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-identification"
+
+[features.noVerbatim]
+always = true
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/display-text-format"
+
+[features.numbersFormat]
+always = true
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/display-text-format"
+
+[features.turnDetection]
+always = true
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+
+[features.language]
+field = { path = "speech_recognition_language" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+
+[features.keyterms]
+field = { syntax = "Speech SDK PhraseListGrammar" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/captioning-concepts"
+
+[features.diarize]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-started-stt-diarization"
+
+[features.timestampGranularities]
+values = ["segment", "word"]
+field = { syntax = "speechConfig.RequestWordLevelTimestamps()" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-speech-recognition-results"
+
+[features.useMultiChannel]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-to-text"
+
+[features.confidence]
+always = true
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-speech-recognition-results"
+
+[features.translation]
+note = "Uses the Speech SDK translation recognizer."
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-translation"

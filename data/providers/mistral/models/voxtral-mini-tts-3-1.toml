@@ -18,6 +18,13 @@ amount = 13
 unit = "million_characters"
 source = "pricing"
 
+[undocumented]
+timestamps = "https://docs.mistral.ai/api/endpoint/audio/speech"
+seed = "https://docs.mistral.ai/api/endpoint/audio/speech"
+voiceDesign = "https://docs.mistral.ai/api/endpoint/audio/speech"
+multiSpeaker = "https://docs.mistral.ai/api/endpoint/audio/speech"
+ssml = "https://docs.mistral.ai/api/endpoint/audio/speech"
+
 [features.voice]
 source = "tts-api"
 example = "voice_478"
@@ -47,3 +54,14 @@ values = ["mp3", "opus", "wav", "flac", "pcm"]
 
 [features.pronunciation]
 source = "https://docs.mistral.ai/llms/models/voxtral-mini-tts-3-1/llms.txt"
+
+[features.streamInput]
+source = "https://docs.mistral.ai/models/voxtral-mini-tts-3-1"
+
+[features.speed]
+field = { syntax = "[pace=...]" }
+source = "https://docs.mistral.ai/studio/audio/text-to-speech/emotion-tags"
+
+[features.sampleRate]
+supported = false
+source = "https://docs.mistral.ai/studio/audio/specs-and-limits/audio-formats"

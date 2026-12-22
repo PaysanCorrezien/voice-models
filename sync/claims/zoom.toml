@@ -1,0 +1,145 @@
+provider = "zoom"
+
+[[claims]]
+models = ["zoom-scribe-live"]
+field = "language"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode/"
+quote = "`language` is the language Scribe expects at the start of the session."
+value = { field = { path = "config.language" } }
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "language"
+source = "https://developers.zoom.us/docs/ai-services/scribe/batch-mode/"
+quote = "`language` | string | `en-US` | Language code, such as `en-US`."
+value = { field = { path = "config.language" } }
+
+[[claims]]
+models = ["zoom-scribe-v2.1-pro-live"]
+field = "language"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode/"
+quote = "`language` is the language Scribe expects at the start of the session."
+value = { field = { path = "config.language" } }
+
+[[claims]]
+models = ["zoom-scribe-live"]
+field = "languages"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+quote = "Use `candidate_languages` to restrict detection."
+value = { field = { path = "config.language_detection.candidate_languages", as = "list" } }
+
+[[claims]]
+models = ["zoom-scribe-live"]
+field = "keyterms"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode/"
+quote = "Inline phrase list for the active session."
+value = { field = { path = "config.vocabulary.phrases", as = "list" } }
+
+[[claims]]
+models = ["zoom-scribe-live"]
+field = "diarize"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+quote = "Identifies speakers. When `false`, `speaker` is an empty string."
+value = { field = { path = "config.diarization" } }
+
+[[claims]]
+models = ["zoom-scribe-live"]
+field = "languageDetection"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+quote = "Detects a language once or continuously. Live supports only `continuous`."
+value = { field = { path = "config.language_detection.mode", whenTrue = "continuous" } }
+
+[[claims]]
+models = ["zoom-scribe-live"]
+field = "interimResults"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+quote = "Enables Captions: partial transcription results before a transcript item is completed."
+value = { field = { path = "config.interim_results" } }
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "interimResults"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+quote = "`interim_results` | boolean | — | No | No | Yes | Enables Captions: partial transcription results before a transcript item is completed."
+value = { supported = false }
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro-live", "zoom-scribe-v2.1-pro"]
+field = "prompt"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro-live", "zoom-scribe-v2.1-pro"]
+field = "numSpeakers"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro-live", "zoom-scribe-v2.1-pro"]
+field = "diarizationThreshold"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro-live", "zoom-scribe-v2.1-pro"]
+field = "tagAudioEvents"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro-live", "zoom-scribe-v2.1-pro"]
+field = "entityDetection"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro-live", "zoom-scribe-v2.1-pro"]
+field = "entityRedaction"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro-live", "zoom-scribe-v2.1-pro"]
+field = "entityRedactionMode"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro-live", "zoom-scribe-v2.1-pro"]
+field = "numbersFormat"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro-live", "zoom-scribe-v2.1-pro"]
+field = "confidence"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro-live", "zoom-scribe-v2.1-pro"]
+field = "translation"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2.1-pro-live"]
+field = "timestampGranularities"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+quote = "`word_time_offsets` | boolean | `false` | Yes | Yes | No | Includes word-level start and end offsets."
+value = { supported = false }
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2.1-pro-live"]
+field = "useMultiChannel"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+quote = "`channel_separation` | boolean | `false` | Yes | Yes | No | Processes stereo channels independently."
+value = { supported = false }
+
+[[claims]]
+models = ["zoom-scribe-live"]
+field = "codeSwitching"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode/"
+quote = "detect language changes automatically."
+value = { note = "With the zoom-scribe-multilingual model." }

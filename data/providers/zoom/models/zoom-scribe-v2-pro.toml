@@ -12,3 +12,23 @@ synced = ["model", "openWeights", "price"]
 amount = 0.35
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/zoom-scribe"
+
+[undocumented]
+prompt = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+numSpeakers = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+diarizationThreshold = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+tagAudioEvents = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+entityDetection = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+entityRedaction = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+entityRedactionMode = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+numbersFormat = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+confidence = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+translation = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+
+[features.language]
+field = { path = "config.language" }
+source = "https://developers.zoom.us/docs/ai-services/scribe/batch-mode/"
+
+[features.interimResults]
+supported = false
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"

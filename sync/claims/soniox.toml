@@ -1,0 +1,227 @@
+provider = "soniox"
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "numSpeakers"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "numSpeakers"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "diarizationThreshold"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "diarizationThreshold"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "noVerbatim"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "noVerbatim"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "tagAudioEvents"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "tagAudioEvents"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "entityDetection"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "entityDetection"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "entityRedaction"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "entityRedaction"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "entityRedactionMode"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "entityRedactionMode"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "useMultiChannel"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "useMultiChannel"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "numbersFormat"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "numbersFormat"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "languageDetection"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+quote = "enable_language_identification boolean When true, language is detected for each part of the transcription."
+value = { field = { path = "enable_language_identification" } }
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "languageDetection"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api"
+quote = "enable_language_identification boolean"
+value = { field = { path = "enable_language_identification" } }
+
+[[claims]]
+models = ["stt-async-v6", "stt-rt-v6"]
+field = "codeSwitching"
+source = "https://docs.soniox.com/stt/concepts/language-identification"
+quote = "audio stream — whether the speech is entirely in one language or mixes multiple languages."
+value = { always = true }
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "confidence"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/get_transcription_transcript"
+quote = "\"confidence\" : 0.95"
+value = { always = true }
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "confidence"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api"
+quote = "Confidence score (`0.0`–`1.0`)."
+value = { always = true }
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "translation"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+quote = "translation object Translation configuration."
+value = { field = { path = "translation" } }
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "translation"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api"
+quote = "\"translation\": {"
+value = { field = { path = "translation" } }
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "interimResults"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "turnDetection"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "turnDetection"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api"
+quote = "enable_endpoint_detection boolean"
+value = { field = { path = "enable_endpoint_detection" } }
+
+[[claims]]
+models = ["tts-rt-v2"]
+field = "instructions"
+source = "https://docs.soniox.com/api-reference/tts/websocket-api"
+documented = false
+
+[[claims]]
+models = ["tts-rt-v2"]
+field = "seed"
+source = "https://docs.soniox.com/api-reference/tts/websocket-api"
+documented = false
+
+[[claims]]
+models = ["tts-rt-v2"]
+field = "voiceDesign"
+source = "https://docs.soniox.com/api-reference/tts/websocket-api"
+documented = false
+
+[[claims]]
+models = ["tts-rt-v2"]
+field = "multiSpeaker"
+source = "https://docs.soniox.com/api-reference/tts/websocket-api"
+documented = false
+
+[[claims]]
+models = ["tts-rt-v2"]
+field = "streamInput"
+source = "https://docs.soniox.com/api-reference/tts/websocket-api"
+quote = "After sending the configuration message for a stream, send text messages for that same stream_id :"
+value = { always = true }
+
+[[claims]]
+models = ["tts-rt-v2"]
+field = "ssml"
+source = "https://docs.soniox.com/api-reference/tts/websocket-api"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "interimResults"
+source = "https://docs.soniox.com/stt/rt/real-time-transcription"
+quote = "Provisional text. Appears instantly but may change"
+value = { always = true }
+
+[[claims]]
+models = ["tts-rt-v2"]
+field = "pronunciation"
+source = "https://docs.soniox.com/api-reference/tts/websocket-api"
+documented = false

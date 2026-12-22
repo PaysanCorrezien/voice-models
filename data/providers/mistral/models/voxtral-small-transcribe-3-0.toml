@@ -5,13 +5,33 @@ status = "preview"
 description = "Mistral speech to text model."
 checked = "2026-12-22"
 source = "https://openrouter.ai/mistralai/voxtral-small-transcribe-3-0"
-synced = ["model", "price"]
+synced = ["model"]
 released = "2026-10-20"
 
 [price]
-amount = 0.24
-unit = "hour"
-source = "https://openrouter.ai/mistralai/voxtral-small-transcribe-3-0"
+amount = 0.004
+unit = "minute"
+source = "https://docs.mistral.ai/inference/pricing"
+
+[languages]
+count = 50
+atLeast = true
+source = "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-0"
+
+[undocumented]
+numSpeakers = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+diarizationThreshold = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+noVerbatim = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+tagAudioEvents = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+entityDetection = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+entityRedaction = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+entityRedactionMode = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+useMultiChannel = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+numbersFormat = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+codeSwitching = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+confidence = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+translation = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+turnDetection = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
 
 [features.diarize]
 source = "https://docs.mistral.ai/llms/models/voxtral-small-transcribe-3-0/llms.txt"
@@ -21,3 +41,27 @@ source = "https://docs.mistral.ai/llms/models/voxtral-small-transcribe-3-0/llms.
 
 [features.timestampGranularities]
 source = "https://docs.mistral.ai/llms/models/voxtral-small-transcribe-3-0/llms.txt"
+
+[features.language]
+field = { path = "language" }
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-files"
+
+[features.languages]
+field = { path = "languages", as = "list" }
+limits = { languages = 5 }
+note = "Hindi, Urdu, Punjabi, Marathi and Gujarati are not accepted in candidate lists."
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-files"
+
+[features.prompt]
+field = { path = "context_bias", as = "list" }
+note = "Free-form context is sent as an additional context_bias entry."
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-files"
+
+[features.languageDetection]
+field = { path = "return_language" }
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-files"
+
+[features.interimResults]
+supported = false
+note = "stream = true sends the finished transcript in pieces."
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-files"

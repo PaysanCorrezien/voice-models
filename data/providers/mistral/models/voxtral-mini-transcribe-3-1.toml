@@ -27,6 +27,21 @@ features = ["language", "languages"]
 note = "Send one language or a list of candidates, not both."
 source = "files"
 
+[undocumented]
+numSpeakers = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+diarizationThreshold = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+noVerbatim = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+tagAudioEvents = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+entityDetection = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+entityRedaction = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+entityRedactionMode = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+useMultiChannel = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+numbersFormat = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+codeSwitching = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+confidence = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+translation = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+turnDetection = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+
 [features.language]
 source = "files"
 
@@ -52,3 +67,12 @@ source = "files"
 values = ["segment"]
 example = ["segment"]
 note = "Requesting word timestamps returns an error."
+
+[features.languageDetection]
+always = true
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-files"
+
+[features.interimResults]
+supported = false
+note = "stream = true sends the finished transcript in pieces."
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-files"
