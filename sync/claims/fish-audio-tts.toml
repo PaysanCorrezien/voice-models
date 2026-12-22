@@ -1,0 +1,312 @@
+provider = "fish-audio"
+
+[[claims]]
+models = ["realtime1-mini"]
+field = "price"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"
+quote = "Realtime1-Mini costs $1.20 per session hour ($0.00033333 per second)."
+value = { amount = 1.2, unit = "hour" }
+
+[[claims]]
+models = ["realtime1-mini"]
+field = "interruption"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"
+quote = "The model decides when to speak: when the caller has finished, when they interrupt, and which sounds (such as “mm-hm” while the agent talks) are not an interruption."
+value = {}
+
+[[claims]]
+models = ["s1"]
+field = "languageCount"
+source = "https://docs.fish.audio/developer-guide/models-pricing/models/legacy"
+quote = "S1 supports text-to-speech generation in 13 languages with full emotional expression capabilities."
+value = { count = 13 }
+
+[[claims]]
+models = ["s2.1-pro"]
+field = "languageCount"
+source = "https://docs.fish.audio/developer-guide/models-pricing/models/legacy"
+quote = "S2.1-Pro supports 83 languages and S2-Pro supports 80+."
+value = { count = 83 }
+
+[[claims]]
+models = ["s3-pro"]
+field = "languageCount"
+source = "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro"
+quote = "Languages 68, in four tiers"
+value = { count = 68 }
+
+[[claims]]
+models = ["drama-3"]
+field = "multiSpeaker"
+source = "https://docs.fish.audio/features/text-to-speech/drama-3"
+quote = "Drama 3 works with multi-speaker dialogue the same way current models do."
+value = {}
+
+[[claims]]
+models = ["drama-3"]
+field = "price"
+source = "https://docs.fish.audio/features/text-to-speech/drama-3"
+quote = "Drama 3 is billed by the size of your input text, at $50.00 / M UTF-8 bytes."
+value = { amount = 50, unit = "million_characters", note = "Billed per UTF-8 byte: a plain English letter is one byte, a Chinese or Japanese character is three." }
+replaces = true
+
+[[claims]]
+models = ["s3-pro"]
+field = "price"
+source = "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro"
+quote = "Price $15.00 / M UTF-8 bytes."
+value = { amount = 15, unit = "million_characters", note = "Billed per UTF-8 byte: a plain English letter is one byte, a Chinese or Japanese character is three." }
+replaces = true
+
+[[claims]]
+models = ["s1"]
+field = "multiSpeaker"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+quote = "Multi-speaker dialogue synthesis is available with s3-pro, s3-pro-free, the S2 family (s2-pro, s2.1-pro), and drama-3, not s1."
+value = { supported = false }
+
+[[claims]]
+models = ["s2.1-pro"]
+field = "price"
+source = "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"
+quote = "s2.1-pro $15.00 / M UTF-8 bytes"
+value = { amount = 15, unit = "million_characters", note = "Billed per UTF-8 byte: a plain English letter is one byte, a Chinese or Japanese character is three." }
+replaces = true
+
+[[claims]]
+models = ["s2-pro"]
+field = "price"
+source = "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"
+quote = "s2-pro $15.00 / M UTF-8 bytes"
+value = { amount = 15, unit = "million_characters", note = "Billed per UTF-8 byte: a plain English letter is one byte, a Chinese or Japanese character is three." }
+replaces = true
+
+[[claims]]
+models = ["s1"]
+field = "price"
+source = "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"
+quote = "s1 (deprecated, retiring December 31, 2026) $15.00 / M UTF-8 bytes"
+value = { amount = 15, unit = "million_characters", note = "Billed per UTF-8 byte: a plain English letter is one byte, a Chinese or Japanese character is three." }
+replaces = true
+
+[[claims]]
+models = ["s1", "s2-pro", "s2.1-pro"]
+field = "voice"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+quote = "Provide either reference_id (string) pointing to a voice model"
+value = { field = { path = "reference_id" } }
+
+[[claims]]
+models = ["drama-3", "s1", "s2-pro", "s2.1-pro"]
+field = "voiceCloning"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+quote = "references (array of ReferenceAudio) for zero-shot cloning."
+value = { field = { path = "references" } }
+
+[[claims]]
+models = ["s3-pro", "drama-3", "s1", "s2-pro", "s2.1-pro"]
+field = "language"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+quote = "BCP-47 language tag of the text, for example en , es-MX or zh-CN ."
+value = { field = { path = "language" }, note = "Only changes how numbers and dates are read out." }
+
+[[claims]]
+models = ["drama-3", "s1", "s2-pro", "s2.1-pro"]
+field = "speed"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+quote = "Speed and volume adjustments for the output."
+value = { field = { path = "prosody.speed" } }
+
+[[claims]]
+models = ["drama-3", "s1", "s2-pro", "s2.1-pro"]
+field = "outputFormat"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+quote = "Available options : wav , pcm , mp3 , opus"
+value = { field = { path = "format" }, values = ["wav", "pcm", "mp3", "opus"] }
+
+[[claims]]
+models = ["s3-pro", "drama-3", "s1", "s2-pro", "s2.1-pro"]
+field = "sampleRate"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+quote = "Audio sample rate in Hz."
+value = { field = { path = "sample_rate" } }
+
+[[claims]]
+models = ["s1", "s2-pro", "s2.1-pro"]
+field = "pronunciation"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+quote = "Reference to a server-managed pronunciation dictionary."
+value = { field = { path = "pronunciation_dictionary" } }
+
+[[claims]]
+models = ["s3-pro", "drama-3", "s1", "s2-pro", "s2.1-pro"]
+field = "timestamps"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech-stream-with-timestamps"
+quote = "Each SSE payload includes an audio chunk and, when available, the latest cumulative alignment snapshot for a chunk_seq ."
+value = { note = "Separate endpoint: /v1/tts/stream/with-timestamp." }
+
+[[claims]]
+models = ["s3-pro", "drama-3", "s1", "s2-pro", "s2.1-pro"]
+field = "stream"
+source = "https://docs.fish.audio/features/text-to-speech/realtime"
+quote = "Fish Audio streams speech in chunks, so your users hear the first words in a fraction of a second"
+value = {}
+
+[[claims]]
+models = ["drama-3", "s1"]
+field = "streamInput"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/tts-live"
+quote = "Available options : s1 , s2-pro , s2.1-pro , drama-3 , s3-pro , s3-pro-free"
+value = { note = "WebSocket endpoint." }
+
+[[claims]]
+models = ["realtime1-mini"]
+field = "language"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"
+quote = "The language the agent speaks in."
+value = { field = { path = "fish.language" } }
+
+[[claims]]
+models = ["realtime1-mini"]
+field = "sessionResume"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"
+quote = "A conversation can’t be resumed after its connection closes."
+value = { supported = false }
+
+[[claims]]
+models = ["s3-pro", "drama-3", "s1", "s2-pro", "s2.1-pro"]
+field = "instructions"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+documented = false
+
+[[claims]]
+models = ["s3-pro", "drama-3", "s1", "s2-pro", "s2.1-pro"]
+field = "seed"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+documented = false
+
+[[claims]]
+models = ["s3-pro", "drama-3", "s1", "s2-pro", "s2.1-pro"]
+field = "ssml"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+documented = false
+
+[[claims]]
+models = ["realtime1-mini"]
+field = "imageInput"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"
+documented = false
+
+[[claims]]
+models = ["realtime1-mini"]
+field = "translation"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"
+documented = false
+
+[[claims]]
+models = ["realtime1-mini"]
+field = "webrtc"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"
+documented = false
+
+[[claims]]
+models = ["realtime1-mini"]
+field = "sip"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"
+documented = false
+
+[[claims]]
+models = ["fish-speech-1.5"]
+field = "voice"
+source = "https://huggingface.co/fishaudio/fish-speech-1.5"
+documented = false
+
+[[claims]]
+models = ["fish-speech-1.5"]
+field = "language"
+source = "https://huggingface.co/fishaudio/fish-speech-1.5"
+documented = false
+
+[[claims]]
+models = ["fish-speech-1.5"]
+field = "speed"
+source = "https://huggingface.co/fishaudio/fish-speech-1.5"
+documented = false
+
+[[claims]]
+models = ["fish-speech-1.5"]
+field = "instructions"
+source = "https://huggingface.co/fishaudio/fish-speech-1.5"
+documented = false
+
+[[claims]]
+models = ["fish-speech-1.5"]
+field = "emotion"
+source = "https://huggingface.co/fishaudio/fish-speech-1.5"
+documented = false
+
+[[claims]]
+models = ["fish-speech-1.5"]
+field = "voiceCloning"
+source = "https://huggingface.co/fishaudio/fish-speech-1.5"
+documented = false
+
+[[claims]]
+models = ["fish-speech-1.5"]
+field = "timestamps"
+source = "https://huggingface.co/fishaudio/fish-speech-1.5"
+documented = false
+
+[[claims]]
+models = ["fish-speech-1.5"]
+field = "stream"
+source = "https://huggingface.co/fishaudio/fish-speech-1.5"
+documented = false
+
+[[claims]]
+models = ["fish-speech-1.5"]
+field = "outputFormat"
+source = "https://huggingface.co/fishaudio/fish-speech-1.5"
+documented = false
+
+[[claims]]
+models = ["fish-speech-1.5"]
+field = "sampleRate"
+source = "https://huggingface.co/fishaudio/fish-speech-1.5"
+documented = false
+
+[[claims]]
+models = ["fish-speech-1.5"]
+field = "seed"
+source = "https://huggingface.co/fishaudio/fish-speech-1.5"
+documented = false
+
+[[claims]]
+models = ["fish-speech-1.5"]
+field = "pronunciation"
+source = "https://huggingface.co/fishaudio/fish-speech-1.5"
+documented = false
+
+[[claims]]
+models = ["fish-speech-1.5"]
+field = "voiceDesign"
+source = "https://huggingface.co/fishaudio/fish-speech-1.5"
+documented = false
+
+[[claims]]
+models = ["fish-speech-1.5"]
+field = "multiSpeaker"
+source = "https://huggingface.co/fishaudio/fish-speech-1.5"
+documented = false
+
+[[claims]]
+models = ["fish-speech-1.5"]
+field = "streamInput"
+source = "https://huggingface.co/fishaudio/fish-speech-1.5"
+documented = false
+
+[[claims]]
+models = ["fish-speech-1.5"]
+field = "ssml"
+source = "https://huggingface.co/fishaudio/fish-speech-1.5"
+documented = false

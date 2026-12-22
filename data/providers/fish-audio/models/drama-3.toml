@@ -8,16 +8,22 @@ source = "artificial-analysis-tts"
 released = "2026-10-01"
 openWeights = true
 weights = "https://huggingface.co/fishaudio/drama-3"
-synced = ["model", "released", "openWeights", "weights", "languages", "price"]
+synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
 count = 83
 source = "https://huggingface.co/fishaudio/drama-3"
 
 [price]
-amount = 15
+amount = 50
 unit = "million_characters"
-source = "artificial-analysis-tts"
+note = "Billed per UTF-8 byte: a plain English letter is one byte, a Chinese or Japanese character is three."
+source = "https://docs.fish.audio/features/text-to-speech/drama-3"
+
+[undocumented]
+instructions = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+seed = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+ssml = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
 
 [features.emotion]
 source = "https://docs.fish.audio/developer-guide/core-features/emotions.md"
@@ -30,3 +36,39 @@ field = { path = "reference_id" }
 [features.pronunciation]
 source = "https://docs.fish.audio/features/text-to-speech/drama-3.md"
 field = { syntax = "phoneme tags" }
+
+[features.multiSpeaker]
+source = "https://docs.fish.audio/features/text-to-speech/drama-3"
+
+[features.voiceCloning]
+field = { path = "references" }
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+
+[features.language]
+field = { path = "language" }
+note = "Only changes how numbers and dates are read out."
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+
+[features.speed]
+field = { path = "prosody.speed" }
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+
+[features.outputFormat]
+field = { path = "format" }
+values = ["wav", "pcm", "mp3", "opus"]
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+
+[features.sampleRate]
+field = { path = "sample_rate" }
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+
+[features.timestamps]
+note = "Separate endpoint: /v1/tts/stream/with-timestamp."
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech-stream-with-timestamps"
+
+[features.stream]
+source = "https://docs.fish.audio/features/text-to-speech/realtime"
+
+[features.streamInput]
+note = "WebSocket endpoint."
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/tts-live"

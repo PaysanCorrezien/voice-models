@@ -14,3 +14,21 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 13
 codes = ["zh", "en", "de", "ja", "fr", "es", "ko", "ar", "nl", "ru", "it", "pl", "pt"]
 source = "https://huggingface.co/fishaudio/fish-speech-1.5"
+
+[undocumented]
+voice = "https://huggingface.co/fishaudio/fish-speech-1.5"
+language = "https://huggingface.co/fishaudio/fish-speech-1.5"
+speed = "https://huggingface.co/fishaudio/fish-speech-1.5"
+instructions = "https://huggingface.co/fishaudio/fish-speech-1.5"
+emotion = "https://huggingface.co/fishaudio/fish-speech-1.5"
+voiceCloning = "https://huggingface.co/fishaudio/fish-speech-1.5"
+timestamps = "https://huggingface.co/fishaudio/fish-speech-1.5"
+stream = "https://huggingface.co/fishaudio/fish-speech-1.5"
+outputFormat = "https://huggingface.co/fishaudio/fish-speech-1.5"
+sampleRate = "https://huggingface.co/fishaudio/fish-speech-1.5"
+seed = "https://huggingface.co/fishaudio/fish-speech-1.5"
+pronunciation = "https://huggingface.co/fishaudio/fish-speech-1.5"
+voiceDesign = "https://huggingface.co/fishaudio/fish-speech-1.5"
+multiSpeaker = "https://huggingface.co/fishaudio/fish-speech-1.5"
+streamInput = "https://huggingface.co/fishaudio/fish-speech-1.5"
+ssml = "https://huggingface.co/fishaudio/fish-speech-1.5"

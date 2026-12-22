@@ -15,6 +15,17 @@ count = 2
 codes = ["en", "zh"]
 source = "https://huggingface.co/fishaudio/realtime1-mini-thinker"
 
+[price]
+amount = 1.2
+unit = "hour"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"
+
+[undocumented]
+imageInput = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"
+translation = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"
+webrtc = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"
+sip = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"
+
 [features.voice]
 source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md"
 field = { path = "voice" }
@@ -45,3 +56,14 @@ field = { path = "thinking" }
 [features.fullDuplex]
 source = "https://docs.fish.audio/agents/concepts.md"
 always = true
+
+[features.interruption]
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"
+
+[features.language]
+field = { path = "fish.language" }
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"
+
+[features.sessionResume]
+supported = false
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"

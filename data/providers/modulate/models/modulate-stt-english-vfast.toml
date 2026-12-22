@@ -1,7 +1,8 @@
 name = "Modulate STT English VFast"
 type = "stt"
 modes = ["batch"]
-status = "ga"
+status = "deprecated"
+shutdown = "2027-05-24"
 description = "Modulate speech to text model."
 checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/modulate"
