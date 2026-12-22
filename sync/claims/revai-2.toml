@@ -1,0 +1,180 @@
+provider = "revai"
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "language"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+quote = "Only 1 language can be selected per audio, i.e. no multiple languages in one transcription job."
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "keyterms"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+quote = "Specify a collection of custom vocabulary to be used for this job."
+value = { field = { path = "custom_vocabularies.phrases", as = "list" } }
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "numSpeakers"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+quote = "Use to specify the total number of unique speakers in the audio."
+value = { field = { path = "speakers_count" }, note = "English, Spanish and French only." }
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "codeSwitching"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+quote = "Enable mixed-language (codeswitch) language identification when language is auto."
+value = { field = { path = "enable_multilingual" }, note = "For language pairs such as English and Spanish." }
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "languageDetection"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+quote = "Enable mixed-language (codeswitch) language identification when language is auto."
+value = { field = { path = "language", whenTrue = "auto" } }
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "tagAudioEvents"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+quote = "When set to true, atmospherics will not appear in the transcript."
+value = { field = { path = "remove_atmospherics", as = "inverted" } }
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "numbersFormat"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+quote = "skip post-processing operations such as inverse text normalization (ITN), casing and punctuation."
+value = { field = { path = "skip_postprocessing", as = "inverted" } }
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "prompt"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "diarizationThreshold"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "languages"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "entityDetection"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "entityRedaction"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "entityRedactionMode"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "diarize"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+quote = "This option is only available for streams using the `transcriber=machine_v2` option."
+value = { field = { path = "enable_speaker_switch" }, note = "Counts speaker changes; it does not recognise a returning speaker." }
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "numbersFormat"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+quote = "inverse text normalization (ITN), casing and punctuation, by adding `skip_postprocessing=true` to your request."
+value = { field = { path = "skip_postprocessing", as = "inverted" } }
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "timestampGranularities"
+source = "https://docs.rev.ai/api/streaming/responses.md"
+quote = "the `elements` will contain finer-grained details such as `timestamp` and `confidence` scores."
+value = { always = true, values = ["word"] }
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "confidence"
+source = "https://docs.rev.ai/api/streaming/responses.md"
+quote = "the `elements` will contain finer-grained details such as `timestamp` and `confidence` scores."
+value = { always = true }
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "prompt"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "numSpeakers"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "diarizationThreshold"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "languages"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "languageDetection"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "codeSwitching"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "entityDetection"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "entityRedaction"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "entityRedactionMode"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "useMultiChannel"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "tagAudioEvents"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false

@@ -1,0 +1,37 @@
+provider = "modulate"
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "numSpeakers"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "numSpeakers"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "diarizationThreshold"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "diarizationThreshold"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "translation"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "translation"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+documented = false

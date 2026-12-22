@@ -12,3 +12,7 @@ synced = ["model", "openWeights"]
 amount = 0.24
 unit = "hour"
 source = "https://smallest.ai/pricing"
+
+[undocumented]
+diarizationThreshold = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+tagAudioEvents = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"

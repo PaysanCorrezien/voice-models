@@ -15,6 +15,10 @@ amount = 17.5
 unit = "million_characters"
 source = "https://smallest.ai/pricing"
 
+[undocumented]
+voiceDesign = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+ssml = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+
 [features.voice]
 field = { path = "voice_id" }
 source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"

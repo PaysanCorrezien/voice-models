@@ -18,6 +18,14 @@ source = "https://www.rev.ai/pricing"
 count = 1
 source = "https://docs.rev.ai/api/asynchronous/transcribers.md"
 
+[undocumented]
+prompt = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+diarizationThreshold = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+languages = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+entityDetection = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+entityRedaction = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+entityRedactionMode = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+
 [features.diarize]
 source = "https://docs.rev.ai/api/features.md"
 
@@ -41,3 +49,33 @@ note = "Takes the number of channels."
 
 [features.translation]
 source = "https://docs.rev.ai/changelog.md"
+
+[features.language]
+field = { path = "language" }
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+
+[features.keyterms]
+field = { path = "custom_vocabularies.phrases", as = "list" }
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+
+[features.numSpeakers]
+field = { path = "speakers_count" }
+note = "English, Spanish and French only."
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+
+[features.codeSwitching]
+field = { path = "enable_multilingual" }
+note = "For language pairs such as English and Spanish."
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+
+[features.languageDetection]
+field = { path = "language", whenTrue = "auto" }
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+
+[features.tagAudioEvents]
+field = { path = "remove_atmospherics", as = "inverted" }
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+
+[features.numbersFormat]
+field = { path = "skip_postprocessing", as = "inverted" }
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"

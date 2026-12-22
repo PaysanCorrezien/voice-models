@@ -17,6 +17,20 @@ official = "€0.24 per hour"
 note = "Converted at the ECB rate of 22 December 2026, $1.069 per euro."
 source = "https://www.reson8.dev/pricing"
 
+[languages]
+count = 56
+source = "https://docs.reson8.dev/speech-to-text/models/"
+
+[undocumented]
+prompt = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+diarizationThreshold = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+tagAudioEvents = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+entityDetection = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+entityRedaction = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+entityRedactionMode = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+useMultiChannel = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+translation = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+
 [features.language]
 field = { path = "language" }
 source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
@@ -63,3 +77,12 @@ source = "https://docs.reson8.dev/speech-to-text/features/languages/"
 [features.turnDetection]
 supported = true
 source = "https://docs.reson8.dev/api/speech-to-text/turns/"
+
+[features.languages]
+field = { path = "language" }
+note = "A comma-separated list."
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+
+[features.codeSwitching]
+note = "Between utterances, not within one."
+source = "https://docs.reson8.dev/speech-to-text/features/languages/"

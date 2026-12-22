@@ -17,6 +17,10 @@ source = "https://smallest.ai/pricing"
 count = 34
 source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
 
+[undocumented]
+diarizationThreshold = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+tagAudioEvents = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
 [features.keyterms]
 source = "https://docs.smallest.ai/changelog/pulse-stt/llms.txt"
 

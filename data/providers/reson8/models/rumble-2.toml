@@ -17,6 +17,20 @@ official = "€0.16 per hour"
 note = "Converted at the ECB rate of 22 December 2026, $1.069 per euro."
 source = "https://www.reson8.dev/pricing"
 
+[languages]
+count = 56
+source = "https://docs.reson8.dev/speech-to-text/models/"
+
+[undocumented]
+prompt = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+diarizationThreshold = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+tagAudioEvents = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+entityDetection = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+entityRedaction = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+entityRedactionMode = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+useMultiChannel = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+translation = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+
 [features.language]
 field = { path = "language" }
 source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
@@ -54,4 +68,13 @@ source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
 
 [features.languageDetection]
 always = true
+source = "https://docs.reson8.dev/speech-to-text/features/languages/"
+
+[features.languages]
+field = { path = "language" }
+note = "A comma-separated list."
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+
+[features.codeSwitching]
+note = "Between utterances, not within one."
 source = "https://docs.reson8.dev/speech-to-text/features/languages/"

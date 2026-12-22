@@ -18,6 +18,11 @@ source = "https://artificialanalysis.ai/speech-to-text/models/modulate"
 count = 1
 source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
 
+[undocumented]
+numSpeakers = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+diarizationThreshold = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+translation = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+
 [features.diarize]
 source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast.md"
 field = { path = "diarize" }

@@ -18,6 +18,10 @@ source = "https://artificialanalysis.ai/speech-to-text/models/pulse-pro"
 count = 1
 source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
 
+[undocumented]
+diarizationThreshold = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+tagAudioEvents = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
 [features.entityRedaction]
 source = "https://docs.smallest.ai/changelog/pulse-stt/llms.txt"
 

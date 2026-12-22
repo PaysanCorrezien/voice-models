@@ -17,6 +17,19 @@ source = "https://artificialanalysis.ai/speech-to-text/models/revai"
 count = 9
 source = "https://docs.rev.ai/api/streaming/changelog.md"
 
+[undocumented]
+prompt = "https://docs.rev.ai/api/streaming/requests.md"
+numSpeakers = "https://docs.rev.ai/api/streaming/requests.md"
+diarizationThreshold = "https://docs.rev.ai/api/streaming/requests.md"
+languages = "https://docs.rev.ai/api/streaming/requests.md"
+languageDetection = "https://docs.rev.ai/api/streaming/requests.md"
+codeSwitching = "https://docs.rev.ai/api/streaming/requests.md"
+entityDetection = "https://docs.rev.ai/api/streaming/requests.md"
+entityRedaction = "https://docs.rev.ai/api/streaming/requests.md"
+entityRedactionMode = "https://docs.rev.ai/api/streaming/requests.md"
+useMultiChannel = "https://docs.rev.ai/api/streaming/requests.md"
+tagAudioEvents = "https://docs.rev.ai/api/streaming/requests.md"
+
 [features.language]
 source = "https://docs.rev.ai/api/streaming/requests.md"
 field = { path = "language" }
@@ -32,3 +45,21 @@ field = { path = "remove_disfluencies" }
 [features.interimResults]
 source = "https://docs.rev.ai/api/streaming/requests.md"
 always = true
+
+[features.diarize]
+field = { path = "enable_speaker_switch" }
+note = "Counts speaker changes; it does not recognise a returning speaker."
+source = "https://docs.rev.ai/api/streaming/requests.md"
+
+[features.numbersFormat]
+field = { path = "skip_postprocessing", as = "inverted" }
+source = "https://docs.rev.ai/api/streaming/requests.md"
+
+[features.timestampGranularities]
+always = true
+values = ["word"]
+source = "https://docs.rev.ai/api/streaming/responses.md"
+
+[features.confidence]
+always = true
+source = "https://docs.rev.ai/api/streaming/responses.md"

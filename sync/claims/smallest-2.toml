@@ -1,0 +1,37 @@
+provider = "smallest"
+
+[[claims]]
+models = ["pulse", "pulse-pro"]
+field = "diarizationThreshold"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "diarizationThreshold"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["pulse", "pulse-pro"]
+field = "tagAudioEvents"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "tagAudioEvents"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["lightning-v3.1-pro", "lightning-v3.1"]
+field = "voiceDesign"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+documented = false
+
+[[claims]]
+models = ["lightning-v3.1-pro", "lightning-v3.1"]
+field = "ssml"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+documented = false

@@ -1,0 +1,209 @@
+provider = "reson8"
+
+[[claims]]
+models = ["resonant-1", "resonant-1-realtime"]
+field = "languageCount"
+source = "https://docs.reson8.dev/speech-to-text/models/"
+quote = "Languages: Dutch, English, French, Frisian, German, Italian, Polish, Portuguese, Spanish, and Swedish. See Languages for the language codes."
+value = { count = 10 }
+
+[[claims]]
+models = ["rumble-2", "rumble-2-realtime"]
+field = "languageCount"
+source = "https://docs.reson8.dev/speech-to-text/models/"
+quote = "Afrikaans, Albanian, Arabic, Azerbaijani, Basque, Belarusian, Bengali, Bosnian, Bulgarian, Cantonese, Catalan, Cebuano, Chinese, Croatian, Czech, Danish, Dutch, English, Estonian, Filipino, Finnish, French, Frisian, Galician, German, Greek, Hindi, Hungarian, Icelandic, Indonesian, Italian, Japanese, Javanese, Korean, Latvian, Lithuanian, Macedonian, Malay, Maltese, Marathi, Norwegian Bokmål, Persian, Polish, Portuguese, Romanian, Russian, Serbian, Slovak, Slovenian, Spanish, Swedish, Tamil, Thai, Turkish, Ukrainian, and Vietnamese."
+value = { count = 56 }
+
+[[claims]]
+models = ["resonant-1", "resonant-1-realtime", "rumble-2", "rumble-2-realtime", "rumble-2-flash"]
+field = "languages"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+quote = "Language to transcribe. Recommended for best quality. A comma-separated list (e.g. nl,en ) constrains per-utterance auto-detection to those candidates."
+value = { field = { path = "language" }, note = "A comma-separated list." }
+
+[[claims]]
+models = ["resonant-1", "rumble-2", "rumble-2-flash"]
+field = "prompt"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "prompt"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2", "rumble-2-flash"]
+field = "diarizationThreshold"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "diarizationThreshold"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2", "rumble-2-flash"]
+field = "tagAudioEvents"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "tagAudioEvents"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2", "rumble-2-flash"]
+field = "entityDetection"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "entityDetection"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2", "rumble-2-flash"]
+field = "entityRedaction"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "entityRedaction"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2", "rumble-2-flash"]
+field = "entityRedactionMode"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "entityRedactionMode"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2", "rumble-2-flash"]
+field = "useMultiChannel"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "useMultiChannel"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "resonant-1-realtime", "rumble-2", "rumble-2-realtime"]
+field = "codeSwitching"
+source = "https://docs.reson8.dev/speech-to-text/features/languages/"
+quote = "So speakers can switch language between utterances, but a switch within one is not detected, so the whole utterance is transcribed in its detected language."
+value = { note = "Between utterances, not within one." }
+
+[[claims]]
+models = ["rumble-2-flash"]
+field = "codeSwitching"
+source = "https://docs.reson8.dev/speech-to-text/features/languages/"
+quote = "So speakers can switch language between utterances, but a switch within one is not detected, so the whole utterance is transcribed in its detected language."
+value = { note = "Between utterances, not within one." }
+
+[[claims]]
+models = ["resonant-1", "rumble-2", "rumble-2-flash"]
+field = "translation"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "translation"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["rumble-2-flash"]
+field = "interimResults"
+source = "https://docs.reson8.dev/speech-to-text/models/"
+quote = "Rumble-2-Flash rumble-2-flash Supported - -"
+value = { supported = false }
+
+[[claims]]
+models = ["rumble-2-flash"]
+field = "turnDetection"
+source = "https://docs.reson8.dev/speech-to-text/models/"
+quote = "Rumble-2-Flash rumble-2-flash Supported - -"
+value = { supported = false }
+
+[[claims]]
+models = ["resonant-1", "resonant-1-realtime"]
+field = "numbersFormat"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+quote = "How numbers are written: digits (“25”) or words (“twenty-five”). Only supported by rumble-2 ; see Models"
+value = { supported = false }
+
+[[claims]]
+models = ["rumble-2-flash"]
+field = "keyterms"
+source = "https://docs.reson8.dev/speech-to-text/models/"
+quote = "It is a good fit when you need just the text of a recording, without speaker labels, timestamps, or vocabulary customisation."
+value = { supported = false }
+
+[[claims]]
+models = ["rumble-2-flash"]
+field = "diarize"
+source = "https://docs.reson8.dev/speech-to-text/models/"
+quote = "It is a good fit when you need just the text of a recording, without speaker labels, timestamps, or vocabulary customisation."
+value = { supported = false }
+
+[[claims]]
+models = ["rumble-2-flash"]
+field = "numSpeakers"
+source = "https://docs.reson8.dev/speech-to-text/models/"
+quote = "It is a good fit when you need just the text of a recording, without speaker labels, timestamps, or vocabulary customisation."
+value = { supported = false }
+
+[[claims]]
+models = ["rumble-2-flash"]
+field = "timestampGranularities"
+source = "https://docs.reson8.dev/speech-to-text/models/"
+quote = "It is a good fit when you need just the text of a recording, without speaker labels, timestamps, or vocabulary customisation."
+value = { supported = false }
+
+[[claims]]
+models = ["rumble-2-flash"]
+field = "noVerbatim"
+source = "https://docs.reson8.dev/speech-to-text/models/"
+quote = "Requests with diarize , include_timestamps , include_words , include_confidence , phrases , custom_model_id , filler_mode , or number_format are rejected"
+value = { supported = false }
+
+[[claims]]
+models = ["rumble-2-flash"]
+field = "numbersFormat"
+source = "https://docs.reson8.dev/speech-to-text/models/"
+quote = "Requests with diarize , include_timestamps , include_words , include_confidence , phrases , custom_model_id , filler_mode , or number_format are rejected"
+value = { supported = false }
+
+[[claims]]
+models = ["rumble-2-flash"]
+field = "languageDetection"
+source = "https://docs.reson8.dev/speech-to-text/features/languages/"
+quote = "When omitted, the server auto-detects each utterance independently"
+value = {}
+
+[[claims]]
+models = ["rumble-2-flash"]
+field = "confidence"
+source = "https://docs.reson8.dev/speech-to-text/models/"
+quote = "Requests with diarize , include_timestamps , include_words , include_confidence , phrases , custom_model_id , filler_mode , or number_format are rejected"
+value = { supported = false }
