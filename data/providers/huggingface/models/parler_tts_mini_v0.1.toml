@@ -14,3 +14,31 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 1
 codes = ["en"]
 source = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+
+[undocumented]
+price = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+language = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+emotion = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+voiceCloning = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+timestamps = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+stream = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+outputFormat = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+sampleRate = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+seed = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+pronunciation = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+multiSpeaker = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+streamInput = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+ssml = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+voice = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+
+[features.voiceDesign]
+field = { path = "description" }
+source = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+
+[features.speed]
+note = "Written in the voice description."
+source = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+
+[features.instructions]
+field = { path = "description" }
+source = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"

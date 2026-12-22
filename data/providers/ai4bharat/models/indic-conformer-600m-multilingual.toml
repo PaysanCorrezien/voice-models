@@ -9,3 +9,34 @@ released = "2025-03-15"
 openWeights = true
 weights = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
 synced = ["model", "released", "openWeights", "weights"]
+
+[languages]
+count = 22
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+
+[undocumented]
+price = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+languages = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+keyterms = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+prompt = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+diarize = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+numSpeakers = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+diarizationThreshold = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+timestampGranularities = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+noVerbatim = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+tagAudioEvents = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+entityDetection = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+entityRedaction = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+entityRedactionMode = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+useMultiChannel = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+numbersFormat = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+languageDetection = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+codeSwitching = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+confidence = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+translation = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+interimResults = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+turnDetection = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+
+[features.language]
+note = "Second argument of the model call, for example \"hi\"."
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"

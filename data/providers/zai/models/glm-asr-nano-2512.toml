@@ -14,3 +14,27 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 2
 codes = ["en", "zh"]
 source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+
+[undocumented]
+price = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+language = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+languages = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+keyterms = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+prompt = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+diarize = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+numSpeakers = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+diarizationThreshold = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+timestampGranularities = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+noVerbatim = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+tagAudioEvents = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+entityDetection = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+entityRedaction = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+entityRedactionMode = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+useMultiChannel = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+numbersFormat = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+languageDetection = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+codeSwitching = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+confidence = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+translation = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+interimResults = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+turnDetection = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"

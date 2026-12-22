@@ -1,0 +1,240 @@
+provider = "huggingface"
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "price"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "language"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "languages"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "keyterms"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "diarize"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "numSpeakers"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "noVerbatim"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "entityDetection"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "entityRedaction"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "useMultiChannel"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "numbersFormat"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "languageDetection"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "codeSwitching"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "confidence"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "translation"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "interimResults"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "turnDetection"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "prompt"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+quote = "Ad-hoc generation arguments can be passed to model.generate, including num_beams for beam-search, return_timestamps for segment-level timestamps, and prompt_ids for prompting."
+value = { field = { path = "prompt_ids" } }
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "timestampGranularities"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+quote = "For segment-level timestamps, pass the argument return_timestamps=True and return the \"chunks\" output:"
+value = { values = ["segment"], field = { path = "return_timestamps" } }
+
+[[claims]]
+models = ["parler_tts_mini_v0.1"]
+field = "price"
+source = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+documented = false
+
+[[claims]]
+models = ["parler_tts_mini_v0.1"]
+field = "language"
+source = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+documented = false
+
+[[claims]]
+models = ["parler_tts_mini_v0.1"]
+field = "emotion"
+source = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+documented = false
+
+[[claims]]
+models = ["parler_tts_mini_v0.1"]
+field = "voiceCloning"
+source = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+documented = false
+
+[[claims]]
+models = ["parler_tts_mini_v0.1"]
+field = "timestamps"
+source = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+documented = false
+
+[[claims]]
+models = ["parler_tts_mini_v0.1"]
+field = "stream"
+source = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+documented = false
+
+[[claims]]
+models = ["parler_tts_mini_v0.1"]
+field = "outputFormat"
+source = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+documented = false
+
+[[claims]]
+models = ["parler_tts_mini_v0.1"]
+field = "sampleRate"
+source = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+documented = false
+
+[[claims]]
+models = ["parler_tts_mini_v0.1"]
+field = "seed"
+source = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+documented = false
+
+[[claims]]
+models = ["parler_tts_mini_v0.1"]
+field = "pronunciation"
+source = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+documented = false
+
+[[claims]]
+models = ["parler_tts_mini_v0.1"]
+field = "multiSpeaker"
+source = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+documented = false
+
+[[claims]]
+models = ["parler_tts_mini_v0.1"]
+field = "streamInput"
+source = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+documented = false
+
+[[claims]]
+models = ["parler_tts_mini_v0.1"]
+field = "ssml"
+source = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+documented = false
+
+[[claims]]
+models = ["parler_tts_mini_v0.1"]
+field = "voice"
+source = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+documented = false
+
+[[claims]]
+models = ["parler_tts_mini_v0.1"]
+field = "voiceDesign"
+source = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+quote = "description = \"A female speaker with a slightly low-pitched voice"
+value = { field = { path = "description" } }
+
+[[claims]]
+models = ["parler_tts_mini_v0.1"]
+field = "speed"
+source = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+quote = "The remaining speech features (gender, speaking rate, pitch and reverberation) can be controlled directly through the prompt"
+value = { note = "Written in the voice description." }
+
+[[claims]]
+models = ["parler_tts_mini_v0.1"]
+field = "instructions"
+source = "https://huggingface.co/parler-tts/parler_tts_mini_v0.1"
+quote = "The remaining speech features (gender, speaking rate, pitch and reverberation) can be controlled directly through the prompt"
+value = { field = { path = "description" } }

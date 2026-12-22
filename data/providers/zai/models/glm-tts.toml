@@ -14,3 +14,29 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 2
 codes = ["zh", "en"]
 source = "https://huggingface.co/zai-org/GLM-TTS"
+
+[undocumented]
+price = "https://huggingface.co/zai-org/GLM-TTS"
+voice = "https://huggingface.co/zai-org/GLM-TTS"
+language = "https://huggingface.co/zai-org/GLM-TTS"
+speed = "https://huggingface.co/zai-org/GLM-TTS"
+instructions = "https://huggingface.co/zai-org/GLM-TTS"
+timestamps = "https://huggingface.co/zai-org/GLM-TTS"
+outputFormat = "https://huggingface.co/zai-org/GLM-TTS"
+sampleRate = "https://huggingface.co/zai-org/GLM-TTS"
+seed = "https://huggingface.co/zai-org/GLM-TTS"
+voiceDesign = "https://huggingface.co/zai-org/GLM-TTS"
+multiSpeaker = "https://huggingface.co/zai-org/GLM-TTS"
+streamInput = "https://huggingface.co/zai-org/GLM-TTS"
+ssml = "https://huggingface.co/zai-org/GLM-TTS"
+emotion = "https://huggingface.co/zai-org/GLM-TTS"
+
+[features.voiceCloning]
+source = "https://huggingface.co/zai-org/GLM-TTS"
+
+[features.stream]
+source = "https://huggingface.co/zai-org/GLM-TTS"
+
+[features.pronunciation]
+field = { path = "--phoneme" }
+source = "https://huggingface.co/zai-org/GLM-TTS"

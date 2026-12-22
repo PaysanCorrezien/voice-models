@@ -14,3 +14,34 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 1
 codes = ["en"]
 source = "https://huggingface.co/distil-whisper/distil-large-v3"
+
+[undocumented]
+price = "https://huggingface.co/distil-whisper/distil-large-v3"
+language = "https://huggingface.co/distil-whisper/distil-large-v3"
+languages = "https://huggingface.co/distil-whisper/distil-large-v3"
+keyterms = "https://huggingface.co/distil-whisper/distil-large-v3"
+diarize = "https://huggingface.co/distil-whisper/distil-large-v3"
+numSpeakers = "https://huggingface.co/distil-whisper/distil-large-v3"
+diarizationThreshold = "https://huggingface.co/distil-whisper/distil-large-v3"
+noVerbatim = "https://huggingface.co/distil-whisper/distil-large-v3"
+tagAudioEvents = "https://huggingface.co/distil-whisper/distil-large-v3"
+entityDetection = "https://huggingface.co/distil-whisper/distil-large-v3"
+entityRedaction = "https://huggingface.co/distil-whisper/distil-large-v3"
+entityRedactionMode = "https://huggingface.co/distil-whisper/distil-large-v3"
+useMultiChannel = "https://huggingface.co/distil-whisper/distil-large-v3"
+numbersFormat = "https://huggingface.co/distil-whisper/distil-large-v3"
+languageDetection = "https://huggingface.co/distil-whisper/distil-large-v3"
+codeSwitching = "https://huggingface.co/distil-whisper/distil-large-v3"
+confidence = "https://huggingface.co/distil-whisper/distil-large-v3"
+translation = "https://huggingface.co/distil-whisper/distil-large-v3"
+interimResults = "https://huggingface.co/distil-whisper/distil-large-v3"
+turnDetection = "https://huggingface.co/distil-whisper/distil-large-v3"
+
+[features.prompt]
+field = { path = "prompt_ids" }
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+
+[features.timestampGranularities]
+values = ["segment"]
+field = { path = "return_timestamps" }
+source = "https://huggingface.co/distil-whisper/distil-large-v3"

@@ -1,0 +1,238 @@
+provider = "zai"
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "price"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "language"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "languages"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "keyterms"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "prompt"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "diarize"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "numSpeakers"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "timestampGranularities"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "noVerbatim"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "entityDetection"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "entityRedaction"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "useMultiChannel"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "numbersFormat"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "languageDetection"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "codeSwitching"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "confidence"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "translation"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "interimResults"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "turnDetection"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-tts"]
+field = "price"
+source = "https://huggingface.co/zai-org/GLM-TTS"
+documented = false
+
+[[claims]]
+models = ["glm-tts"]
+field = "voice"
+source = "https://huggingface.co/zai-org/GLM-TTS"
+documented = false
+
+[[claims]]
+models = ["glm-tts"]
+field = "language"
+source = "https://huggingface.co/zai-org/GLM-TTS"
+documented = false
+
+[[claims]]
+models = ["glm-tts"]
+field = "speed"
+source = "https://huggingface.co/zai-org/GLM-TTS"
+documented = false
+
+[[claims]]
+models = ["glm-tts"]
+field = "instructions"
+source = "https://huggingface.co/zai-org/GLM-TTS"
+documented = false
+
+[[claims]]
+models = ["glm-tts"]
+field = "timestamps"
+source = "https://huggingface.co/zai-org/GLM-TTS"
+documented = false
+
+[[claims]]
+models = ["glm-tts"]
+field = "outputFormat"
+source = "https://huggingface.co/zai-org/GLM-TTS"
+documented = false
+
+[[claims]]
+models = ["glm-tts"]
+field = "sampleRate"
+source = "https://huggingface.co/zai-org/GLM-TTS"
+documented = false
+
+[[claims]]
+models = ["glm-tts"]
+field = "seed"
+source = "https://huggingface.co/zai-org/GLM-TTS"
+documented = false
+
+[[claims]]
+models = ["glm-tts"]
+field = "voiceDesign"
+source = "https://huggingface.co/zai-org/GLM-TTS"
+documented = false
+
+[[claims]]
+models = ["glm-tts"]
+field = "multiSpeaker"
+source = "https://huggingface.co/zai-org/GLM-TTS"
+documented = false
+
+[[claims]]
+models = ["glm-tts"]
+field = "streamInput"
+source = "https://huggingface.co/zai-org/GLM-TTS"
+documented = false
+
+[[claims]]
+models = ["glm-tts"]
+field = "ssml"
+source = "https://huggingface.co/zai-org/GLM-TTS"
+documented = false
+
+[[claims]]
+models = ["glm-tts"]
+field = "voiceCloning"
+source = "https://huggingface.co/zai-org/GLM-TTS"
+quote = "Zero-shot Voice Cloning: Clone any speaker's voice with just 3-10 seconds of prompt audio."
+value = {}
+
+[[claims]]
+models = ["glm-tts"]
+field = "stream"
+source = "https://huggingface.co/zai-org/GLM-TTS"
+quote = "Streaming Inference: Supports real-time audio generation suitable for interactive applications."
+value = {}
+
+[[claims]]
+models = ["glm-tts"]
+field = "emotion"
+source = "https://huggingface.co/zai-org/GLM-TTS"
+documented = false
+
+[[claims]]
+models = ["glm-tts"]
+field = "pronunciation"
+source = "https://huggingface.co/zai-org/GLM-TTS"
+quote = "Phoneme-level Control: Supports \"Hybrid Phoneme + Text\" input for precise pronunciation control (e.g., polyphones)."
+value = { field = { path = "--phoneme" } }

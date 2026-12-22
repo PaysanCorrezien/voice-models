@@ -14,3 +14,43 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 18
 codes = ["en", "as", "bn", "gu", "hi", "kn", "ks", "or", "ml", "mr", "ne", "pa", "sa", "sd", "ta", "te", "ur", "om"]
 source = "https://huggingface.co/ai4bharat/indic-parler-tts"
+
+[undocumented]
+price = "https://huggingface.co/ai4bharat/indic-parler-tts"
+voiceCloning = "https://huggingface.co/ai4bharat/indic-parler-tts"
+timestamps = "https://huggingface.co/ai4bharat/indic-parler-tts"
+outputFormat = "https://huggingface.co/ai4bharat/indic-parler-tts"
+sampleRate = "https://huggingface.co/ai4bharat/indic-parler-tts"
+seed = "https://huggingface.co/ai4bharat/indic-parler-tts"
+pronunciation = "https://huggingface.co/ai4bharat/indic-parler-tts"
+multiSpeaker = "https://huggingface.co/ai4bharat/indic-parler-tts"
+streamInput = "https://huggingface.co/ai4bharat/indic-parler-tts"
+ssml = "https://huggingface.co/ai4bharat/indic-parler-tts"
+
+[features.voice]
+note = "Name the speaker in the voice description."
+source = "https://huggingface.co/ai4bharat/indic-parler-tts"
+
+[features.voiceDesign]
+field = { path = "description" }
+source = "https://huggingface.co/ai4bharat/indic-parler-tts"
+
+[features.speed]
+note = "Written in the voice description."
+source = "https://huggingface.co/ai4bharat/indic-parler-tts"
+
+[features.instructions]
+field = { path = "description" }
+source = "https://huggingface.co/ai4bharat/indic-parler-tts"
+
+[features.language]
+supported = false
+note = "Follows the language of the text."
+source = "https://huggingface.co/ai4bharat/indic-parler-tts"
+
+[features.emotion]
+note = "Written in the voice description."
+source = "https://huggingface.co/ai4bharat/indic-parler-tts"
+
+[features.stream]
+source = "https://huggingface.co/ai4bharat/indic-parler-tts"
