@@ -1,8 +1,8 @@
 name = "Octave TTS"
 type = "tts"
 modes = ["batch"]
-status = "ga"
-description = "Hume AI text to speech model."
+status = "deprecated"
+description = "Hume AI text to speech model. Hume shut the API down on November 13, 2026."
 checked = "2026-12-22"
 source = "artificial-analysis-tts"
 released = "2025-02-26"
