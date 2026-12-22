@@ -1,0 +1,354 @@
+provider = "fish-audio"
+
+[[claims]]
+models = ["transcribe-1-pro"]
+field = "price"
+source = "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"
+quote = "transcribe-1-pro $0.36 / audio hour $0.36 / audio hour"
+value = { amount = 0.36, unit = "hour" }
+
+[[claims]]
+models = ["transcribe-1"]
+field = "price"
+source = "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"
+quote = "transcribe-1 $0.36 / audio hour Retired: served and billed as transcribe-2-pro"
+value = { amount = 0.36, unit = "hour" }
+
+[[claims]]
+models = ["transcribe-2-pro"]
+field = "price"
+source = "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"
+quote = "transcribe-2-pro (recommended) $0.06 / audio hour (launch price) $0.16 / audio hour"
+value = { amount = 0.06, unit = "hour", next = { from = "2027-01-01", amount = 0.16 } }
+
+[[claims]]
+models = ["transcribe-2-pro"]
+field = "languageCount"
+source = "https://docs.fish.audio/developer-guide/models-pricing/models/transcribe-2"
+quote = "It has 39 recommended languages."
+value = { count = 39 }
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1"]
+field = "languageCount"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-2"]
+field = "languages"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+quote = "at most one hint from the 52 supported hint codes"
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-stream-1"]
+field = "languages"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+quote = "language_hints No [] transcribe-stream-2 only. The language you expect in the session, so accented speech is transcribed in the right language"
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "languages"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+quote = "language No Unset Optional language hint, such as en , zh , or ja ."
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-1-pro"]
+field = "keyterms"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+quote = "text_format , verbatim , and keyterms apply to transcribe-2-pro only. transcribe-1-pro ignores them."
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-1"]
+field = "keyterms"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+quote = "If you use transcribe-1 : send audio , language , and ignore_timestamps ."
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "keyterms"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+quote = "context.terms"
+value = { field = { path = "context.terms" } }
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "prompt"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-2-pro"]
+field = "numSpeakers"
+source = "https://docs.fish.audio/features/speech-to-text"
+quote = "num_speakers , min_speakers , max_speakers Speaker-count hints, applied on a best-effort basis."
+value = { field = { path = "num_speakers" } }
+
+[[claims]]
+models = ["transcribe-1"]
+field = "numSpeakers"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+quote = "If you use transcribe-1 : send audio , language , and ignore_timestamps ."
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "numSpeakers"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "diarizationThreshold"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "diarizationThreshold"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-1"]
+field = "noVerbatim"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+quote = "If you use transcribe-1 : send audio , language , and ignore_timestamps ."
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-1-pro"]
+field = "noVerbatim"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+quote = "text_format , verbatim , and keyterms apply to transcribe-2-pro only. transcribe-1-pro ignores them."
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-stream-1"]
+field = "noVerbatim"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+quote = "results.verbatim No true transcribe-stream-2 only. true keeps filler words, stutters, repetitions, and false starts; false removes filler sounds, stutters, accidental repetitions, and short false starts ( null is the same as leaving it out). Set it when the session starts; changing it in configure has no effect on the output and may be rejected. transcribe-stream-1 refuses it"
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-stream-2"]
+field = "noVerbatim"
+source = "https://docs.fish.audio/developer-guide/models-pricing/models/transcribe-2"
+quote = "results.verbatim in config is true by default; set to false to leave out filler sounds, stutters, accidental repetitions, and short false starts without rewording."
+value = { field = { path = "results.verbatim", as = "inverted" } }
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "entityDetection"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "entityDetection"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "entityRedaction"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "entityRedaction"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "entityRedactionMode"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "entityRedactionMode"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "useMultiChannel"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "useMultiChannel"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-pro"]
+field = "numbersFormat"
+source = "https://docs.fish.audio/developer-guide/models-pricing/models/transcribe-2"
+quote = "text_format is written (the default) for digits and symbols, or spoken for numbers, dates, times, and amounts in words."
+value = { field = { path = "text_format" }, values = ["written", "spoken"] }
+
+[[claims]]
+models = ["transcribe-stream-2"]
+field = "numbersFormat"
+source = "https://docs.fish.audio/developer-guide/models-pricing/models/transcribe-2"
+quote = "results.text_format in config or configure sets the style for numbers, amounts, and times ( \"written\" or \"spoken\" )."
+value = { field = { path = "results.text_format" }, values = ["written", "spoken"] }
+
+[[claims]]
+models = ["transcribe-stream-1"]
+field = "numbersFormat"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+quote = "Refuses results.text_format"
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1"]
+field = "numbersFormat"
+source = "https://docs.fish.audio/features/speech-to-text"
+quote = "text_format transcribe-2-pro only."
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "languageDetection"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+quote = "language_code Two-letter ISO 639-1 code for the language, such as en . Omitted when unknown."
+value = { always = true }
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "languageDetection"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+quote = "draft, eager_end_of_turn and committed carry the language of their own text as language_code when it can be identified"
+value = { always = true }
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "codeSwitching"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "confidence"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "confidence"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "translation"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "translation"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "interimResults"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+quote = "The request is synchronous: the response arrives when the whole file has been transcribed."
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "turnDetection"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+quote = "Turn detection Yes No"
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-stream-1"]
+field = "turnDetection"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+quote = "turn_detection.mode No \"auto\" \"auto\" , \"vad\" or \"manual\" . See Turn detection modes ."
+value = { field = { path = "turn_detection" } }
+
+[[claims]]
+models = ["transcribe-1"]
+field = "diarize"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+quote = "If you use transcribe-1 : send audio , language , and ignore_timestamps ."
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "diarize"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+quote = "results.diarize No true"
+value = { field = { path = "results.diarize" } }
+
+[[claims]]
+models = ["transcribe-1"]
+field = "tagAudioEvents"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+quote = "If you use transcribe-1 : send audio , language , and ignore_timestamps ."
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-2-pro"]
+field = "tagAudioEvents"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+quote = "tag_audio_events No true true : bracketed emotion and vocal-event cues such as [laughter] or [高兴] stay in text and in speaker_turns . false : the cues are removed."
+value = { field = { path = "tag_audio_events" } }
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "tagAudioEvents"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+quote = "results.tag_audio_events No true false removes sound tags such as [laughter] from the text."
+value = { field = { path = "results.tag_audio_events" } }
+
+[[claims]]
+models = ["transcribe-2-pro"]
+field = "timestampGranularities"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+quote = "ignore_timestamps No true Default true (no timestamps). Set to false to get word-level segments and speaker_turns ."
+value = { field = { path = "ignore_timestamps", as = "inverted" }, values = ["word"] }
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "timestampGranularities"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+quote = "results.ignore_timestamps No true false adds word timings ( words ) to committed ."
+value = { field = { path = "results.ignore_timestamps", as = "inverted" }, values = ["word"] }
+
+[[claims]]
+models = ["transcribe-stream-1"]
+field = "language"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+quote = "language_hints No [] transcribe-stream-2 only. The language you expect in the session, so accented speech is transcribed in the right language"
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-stream-2"]
+field = "language"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+quote = "language_hints No [] transcribe-stream-2 only. The language you expect in the session, so accented speech is transcribed in the right language"
+value = { field = { path = "language_hints", as = "first" } }
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "prompt"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+quote = "context.history No [] Earlier conversation, oldest first"
+value = { field = { path = "context.history" }, note = "Takes earlier conversation turns, not free text." }

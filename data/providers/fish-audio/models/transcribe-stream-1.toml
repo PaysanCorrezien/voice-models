@@ -11,5 +11,62 @@ amount = 0.36
 unit = "hour"
 source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime.md"
 
+[undocumented]
+numSpeakers = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+diarizationThreshold = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+entityDetection = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+entityRedaction = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+entityRedactionMode = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+useMultiChannel = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+codeSwitching = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+confidence = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+translation = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+
 [features.interimResults]
 source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime.md"
+
+[features.languages]
+supported = false
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+
+[features.keyterms]
+field = { path = "context.terms" }
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+
+[features.noVerbatim]
+supported = false
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+
+[features.numbersFormat]
+supported = false
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+
+[features.languageDetection]
+always = true
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+
+[features.turnDetection]
+field = { path = "turn_detection" }
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+
+[features.diarize]
+field = { path = "results.diarize" }
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+
+[features.tagAudioEvents]
+field = { path = "results.tag_audio_events" }
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+
+[features.timestampGranularities]
+field = { path = "results.ignore_timestamps", as = "inverted" }
+values = ["word"]
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+
+[features.language]
+supported = false
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+
+[features.prompt]
+field = { path = "context.history" }
+note = "Takes earlier conversation turns, not free text."
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
