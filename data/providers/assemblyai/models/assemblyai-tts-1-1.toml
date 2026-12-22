@@ -18,6 +18,11 @@ amount = 15
 unit = "million_characters"
 source = "pricing"
 
+[undocumented]
+seed = "https://www.assemblyai.com/docs/tts/api-reference/websocket-api"
+voiceDesign = "https://www.assemblyai.com/docs/tts/api-reference/websocket-api"
+multiSpeaker = "https://www.assemblyai.com/docs/tts/api-reference/websocket-api"
+
 [features.voice]
 source = "tts"
 example = "aai-montgomery"
@@ -41,8 +46,9 @@ source = "tts"
 note = "Cloned voices cost the same as library voices."
 
 [features.timestamps]
-always = true
-source = "tts"
+source = "https://www.assemblyai.com/docs/tts/api-reference/websocket-api"
+field = { path = "word_boundaries" }
+note = "WebSocket API only."
 
 [features.ssml]
 supported = false
@@ -50,3 +56,19 @@ source = "https://www.assemblyai.com/docs/llms-full/text-to-speech-3.txt"
 
 [features.streamInput]
 source = "https://www.assemblyai.com/docs/tts/api-reference/websocket-api"
+
+[features.speed]
+supported = false
+source = "https://www.assemblyai.com/docs/tts/connect-parameters"
+
+[features.instructions]
+supported = false
+source = "https://www.assemblyai.com/docs/tts/api-reference/http-api/create-speech-openai"
+
+[features.emotion]
+supported = false
+source = "https://www.assemblyai.com/docs/tts/connect-parameters"
+
+[features.pronunciation]
+supported = false
+source = "https://www.assemblyai.com/docs/tts/connect-parameters"

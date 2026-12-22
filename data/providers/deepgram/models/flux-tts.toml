@@ -20,6 +20,14 @@ amount = 45
 unit = "million_characters"
 source = "pricing"
 
+[undocumented]
+instructions = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+voiceCloning = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+timestamps = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+seed = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+voiceDesign = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+multiSpeaker = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+
 [features.voice]
 source = "flux-voices"
 example = "flux-sienna-en"
@@ -44,3 +52,15 @@ source = "https://developers.deepgram.com/docs/flux-tts/feature-overview"
 [features.ssml]
 supported = false
 source = "https://developers.deepgram.com/docs/flux-tts/feature-overview"
+
+[features.language]
+note = "Set by the language code in the voice name."
+source = "https://developers.deepgram.com/docs/flux-tts/voices"
+
+[features.emotion]
+field = { path = "expressivity" }
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-flux"
+
+[features.streamInput]
+always = true
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-flux"

@@ -22,6 +22,9 @@ source = "pricing"
 [limits]
 characters = 5000
 
+[undocumented]
+instructions = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+
 [features.voice]
 source = "tts-api"
 example = "JBFqnCBsd6RMkjVDRZzb"
@@ -59,3 +62,18 @@ note = "Through pronunciation dictionaries."
 [features.emotion]
 source = "tts"
 field = { syntax = "[excited]" }
+
+[features.sampleRate]
+field = { path = "output_format" }
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+
+[features.voiceDesign]
+source = "https://elevenlabs.io/docs/changelog"
+
+[features.ssml]
+supported = false
+source = "https://elevenlabs.io/text-to-speech"
+
+[features.multiSpeaker]
+note = "Text to Dialogue API."
+source = "https://elevenlabs.io/docs/overview/models"

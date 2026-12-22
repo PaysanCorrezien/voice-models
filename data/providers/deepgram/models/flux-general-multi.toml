@@ -16,6 +16,18 @@ amount = 0.0078
 unit = "minute"
 source = "pricing"
 
+[undocumented]
+prompt = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+diarize = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+numSpeakers = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+diarizationThreshold = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+noVerbatim = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+tagAudioEvents = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+entityDetection = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+entityRedactionMode = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+useMultiChannel = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+translation = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+
 [features.languages]
 source = "flux-features"
 
@@ -43,5 +55,22 @@ source = "flux-features"
 source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
 
 [features.confidence]
+always = true
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+
+[features.language]
+field = { path = "language_hint" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+
+[features.languageDetection]
+always = true
+note = "language_hint narrows the choice."
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+
+[features.codeSwitching]
+always = true
+source = "https://developers.deepgram.com/docs/flux/language-prompting"
+
+[features.interimResults]
 always = true
 source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"

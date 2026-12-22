@@ -1,0 +1,50 @@
+provider = "elevenlabs"
+
+[[claims]]
+models = ["eleven-realtime-v1-max", "eleven-realtime-v1-mini"]
+field = "instructions"
+source = "https://elevenlabs.io/docs/eleven-agents/customization/realtime-models"
+quote = "The agent's system prompt, voice, tools, knowledge base, and turn settings work the same in both modes."
+value = {}
+
+[[claims]]
+models = ["eleven-realtime-v1-max", "eleven-realtime-v1-mini"]
+field = "voice"
+source = "https://elevenlabs.io/docs/eleven-agents/customization/realtime-models"
+quote = "The agent's system prompt, voice, tools, knowledge base, and turn settings work the same in both modes."
+value = {}
+
+[[claims]]
+models = ["eleven-realtime-v1-max", "eleven-realtime-v1-mini"]
+field = "language"
+source = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+quote = "The language_code parameter accepts ISO 639-1 two-letter codes for most languages. Languages without an ISO 639-1 code use ISO 639-3 three-letter codes, such as Asturian (ast), Cantonese (yue), Cebuano (ceb), Filipino (fil), Kamba (kam), and Sorani Kurdish (ckb)."
+value = { field = { path = "language_code" } }
+
+[[claims]]
+models = ["eleven-realtime-v1-max", "eleven-realtime-v1-mini"]
+field = "inputTranscript"
+source = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+quote = "Because every step produces text, you can see what the agent heard and what it decided to say."
+value = {}
+
+[[claims]]
+models = ["eleven-realtime-v1-max", "eleven-realtime-v1-mini"]
+field = "outputTranscript"
+source = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+quote = "Because every step produces text, you can see what the agent heard and what it decided to say."
+value = {}
+
+[[claims]]
+models = ["eleven-realtime-v1-max", "eleven-realtime-v1-mini"]
+field = "languageCount"
+source = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+quote = "Support for 90+ languages."
+value = { count = 90, atLeast = true }
+
+[[claims]]
+models = ["eleven-realtime-v1-max"]
+field = "reasoning"
+source = "https://elevenlabs.io/docs/eleven-agents/customization/realtime-models"
+quote = "Reasons before it responds, for complex instructions and multi-step tool use."
+value = { always = true }

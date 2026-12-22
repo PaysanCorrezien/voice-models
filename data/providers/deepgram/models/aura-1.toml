@@ -17,6 +17,16 @@ amount = 15
 unit = "million_characters"
 source = "pricing"
 
+[undocumented]
+instructions = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+emotion = "https://developers.deepgram.com/reference/text-to-speech/speak-streaming"
+voiceCloning = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+timestamps = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+seed = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+voiceDesign = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+multiSpeaker = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+ssml = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+
 [features.voice]
 source = "tts-models"
 example = "aura-asteria-en"
@@ -33,3 +43,11 @@ source = "tts-features"
 
 [features.pronunciation]
 source = "https://developers.deepgram.com/docs/tts-voice-controls"
+
+[features.language]
+note = "Set by the language code in the voice name."
+source = "https://developers.deepgram.com/docs/tts-models"
+
+[features.streamInput]
+always = true
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-streaming"

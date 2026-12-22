@@ -1,0 +1,213 @@
+provider = "deepgram"
+
+[[claims]]
+models = ["flux-general-multi"]
+field = "language"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+quote = "language_hint string or list of strings Optional"
+value = { field = { path = "language_hint" } }
+
+[[claims]]
+models = ["flux-general-en"]
+field = "languages"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+quote = "Only valid when model is `flux-general-multi`, `flux-general-multi-v1.0`, or `flux-general-multi-v1.5`."
+value = { supported = false }
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "prompt"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "diarize"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "numSpeakers"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "diarizationThreshold"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "noVerbatim"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "tagAudioEvents"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "entityDetection"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "entityRedactionMode"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "useMultiChannel"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en"]
+field = "languageDetection"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-multi"]
+field = "languageDetection"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+quote = "Language hints constrain and prioritize language detection for Flux"
+value = { always = true, note = "language_hint narrows the choice." }
+
+[[claims]]
+models = ["flux-general-en"]
+field = "codeSwitching"
+source = "https://developers.deepgram.com/docs/voice-agent-stt-models"
+quote = "Multilingual flux-general-multi with language_hints language: multi for code-switching"
+value = { supported = false }
+
+[[claims]]
+models = ["flux-general-multi"]
+field = "codeSwitching"
+source = "https://developers.deepgram.com/docs/flux/language-prompting"
+quote = "Flux STT handles mid-sentence language switches natively."
+value = { always = true }
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "translation"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "interimResults"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+quote = "Flux ends the turn on the audio transcribed so far — the transcript matches the most recent `Update`"
+value = { always = true }
+
+[[claims]]
+models = ["aura-1"]
+field = "language"
+source = "https://developers.deepgram.com/docs/tts-models"
+quote = "Aura 1: all available English voices"
+value = { note = "Set by the language code in the voice name." }
+
+[[claims]]
+models = ["aura-2"]
+field = "language"
+source = "https://developers.deepgram.com/docs/tts-models"
+quote = "Our Aura text-to-speech supports the following languages"
+value = { note = "Set by the language code in the voice name." }
+
+[[claims]]
+models = ["flux-tts"]
+field = "language"
+source = "https://developers.deepgram.com/docs/flux-tts/voices"
+quote = "The same voice catalog is served on both /v2/speak transports: the streaming WebSocket and batch REST."
+value = { note = "Set by the language code in the voice name." }
+
+[[claims]]
+models = ["aura-2"]
+field = "speed"
+source = "https://developers.deepgram.com/docs/tts-voice-controls"
+quote = "Deepgram Aura-2 ( /v1/speak ) supports speed and pronunciation with the same syntax."
+value = { field = { path = "speed" } }
+
+[[claims]]
+models = ["aura-1", "aura-2", "flux-tts"]
+field = "instructions"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+documented = false
+
+[[claims]]
+models = ["aura-1", "aura-2"]
+field = "emotion"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-streaming"
+documented = false
+
+[[claims]]
+models = ["flux-tts"]
+field = "emotion"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-flux"
+quote = "expressivity enum Optional Defaults to 0"
+value = { field = { path = "expressivity" } }
+
+[[claims]]
+models = ["aura-1", "aura-2", "flux-tts"]
+field = "voiceCloning"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+documented = false
+
+[[claims]]
+models = ["aura-1", "aura-2", "flux-tts"]
+field = "timestamps"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+documented = false
+
+[[claims]]
+models = ["aura-1", "aura-2", "flux-tts"]
+field = "seed"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+documented = false
+
+[[claims]]
+models = ["aura-1", "aura-2", "flux-tts"]
+field = "voiceDesign"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+documented = false
+
+[[claims]]
+models = ["aura-1", "aura-2", "flux-tts"]
+field = "multiSpeaker"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+documented = false
+
+[[claims]]
+models = ["aura-1", "aura-2"]
+field = "streamInput"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-streaming"
+quote = "Convert text into natural-sounding speech using Deepgram’s TTS WebSocket"
+value = { always = true }
+
+[[claims]]
+models = ["flux-tts"]
+field = "streamInput"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-flux"
+quote = "Stream LLM tokens in, speak them to the user"
+value = { always = true }
+
+[[claims]]
+models = ["aura-1", "aura-2"]
+field = "ssml"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+documented = false
+
+[[claims]]
+models = ["flux-general-en"]
+field = "language"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+quote = "Only valid when model is `flux-general-multi`, `flux-general-multi-v1.0`, or `flux-general-multi-v1.5`."
+value = { supported = false, note = "English only." }

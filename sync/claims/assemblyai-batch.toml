@@ -1,0 +1,81 @@
+provider = "assemblyai"
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-2"]
+field = "diarizationThreshold"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7"]
+field = "tagAudioEvents"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "AssemblyAI-STT-3.7 generates rich transcripts that can include inline annotations such as audio event markers and speaker cues. Set to \"all\" to remove all inline annotations, or \"speaker\" to remove only speaker cues while keeping other annotations."
+value = { note = "On by default. remove_audio_tags = \"all\" removes them." }
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-2"]
+field = "numbersFormat"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-2"]
+field = "languageDetection"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "Automatic language detection identifies the spoken language."
+value = { field = { path = "language_detection" } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7"]
+field = "codeSwitching"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "On AssemblyAI-STT-3.7, accepts any number of supported languages, and English isn't required."
+value = { field = { path = "language_codes", as = "list" } }
+
+[[claims]]
+models = ["universal-2"]
+field = "codeSwitching"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "On Universal-2, accepts at most two languages, and one of them must be en."
+value = { field = { path = "language_codes", as = "list" }, limits = { languages = 2 } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-2"]
+field = "confidence"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "The confidence score for the transcript, between 0.0 (low confidence) and 1.0 (high confidence)"
+value = { always = true }
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-2"]
+field = "interimResults"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-2"]
+field = "turnDetection"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+documented = false
+
+[[claims]]
+models = ["universal-3-5-pro"]
+field = "prompt"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "Note: This parameter is only supported for the AssemblyAI-STT-3.7 model."
+value = { supported = false }
+
+[[claims]]
+models = ["universal-2"]
+field = "tagAudioEvents"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "This parameter is only supported for the AssemblyAI-STT-3.7 model."
+value = { supported = false }
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-2"]
+field = "translation"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "Enable speech understanding tasks like Translation, Speaker Identification, and Custom Formatting."
+value = { field = { path = "speech_understanding.request.translation" } }

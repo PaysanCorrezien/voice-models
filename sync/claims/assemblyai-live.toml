@@ -1,0 +1,210 @@
+provider = "assemblyai"
+
+[[claims]]
+models = ["universal-3.6-pro-realtime"]
+field = "price"
+source = "https://www.assemblyai.com/docs/getting-started/models"
+quote = "Universal-3.6 Pro Realtime $0.45/hr Available"
+value = { amount = 0.45, unit = "hour" }
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime"]
+field = "language"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "Universal-3.6 Pro and Universal-3.5 Pro Streaming only."
+value = { supported = false }
+
+[[claims]]
+models = ["universal-3.6-pro-realtime"]
+field = "language"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "Pass a single-element list (for example, `[\"es\"]`) when the session is in one known language."
+value = { field = { path = "language_codes", as = "first" } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime"]
+field = "languages"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "Universal-3.6 Pro and Universal-3.5 Pro Streaming only."
+value = { supported = false }
+
+[[claims]]
+models = ["universal-3.6-pro-realtime"]
+field = "languages"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "Steers transcription toward the listed languages."
+value = { field = { path = "language_codes", as = "list" } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "numSpeakers"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "A hard cap on the number of speaker labels in the audio stream (integer, 1-10)."
+value = { field = { path = "max_speakers" } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "diarizationThreshold"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "noVerbatim"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "tagAudioEvents"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "entityDetection"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "entityRedactionMode"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "The replacement logic for detected PII, can be `entity_name` or `hash`."
+value = { field = { path = "redact_pii_sub" }, values = ["entity_name", "hash"] }
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "useMultiChannel"
+source = "https://www.assemblyai.com/docs/faq/can-i-use-speaker-diarization-with-live-audio-transcription"
+quote = "Alternatively, you can use multichannel audio (i.e., an audio stream for each speaker) to separate speakers by creating a separate session for each channel."
+value = { supported = false }
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "numbersFormat"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "languageDetection"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "Whether to return `language_code` and `language_confidence` in turn messages."
+value = { field = { path = "language_detection" } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime"]
+field = "codeSwitching"
+source = "https://www.assemblyai.com/docs/faq/language-support-for-real-time-transcription"
+quote = "Real-time STT uses AssemblyAI-STT-3.7-Realtime-Agent (`assemblyai-stt-3-7-realtime-agent`), AssemblyAI-STT-3.7-Realtime (`assemblyai-stt-3-7-realtime`), and Universal-3.6 Pro Realtime (`universal-3-6-pro`), which all natively code-switch across 32 languages."
+value = { always = true }
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "confidence"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "Confidence score for the word (0.0 to 1.0)."
+value = { always = true }
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "interimResults"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "Whether to emit partial transcripts during the turn."
+value = { field = { path = "include_partial_turns" } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "turnDetection"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "Latency and accuracy preset that controls the model's turn-detection and partial-emission defaults."
+value = { always = true, note = "The mode parameter picks a latency and accuracy preset." }
+
+[[claims]]
+models = ["universal-3.6-pro-realtime"]
+field = "languageCount"
+source = "https://www.assemblyai.com/docs/faq/language-support-for-real-time-transcription"
+quote = "Universal-3.6 Pro Realtime (`universal-3-6-pro`), which all natively code-switch across 32 languages."
+value = { count = 32 }
+
+[[claims]]
+models = ["universal-3.6-pro-realtime"]
+field = "keyterms"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "A list of words and phrases to improve recognition accuracy for. Maximum 100 terms."
+value = { field = { path = "keyterms_prompt" }, limits = { terms = 100 } }
+
+[[claims]]
+models = ["universal-3.6-pro-realtime"]
+field = "diarize"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "Whether to enable [Streaming Speaker Diarization](https://www.assemblyai.com/docs/streaming/label-speakers-and-separate-channels)."
+value = { field = { path = "speaker_labels" } }
+
+[[claims]]
+models = ["universal-3.6-pro-realtime"]
+field = "timestampGranularities"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "Array of word-level details for this turn."
+value = { always = true, values = ["word"] }
+
+[[claims]]
+models = ["universal-3.6-pro-realtime"]
+field = "entityRedaction"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "The list of PII Redaction policies to enable. Requires `redact_pii` to be `true`."
+value = { field = { path = "redact_pii_policies", also = { redact_pii = true } } }
+
+[[claims]]
+models = ["assemblyai-tts-1-1", "assemblyai-tts-1"]
+field = "speed"
+source = "https://www.assemblyai.com/docs/tts/connect-parameters"
+quote = "There is no speed, pitch, volume, emotion, style, or stability parameter on the WebSocket API, and no pronunciation dictionary or SSML support on either API. The HTTP API and the OpenAI-compatible route accept `speed` only at its default, `1`."
+value = { supported = false }
+
+[[claims]]
+models = ["assemblyai-tts-1-1", "assemblyai-tts-1"]
+field = "instructions"
+source = "https://www.assemblyai.com/docs/tts/api-reference/http-api/create-speech-openai"
+quote = "Fields this route does not use, such as `instructions` and `user`, are ignored and listed in `X-TTS-Unknown-Params`."
+value = { supported = false }
+
+[[claims]]
+models = ["assemblyai-tts-1-1", "assemblyai-tts-1"]
+field = "emotion"
+source = "https://www.assemblyai.com/docs/tts/connect-parameters"
+quote = "There is no speed, pitch, volume, emotion, style, or stability parameter on the WebSocket API, and no pronunciation dictionary or SSML support on either API."
+value = { supported = false }
+
+[[claims]]
+models = ["assemblyai-tts-1-1", "assemblyai-tts-1"]
+field = "seed"
+source = "https://www.assemblyai.com/docs/tts/api-reference/websocket-api"
+documented = false
+
+[[claims]]
+models = ["assemblyai-tts-1-1", "assemblyai-tts-1"]
+field = "pronunciation"
+source = "https://www.assemblyai.com/docs/tts/connect-parameters"
+quote = "There is no speed, pitch, volume, emotion, style, or stability parameter on the WebSocket API, and no pronunciation dictionary or SSML support on either API."
+value = { supported = false }
+
+[[claims]]
+models = ["assemblyai-tts-1-1", "assemblyai-tts-1"]
+field = "voiceDesign"
+source = "https://www.assemblyai.com/docs/tts/api-reference/websocket-api"
+documented = false
+
+[[claims]]
+models = ["assemblyai-tts-1-1", "assemblyai-tts-1"]
+field = "multiSpeaker"
+source = "https://www.assemblyai.com/docs/tts/api-reference/websocket-api"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "translation"
+source = "https://www.assemblyai.com/docs/streaming/real-time-translation.md"
+quote = "Real-time translation runs on"
+value = { field = { path = "llm_gateway" }, note = "An LLM translates each finished turn on the same WebSocket." }

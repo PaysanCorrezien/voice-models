@@ -7,12 +7,23 @@ checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/assemblyai"
 released = "2026-09-29"
 openWeights = false
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
 amount = 0.45
 unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/assemblyai"
+source = "https://www.assemblyai.com/docs/getting-started/models"
+
+[languages]
+count = 32
+source = "https://www.assemblyai.com/docs/faq/language-support-for-real-time-transcription"
+
+[undocumented]
+diarizationThreshold = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+noVerbatim = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+tagAudioEvents = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+entityDetection = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+numbersFormat = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
 
 [features.codeSwitching]
 source = "https://www.assemblyai.com/docs/llms-full/real-time-stt-1.txt"
@@ -20,3 +31,64 @@ always = true
 
 [features.prompt]
 source = "https://www.assemblyai.com/docs/llms-full/real-time-stt-1.txt"
+
+[features.language]
+field = { path = "language_codes", as = "first" }
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+
+[features.languages]
+field = { path = "language_codes", as = "list" }
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+
+[features.numSpeakers]
+field = { path = "max_speakers" }
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+
+[features.entityRedactionMode]
+field = { path = "redact_pii_sub" }
+values = ["entity_name", "hash"]
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+
+[features.useMultiChannel]
+supported = false
+source = "https://www.assemblyai.com/docs/faq/can-i-use-speaker-diarization-with-live-audio-transcription"
+
+[features.languageDetection]
+field = { path = "language_detection" }
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+
+[features.confidence]
+always = true
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+
+[features.interimResults]
+field = { path = "include_partial_turns" }
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+
+[features.turnDetection]
+always = true
+note = "The mode parameter picks a latency and accuracy preset."
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+
+[features.keyterms]
+field = { path = "keyterms_prompt" }
+limits = { terms = 100 }
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+
+[features.diarize]
+field = { path = "speaker_labels" }
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+
+[features.timestampGranularities]
+always = true
+values = ["word"]
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+
+[features.entityRedaction]
+field = { path = "redact_pii_policies", also = { redact_pii = true } }
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+
+[features.translation]
+field = { path = "llm_gateway" }
+note = "An LLM translates each finished turn on the same WebSocket."
+source = "https://www.assemblyai.com/docs/streaming/real-time-translation.md"

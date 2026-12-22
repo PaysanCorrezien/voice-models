@@ -15,6 +15,12 @@ amount = 0.15
 unit = "hour"
 source = "pricing"
 
+[undocumented]
+diarizationThreshold = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+numbersFormat = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+interimResults = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+turnDetection = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+
 [features.language]
 source = "api"
 
@@ -62,3 +68,24 @@ note = "Every channel is billed as its own audio."
 [features.prompt]
 supported = false
 source = "prompting"
+
+[features.languageDetection]
+field = { path = "language_detection" }
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+
+[features.codeSwitching]
+field = { path = "language_codes", as = "list" }
+limits = { languages = 2 }
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+
+[features.confidence]
+always = true
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+
+[features.tagAudioEvents]
+supported = false
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+
+[features.translation]
+field = { path = "speech_understanding.request.translation" }
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"

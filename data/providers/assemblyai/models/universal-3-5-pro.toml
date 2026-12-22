@@ -16,3 +16,7 @@ source = "https://openrouter.ai/assemblyai/universal-3-5-pro"
 [features.noVerbatim]
 source = "https://www.assemblyai.com/docs/pre-recorded-audio/include-filler-words.md"
 field = { path = "disfluencies", as = "inverted" }
+
+[features.prompt]
+supported = false
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"

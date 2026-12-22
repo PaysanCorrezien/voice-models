@@ -19,6 +19,19 @@ unit = "minute"
 source = "pricing"
 note = "Promotional price; the list price is $0.0077 per minute."
 
+[undocumented]
+prompt = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+diarize = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+numSpeakers = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+diarizationThreshold = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+noVerbatim = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+tagAudioEvents = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+entityDetection = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+entityRedactionMode = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+useMultiChannel = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+languageDetection = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+translation = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+
 [features.keyterms]
 source = "keyterm"
 addOn = { perHour = 0.078 }
@@ -44,4 +57,21 @@ source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
 
 [features.confidence]
 always = true
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+
+[features.languages]
+supported = false
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+
+[features.codeSwitching]
+supported = false
+source = "https://developers.deepgram.com/docs/voice-agent-stt-models"
+
+[features.interimResults]
+always = true
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+
+[features.language]
+supported = false
+note = "English only."
 source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"

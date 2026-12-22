@@ -15,6 +15,13 @@ amount = 0.3
 unit = "hour"
 source = "pricing"
 
+[undocumented]
+diarizationThreshold = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+noVerbatim = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+tagAudioEvents = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+entityDetection = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+numbersFormat = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+
 [features.keyterms]
 source = "streaming-prompting"
 limits = { terms = 100 }
@@ -38,3 +45,50 @@ values = ["word"]
 source = "streaming-pii"
 addOn = { perHour = 0.12 }
 example = ["person_name", "phone_number"]
+
+[features.language]
+supported = false
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+
+[features.languages]
+supported = false
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+
+[features.numSpeakers]
+field = { path = "max_speakers" }
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+
+[features.entityRedactionMode]
+field = { path = "redact_pii_sub" }
+values = ["entity_name", "hash"]
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+
+[features.useMultiChannel]
+supported = false
+source = "https://www.assemblyai.com/docs/faq/can-i-use-speaker-diarization-with-live-audio-transcription"
+
+[features.languageDetection]
+field = { path = "language_detection" }
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+
+[features.codeSwitching]
+always = true
+source = "https://www.assemblyai.com/docs/faq/language-support-for-real-time-transcription"
+
+[features.confidence]
+always = true
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+
+[features.interimResults]
+field = { path = "include_partial_turns" }
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+
+[features.turnDetection]
+always = true
+note = "The mode parameter picks a latency and accuracy preset."
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+
+[features.translation]
+field = { path = "llm_gateway" }
+note = "An LLM translates each finished turn on the same WebSocket."
+source = "https://www.assemblyai.com/docs/streaming/real-time-translation.md"

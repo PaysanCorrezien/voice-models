@@ -1,0 +1,77 @@
+provider = "elevenlabs"
+
+[[claims]]
+models = ["eleven_v3", "eleven_v3_conversational", "eleven_v4", "eleven_v4_turbo"]
+field = "instructions"
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+documented = false
+
+[[claims]]
+models = ["eleven_v3", "eleven_v3_conversational", "eleven_v4", "eleven_v4_turbo"]
+field = "sampleRate"
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+quote = "Output format of the generated audio. Formatted as codec_sample_rate_bitrate. So an mp3 with 22.05kHz sample rate at 32kbs is represented as mp3_22050_32."
+value = { field = { path = "output_format" } }
+
+[[claims]]
+models = ["eleven_v3", "eleven_v3_conversational", "eleven_v4", "eleven_v4_turbo"]
+field = "voiceDesign"
+source = "https://elevenlabs.io/docs/changelog"
+quote = "Voice Design v4 (eleven_ttv_v4) is now available through the API for designing and remixing voices, after becoming the default model in the app. It creates voices made for Eleven v4 that also work with every other text to speech model, generates more natural and versatile voices, and supports audio tags in previews."
+value = {}
+
+[[claims]]
+models = ["eleven_v3", "eleven_v3_conversational"]
+field = "ssml"
+source = "https://elevenlabs.io/text-to-speech"
+quote = "SSML isn&#x27;t supported on v3 or v4."
+value = { supported = false }
+
+[[claims]]
+models = ["eleven_v4", "eleven_v4_turbo"]
+field = "ssml"
+source = "https://elevenlabs.io/docs/overview/capabilities/text-to-speech/eleven-v4"
+quote = "Style and Speed sliders are not available in Eleven v4, and SSML is not supported."
+value = { supported = false }
+
+[[claims]]
+models = ["eleven_v3_conversational", "eleven_v4_turbo"]
+field = "emotion"
+source = "https://elevenlabs.io/docs/overview/models"
+quote = "Audio tags for fine-grained control"
+value = { field = { syntax = "[excited]" } }
+
+[[claims]]
+models = ["eleven_v4", "eleven_v3"]
+field = "multiSpeaker"
+source = "https://elevenlabs.io/docs/overview/models"
+quote = "Support for natural multi-speaker dialogue"
+value = { note = "Text to Dialogue API." }
+
+[[claims]]
+models = ["eleven_v4_turbo"]
+field = "multiSpeaker"
+source = "https://elevenlabs.io/docs/overview/models"
+quote = "Eleven v4 Turbo is available via the Text to Dialogue websocket"
+value = { note = "Text to Dialogue WebSocket." }
+
+[[claims]]
+models = ["eleven_v3_conversational"]
+field = "multiSpeaker"
+source = "https://elevenlabs.io/docs/overview/models"
+quote = "With Eleven v3 Conversational comes a new Text to Dialogue WebSocket"
+value = { note = "Text to Dialogue WebSocket." }
+
+[[claims]]
+models = ["eleven_v4_turbo"]
+field = "streamInput"
+source = "https://elevenlabs.io/docs/overview/models"
+quote = "Eleven v4 Turbo is available via the Text to Dialogue websocket"
+value = { note = "Text to Dialogue WebSocket." }
+
+[[claims]]
+models = ["eleven_v3_conversational"]
+field = "streamInput"
+source = "https://elevenlabs.io/docs/overview/models"
+quote = "With Eleven v3 Conversational comes a new Text to Dialogue WebSocket"
+value = { note = "Text to Dialogue WebSocket." }

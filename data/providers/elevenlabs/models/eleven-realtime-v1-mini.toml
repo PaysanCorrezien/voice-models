@@ -14,6 +14,11 @@ unit = "minute"
 source = "https://elevenlabs.io/pricing/api"
 note = "Connected audio. Language model tokens are billed separately."
 
+[languages]
+count = 90
+atLeast = true
+source = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+
 [features.interruption]
 source = "https://elevenlabs.io/docs/overview/models.md"
 always = true
@@ -24,3 +29,19 @@ always = true
 
 [features.tools]
 source = "https://elevenlabs.io/docs/overview/models.md"
+
+[features.instructions]
+source = "https://elevenlabs.io/docs/eleven-agents/customization/realtime-models"
+
+[features.voice]
+source = "https://elevenlabs.io/docs/eleven-agents/customization/realtime-models"
+
+[features.language]
+field = { path = "language_code" }
+source = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+
+[features.inputTranscript]
+source = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+
+[features.outputTranscript]
+source = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
