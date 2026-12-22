@@ -1121,7 +1121,7 @@ dialog .footer a {
   }
 }
 
-@media (max-width: 52rem) {
+@media (max-width: 64rem) {
   header > div.right {
     gap: 0.375rem;
   }
@@ -1225,6 +1225,7 @@ th.feature-column .sort-button {
 
 .filters {
   position: sticky;
+  z-index: 12;
   left: 0;
   display: flex;
   flex-wrap: wrap;
@@ -1241,32 +1242,21 @@ th.feature-column .sort-button {
   border: 0;
 }
 
-.filters .chips {
-  gap: 0.375rem;
-}
-
-.filters .segmented label,
-.filters .chips label {
+.filters .segmented label {
   position: relative;
   cursor: pointer;
 }
 
-.filters .segmented input,
-.filters .chips input {
+.filters .segmented input {
   position: absolute;
   opacity: 0;
 }
 
-.filters .segmented span,
-.filters .chips span {
+.filters .segmented span {
   display: block;
   padding: 0.3125rem 0.625rem;
   border: 1px solid var(--color-border);
   color: var(--color-text-secondary);
-}
-
-.filters .chips span {
-  border-radius: 0.25rem;
 }
 
 .filters .segmented label + label span {
@@ -1281,8 +1271,7 @@ th.feature-column .sort-button {
   border-radius: 0 0.25rem 0.25rem 0;
 }
 
-.filters .segmented input:checked + span,
-.filters .chips input:checked + span {
+.filters .segmented input:checked + span {
   background-color: var(--color-text);
   border-color: var(--color-text);
   color: var(--color-text-invert);
@@ -1293,16 +1282,90 @@ th.feature-column .sort-button {
   outline-offset: 1px;
 }
 
-.filters .toggle {
+.feature-menu {
+  position: relative;
+}
+
+.feature-menu summary,
+.active-filter {
   display: flex;
   align-items: center;
   gap: 0.375rem;
+  height: 28px;
+  padding: 0 0.625rem;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
   color: var(--color-text-secondary);
+  white-space: nowrap;
   cursor: pointer;
+  list-style: none;
+}
+
+.feature-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.feature-menu summary::after {
+  content: "▾";
+}
+
+.feature-menu[open] summary,
+.feature-menu summary:hover,
+.active-filter {
+  color: var(--color-text);
+}
+
+.active-filter[hidden] {
+  display: none;
+}
+
+.active-filter {
+  background: var(--color-background-hover, var(--color-border));
+}
+
+.feature-menu-panel {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 0.375rem);
+  left: 0;
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  gap: 0.25rem 1.25rem;
+  padding: 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background: var(--color-background);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.18);
+}
+
+.feature-menu-panel label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.25rem 0;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+@media (max-width: 64rem) {
+  .feature-menu {
+    position: static;
+  }
+
+  .feature-menu-panel {
+    left: 0.75rem;
+    right: 0.75rem;
+    top: calc(100% - 0.625rem);
+    grid-template-columns: 1fr 1fr;
+  }
 }
 
 .mark.yes {
   color: var(--color-text);
+}
+
+a.mark {
+  text-decoration: none;
 }
 
 .mark.no,

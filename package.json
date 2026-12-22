@@ -7,6 +7,7 @@
   "type": "module",
   "workspaces": ["packages/*"],
   "scripts": {
+    "claims": "bun sync/claims.ts",
     "sync": "bun sync/run.ts && bun sync/logos.ts",
     "validate": "bun src/validate.ts",
     "build": "bun src/build.ts",

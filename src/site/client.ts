@@ -18,7 +18,7 @@ function sortBy(header: HTMLTableCellElement, direction: string) {
   }
   const key = (row: HTMLTableRowElement) => row.cells[column]!.dataset.sort ?? row.cells[column]!.textContent ?? "";
   const body = table.tBodies[0]!;
-  const unknown = (row: HTMLTableRowElement) => Number(["", "?"].includes(key(row)));
+  const unknown = (row: HTMLTableRowElement) => Number(key(row) === "");
   body.append(...[...body.rows].sort((a, b) =>
     unknown(a) - unknown(b)
     || sign * (numeric ? Number(key(a)) - Number(key(b)) : key(a).localeCompare(key(b), "en", { numeric: true }))));
@@ -26,6 +26,7 @@ function sortBy(header: HTMLTableCellElement, direction: string) {
 
 function applyFilters(form: HTMLFormElement) {
   const section = form.closest<HTMLElement>("[data-model-table]")!;
+  for (const label of form.querySelectorAll<HTMLLabelElement>(".active-filter")) label.hidden = !(label.control as HTMLInputElement).checked;
   const choices = new FormData(form);
   const needed = choices.getAll("with").map(String);
   const mode = String(choices.get("mode") ?? "");
@@ -142,6 +143,7 @@ input.addEventListener("keydown", (event) => {
 });
 
 document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") document.querySelector(".feature-menu")?.removeAttribute("open");
   if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") {
     event.preventDefault();
     open("search-modal");
@@ -150,6 +152,7 @@ document.addEventListener("keydown", (event) => {
 
 document.addEventListener("click", async (event) => {
   const target = event.target as HTMLElement;
+  if (!target.closest(".feature-menu, .active-filter")) document.querySelector(".feature-menu")?.removeAttribute("open");
   const opener = target.closest<HTMLElement>("[data-open]");
   if (opener) return open(opener.dataset.open!);
   if (target instanceof HTMLDialogElement || target.closest("[data-close], .search-result")) {

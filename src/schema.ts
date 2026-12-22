@@ -87,6 +87,7 @@ export const Model = z.strictObject({
   conflicts: z
     .array(z.strictObject({ features: z.array(z.string()).min(1), note: z.string(), source: z.string() }))
     .default([]),
+  undocumented: z.record(z.string(), z.string()).default({}),
   features: z.record(z.string(), Support).default({}),
 });
 

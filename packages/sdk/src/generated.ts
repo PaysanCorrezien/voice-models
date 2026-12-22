@@ -59,6 +59,7 @@ export interface ModelFields {
     note: string;
     source: string;
   }[];
+  undocumented: Record<string, string>;
   id: string;
   provider: string;
 }

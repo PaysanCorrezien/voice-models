@@ -147,9 +147,9 @@ function HelpDialog() {
         <p>Pick the features you need above a table. Models without them disappear, and each price becomes the total with those features switched on.</p>
         <h2>Prices</h2>
         <p>Speech to text is compared per hour of audio, and text to speech per million characters. ≈ marks a converted price. Voices billed by audio length are converted at {CHARACTERS_PER_MINUTE.toLocaleString("en")} characters per minute.</p>
-        <p>Speech to speech is compared per hour of conversation, with each side speaking half the time. Real cost can be higher, because many providers bill earlier turns again. — means we found no public price.</p>
+        <p>Speech to speech is compared per hour of conversation, with each side speaking half the time. Real cost can be higher, because many providers bill earlier turns again.</p>
         <h2>Marks</h2>
-        <p>✓ means the provider documents the feature. ✕ means the provider documents that it is missing. ? means we found no statement.</p>
+        <p>✓ means the provider documents the feature. ✕ means the provider documents that it is missing. – means the provider’s docs don’t mention it, and links to the page we read. An empty cell is not researched yet.</p>
         <h2>API</h2>
         <p>The whole catalogue, one type of model, or the shared feature names, as JSON:</p>
         {endpoints.map((url) => <div class="code-block"><code>curl <a href={url} data-absolute>{url}</a></code></div>)}
@@ -210,9 +210,16 @@ function meetsFilter(feature: Feature, support?: Support): boolean {
   return !value || !!support.values?.includes(value);
 }
 
-function Mark(props: { feature: Feature; support?: Support }) {
-  const { feature, support } = props;
-  if (!support) return <span class="mark unknown" title="Not documented">?</span>;
+function Missing(props: { model: CatalogModel; field: string; long?: boolean }) {
+  const source = props.model.undocumented[props.field];
+  if (!source) return props.long ? <span class="mark unknown">Not researched yet</span> : null;
+  return <a class="mark unknown" href={source} target="_blank" rel="noopener noreferrer" title="Not mentioned in the provider’s docs">{props.long ? "– Not in the docs" : "–"}</a>;
+}
+
+function Mark(props: { feature: Feature; model: CatalogModel }) {
+  const { feature, model } = props;
+  const support = model.features[feature.id];
+  if (!support) return <Missing model={model} field={feature.id} />;
   if (!meetsFilter(feature, support)) return <span class="mark no" title={support.note ?? "Not supported"}>✕</span>;
   return (
     <span class="mark yes" title={support.note}>
@@ -233,7 +240,7 @@ function officialPrice(price: Price): string {
 const modeText = (model: CatalogModel) => (model.type === "s2s" ? "Live conversation" : model.modes.map((mode) => MODE_NAME[mode]).join(", "));
 const today = () => new Date().toISOString().slice(0, 10);
 const languageCount = (model: CatalogModel) =>
-  model.languages ? `${model.languages.count}${model.languages.atLeast ? "+" : ""}` : "?";
+  model.languages && `${model.languages.count}${model.languages.atLeast ? "+" : ""}`;
 
 function ModelTable(props: { catalog: Catalog; models: CatalogModel[]; type: ModelType; title: string; filters?: boolean }) {
   const { catalog, type } = props;
@@ -242,6 +249,11 @@ function ModelTable(props: { catalog: Catalog; models: CatalogModel[]; type: Mod
   const visible = new Set([...columns].sort((a, b) => documented(b) - documented(a)).slice(0, DEFAULT_COLUMNS));
   const providers = [...new Set(props.models.map((model) => model.provider))].map((id) => catalog.providers[id]!)
     .sort((a, b) => a.name.localeCompare(b.name));
+  const options = [
+    ...columns.map((feature) => ({ id: `with-${feature.id}`, name: "with", value: feature.id, label: feature.filter!.label, title: feature.description })),
+    { id: "open", name: "open", value: "1", label: "Open weights", title: "The model weights can be downloaded." },
+    { id: "deprecated", name: "deprecated", value: "1", label: "Include deprecated", title: "Also list models the provider is retiring." },
+  ];
   const rows = props.models
     .map((model) => {
       const price = model.price && priceOn(model.price, today());
@@ -269,14 +281,15 @@ function ModelTable(props: { catalog: Catalog; models: CatalogModel[]; type: Mod
               ))}
             </fieldset>
           )}
-          <fieldset class="chips">
-            <legend class="sr-only">Features you need</legend>
-            <label title="The model weights can be downloaded."><input type="checkbox" name="open" value="1" /><span>Open weights</span></label>
-            {columns.map((feature) => (
-              <label title={feature.description}><input type="checkbox" name="with" value={feature.id} /><span>{feature.filter?.label}</span></label>
-            ))}
-          </fieldset>
-          <label class="toggle"><input type="checkbox" name="deprecated" value="1" /><span>Show deprecated</span></label>
+          <details class="feature-menu">
+            <summary>Features</summary>
+            <div class="feature-menu-panel">
+              {options.map((option) => (
+                <label title={option.title}><input type="checkbox" id={option.id} name={option.name} value={option.value} />{option.label}</label>
+              ))}
+            </div>
+          </details>
+          {options.map((option) => <label class="active-filter" for={option.id} hidden>{option.label}<span aria-hidden="true">×</span></label>)}
         </form>
       )}
       <div class="table-wrap">
@@ -304,12 +317,12 @@ function ModelTable(props: { catalog: Catalog; models: CatalogModel[]; type: Mod
                     <a class="primary-link" href={modelHref(model)}>{model.name}</a> <StatusBadge model={model} />
                   </td>
                   {props.filters && <td data-sort={catalog.providers[model.provider]!.name}><ProviderLink provider={catalog.providers[model.provider]!} /></td>}
-                  <td class="numeric" data-price data-sort={base} title={price ? [officialPrice(price), price.note].filter(Boolean).join(". ") : "No public price found"}>{formatPrice(base, estimated)}</td>
+                  <td class="numeric" data-price data-sort={base} title={price ? [officialPrice(price), price.note].filter(Boolean).join(". ") : undefined}>{price ? formatPrice(base, estimated) : <Missing model={model} field="price" />}</td>
                   {type !== "s2s" && <td>{modeText(model)}</td>}
-                  <td class="numeric" data-sort={model.languages?.count ?? 0}>{languageCount(model)}</td>
-                  <td class="date">{model.released ?? "?"}</td>
+                  <td class="numeric" data-sort={model.languages?.count ?? ""}>{languageCount(model) ?? <Missing model={model} field="languageCount" />}</td>
+                  <td class="date" data-sort={model.released ?? ""}>{model.released ?? <Missing model={model} field="released" />}</td>
                   {columns.map((feature) => (
-                    <td data-extra={visible.has(feature) ? undefined : feature.id} hidden={!visible.has(feature)} data-sort={markRank(feature, model.features[feature.id])}><Mark feature={feature} support={model.features[feature.id]} /></td>
+                    <td data-extra={visible.has(feature) ? undefined : feature.id} hidden={!visible.has(feature)} data-sort={markRank(feature, model.features[feature.id])}><Mark feature={feature} model={model} /></td>
                   ))}
                 </tr>
               );
@@ -367,7 +380,7 @@ export function FeaturesPage(props: { catalog: Catalog }) {
                         const names = new Map(supports.flatMap((s) => (s.supported && s.field ? [[fieldName(s.field), fieldText(s.field)]] : [])));
                         if (names.size) return <td>{[...names].map(([name, full]) => <code class="mono field-name" title={full}>{name}</code>)}</td>;
                         if (supports.some((s) => s.supported)) return <td>{supports.some((s) => s.always) ? "Always on" : "Yes"}</td>;
-                        return <td>{supports.length ? <span class="mark no">✕</span> : <span class="mark unknown">?</span>}</td>;
+                        return <td>{supports.length > 0 && <span class="mark no">✕</span>}</td>;
                       })}
                     </tr>
                   ))}
@@ -454,11 +467,11 @@ export function ModelPage(props: { catalog: Catalog; model: CatalogModel }) {
   const facts: [string, Child][] = [
     ["Provider", <ProviderLink provider={provider} />],
     [`Price per ${UNIT[model.type]}`, formatPrice(comparablePrice(model.type, price), !!price && isEstimate(model.type, price))],
-    ["Provider’s price", price ? <>{officialPrice(price)} <Source url={price.source} /></> : "Not public"],
+    ["Provider’s price", price ? <>{officialPrice(price)} <Source url={price.source} /></> : <Missing model={model} field="price" long />],
     ["Mode", modeText(model)],
-    ["Languages", languageCount(model)],
-    ["Released", model.released ?? "?"],
-    ["Weights", model.weights ? <a href={model.weights} target="_blank" rel="noopener noreferrer">Open</a> : model.openWeights === undefined ? "?" : model.openWeights ? "Open" : "Closed"],
+    ["Languages", languageCount(model) ?? <Missing model={model} field="languageCount" long />],
+    ["Released", model.released ?? <Missing model={model} field="released" long />],
+    ["Weights", model.weights ? <a href={model.weights} target="_blank" rel="noopener noreferrer">Open</a> : model.openWeights === undefined ? "Not researched yet" : model.openWeights ? "Open" : "Closed"],
     ["Checked", <>{model.checked} <Source url={model.source} /></>],
   ];
   const notes = [
@@ -490,7 +503,7 @@ export function ModelPage(props: { catalog: Catalog; model: CatalogModel }) {
                 return (
                   <tr>
                     <th scope="row"><a class="primary-link" href={`/features/#${feature.type}-${feature.id}`}>{feature.name}</a> <code class="mono subtle">{feature.id}</code></th>
-                    <td>{!support ? <span class="mark unknown">? Not documented</span> : !support.supported ? <span class="mark no">✕ No</span> : <span class="mark yes">{support.always ? "✓ Always on" : "✓ Yes"}{support.evidence === "tested" && ", tested"}</span>}</td>
+                    <td>{!support ? <Missing model={model} field={feature.id} long /> : !support.supported ? <span class="mark no">✕ No</span> : <span class="mark yes">{support.always ? "✓ Always on" : "✓ Yes"}{support.evidence === "tested" && ", tested"}</span>}</td>
                     <td>{support?.field && <code class="mono">{fieldText(support.field)}</code>}</td>
                     <td>{support?.addOn && `${addOnText(support.addOn)}${"perHour" in support.addOn ? " / hour" : ""}`}</td>
                     <td class="details">{details}</td>

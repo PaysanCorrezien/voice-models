@@ -47,7 +47,7 @@ data/providers/<provider>/models/*.toml   one file per model and price
 data/logos/                               one logo per provider
 ```
 
-- Every price and feature names its source. If the provider doesn't document something, leave it out. The site shows it as `?`.
+- Every price and feature names its source. If the docs don’t mention something, `[undocumented]` links the page that was read, and the site shows "–". A field that is in neither place has not been researched. See [RESEARCH.md](RESEARCH.md).
 - Use `supported = false` only when the provider says the feature is missing.
 - A model with two prices has two files. `modelId` holds the name to send when it differs from the file name.
 - `addOn` is the extra cost of switching a feature on, per hour or as a percentage.

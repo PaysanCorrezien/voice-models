@@ -5,6 +5,8 @@ import { type Catalog, type CatalogModel, Feature, Model, Provider, type Support
 
 export const DATA_DIR = path.join(import.meta.dir, "..", "data");
 
+export const FACTS = { price: "price", languageCount: "languages", released: "released" } as const;
+
 export async function parse<T extends z.ZodType>(file: string, schema: T): Promise<z.output<T>> {
   try {
     return schema.parse(TOML.parse(await Bun.file(file).text()));
@@ -46,6 +48,10 @@ export async function loadCatalog(dataDir = DATA_DIR): Promise<Catalog> {
           : support.field;
         resolved[featureId] = { ...support, source: url(support.source), ...(field && { field }) };
       }
+      for (const field of Object.keys(data.undocumented)) {
+        if (!known.has(field) && !(field in FACTS)) throw new Error(`${where}: unknown undocumented field "${field}"`);
+        if (resolved[field]) throw new Error(`${where}: "${field}" is both documented and undocumented`);
+      }
       const paths = Object.values(resolved).flatMap(({ field }) => (field && "path" in field ? [field.path] : []));
       for (const parent of paths) {
         const child = paths.find((other) => other.startsWith(`${parent}.`));
@@ -71,6 +77,7 @@ export async function loadCatalog(dataDir = DATA_DIR): Promise<Catalog> {
         source: url(data.source),
         ...(data.price && { price: { ...(data.price.unit === "million_tokens" && tokensPerMinute && { tokensPerMinute }), ...data.price, source: url(data.price.source) } }),
         ...(data.languages && { languages: { ...data.languages, source: url(data.languages.source) } }),
+        undocumented: Object.fromEntries(Object.entries(data.undocumented).map(([field, source]) => [field, url(source)])),
         conflicts: data.conflicts.map((c) => ({ ...c, source: url(c.source) })),
         features: resolved,
       };
