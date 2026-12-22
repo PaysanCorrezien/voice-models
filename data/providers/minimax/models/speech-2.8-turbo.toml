@@ -7,12 +7,22 @@ checked = "2026-12-22"
 source = "artificial-analysis-tts"
 released = "2026-02-14"
 openWeights = false
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
 amount = 60
 unit = "million_characters"
-source = "artificial-analysis-tts"
+source = "https://platform.minimax.io/docs/pricing/overview"
+
+[languages]
+count = 40
+source = "https://platform.minimax.io/docs/guides/speech-t2a-async"
+
+[undocumented]
+instructions = "https://platform.minimax.io/docs/api-reference/speech-t2a-http"
+seed = "https://platform.minimax.io/docs/api-reference/speech-t2a-http"
+multiSpeaker = "https://platform.minimax.io/docs/api-reference/speech-t2a-http"
+ssml = "https://platform.minimax.io/docs/api-reference/speech-t2a-http"
 
 [features.voice]
 source = "https://platform.minimax.io/docs/api-reference/speech-t2a-http.md"
@@ -52,3 +62,11 @@ field = { path = "subtitle_enable" }
 
 [features.streamInput]
 source = "https://platform.minimax.io/docs/api-reference/speech-t2a-websocket.md"
+
+[features.voiceCloning]
+note = "Clone with the voice cloning API, then use its voice_id."
+source = "https://platform.minimax.io/docs/guides/speech-t2a-async"
+
+[features.voiceDesign]
+note = "Create with the voice design API, then use its voice_id."
+source = "https://platform.minimax.io/docs/api-reference/speech/t2a/api/openapi.json"

@@ -1,0 +1,88 @@
+provider = "minimax"
+
+[[claims]]
+models = ["speech-2.8-hd"]
+field = "price"
+source = "https://platform.minimax.io/docs/pricing/overview"
+quote = "Synchronous Text to Speech speech-2.8-hd $100 / M characters"
+value = { amount = 100, unit = "million_characters" }
+
+[[claims]]
+models = ["speech-2.8-turbo"]
+field = "price"
+source = "https://platform.minimax.io/docs/pricing/overview"
+quote = "Synchronous Text to Speech speech-2.8-turbo $60 / M characters"
+value = { amount = 60, unit = "million_characters" }
+
+[[claims]]
+models = ["speech-2.6-hd", "speech-02-hd"]
+field = "price"
+source = "https://platform.minimax.io/docs/pricing/overview"
+quote = "Synchronous Text to Speech speech-2.6-hd / speech-02-hd / speech-01-hd $100 / M characters"
+value = { amount = 100, unit = "million_characters" }
+
+[[claims]]
+models = ["speech-2.6-turbo", "speech-02-turbo"]
+field = "price"
+source = "https://platform.minimax.io/docs/pricing/overview"
+quote = "Synchronous Text to Speech speech-2.6-turbo / speech-02-turbo / speech-01-turbo $60 / M characters"
+value = { amount = 60, unit = "million_characters" }
+
+[[claims]]
+models = ["speech-2.8-hd", "speech-2.8-turbo", "speech-2.6-hd", "speech-2.6-turbo"]
+field = "languageCount"
+source = "https://platform.minimax.io/docs/guides/speech-t2a-async"
+quote = "MiniMax’s speech synthesis models offer outstanding multilingual capabilities, with full support for 40 widely used languages worldwide."
+value = { count = 40 }
+
+[[claims]]
+models = ["speech-2.8-hd", "speech-2.8-turbo", "speech-2.6-hd", "speech-2.6-turbo", "speech-02-hd", "speech-02-turbo"]
+field = "instructions"
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-http"
+documented = false
+
+[[claims]]
+models = ["speech-2.8-hd", "speech-2.8-turbo", "speech-2.6-hd", "speech-2.6-turbo", "speech-02-hd", "speech-02-turbo"]
+field = "voiceCloning"
+source = "https://platform.minimax.io/docs/guides/speech-t2a-async"
+quote = "Supports 100+ system voices and custom cloned voices."
+value = { note = "Clone with the voice cloning API, then use its voice_id." }
+
+[[claims]]
+models = ["speech-2.8-hd", "speech-2.8-turbo", "speech-2.6-hd", "speech-2.6-turbo", "speech-02-hd", "speech-02-turbo"]
+field = "seed"
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-http"
+documented = false
+
+[[claims]]
+models = ["speech-2.8-hd", "speech-2.8-turbo", "speech-2.6-hd", "speech-2.6-turbo", "speech-02-hd", "speech-02-turbo"]
+field = "voiceDesign"
+source = "https://platform.minimax.io/docs/api-reference/speech/t2a/api/openapi.json"
+quote = "Supports system voices, cloned voices, and AI-generated voices."
+value = { note = "Create with the voice design API, then use its voice_id." }
+
+[[claims]]
+models = ["speech-2.8-hd", "speech-2.8-turbo", "speech-2.6-hd", "speech-2.6-turbo", "speech-02-hd", "speech-02-turbo"]
+field = "multiSpeaker"
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-http"
+documented = false
+
+[[claims]]
+models = ["speech-2.8-hd", "speech-2.8-turbo", "speech-2.6-hd", "speech-2.6-turbo", "speech-02-hd", "speech-02-turbo"]
+field = "ssml"
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-http"
+documented = false
+
+[[claims]]
+models = ["speech-02-hd"]
+field = "languageCount"
+source = "https://platform.minimax.io/docs"
+quote = "speech-02-hd • Stronger replication similarity\n• High quality voice generation • 24 languages supported"
+value = { count = 24 }
+
+[[claims]]
+models = ["speech-02-turbo"]
+field = "languageCount"
+source = "https://platform.minimax.io/docs"
+quote = "speech-02-turbo • Superior rhythm and stability\n• Low latency • 24 languages supported"
+value = { count = 24 }
