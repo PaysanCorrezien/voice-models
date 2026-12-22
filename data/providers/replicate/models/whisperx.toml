@@ -14,6 +14,10 @@ amount = 0.635
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/whisper"
 
+[onDevice]
+note = "Computers, on CPU."
+source = "https://raw.githubusercontent.com/m-bain/whisperX/main/README.md"
+
 [undocumented]
 languages = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
 keyterms = "https://replicate.com/victor-upmeet/whisperx/llms.txt"

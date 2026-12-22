@@ -28,6 +28,7 @@ translation = "https://github.com/cofe-ai/flm-audio"
 webrtc = "https://github.com/cofe-ai/flm-audio"
 sip = "https://github.com/cofe-ai/flm-audio"
 sessionResume = "https://github.com/cofe-ai/flm-audio"
+onDevice = "https://github.com/cofe-ai/flm-audio"
 
 [features.fullDuplex]
 always = true

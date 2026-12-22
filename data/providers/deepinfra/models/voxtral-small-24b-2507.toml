@@ -33,6 +33,7 @@ keyterms = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
 diarize = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
 noVerbatim = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
 numbersFormat = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+onDevice = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507"
 
 [features.language]
 field = { path = "language" }

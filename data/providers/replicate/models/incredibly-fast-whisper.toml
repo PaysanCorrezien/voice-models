@@ -14,6 +14,10 @@ amount = 0.166
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/whisper"
 
+[onDevice]
+note = "Computers with an NVIDIA GPU or Apple silicon."
+source = "https://raw.githubusercontent.com/Vaibhavs10/insanely-fast-whisper/main/README.md"
+
 [undocumented]
 languages = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
 keyterms = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"

@@ -14,3 +14,35 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 17
 codes = ["en", "ne", "hi", "vi", "id", "zh", "de", "fr", "es", "it", "pt", "ru", "cs", "ro", "tr", "ar", "pl"]
 source = "https://huggingface.co/ampixa/sanoTTS"
+
+[onDevice]
+note = "Runs in a browser with WebAssembly and JavaScript."
+source = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+
+[undocumented]
+price = "https://huggingface.co/ampixa/sanoTTS/raw/main/README.md"
+language = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+speed = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+instructions = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+emotion = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+voiceCloning = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+timestamps = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+outputFormat = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+seed = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+pronunciation = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+voiceDesign = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+multiSpeaker = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+streamInput = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+ssml = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+
+[features.voice]
+field = { path = "voice" }
+source = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+
+[features.stream]
+source = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+
+[features.sampleRate]
+values = ["24000"]
+always = true
+source = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"

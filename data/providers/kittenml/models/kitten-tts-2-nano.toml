@@ -14,3 +14,39 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 8
 codes = ["en", "de", "es", "it", "pt", "ru", "hi", "fr"]
 source = "https://huggingface.co/KittenML/kitten-tts-2-nano"
+
+[onDevice]
+note = "Runs on CPU."
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+
+[undocumented]
+price = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+instructions = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+timestamps = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+outputFormat = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+pronunciation = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+voiceDesign = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+multiSpeaker = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+streamInput = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+ssml = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+emotion = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+voiceCloning = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+stream = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+seed = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+
+[features.voice]
+field = { path = "voice" }
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+
+[features.language]
+field = { path = "language" }
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+
+[features.speed]
+field = { path = "speed" }
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+
+[features.sampleRate]
+values = ["24000"]
+always = true
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"

@@ -15,6 +15,10 @@ count = 1
 codes = ["en"]
 source = "https://huggingface.co/FermionResearch/Phonon-2"
 
+[onDevice]
+note = "Runs on Linux and Windows CPUs."
+source = "https://huggingface.co/FermionResearch/Phonon-2"
+
 [undocumented]
 price = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
 languages = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"

@@ -25,6 +25,7 @@ imageInput = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"
 translation = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"
 webrtc = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"
 sip = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"
+onDevice = "https://huggingface.co/fishaudio/realtime1-mini-thinker"
 
 [features.voice]
 source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md"

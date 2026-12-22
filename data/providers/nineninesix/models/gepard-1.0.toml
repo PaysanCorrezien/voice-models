@@ -14,3 +14,44 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 4
 codes = ["en", "es", "pt", "nl"]
 source = "https://huggingface.co/nineninesix/gepard-1.0"
+
+[undocumented]
+price = "https://huggingface.co/nineninesix/gepard-1.0/raw/main/README.md"
+onDevice = "https://huggingface.co/nineninesix/gepard-1.0/raw/main/README.md"
+speed = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+instructions = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+emotion = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+timestamps = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+seed = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+pronunciation = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+voiceDesign = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+multiSpeaker = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+ssml = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+
+[features.voice]
+field = { path = "voice.id" }
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+
+[features.language]
+supported = false
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+
+[features.voiceCloning]
+field = { path = "clip" }
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+
+[features.stream]
+field = { path = "WebSocket /tts/websocket" }
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+
+[features.outputFormat]
+field = { path = "output_format.container" }
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+
+[features.sampleRate]
+field = { path = "output_format.sample_rate" }
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+
+[features.streamInput]
+field = { path = "transcript" }
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"

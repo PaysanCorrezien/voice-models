@@ -22,6 +22,10 @@ source = "pricing"
 [limits]
 fileSize = "25 MB free, 100 MB on the developer plan"
 
+[onDevice]
+note = "Computers, phones and browsers through whisper.cpp."
+source = "https://raw.githubusercontent.com/ggml-org/whisper.cpp/master/README.md"
+
 [undocumented]
 diarize = "https://console.groq.com/docs/speech-to-text"
 numSpeakers = "https://console.groq.com/docs/speech-to-text"

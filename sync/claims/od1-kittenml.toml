@@ -1,0 +1,230 @@
+provider = "kittenml"
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "language"
+source = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+quote = "are how you reach those languages, since the voice is what"
+value = { supported = false, note = "The voice sets the language." }
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "emotion"
+source = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+quote = "A leading `[emotion]` tag, inline `<event>` tags"
+value = { field = { syntax = "[emotion]" }, note = "Beta." }
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "stream"
+source = "https://raw.githubusercontent.com/KittenML/KittenTTS/main/README.md"
+quote = "for chunk in m.generate_stream(long_text, voice=\"Luna\"):"
+value = { field = { syntax = "generate_stream()" } }
+
+[[claims]]
+models = ["kitten-tts-2-nano"]
+field = "price"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "price"
+source = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2-nano"]
+field = "onDevice"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+quote = "ONNX with int8 weights (**17.4 MB** per language) or int4 weights (**8.8 MB** per language); both run on CPU,"
+value = { note = "Runs on CPU." }
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "onDevice"
+source = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+quote = "KittenTTS 2 runs on CPU out of the box — `device` is auto-detected"
+value = { note = "Runs on CPU." }
+
+[[claims]]
+models = ["kitten-tts-2-nano"]
+field = "voice"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+quote = "audio = m.generate(\"Hello there, this is Kitten TTS 2 Nano.\", voice=\"Eleanor\")"
+value = { field = { path = "voice" } }
+
+[[claims]]
+models = ["kitten-tts-2-nano"]
+field = "language"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+quote = "audio = m.generate(\"Guten Morgen! Wie geht es dir?\", language=\"de\")"
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["kitten-tts-2-nano"]
+field = "speed"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+quote = "audio = m.generate(\"Guten Morgen! Wie geht es dir?\", voice=\"Paul\", speed=1.1)"
+value = { field = { path = "speed" } }
+
+[[claims]]
+models = ["kitten-tts-2-nano", "kitten-tts-2"]
+field = "sampleRate"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+quote = "37 voices, 24 kHz."
+value = { values = ["24000"], always = true }
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "languageCount"
+source = "https://raw.githubusercontent.com/KittenML/KittenTTS/main/README.md"
+quote = "**Multilingual** -- 20 languages: English, Arabic, Chinese, French, German, Hindi, Italian, Portuguese, Russian, Spanish, Japanese, Korean, Turkish, Dutch, Swedish, Danish, Finnish, Swahili, Greek, Hebrew"
+value = { count = 20 }
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "voice"
+source = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+quote = "audio = m.generate(\"Hi! umm.. how are you, I guess?  .. uh.. nice to meet you??\",\n                   voice=\"WeatherPresenterCheerful\")"
+value = { field = { path = "voice" } }
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "voiceCloning"
+source = "https://raw.githubusercontent.com/KittenML/KittenTTS/main/README.md"
+quote = "Pass `reference=` instead of `voice=` — same method, the recording just replaces the built-in"
+value = { field = { path = "reference" } }
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "seed"
+source = "https://raw.githubusercontent.com/KittenML/kitten-tts-2-cpp/main/README.md"
+quote = "--voice Bruno --threads 8 --seed 1234 \\\n"
+value = { field = { path = "seed" } }
+
+[[claims]]
+models = ["kitten-tts-2-nano"]
+field = "instructions"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2-nano"]
+field = "timestamps"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2-nano"]
+field = "outputFormat"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2-nano"]
+field = "pronunciation"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2-nano"]
+field = "voiceDesign"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2-nano"]
+field = "multiSpeaker"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2-nano"]
+field = "streamInput"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2-nano"]
+field = "ssml"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2-nano"]
+field = "emotion"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2-nano"]
+field = "voiceCloning"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2-nano"]
+field = "stream"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2-nano"]
+field = "seed"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "instructions"
+source = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "timestamps"
+source = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "outputFormat"
+source = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "pronunciation"
+source = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "voiceDesign"
+source = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "multiSpeaker"
+source = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "streamInput"
+source = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "ssml"
+source = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "speed"
+source = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+documented = false

@@ -25,6 +25,7 @@ translation = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
 webrtc = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
 sip = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
 sessionResume = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+onDevice = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
 
 [features.turnDetection]
 note = "A separate voice activity detector starts a turn."

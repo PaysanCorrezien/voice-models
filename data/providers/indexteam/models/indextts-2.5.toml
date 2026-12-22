@@ -26,6 +26,7 @@ voiceDesign = "https://huggingface.co/IndexTeam/IndexTTS-2.5/raw/main/README.md"
 multiSpeaker = "https://huggingface.co/IndexTeam/IndexTTS-2.5/raw/main/README.md"
 streamInput = "https://huggingface.co/IndexTeam/IndexTTS-2.5/raw/main/README.md"
 ssml = "https://huggingface.co/IndexTeam/IndexTTS-2.5/raw/main/README.md"
+onDevice = "https://huggingface.co/IndexTeam/IndexTTS-2.5"
 
 [features.emotion]
 field = { path = "emo_vector" }

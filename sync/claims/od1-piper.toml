@@ -1,0 +1,116 @@
+provider = "piper"
+
+[[claims]]
+models = ["piper"]
+field = "sampleRate"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+documented = false
+
+[[claims]]
+models = ["piper"]
+field = "timestamps"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_HTTP.md"
+quote = "audio alignments."
+value = { note = "Audio alignments, for the voices that support them." }
+
+[[claims]]
+models = ["piper"]
+field = "pronunciation"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/CLI.md"
+quote = "You can inject raw espeak-ng phonemes with `[[ <phonemes> ]]` blocks."
+value = { field = { syntax = "[[ <phonemes> ]]" } }
+
+[[claims]]
+models = ["piper"]
+field = "price"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/README.md"
+documented = false
+
+[[claims]]
+models = ["piper"]
+field = "onDevice"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/README.md"
+quote = "A fast and local neural text-to-speech engine"
+value = { note = "Runs locally." }
+
+[[claims]]
+models = ["piper"]
+field = "voice"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+quote = "voice = PiperVoice.load(\"/path/to/en_US-lessac-medium.onnx\")"
+value = { field = { path = "voice" } }
+
+[[claims]]
+models = ["piper"]
+field = "language"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+documented = false
+
+[[claims]]
+models = ["piper"]
+field = "instructions"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+documented = false
+
+[[claims]]
+models = ["piper"]
+field = "emotion"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+documented = false
+
+[[claims]]
+models = ["piper"]
+field = "voiceCloning"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+documented = false
+
+[[claims]]
+models = ["piper"]
+field = "stream"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+quote = "for i, chunk in enumerate(voice.synthesize(\"First sentence. Second sentence.\")):"
+value = {}
+
+[[claims]]
+models = ["piper"]
+field = "outputFormat"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+quote = "voice.synthesize_wav(\"Welcome to the world of speech synthesis!\", wav_file)"
+value = { values = ["wav"] }
+
+[[claims]]
+models = ["piper"]
+field = "seed"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+documented = false
+
+[[claims]]
+models = ["piper"]
+field = "voiceDesign"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+documented = false
+
+[[claims]]
+models = ["piper"]
+field = "multiSpeaker"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+documented = false
+
+[[claims]]
+models = ["piper"]
+field = "streamInput"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+documented = false
+
+[[claims]]
+models = ["piper"]
+field = "ssml"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+documented = false
+
+[[claims]]
+models = ["piper"]
+field = "speed"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+quote = "| `length_scale` | from the voice config, usually 1.0 | speaking speed: above 1 is slower, below 1 is faster | 0.5 to 2.0 |"
+value = { field = { path = "length_scale" } }

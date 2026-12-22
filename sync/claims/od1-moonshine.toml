@@ -1,0 +1,142 @@
+provider = "moonshine"
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "price"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "onDevice"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+quote = "These models are intended for low-latency, on-device English speech transcription on memory- and compute-constrained platforms"
+value = { note = "Designed for on-device English transcription." }
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "language"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+quote = "English (trained and evaluated on English datasets)."
+value = { supported = false }
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "languages"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "interimResults"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+quote = "Moonshine Streaming pairs a lightweight 50~Hz audio frontend with a sliding-window Transformer encoder to deliver low-latency streaming ASR on edge-class hardware."
+value = { always = true }
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "keyterms"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "prompt"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "diarize"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "numSpeakers"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "timestampGranularities"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "noVerbatim"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "entityDetection"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "entityRedaction"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "useMultiChannel"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "numbersFormat"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "languageDetection"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "codeSwitching"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "confidence"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "translation"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium", "moonshine-streaming-small", "moonshine-streaming-tiny"]
+field = "turnDetection"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false

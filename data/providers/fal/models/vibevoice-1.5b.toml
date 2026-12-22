@@ -28,6 +28,7 @@ pronunciation = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
 voiceDesign = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
 streamInput = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
 ssml = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+onDevice = "https://huggingface.co/microsoft/VibeVoice-1.5B"
 
 [features.sampleRate]
 values = ["24000"]

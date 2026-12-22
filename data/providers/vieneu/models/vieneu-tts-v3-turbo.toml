@@ -14,3 +14,56 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 2
 codes = ["vi", "en"]
 source = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo"
+
+[onDevice]
+note = "Runs on CPU using ONNX Runtime."
+source = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo/raw/main/README.md"
+
+[undocumented]
+price = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo/raw/main/README.md"
+language = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+timestamps = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+seed = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+voiceDesign = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+streamInput = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+ssml = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+
+[features.voiceCloning]
+field = { syntax = "POST /v1/voices" }
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+
+[features.emotion]
+field = { syntax = "[cười]" }
+note = "Experimental."
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/README.md"
+
+[features.multiSpeaker]
+note = "Conversation mode."
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/README.md"
+
+[features.voice]
+field = { path = "voice" }
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+
+[features.stream]
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+
+[features.outputFormat]
+field = { path = "response_format" }
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+
+[features.sampleRate]
+field = { path = "sample_rate" }
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+
+[features.speed]
+supported = false
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+
+[features.instructions]
+supported = false
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+
+[features.pronunciation]
+field = { path = "phoneme_dict" }
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/README.md"

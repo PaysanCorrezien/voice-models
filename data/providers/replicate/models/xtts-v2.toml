@@ -32,6 +32,7 @@ voiceDesign = "https://replicate.com/lucataco/xtts-v2/llms.txt"
 multiSpeaker = "https://replicate.com/lucataco/xtts-v2/llms.txt"
 streamInput = "https://replicate.com/lucataco/xtts-v2/llms.txt"
 ssml = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+onDevice = "https://huggingface.co/coqui/XTTS-v2"
 
 [features.language]
 field = { path = "language" }

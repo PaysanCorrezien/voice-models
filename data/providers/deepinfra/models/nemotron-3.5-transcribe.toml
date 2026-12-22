@@ -29,6 +29,7 @@ entityRedactionMode = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcri
 useMultiChannel = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
 codeSwitching = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
 confidence = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+onDevice = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
 
 [features.language]
 field = { path = "language" }

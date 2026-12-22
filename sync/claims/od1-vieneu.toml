@@ -1,0 +1,120 @@
+provider = "vieneu"
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "voiceCloning"
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+quote = "multipart `name`, `file` (3–8 s clip), `denoise` — clones a voice"
+value = { field = { syntax = "POST /v1/voices" } }
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "emotion"
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/README.md"
+quote = "Inline tags are supported anywhere in the text: `[cười]` (chuckle), `[thở dài]` (sigh), `[hắng giọng]` (clear throat)."
+value = { field = { syntax = "[cười]" }, note = "Experimental." }
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "multiSpeaker"
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/README.md"
+quote = "including a multi-speaker **Conversation** mode"
+value = { note = "Conversation mode." }
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "price"
+source = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "onDevice"
+source = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo/raw/main/README.md"
+quote = "on CPU everything runs on **ONNX Runtime**"
+value = { note = "Runs on CPU using ONNX Runtime." }
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "voice"
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+quote = "| `voice` | default voice | A preset from `GET /v1/voices` or a voice added with `POST /v1/voices` |"
+value = { field = { path = "voice" } }
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "language"
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+documented = false
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "timestamps"
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+documented = false
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "stream"
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+quote = "# 🔊 Streaming TTS through an OpenAI-compatible API — streams, RTF, first-audio latency"
+value = {}
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "outputFormat"
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+quote = "| `response_format` | `wav` | `pcm` (s16le mono, headerless) · `wav`"
+value = { field = { path = "response_format" } }
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "sampleRate"
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+quote = "| `sample_rate` | 48000 | 48000 (native) · 24000 (OpenAI's `pcm` rate) · 16000 · 8000"
+value = { field = { path = "sample_rate" } }
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "seed"
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+documented = false
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "voiceDesign"
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+documented = false
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "streamInput"
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+documented = false
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "ssml"
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+documented = false
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "speed"
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+quote = "| `speed`, `instructions` | — | Accepted for compatibility, **ignored** (`X-VieNeu-Ignored` header says so) |"
+value = { supported = false }
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "instructions"
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+quote = "| `speed`, `instructions` | — | Accepted for compatibility, **ignored** (`X-VieNeu-Ignored` header says so) |"
+value = { supported = false }
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "pronunciation"
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/README.md"
+quote = "To change how a *word* is pronounced instead, use `phoneme_dict` (IPA)."
+value = { field = { path = "phoneme_dict" } }

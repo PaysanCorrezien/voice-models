@@ -1,0 +1,116 @@
+provider = "nineninesix"
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "price"
+source = "https://huggingface.co/nineninesix/gepard-1.0/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "onDevice"
+source = "https://huggingface.co/nineninesix/gepard-1.0/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "voice"
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+quote = "Use that uuid as `voice.id` at synthesis."
+value = { field = { path = "voice.id" } }
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "language"
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+quote = "`language` | | metadata only; any string (default `en`)"
+value = { supported = false }
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "speed"
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "instructions"
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "emotion"
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "voiceCloning"
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+quote = "`POST /voices/clone` — clone a voice (multipart/form-data)"
+value = { field = { path = "clip" } }
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "timestamps"
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "stream"
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+quote = "then `continue:false` to end the turn; server replies with `{\"type\":\"chunk\",\"data\":\"<base64 pcm>\"}` chunks then `{\"type\":\"done\"}`."
+value = { field = { path = "WebSocket /tts/websocket" } }
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "outputFormat"
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+quote = "`output_format.container`: `raw` | `wav`; `encoding`: `pcm_s16le` | `pcm_f32le`."
+value = { field = { path = "output_format.container" } }
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "sampleRate"
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+quote = "`sample_rate` is resampled from the model's native 22050 Hz."
+value = { field = { path = "output_format.sample_rate" } }
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "seed"
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "pronunciation"
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "voiceDesign"
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "multiSpeaker"
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "streamInput"
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+quote = "Client sends one `transcript` per sentence with `continue:true`, then `continue:false` to end the turn"
+value = { field = { path = "transcript" } }
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "ssml"
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+documented = false

@@ -24,6 +24,7 @@ source = "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rat
 instructions = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
 seed = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
 ssml = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+onDevice = "https://huggingface.co/fishaudio/s2-pro"
 
 [features.multiSpeaker]
 source = "https://docs.fish.audio/api-reference/endpoint/websocket/tts-live.md"

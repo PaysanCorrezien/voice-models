@@ -1,0 +1,8 @@
+provider = "nvidia"
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "onDevice"
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m"
+quote = "How to use nvidia/magpie_tts_multilingual_357m with llama.cpp:"
+value = { note = "Through llama.cpp." }

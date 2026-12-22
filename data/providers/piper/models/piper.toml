@@ -14,3 +14,43 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 35
 codes = ["ar", "ca", "cs", "cy", "da", "de", "el", "en", "es", "fa", "fi", "fr", "hu", "is", "it", "ka", "kk", "lb", "lv", "ne", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sr", "sv", "sw", "tr", "uk", "vi", "zh"]
 source = "https://huggingface.co/rhasspy/piper-voices"
+
+[onDevice]
+note = "Runs locally."
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/README.md"
+
+[undocumented]
+sampleRate = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+price = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/README.md"
+language = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+instructions = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+emotion = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+voiceCloning = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+seed = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+voiceDesign = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+multiSpeaker = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+streamInput = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+ssml = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+
+[features.timestamps]
+note = "Audio alignments, for the voices that support them."
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_HTTP.md"
+
+[features.pronunciation]
+field = { syntax = "[[ <phonemes> ]]" }
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/CLI.md"
+
+[features.voice]
+field = { path = "voice" }
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+
+[features.stream]
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+
+[features.outputFormat]
+values = ["wav"]
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+
+[features.speed]
+field = { path = "length_scale" }
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"

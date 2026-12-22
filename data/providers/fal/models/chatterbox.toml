@@ -28,6 +28,7 @@ voiceDesign = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
 multiSpeaker = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
 streamInput = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
 ssml = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
+onDevice = "https://huggingface.co/ResembleAI/chatterbox"
 
 [features.voice]
 field = { path = "audio_url" }

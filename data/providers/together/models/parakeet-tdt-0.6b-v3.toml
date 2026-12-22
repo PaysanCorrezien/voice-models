@@ -14,6 +14,10 @@ amount = 0.09
 unit = "hour"
 source = "https://docs.together.ai/docs/serverless/models"
 
+[onDevice]
+note = "Through NeMo-Speech.cpp."
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+
 [undocumented]
 languageCount = "https://docs.together.ai/reference/audio-transcriptions"
 languages = "https://docs.together.ai/reference/audio-transcriptions"

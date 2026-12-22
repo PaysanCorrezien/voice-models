@@ -35,6 +35,7 @@ turnDetection = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 confidence = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 languageCount = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 diarize = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+onDevice = "https://huggingface.co/nvidia/canary-qwen-2.5b"
 
 [features.timestampGranularities]
 values = ["segment"]

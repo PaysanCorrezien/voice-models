@@ -1,0 +1,7 @@
+provider = "cofe-ai"
+
+[[claims]]
+models = ["flm-audio"]
+field = "onDevice"
+source = "https://github.com/cofe-ai/flm-audio"
+documented = false

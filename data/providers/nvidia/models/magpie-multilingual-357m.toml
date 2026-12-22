@@ -13,6 +13,10 @@ synced = ["model", "released", "openWeights"]
 count = 12
 source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
 
+[onDevice]
+note = "Through llama.cpp."
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m"
+
 [undocumented]
 speed = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
 instructions = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"

@@ -9,3 +9,54 @@ released = "2026-09-30"
 openWeights = true
 weights = "https://huggingface.co/KittenML/kitten-tts-2"
 synced = ["model", "released", "openWeights", "weights"]
+
+[onDevice]
+note = "Runs on CPU."
+source = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+
+[languages]
+count = 20
+source = "https://raw.githubusercontent.com/KittenML/KittenTTS/main/README.md"
+
+[undocumented]
+price = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+instructions = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+timestamps = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+outputFormat = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+pronunciation = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+voiceDesign = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+multiSpeaker = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+streamInput = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+ssml = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+speed = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+
+[features.language]
+supported = false
+note = "The voice sets the language."
+source = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+
+[features.emotion]
+field = { syntax = "[emotion]" }
+note = "Beta."
+source = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+
+[features.stream]
+field = { syntax = "generate_stream()" }
+source = "https://raw.githubusercontent.com/KittenML/KittenTTS/main/README.md"
+
+[features.sampleRate]
+values = ["24000"]
+always = true
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+
+[features.voice]
+field = { path = "voice" }
+source = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+
+[features.voiceCloning]
+field = { path = "reference" }
+source = "https://raw.githubusercontent.com/KittenML/KittenTTS/main/README.md"
+
+[features.seed]
+field = { path = "seed" }
+source = "https://raw.githubusercontent.com/KittenML/kitten-tts-2-cpp/main/README.md"

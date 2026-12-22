@@ -14,6 +14,10 @@ amount = 0.00045
 unit = "minute"
 source = "https://deepinfra.com/openai/whisper-large-v3"
 
+[onDevice]
+note = "Computers, phones and browsers through whisper.cpp."
+source = "https://raw.githubusercontent.com/ggml-org/whisper.cpp/master/README.md"
+
 [undocumented]
 languages = "https://deepinfra.com/openai/whisper-large-v3"
 numSpeakers = "https://deepinfra.com/openai/whisper-large-v3"

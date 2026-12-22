@@ -1,0 +1,225 @@
+provider = "neuphonic"
+
+[[claims]]
+models = ["neutts-2e"]
+field = "voiceCloning"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+quote = "for other languages and instant voice cloning, see the NeuTTS Nano Multilingual Collection"
+value = { supported = false }
+
+[[claims]]
+models = ["neutts-2e"]
+field = "stream"
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+quote = "| **Streaming** | Yes | With GGUF |"
+value = { note = "With the GGUF version." }
+
+[[claims]]
+models = ["neutts-2e"]
+field = "sampleRate"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+documented = false
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "sampleRate"
+source = "https://huggingface.co/neuphonic/neutts-mini-1"
+quote = "# a NumPy array of float32 samples, mono, 24 kHz"
+value = { values = ["24000"], always = true }
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "stream"
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+quote = "for chunk in tts.infer_stream(\"You can hear this before it is finished.\"):"
+value = { field = { syntax = "infer_stream()" } }
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "timestamps"
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+quote = "for chunk, words in tts.infer_stream_with_words(\"Follow along with me.\"):"
+value = { field = { syntax = "infer_stream_with_words()" } }
+
+[[claims]]
+models = ["neutts-2e"]
+field = "speed"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+documented = false
+
+[[claims]]
+models = ["neutts-2e"]
+field = "instructions"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+documented = false
+
+[[claims]]
+models = ["neutts-2e"]
+field = "timestamps"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+documented = false
+
+[[claims]]
+models = ["neutts-2e"]
+field = "outputFormat"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+documented = false
+
+[[claims]]
+models = ["neutts-2e"]
+field = "seed"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+documented = false
+
+[[claims]]
+models = ["neutts-2e"]
+field = "pronunciation"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+documented = false
+
+[[claims]]
+models = ["neutts-2e"]
+field = "voiceDesign"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+documented = false
+
+[[claims]]
+models = ["neutts-2e"]
+field = "multiSpeaker"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+documented = false
+
+[[claims]]
+models = ["neutts-2e"]
+field = "streamInput"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+documented = false
+
+[[claims]]
+models = ["neutts-2e"]
+field = "ssml"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+documented = false
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "speed"
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+documented = false
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "instructions"
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+documented = false
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "emotion"
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+documented = false
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "outputFormat"
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+documented = false
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "pronunciation"
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+documented = false
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "voiceDesign"
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+documented = false
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "multiSpeaker"
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+documented = false
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "streamInput"
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+documented = false
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "ssml"
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+documented = false
+
+[[claims]]
+models = ["neutts-2e", "neutts-mini-1"]
+field = "price"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+documented = false
+
+[[claims]]
+models = ["neutts-2e"]
+field = "onDevice"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+quote = "Inference Speed : Optimised for real-time generation on CPUs"
+value = { note = "Optimised for real-time generation on CPUs." }
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "onDevice"
+source = "https://huggingface.co/neuphonic/neutts-mini-1"
+quote = "It runs on the processor, with no GPU and no PyTorch"
+value = { note = "Runs on CPU." }
+
+[[claims]]
+models = ["neutts-2e"]
+field = "voice"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+quote = "Speakers : four fixed speakers ( emily , paul , sophie , steven )"
+value = { field = { path = "speaker" } }
+
+[[claims]]
+models = ["neutts-2e"]
+field = "language"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+quote = "This model is English only with fixed speakers"
+value = { supported = false }
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "voice"
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+quote = "wav = tts.infer(\"It costs $5 on 3 May.\", speaker=\"amelia\")"
+value = { field = { path = "speaker" } }
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "language"
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+quote = "wav = tts.infer(\"Das kostet 5 Euro.\", language=\"de\")"
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["neutts-2e"]
+field = "emotion"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+quote = "emotion= \"happy\" ,"
+value = { field = { path = "emotion" } }
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "voiceCloning"
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+quote = "Voice cloning: NeuTTS Mini 1 copies a voice from a few seconds of audio, on the device."
+value = { field = { path = "speaker" } }
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "seed"
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+quote = "`seed=0` | Uses the same random seed for every call."
+value = { field = { path = "seed" } }

@@ -1,0 +1,33 @@
+provider = "deepinfra"
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "onDevice"
+source = "https://raw.githubusercontent.com/ggml-org/whisper.cpp/master/README.md"
+quote = "As an example, here is a video of running the model on an iPhone 13 device - fully offline, on-device"
+value = { note = "Computers, phones and browsers through whisper.cpp." }
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "onDevice"
+source = "https://raw.githubusercontent.com/hexgrad/kokoro/main/kokoro.js/README.md"
+quote = "100% locally in the browser"
+value = { note = "In the browser with kokoro.js." }
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "onDevice"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "onDevice"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "onDevice"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507"
+documented = false

@@ -1,0 +1,198 @@
+provider = "gradium"
+
+[[claims]]
+models = ["phonon-31m-en", "phonon-40m-multilingual"]
+field = "voiceCloning"
+source = "https://raw.githubusercontent.com/gradium-ai/xn-ptts/main/README.md"
+quote = "# Clone a voice from a recording; 10 seconds of clear speech are used"
+value = { field = { syntax = "scripts/clone-voice.py" }, note = "A script turns a recording into a voice file." }
+
+[[claims]]
+models = ["phonon-31m-en", "phonon-40m-multilingual"]
+field = "streamInput"
+source = "https://raw.githubusercontent.com/gradium-ai/xn-ptts/main/ptts-ws-server/README.md"
+quote = "Text is buffered, up to 4096 characters."
+value = { field = { syntax = "{\"type\": \"text\"}" }, note = "Through the WebSocket server." }
+
+[[claims]]
+models = ["phonon-31m-en", "phonon-40m-multilingual"]
+field = "outputFormat"
+source = "https://raw.githubusercontent.com/gradium-ai/xn-ptts/main/ptts-ws-server/README.md"
+quote = "`output_format` is `pcm` (16-bit mono at the model's rate)"
+value = { field = { path = "output_format" }, values = ["pcm", "ulaw", "alaw", "wav", "opus"], note = "Through the WebSocket server." }
+
+[[claims]]
+models = ["phonon-31m-en", "phonon-40m-multilingual"]
+field = "sampleRate"
+source = "https://raw.githubusercontent.com/gradium-ai/xn-ptts/main/ptts-ws-server/README.md"
+quote = "`pcm_8000`, `pcm_16000`, `pcm_22050`, `pcm_24000`, `pcm_44100`, `pcm_48000`"
+value = { field = { path = "output_format" }, values = ["8000", "16000", "22050", "24000", "44100", "48000"], note = "Part of the format name, through the WebSocket server. The model itself makes 24 kHz." }
+
+[[claims]]
+models = ["phonon-31m-en", "phonon-40m-multilingual"]
+field = "stream"
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+quote = "tts.stream(\"Speech can start playing right away.\""
+value = { field = { syntax = "tts.stream()" } }
+
+[[claims]]
+models = ["phonon-31m-en"]
+field = "price"
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-40m-multilingual"]
+field = "price"
+source = "https://huggingface.co/gradium/phonon-40m-multilingual"
+documented = false
+
+[[claims]]
+models = ["phonon-31m-en"]
+field = "onDevice"
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+quote = "in a browser tab, on a phone, or on a laptop CPU."
+value = { note = "Runs in a browser, phone, or laptop CPU." }
+
+[[claims]]
+models = ["phonon-40m-multilingual"]
+field = "onDevice"
+source = "https://huggingface.co/gradium/phonon-40m-multilingual"
+quote = "in a browser tab, on a phone, or on a laptop CPU."
+value = { note = "Runs in a browser, phone, or laptop CPU." }
+
+[[claims]]
+models = ["phonon-31m-en"]
+field = "voice"
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+quote = "tts.save(\"speech.wav\", \"Hello from Phonon.\", voice=\"Easton\")"
+value = { field = { path = "voice" } }
+
+[[claims]]
+models = ["phonon-40m-multilingual"]
+field = "voice"
+source = "https://huggingface.co/gradium/phonon-40m-multilingual"
+quote = "tts.save( \"speech.wav\" , \"Hello from Phonon.\" , voice= \"Easton\" )"
+value = { field = { path = "voice" } }
+
+[[claims]]
+models = ["phonon-31m-en"]
+field = "language"
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+quote = "tts = ptts.TTS(\"hf://gradium/phonon-31m-en\", lang=\"en\", quant=\"q8\")"
+value = { field = { path = "lang" } }
+
+[[claims]]
+models = ["phonon-40m-multilingual"]
+field = "language"
+source = "https://huggingface.co/gradium/phonon-40m-multilingual"
+quote = "tts = ptts.TTS( \"hf://gradium/phonon-40m-multilingual\" , lang= \"en\" , quant= \"q8\" )"
+value = { field = { path = "lang" } }
+
+[[claims]]
+models = ["phonon-31m-en"]
+field = "speed"
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-31m-en"]
+field = "instructions"
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-31m-en"]
+field = "emotion"
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-31m-en"]
+field = "timestamps"
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-31m-en"]
+field = "seed"
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-31m-en"]
+field = "pronunciation"
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-31m-en"]
+field = "voiceDesign"
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-31m-en"]
+field = "multiSpeaker"
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-31m-en"]
+field = "ssml"
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-40m-multilingual"]
+field = "speed"
+source = "https://huggingface.co/gradium/phonon-40m-multilingual"
+documented = false
+
+[[claims]]
+models = ["phonon-40m-multilingual"]
+field = "instructions"
+source = "https://huggingface.co/gradium/phonon-40m-multilingual"
+documented = false
+
+[[claims]]
+models = ["phonon-40m-multilingual"]
+field = "emotion"
+source = "https://huggingface.co/gradium/phonon-40m-multilingual"
+documented = false
+
+[[claims]]
+models = ["phonon-40m-multilingual"]
+field = "timestamps"
+source = "https://huggingface.co/gradium/phonon-40m-multilingual"
+documented = false
+
+[[claims]]
+models = ["phonon-40m-multilingual"]
+field = "seed"
+source = "https://huggingface.co/gradium/phonon-40m-multilingual"
+documented = false
+
+[[claims]]
+models = ["phonon-40m-multilingual"]
+field = "pronunciation"
+source = "https://huggingface.co/gradium/phonon-40m-multilingual"
+documented = false
+
+[[claims]]
+models = ["phonon-40m-multilingual"]
+field = "voiceDesign"
+source = "https://huggingface.co/gradium/phonon-40m-multilingual"
+documented = false
+
+[[claims]]
+models = ["phonon-40m-multilingual"]
+field = "multiSpeaker"
+source = "https://huggingface.co/gradium/phonon-40m-multilingual"
+documented = false
+
+[[claims]]
+models = ["phonon-40m-multilingual"]
+field = "ssml"
+source = "https://huggingface.co/gradium/phonon-40m-multilingual"
+documented = false

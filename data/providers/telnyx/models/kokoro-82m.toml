@@ -18,6 +18,10 @@ source = "https://telnyx.com/pricing/text-to-speech"
 count = 5
 source = "https://developers.telnyx.com/docs/voice/tts/providers/telnyx/kokoro"
 
+[onDevice]
+note = "In the browser with kokoro.js."
+source = "https://raw.githubusercontent.com/hexgrad/kokoro/main/kokoro.js/README.md"
+
 [undocumented]
 instructions = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
 emotion = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"

@@ -14,3 +14,41 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 1
 codes = ["en"]
 source = "https://huggingface.co/neuphonic/neutts-2e"
+
+[onDevice]
+note = "Optimised for real-time generation on CPUs."
+source = "https://huggingface.co/neuphonic/neutts-2e"
+
+[undocumented]
+sampleRate = "https://huggingface.co/neuphonic/neutts-2e"
+speed = "https://huggingface.co/neuphonic/neutts-2e"
+instructions = "https://huggingface.co/neuphonic/neutts-2e"
+timestamps = "https://huggingface.co/neuphonic/neutts-2e"
+outputFormat = "https://huggingface.co/neuphonic/neutts-2e"
+seed = "https://huggingface.co/neuphonic/neutts-2e"
+pronunciation = "https://huggingface.co/neuphonic/neutts-2e"
+voiceDesign = "https://huggingface.co/neuphonic/neutts-2e"
+multiSpeaker = "https://huggingface.co/neuphonic/neutts-2e"
+streamInput = "https://huggingface.co/neuphonic/neutts-2e"
+ssml = "https://huggingface.co/neuphonic/neutts-2e"
+price = "https://huggingface.co/neuphonic/neutts-2e"
+
+[features.voiceCloning]
+supported = false
+source = "https://huggingface.co/neuphonic/neutts-2e"
+
+[features.stream]
+note = "With the GGUF version."
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+
+[features.voice]
+field = { path = "speaker" }
+source = "https://huggingface.co/neuphonic/neutts-2e"
+
+[features.language]
+supported = false
+source = "https://huggingface.co/neuphonic/neutts-2e"
+
+[features.emotion]
+field = { path = "emotion" }
+source = "https://huggingface.co/neuphonic/neutts-2e"

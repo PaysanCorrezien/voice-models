@@ -1,0 +1,8 @@
+provider = "fermionresearch"
+
+[[claims]]
+models = ["phonon-2"]
+field = "onDevice"
+source = "https://huggingface.co/FermionResearch/Phonon-2"
+quote = "The same package runs on Linux (x86-64 and Arm) and Windows CPUs. With Docker, on a CPU or a GPU:"
+value = { note = "Runs on Linux and Windows CPUs." }

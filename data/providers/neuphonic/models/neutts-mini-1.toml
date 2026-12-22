@@ -14,3 +14,48 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 9
 codes = ["en", "fr", "de", "es", "pt", "it", "ko", "zh", "ja"]
 source = "https://huggingface.co/neuphonic/neutts-mini-1"
+
+[onDevice]
+note = "Runs on CPU."
+source = "https://huggingface.co/neuphonic/neutts-mini-1"
+
+[undocumented]
+speed = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+instructions = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+emotion = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+outputFormat = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+pronunciation = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+voiceDesign = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+multiSpeaker = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+streamInput = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+ssml = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+price = "https://huggingface.co/neuphonic/neutts-2e"
+
+[features.sampleRate]
+values = ["24000"]
+always = true
+source = "https://huggingface.co/neuphonic/neutts-mini-1"
+
+[features.stream]
+field = { syntax = "infer_stream()" }
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+
+[features.timestamps]
+field = { syntax = "infer_stream_with_words()" }
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+
+[features.voice]
+field = { path = "speaker" }
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+
+[features.language]
+field = { path = "language" }
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+
+[features.voiceCloning]
+field = { path = "speaker" }
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"
+
+[features.seed]
+field = { path = "seed" }
+source = "https://raw.githubusercontent.com/neuphonic/neutts/main/README.md"

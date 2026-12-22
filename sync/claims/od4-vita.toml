@@ -1,0 +1,7 @@
+provider = "vita"
+
+[[claims]]
+models = ["freeze-omni"]
+field = "onDevice"
+source = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
+documented = false

@@ -1,0 +1,41 @@
+provider = "replicate"
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "onDevice"
+source = "https://raw.githubusercontent.com/ggml-org/whisper.cpp/master/README.md"
+quote = "As an example, here is a video of running the model on an iPhone 13 device - fully offline, on-device"
+value = { note = "Computers, phones and browsers through whisper.cpp." }
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "onDevice"
+source = "https://raw.githubusercontent.com/hexgrad/kokoro/main/kokoro.js/README.md"
+quote = "100% locally in the browser"
+value = { note = "In the browser with kokoro.js." }
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "onDevice"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+documented = false
+
+[[claims]]
+models = ["xtts-v2"]
+field = "onDevice"
+source = "https://huggingface.co/coqui/XTTS-v2"
+documented = false
+
+[[claims]]
+models = ["whisperx"]
+field = "onDevice"
+source = "https://raw.githubusercontent.com/m-bain/whisperX/main/README.md"
+quote = "To run on CPU instead of GPU (and for running on Mac OS X):"
+value = { note = "Computers, on CPU." }
+
+[[claims]]
+models = ["incredibly-fast-whisper"]
+field = "onDevice"
+source = "https://raw.githubusercontent.com/Vaibhavs10/insanely-fast-whisper/main/README.md"
+quote = "An opinionated CLI to transcribe Audio files w/ Whisper on-device!"
+value = { note = "Computers with an NVIDIA GPU or Apple silicon." }

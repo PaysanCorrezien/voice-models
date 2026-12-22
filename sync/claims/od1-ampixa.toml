@@ -1,0 +1,113 @@
+provider = "ampixa"
+
+[[claims]]
+models = ["sanotts"]
+field = "price"
+source = "https://huggingface.co/ampixa/sanoTTS/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["sanotts"]
+field = "onDevice"
+source = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+quote = "runs right in your browser — **WebAssembly & JavaScript**, no server"
+value = { note = "Runs in a browser with WebAssembly and JavaScript." }
+
+[[claims]]
+models = ["sanotts"]
+field = "voice"
+source = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+quote = "result = sanotts.synthesize(\"Hello world\", voice=\"heart\")   # numpy audio @ 24 kHz"
+value = { field = { path = "voice" } }
+
+[[claims]]
+models = ["sanotts"]
+field = "language"
+source = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+documented = false
+
+[[claims]]
+models = ["sanotts"]
+field = "speed"
+source = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+documented = false
+
+[[claims]]
+models = ["sanotts"]
+field = "instructions"
+source = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+documented = false
+
+[[claims]]
+models = ["sanotts"]
+field = "emotion"
+source = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+documented = false
+
+[[claims]]
+models = ["sanotts"]
+field = "voiceCloning"
+source = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+documented = false
+
+[[claims]]
+models = ["sanotts"]
+field = "timestamps"
+source = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+documented = false
+
+[[claims]]
+models = ["sanotts"]
+field = "stream"
+source = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+quote = "Nano voices (24 kHz, streaming, harmonic-plus-noise decoder)"
+value = {}
+
+[[claims]]
+models = ["sanotts"]
+field = "outputFormat"
+source = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+documented = false
+
+[[claims]]
+models = ["sanotts"]
+field = "sampleRate"
+source = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+quote = "result = sanotts.synthesize(\"Hello world\", voice=\"heart\")   # numpy audio @ 24 kHz"
+value = { values = ["24000"], always = true }
+
+[[claims]]
+models = ["sanotts"]
+field = "seed"
+source = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+documented = false
+
+[[claims]]
+models = ["sanotts"]
+field = "pronunciation"
+source = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+documented = false
+
+[[claims]]
+models = ["sanotts"]
+field = "voiceDesign"
+source = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+documented = false
+
+[[claims]]
+models = ["sanotts"]
+field = "multiSpeaker"
+source = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+documented = false
+
+[[claims]]
+models = ["sanotts"]
+field = "streamInput"
+source = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+documented = false
+
+[[claims]]
+models = ["sanotts"]
+field = "ssml"
+source = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+documented = false

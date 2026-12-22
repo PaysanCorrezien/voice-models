@@ -14,3 +14,53 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 1
 codes = ["en"]
 source = "https://huggingface.co/gradium/phonon-31m-en"
+
+[onDevice]
+note = "Runs in a browser, phone, or laptop CPU."
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+
+[undocumented]
+price = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+speed = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+instructions = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+emotion = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+timestamps = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+seed = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+pronunciation = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+voiceDesign = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+multiSpeaker = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+ssml = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+
+[features.voiceCloning]
+field = { syntax = "scripts/clone-voice.py" }
+note = "A script turns a recording into a voice file."
+source = "https://raw.githubusercontent.com/gradium-ai/xn-ptts/main/README.md"
+
+[features.streamInput]
+field = { syntax = "{\"type\": \"text\"}" }
+note = "Through the WebSocket server."
+source = "https://raw.githubusercontent.com/gradium-ai/xn-ptts/main/ptts-ws-server/README.md"
+
+[features.outputFormat]
+field = { path = "output_format" }
+values = ["pcm", "ulaw", "alaw", "wav", "opus"]
+note = "Through the WebSocket server."
+source = "https://raw.githubusercontent.com/gradium-ai/xn-ptts/main/ptts-ws-server/README.md"
+
+[features.sampleRate]
+field = { path = "output_format" }
+values = ["8000", "16000", "22050", "24000", "44100", "48000"]
+note = "Part of the format name, through the WebSocket server. The model itself makes 24 kHz."
+source = "https://raw.githubusercontent.com/gradium-ai/xn-ptts/main/ptts-ws-server/README.md"
+
+[features.stream]
+field = { syntax = "tts.stream()" }
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+
+[features.voice]
+field = { path = "voice" }
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+
+[features.language]
+field = { path = "lang" }
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"

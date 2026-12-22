@@ -1,0 +1,19 @@
+provider = "fish-audio"
+
+[[claims]]
+models = ["s2-pro"]
+field = "onDevice"
+source = "https://huggingface.co/fishaudio/s2-pro"
+documented = false
+
+[[claims]]
+models = ["drama-3"]
+field = "onDevice"
+source = "https://huggingface.co/fishaudio/drama-3"
+documented = false
+
+[[claims]]
+models = ["realtime1-mini"]
+field = "onDevice"
+source = "https://huggingface.co/fishaudio/realtime1-mini-thinker"
+documented = false

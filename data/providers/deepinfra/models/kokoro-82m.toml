@@ -14,6 +14,10 @@ amount = 0.99
 unit = "million_characters"
 source = "https://deepinfra.com/hexgrad/Kokoro-82M"
 
+[onDevice]
+note = "In the browser with kokoro.js."
+source = "https://raw.githubusercontent.com/hexgrad/kokoro/main/kokoro.js/README.md"
+
 [undocumented]
 instructions = "https://deepinfra.com/hexgrad/Kokoro-82M"
 emotion = "https://deepinfra.com/hexgrad/Kokoro-82M"
