@@ -1,0 +1,16 @@
+name = "parakeet_realtime_eou_120m-v1"
+type = "stt"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to text model from NVIDIA."
+checked = "2026-12-22"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1"
+released = "2025-10-10"
+openWeights = true
+weights = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 1
+codes = ["en"]
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1"

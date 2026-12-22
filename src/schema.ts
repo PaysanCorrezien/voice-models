@@ -71,6 +71,7 @@ export const Model = z.strictObject({
   released: DateString.optional(),
   openWeights: z.boolean().optional(),
   weights: z.url().optional(),
+  onDevice: z.strictObject({ source: z.string(), note: z.string().optional() }).optional(),
   shutdown: DateString.optional(),
   checked: DateString,
   source: z.string(),

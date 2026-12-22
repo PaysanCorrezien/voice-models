@@ -1,0 +1,16 @@
+name = "Piper"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from Piper."
+checked = "2026-12-22"
+source = "https://huggingface.co/rhasspy/piper-voices"
+released = "2023-06-22"
+openWeights = true
+weights = "https://huggingface.co/rhasspy/piper-voices"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 35
+codes = ["ar", "ca", "cs", "cy", "da", "de", "el", "en", "es", "fa", "fi", "fr", "hu", "is", "it", "ka", "kk", "lb", "lv", "ne", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sr", "sv", "sw", "tr", "uk", "vi", "zh"]
+source = "https://huggingface.co/rhasspy/piper-voices"

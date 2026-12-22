@@ -252,6 +252,7 @@ function ModelTable(props: { catalog: Catalog; models: CatalogModel[]; type: Mod
   const options = [
     ...columns.map((feature) => ({ id: `with-${feature.id}`, name: "with", value: feature.id, label: feature.filter!.label, title: feature.description })),
     { id: "open", name: "open", value: "1", label: "Open weights", title: "The model weights can be downloaded." },
+    { id: "device", name: "device", value: "1", label: "Runs on device", title: "The maker says it runs on a phone, laptop or other local hardware." },
     { id: "deprecated", name: "deprecated", value: "1", label: "Include deprecated", title: "Also list models the provider is retiring." },
   ];
   const rows = props.models
@@ -312,7 +313,7 @@ function ModelTable(props: { catalog: Catalog; models: CatalogModel[]; type: Mod
                 return meetsFilter(feature, support) ? [[feature.id, support?.addOn ?? null]] : [];
               }));
               return (
-                <tr data-modes={model.modes.join(" ")} data-status={model.status} data-provider={model.provider} data-open={model.openWeights ? "1" : undefined} data-base={base} data-estimated={estimated ? "1" : undefined} data-costs={JSON.stringify(costs)} hidden={props.filters && model.status === "deprecated"}>
+                <tr data-modes={model.modes.join(" ")} data-status={model.status} data-provider={model.provider} data-open={model.openWeights ? "1" : undefined} data-device={model.onDevice ? "1" : undefined} data-base={base} data-estimated={estimated ? "1" : undefined} data-costs={JSON.stringify(costs)} hidden={props.filters && model.status === "deprecated"}>
                   <td data-sort={model.name}>
                     <a class="primary-link" href={modelHref(model)}>{model.name}</a> <StatusBadge model={model} />
                   </td>
@@ -472,6 +473,9 @@ export function ModelPage(props: { catalog: Catalog; model: CatalogModel }) {
     ["Languages", languageCount(model) ?? <Missing model={model} field="languageCount" long />],
     ["Released", model.released ?? <Missing model={model} field="released" long />],
     ["Weights", model.weights ? <a href={model.weights} target="_blank" rel="noopener noreferrer">Open</a> : model.openWeights === undefined ? "Not researched yet" : model.openWeights ? "Open" : "Closed"],
+    ...(model.openWeights || model.onDevice
+      ? [["On device", model.onDevice ? <>{model.onDevice.note ?? "Yes"} <Source url={model.onDevice.source} /></> : <Missing model={model} field="onDevice" long />] satisfies [string, Child]]
+      : []),
     ["Checked", <>{model.checked} <Source url={model.source} /></>],
   ];
   const notes = [

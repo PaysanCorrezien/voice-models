@@ -1,0 +1,16 @@
+name = "stt-2.6b-en"
+type = "stt"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to text model from Kyutai."
+checked = "2026-12-22"
+source = "https://huggingface.co/kyutai/stt-2.6b-en"
+released = "2025-06-06"
+openWeights = true
+weights = "https://huggingface.co/kyutai/stt-2.6b-en"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 1
+codes = ["en"]
+source = "https://huggingface.co/kyutai/stt-2.6b-en"

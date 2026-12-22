@@ -1,0 +1,11 @@
+name = "parakeet-unified-en-0.6b"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from NVIDIA."
+checked = "2026-12-22"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b"
+released = "2026-04-07"
+openWeights = true
+weights = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b"
+synced = ["model", "released", "openWeights", "weights"]

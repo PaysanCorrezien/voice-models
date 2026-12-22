@@ -1,0 +1,16 @@
+name = "Ming-3.0-audio-tiny"
+type = "s2s"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to speech model from Ant Group."
+checked = "2026-12-22"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny"
+released = "2026-09-03"
+openWeights = true
+weights = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 2
+codes = ["en", "zh"]
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny"

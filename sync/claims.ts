@@ -34,7 +34,7 @@ const unwrap = (page: string): string => {
 const plain = (html: string) => letters(strip(html));
 
 const factKey = (field: string) => (field in FACTS ? FACTS[field as keyof typeof FACTS] : undefined);
-const answered = (model: Pick<ModelInput, "features" | "price" | "languages" | "released">, field: string) => {
+const answered = (model: Pick<ModelInput, "features" | (typeof FACTS)[keyof typeof FACTS]>, field: string) => {
   const fact = factKey(field);
   return !!(fact ? model[fact] : model.features?.[field]);
 };
@@ -162,7 +162,7 @@ async function gaps(only: string[]) {
   for (const provider of Object.values(providers).filter(({ id }) => only.length === 0 || only.includes(id))) {
     const lines = Object.values(provider.models).flatMap((model) => {
       const fields = [...Object.keys(FACTS), ...features.filter((feature) => feature.type === model.type).map((feature) => feature.id)];
-      const missing = fields.filter((field) => !answered(model, field) && !model.undocumented[field]);
+      const missing = fields.filter((field) => (field !== "onDevice" || model.openWeights) && !answered(model, field) && !model.undocumented[field]);
       const aggregated = model.price && /artificialanalysis|openrouter/.test(model.price.source);
       total += missing.length + Number(!!aggregated);
       return missing.length || aggregated ? [`  ${model.type} ${model.id}: ${missing.join(" ")}${aggregated ? " [price needs the provider's page]" : ""}`] : [];

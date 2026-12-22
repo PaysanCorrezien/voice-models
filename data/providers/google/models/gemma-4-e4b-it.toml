@@ -1,0 +1,11 @@
+name = "gemma-4-E4B-it"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from Google."
+checked = "2026-12-22"
+source = "https://huggingface.co/google/gemma-4-E4B-it"
+released = "2026-03-02"
+openWeights = true
+weights = "https://huggingface.co/google/gemma-4-E4B-it"
+synced = ["model", "released", "openWeights", "weights"]

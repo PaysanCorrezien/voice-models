@@ -1,0 +1,16 @@
+name = "neutts-mini-1"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from Neuphonic."
+checked = "2026-12-22"
+source = "https://huggingface.co/neuphonic/neutts-mini-1"
+released = "2026-12-15"
+openWeights = true
+weights = "https://huggingface.co/neuphonic/neutts-mini-1"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 9
+codes = ["en", "fr", "de", "es", "pt", "it", "ko", "zh", "ja"]
+source = "https://huggingface.co/neuphonic/neutts-mini-1"

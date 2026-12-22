@@ -1,0 +1,16 @@
+name = "sanoTTS"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from Ampixa."
+checked = "2026-12-22"
+source = "https://huggingface.co/ampixa/sanoTTS"
+released = "2026-07-13"
+openWeights = true
+weights = "https://huggingface.co/ampixa/sanoTTS"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 17
+codes = ["en", "ne", "hi", "vi", "id", "zh", "de", "fr", "es", "it", "pt", "ru", "cs", "ro", "tr", "ar", "pl"]
+source = "https://huggingface.co/ampixa/sanoTTS"

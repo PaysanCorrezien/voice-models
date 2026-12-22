@@ -16,7 +16,8 @@ coherelabs = "cohere"
 togetherai = "together"
 fishaudio = "fish-audio"
 hexgrad = "kokoro"
-humeai = "hume"
+humeai = false
+hume = false
 mistralai = "mistral"
 mosi = "openmoss"
 openmoss-team = "openmoss"
@@ -33,15 +34,16 @@ sarvamai = "sarvam"
 fixie-ai = "ultravox"
 zai-org = "zai"
 myshell-ai = "myshell"
-hkustaudio = "hkust-audio"
 xiaomimimo = "xiaomi"
 salesforce-sovereign-intelligence = "salesforce"
 vita-mllm = "vita"
-metavoiceio = "metavoice"
 servicenow-ai = "servicenow"
 mediatek-research = "mediatek"
 meituan-longcat = "meituan"
 lingx = false
+moonshine-ai = "moonshine"
+pnnbao-ump = "vieneu"
+rhasspy = "piper"
 
 [names.alibaba]
 "Qwen-Audio-3.1-ASR Flash Filetrans" = "Qwen-Audio-3.1-ASR Flash"
@@ -88,6 +90,7 @@ lingx = false
 "Kokoro 82M v1.0" = "Kokoro 82M"
 
 [names.elevenlabs]
+"Eleven Turbo v2" = false
 "ElevenLabs Scribe v2 Realtime" = "scribe_v2_realtime"
 "ElevenLabs Scribe v3 Live" = "scribe_v3_live"
 "Flash v2.5" = "eleven_flash_v2_5"
@@ -112,6 +115,7 @@ lingx = false
 "Gladia Solaria 1 Realtime" = "Solaria-1 Realtime"
 
 [names.google]
+"Chirp" = false
 "Gemini 3.1 Pro Preview (High)" = false
 "Gemini 3.1 Pro Preview (Low)" = false
 "Gemini 3 Flash (High)" = false
@@ -124,7 +128,7 @@ lingx = false
 "Gemini 2.5 Flash Native Audio Preview (Dec 2025)" = "Gemini 2.5 Flash Native Audio"
 "Gemini 2.5 Pro (Dec 2025)" = "Gemini 2.5 Pro TTS"
 "Gemini 3.1 Flash TTS Preview" = "Gemini 3.1 Flash TTS"
-"Journey" = "Journey Voices"
+"Journey" = false
 "Neural2" = "Neural2 Voices"
 "Standard" = "Standard Voices"
 "Studio" = "Studio Voices"
@@ -163,7 +167,7 @@ lingx = false
 "Modulate STT Batch English VFast" = "Modulate STT English VFast"
 
 [names.murf]
-"Murf Speech Gen 2" = "Speech Gen 2"
+"Murf Speech Gen 2" = false
 
 [names.nvidia]
 "Nemotron 3 ASR 80ms" = "Nemotron 3 ASR"
@@ -190,8 +194,8 @@ lingx = false
 "GPT-Live-1 (Astra, medium)" = "GPT-Live-1"
 "GPT-Live-1 (Sol, low)" = "GPT-Live-1"
 "GPT-Live-1.2 (Astra, high)" = "GPT-Live-1.2"
-"GPT-4o mini Realtime (Dec '24)" = "GPT-4o Mini Realtime"
-"GPT-4o Realtime (Dec 2024)" = "GPT-4o Realtime"
+"GPT-4o mini Realtime (Dec '24)" = false
+"GPT-4o Realtime (Dec 2024)" = false
 "GPT 4o audio chatcompletions" = false
 
 [names.phonic]
@@ -199,11 +203,14 @@ lingx = false
 "Phonic 1 (High)" = "Phonic 1"
 
 [names.replicate]
+"MetaVoice v1" = false
+"OpenVoice v2" = false
+"StyleTTS 2" = false
 "Canary Qwen 2.5B, Replicate" = "Canary Qwen 2.5B"
 "Incredibly Fast, Replicate" = "Incredibly Fast Whisper"
 "Whisper (L, v3), Replicate" = "Whisper Large v3"
 "X, Replicate" = "WhisperX"
-"Whisper (L, v2), Replicate" = "Whisper Large v2"
+"Whisper (L, v2), Replicate" = false
 "Kokoro 82M v1.0" = "Kokoro 82M"
 
 [names.revai]
@@ -273,13 +280,21 @@ lingx = false
 "Smallest AI Pulse Pro" = "Pulse Pro"
 "Smallest Pulse realtime" = "Pulse Realtime"
 
+[names.minimax]
+"T2A-01-HD" = false
+"T2A-01-Turbo" = false
+
+[names.piper]
+"piper-voices" = "Piper"
+
 [huggingface]
 live = [
   "nvidia/nemotron-3.5-asr-streaming-0.6b", "nvidia/nemotron-speech-streaming-en-0.6b", "mistralai/Voxtral-Mini-4B-Realtime-2602",
   "microsoft/VibeVoice-ASR-Streaming-7B", "microsoft/VibeVoice-Realtime-0.5B",
+  "moonshine-ai/moonshine-streaming-medium", "moonshine-ai/moonshine-streaming-small", "moonshine-ai/moonshine-streaming-tiny", "kyutai/stt-1b-en_fr", "kyutai/stt-2.6b-en", "nvidia/parakeet_realtime_eou_120m-v1",
 ]
 stt = [
-  "openai/whisper-large-v3", "openai/whisper-large-v3-turbo", "openai/whisper-large-v2", "openai/whisper-medium", "openai/whisper-small", "openai/whisper-base", "openai/whisper-tiny",
+  "openai/whisper-large-v3", "openai/whisper-large-v3-turbo", "openai/whisper-medium", "openai/whisper-small", "openai/whisper-base", "openai/whisper-tiny",
   "nvidia/parakeet-tdt-0.6b-v2", "nvidia/parakeet-tdt-0.6b-v3", "nvidia/nemotron-3.5-asr-streaming-0.6b", "nvidia/nemotron-speech-streaming-en-0.6b", "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B", "nvidia/canary-qwen-2.5b", "nvidia/canary-1b-v2", "nvidia/canary-1b-flash",
   "microsoft/VibeVoice-ASR", "microsoft/VibeVoice-ASR-Streaming-7B",
   "CohereLabs/cohere-transcribe-2.0", "CohereLabs/cohere-transcribe-2.0-nano", "CohereLabs/cohere-transcribe-03-2026",
@@ -288,18 +303,21 @@ stt = [
   "facebook/seamless-m4t-v2-large", "facebook/mms-1b-all", "distil-whisper/distil-large-v3", "zai-org/GLM-ASR-Nano-2512", "google/medasr",
   "moondream/parakeet-ultra", "moondream/parakeet-redux", "ai4bharat/indic-conformer-600m-multilingual", "ibm-granite/granite-speech-4.1-2b", "ibm-granite/granite-4.0-1b-speech", "ibm-granite/granite-speech-5.0-2b", "ibm-granite/granite-speech-5.0-470m-turboctc", "OpenMOSS-Team/MOSS-Transcribe-preview-2B",
   "ai-sage/GigaAM-v4", "Reson8/Rumble-2-Flash", "OpenMOSS-Team/MOSS-Transcribe-Diarize", "FermionResearch/Phonon-2", "nyralabs/CrisperWhisper", "MediaTek-Research/Breeze-ASR-25",
+  "moonshine-ai/moonshine-streaming-medium", "moonshine-ai/moonshine-streaming-small", "moonshine-ai/moonshine-streaming-tiny", "kyutai/stt-1b-en_fr", "kyutai/stt-2.6b-en", "nvidia/parakeet-unified-en-0.6b", "nvidia/parakeet_realtime_eou_120m-v1", "nvidia/canary-180m-flash", "google/gemma-4-E2B-it", "google/gemma-4-E4B-it",
 ]
 tts = [
   "hexgrad/Kokoro-82M", "coqui/XTTS-v2", "nari-labs/Dia-1.6B", "sesame/csm-1b", "microsoft/VibeVoice-1.5B", "microsoft/VibeVoice-Realtime-0.5B",
-  "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice", "Qwen/Qwen3-TTS-12Hz-0.6B-Base", "ResembleAI/chatterbox", "ResembleAI/chatterbox-turbo", "k2-fsa/OmniVoice", "suno/bark",
+  "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice", "Qwen/Qwen3-TTS-12Hz-0.6B-Base", "ResembleAI/chatterbox", "ResembleAI/chatterbox-turbo", "k2-fsa/OmniVoice",
   "openbmb/VoxCPM2", "SWivid/F5-TTS", "Zyphra/Zonos-v0.1-hybrid", "Zyphra/ZONOS3-Mini", "Supertone/supertonic-3", "BreezeBlue/Breeze-TTS-2", "mistralai/Voxtral-4B-TTS-2603",
-  "maya-research/maya1", "neuphonic/neutts-air", "bosonai/higgs-tts-3-4b", "fishaudio/s2-pro", "fishaudio/drama-3", "fishaudio/fish-speech-1.5", "ai4bharat/indic-parler-tts",
-  "IndexTeam/IndexTTS-2", "metavoiceio/metavoice-1B-v0.1", "canopylabs/orpheus-3b-0.1-ft", "SparkAudio/Spark-TTS-0.5B", "FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
-  "HKUSTAudio/Llasa-3B", "myshell-ai/OpenVoiceV2", "myshell-ai/MeloTTS-English", "OpenMOSS-Team/MOSS-TTS", "zai-org/GLM-TTS", "kyutai/tts-1.6b-en_fr", "parler-tts/parler_tts_mini_v0.1", "ByteDance/MegaTTS3", "tencent/AuK",
+  "maya-research/maya1", "neuphonic/neutts-air", "bosonai/higgs-tts-3-4b", "fishaudio/s2-pro", "fishaudio/drama-3", "ai4bharat/indic-parler-tts",
+  "IndexTeam/IndexTTS-2", "canopylabs/orpheus-3b-0.1-ft", "SparkAudio/Spark-TTS-0.5B", "FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
+  "myshell-ai/MeloTTS-English", "OpenMOSS-Team/MOSS-TTS", "zai-org/GLM-TTS", "kyutai/tts-1.6b-en_fr", "ByteDance/MegaTTS3", "tencent/AuK",
+  "rhasspy/piper-voices", "KittenML/kitten-tts-2", "KittenML/kitten-tts-2-nano", "kyutai/pocket-tts", "gradium/phonon-31m-en", "gradium/phonon-40m-multilingual", "neuphonic/neutts-mini-1", "neuphonic/neutts-2e", "ResembleAI/chatterbox-nano", "OpenMOSS-Team/MOSS-TTS-Nano-100M", "OpenMOSS-Team/MOSS-TTS-v1.5", "pnnbao-ump/VieNeu-TTS-v3-Turbo", "ampixa/sanoTTS", "nineninesix/gepard-1.0",
 ]
 s2s = [
   "nvidia/personaplex-7b-v1", "LiquidAI/LFM2.5-Audio-1.5B", "LiquidAI/LFM3-Audio-2B", "openbmb/MiniCPM-o-4_5", "openbmb/MiniCPM-o-2_6", "Qwen/Qwen2.5-Omni-7B", "Qwen/Qwen3-Omni-30B-A3B-Instruct",
-  "inclusionAI/Ming-3.0-audio-flash", "stepfun-ai/Step-Audio-2-mini", "stepfun-ai/Step-Audio-R1.1", "tencent/Covo-Audio-Chat", "gpt-omni/mini-omni2", "higurashi-ai/Haru-4B", "adventists-ai/Sophon-Realtime-v2-29B",
-  "si-pbc/hertz-dev", "fishaudio/realtime1-mini-thinker", "KRAFTON/Raon-SpeechChat-9B", "salesforce-sovereign-intelligence/SOV-Omni-1-Mini", "FlashLabs/Chroma-4B", "FunAudioLLM/Fun-Audio-Chat-8B",
+  "inclusionAI/Ming-3.0-audio-flash", "stepfun-ai/Step-Audio-2-mini", "stepfun-ai/Step-Audio-R1.1", "tencent/Covo-Audio-Chat", "higurashi-ai/Haru-4B", "adventists-ai/Sophon-Realtime-v2-29B",
+  "fishaudio/realtime1-mini-thinker", "KRAFTON/Raon-SpeechChat-9B", "salesforce-sovereign-intelligence/SOV-Omni-1-Mini", "FlashLabs/Chroma-4B", "FunAudioLLM/Fun-Audio-Chat-8B",
   "moonshotai/Kimi-Audio-7B-Instruct", "meituan-longcat/LongCat-Flash-Omni", "kyutai/moshiko-pytorch-bf16",
+  "LiquidAI/LFM3-Omni-2B", "inclusionAI/Ming-3.0-audio-tiny", "Qwen/Qwen2.5-Omni-3B",
 ]

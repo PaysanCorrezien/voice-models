@@ -1,0 +1,16 @@
+name = "moonshine-streaming-medium"
+type = "stt"
+modes = ["realtime"]
+status = "ga"
+description = "Open weights speech to text model from Moonshine AI."
+checked = "2026-12-22"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-medium"
+released = "2026-01-06"
+openWeights = true
+weights = "https://huggingface.co/moonshine-ai/moonshine-streaming-medium"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 1
+codes = ["en"]
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-medium"

@@ -1,0 +1,16 @@
+name = "chatterbox-nano"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from Resemble AI."
+checked = "2026-12-22"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano"
+released = "2026-04-14"
+openWeights = true
+weights = "https://huggingface.co/ResembleAI/chatterbox-nano"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 1
+codes = ["en"]
+source = "https://huggingface.co/ResembleAI/chatterbox-nano"

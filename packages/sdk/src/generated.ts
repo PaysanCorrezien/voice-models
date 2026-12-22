@@ -41,6 +41,10 @@ export interface ModelFields {
   released?: string;
   openWeights?: boolean;
   weights?: string;
+  onDevice?: {
+    source: string;
+    note?: string;
+  };
   shutdown?: string;
   checked: string;
   source: string;

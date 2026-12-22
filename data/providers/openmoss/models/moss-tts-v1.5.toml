@@ -1,0 +1,16 @@
+name = "MOSS-TTS-v1.5"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from MOSS AI."
+checked = "2026-12-22"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5"
+released = "2026-05-25"
+openWeights = true
+weights = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 31
+codes = ["zh", "yue", "en", "ar", "cs", "da", "de", "nl", "es", "fr", "fi", "el", "he", "hi", "hu", "ja", "it", "ko", "mk", "ms", "ru", "fa", "pl", "pt", "sv", "ro", "sw", "tl", "th", "tr", "vi"]
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5"

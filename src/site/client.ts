@@ -41,6 +41,7 @@ function applyFilters(form: HTMLFormElement) {
       (!mode || row.dataset.modes!.split(" ").includes(mode)) &&
       (!provider || row.dataset.provider === provider) &&
       (!choices.has("open") || "open" in row.dataset) &&
+      (!choices.has("device") || "device" in row.dataset) &&
       words.every((word) => row.cells[0]!.textContent.toLowerCase().includes(word) || row.dataset.provider!.includes(word)) &&
       (choices.has("deprecated") || row.dataset.status !== "deprecated")
     );

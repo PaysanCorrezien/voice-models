@@ -1,0 +1,16 @@
+name = "phonon-31m-en"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from Gradium."
+checked = "2026-12-22"
+source = "https://huggingface.co/gradium/phonon-31m-en"
+released = "2026-10-19"
+openWeights = true
+weights = "https://huggingface.co/gradium/phonon-31m-en"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 1
+codes = ["en"]
+source = "https://huggingface.co/gradium/phonon-31m-en"

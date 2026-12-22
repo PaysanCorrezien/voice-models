@@ -5,7 +5,7 @@ import { type Catalog, type CatalogModel, Feature, Model, Provider, type Support
 
 export const DATA_DIR = path.join(import.meta.dir, "..", "data");
 
-export const FACTS = { price: "price", languageCount: "languages", released: "released" } as const;
+export const FACTS = { price: "price", languageCount: "languages", released: "released", onDevice: "onDevice" } as const;
 
 export async function parse<T extends z.ZodType>(file: string, schema: T): Promise<z.output<T>> {
   try {
@@ -77,6 +77,7 @@ export async function loadCatalog(dataDir = DATA_DIR): Promise<Catalog> {
         source: url(data.source),
         ...(data.price && { price: { ...(data.price.unit === "million_tokens" && tokensPerMinute && { tokensPerMinute }), ...data.price, source: url(data.price.source) } }),
         ...(data.languages && { languages: { ...data.languages, source: url(data.languages.source) } }),
+        ...(data.onDevice && { onDevice: { ...data.onDevice, source: url(data.onDevice.source) } }),
         undocumented: Object.fromEntries(Object.entries(data.undocumented).map(([field, source]) => [field, url(source)])),
         conflicts: data.conflicts.map((c) => ({ ...c, source: url(c.source) })),
         features: resolved,

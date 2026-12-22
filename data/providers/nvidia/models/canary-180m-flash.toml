@@ -1,0 +1,16 @@
+name = "canary-180m-flash"
+type = "stt"
+modes = ["batch"]
+status = "ga"
+description = "Open weights speech to text model from NVIDIA."
+checked = "2026-12-22"
+source = "https://huggingface.co/nvidia/canary-180m-flash"
+released = "2025-03-11"
+openWeights = true
+weights = "https://huggingface.co/nvidia/canary-180m-flash"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 4
+codes = ["en", "de", "es", "fr"]
+source = "https://huggingface.co/nvidia/canary-180m-flash"

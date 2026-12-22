@@ -1,0 +1,16 @@
+name = "neutts-2e"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from Neuphonic."
+checked = "2026-12-22"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+released = "2026-07-21"
+openWeights = true
+weights = "https://huggingface.co/neuphonic/neutts-2e"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 1
+codes = ["en"]
+source = "https://huggingface.co/neuphonic/neutts-2e"

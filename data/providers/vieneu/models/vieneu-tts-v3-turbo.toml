@@ -1,0 +1,16 @@
+name = "VieNeu-TTS-v3-Turbo"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from VieNeu-TTS."
+checked = "2026-12-22"
+source = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo"
+released = "2026-06-05"
+openWeights = true
+weights = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 2
+codes = ["vi", "en"]
+source = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo"

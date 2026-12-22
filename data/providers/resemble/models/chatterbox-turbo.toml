@@ -8,7 +8,7 @@ source = "https://huggingface.co/ResembleAI/chatterbox-turbo"
 released = "2025-12-02"
 openWeights = true
 weights = "https://huggingface.co/ResembleAI/chatterbox-turbo"
-synced = ["model", "released", "openWeights", "weights", "languages"]
+synced = ["model", "released", "openWeights", "weights", "languages", "price"]
 
 [languages]
 count = 1
@@ -30,6 +30,11 @@ voiceDesign = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/READM
 multiSpeaker = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
 streamInput = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
 ssml = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+
+[price]
+amount = 1
+unit = "million_characters"
+source = "https://openrouter.ai/resembleai/chatterbox-turbo"
 
 [features.voiceCloning]
 source = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"

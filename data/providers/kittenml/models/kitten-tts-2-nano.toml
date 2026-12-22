@@ -1,0 +1,16 @@
+name = "kitten-tts-2-nano"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Open weights text to speech model from KittenML."
+checked = "2026-12-22"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano"
+released = "2026-11-13"
+openWeights = true
+weights = "https://huggingface.co/KittenML/kitten-tts-2-nano"
+synced = ["model", "released", "openWeights", "weights", "languages"]
+
+[languages]
+count = 8
+codes = ["en", "de", "es", "it", "pt", "ru", "hi", "fr"]
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano"
