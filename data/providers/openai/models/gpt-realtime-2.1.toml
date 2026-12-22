@@ -60,3 +60,12 @@ source = "https://developers.openai.com/api/docs/guides/realtime-sip.md"
 [features.voiceCloning]
 source = "https://developers.openai.com/api/docs/guides/realtime-models-prompting.md"
 note = "Approved customers only."
+
+[features.translation]
+supported = false
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.1.md"
+
+[features.fullDuplex]
+supported = false
+note = "Turn-based with barge-in."
+source = "https://developers.openai.com/api/docs/guides/realtime"

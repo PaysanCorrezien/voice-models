@@ -7,9 +7,55 @@ checked = "2026-12-22"
 source = "artificial-analysis-tts"
 released = "2025-01-27"
 openWeights = true
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
 amount = 3
 unit = "million_characters"
-source = "artificial-analysis-tts"
+source = "https://telnyx.com/pricing/text-to-speech"
+
+[languages]
+count = 5
+source = "https://developers.telnyx.com/docs/voice/tts/providers/telnyx/kokoro"
+
+[undocumented]
+instructions = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+emotion = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+voiceCloning = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+timestamps = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+sampleRate = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+seed = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+voiceDesign = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+multiSpeaker = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+
+[features.voice]
+field = { path = "voice" }
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
+
+[features.language]
+supported = false
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
+
+[features.speed]
+supported = false
+source = "https://developers.telnyx.com/docs/voice/tts/providers/telnyx/kokoro"
+
+[features.stream]
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/response"
+
+[features.outputFormat]
+always = true
+values = ["mp3"]
+source = "https://developers.telnyx.com/docs/voice/tts/providers/telnyx/kokoro"
+
+[features.pronunciation]
+field = { path = "pronunciation_dict_id" }
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
+
+[features.streamInput]
+note = "WebSocket endpoint only."
+source = "https://developers.telnyx.com/docs/voice/tts/websocket-streaming/messages"
+
+[features.ssml]
+supported = false
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"

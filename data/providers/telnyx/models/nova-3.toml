@@ -7,9 +7,59 @@ checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/deepgram"
 released = "2025-02-12"
 openWeights = false
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
 amount = 0.3
 unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/deepgram"
+source = "https://telnyx.com/pricing/speech-to-text"
+
+[languages]
+count = 49
+atLeast = true
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+
+[undocumented]
+languages = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+keyterms = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+prompt = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+numSpeakers = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+diarizationThreshold = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+noVerbatim = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+tagAudioEvents = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+entityDetection = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+entityRedaction = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+entityRedactionMode = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+languageDetection = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+translation = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+interimResults = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+turnDetection = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+
+[features.language]
+field = { path = "language" }
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+
+[features.diarize]
+field = { path = "model_config.diarize" }
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+
+[features.timestampGranularities]
+values = ["segment", "word"]
+note = "Ask for response_format verbose_json."
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/response"
+
+[features.useMultiChannel]
+field = { path = "model_config.multichannel" }
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+
+[features.numbersFormat]
+field = { path = "model_config.numerals" }
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+
+[features.codeSwitching]
+field = { path = "language", whenTrue = "multi" }
+source = "https://developers.telnyx.com/docs/voice/stt/models"
+
+[features.confidence]
+note = "Per word, with response_format verbose_json."
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/response"

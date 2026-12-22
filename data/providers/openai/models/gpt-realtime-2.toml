@@ -1,19 +1,64 @@
 name = "GPT-Realtime-2"
 type = "s2s"
 modes = ["realtime"]
-status = "ga"
+status = "deprecated"
 description = "OpenAI speech to speech model."
 checked = "2026-12-22"
 source = "artificial-analysis-s2s"
 openWeights = false
-synced = ["model", "openWeights", "price"]
+synced = ["model", "openWeights"]
 
 [price]
-amount = 1.152
-outputAmount = 4.608
-unit = "hour"
-source = "artificial-analysis-s2s"
+amount = 32
+outputAmount = 64
+unit = "million_tokens"
+tokensPerMinute = { input = 600, output = 1200 }
+note = "Audio tokens only. Token rates per minute come from https://developers.openai.com/api/docs/guides/realtime-costs.md"
+source = "https://developers.openai.com/api/docs/pricing.md"
 
 [features.tools]
 source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.md"
 field = { path = "tools" }
+
+[features.imageInput]
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.md"
+
+[features.reasoning]
+field = { path = "reasoning.effort" }
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.md"
+
+[features.translation]
+supported = false
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.md"
+
+[features.fullDuplex]
+supported = false
+note = "Turn-based with barge-in."
+source = "https://developers.openai.com/api/docs/guides/realtime"
+
+[features.instructions]
+field = { path = "instructions" }
+source = "https://developers.openai.com/api/docs/guides/realtime-conversations"
+
+[features.outputTranscript]
+always = true
+source = "https://developers.openai.com/api/docs/guides/realtime-conversations"
+
+[features.interruption]
+field = { path = "audio.input.turn_detection.interrupt_response" }
+source = "https://developers.openai.com/api/docs/guides/realtime-vad"
+
+[features.turnDetection]
+field = { path = "audio.input.turn_detection.type" }
+source = "https://developers.openai.com/api/docs/guides/realtime-vad"
+
+[features.inputTranscript]
+field = { path = "audio.input.transcription" }
+source = "https://developers.openai.com/api/docs/guides/realtime-conversations"
+
+[features.voice]
+field = { path = "audio.output.voice" }
+source = "https://developers.openai.com/api/docs/guides/realtime-webrtc.md"
+
+[features.webrtc]
+source = "https://developers.openai.com/api/docs/guides/realtime-conversations"

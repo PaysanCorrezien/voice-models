@@ -29,3 +29,7 @@ always = true
 [features.translation]
 supported = false
 source = "https://developers.openai.com/api/docs/models/gpt-realtime-whisper.md"
+
+[features.turnDetection]
+supported = false
+source = "https://developers.openai.com/api/docs/guides/realtime-vad"

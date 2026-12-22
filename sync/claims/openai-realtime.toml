@@ -1,0 +1,185 @@
+provider = "openai"
+
+[[claims]]
+models = ["gpt-realtime-2"]
+field = "price"
+source = "https://developers.openai.com/api/docs/pricing.md"
+quote = "gpt-realtime-2 | Audio | $32.00 | $64.00 | $0.40"
+value = { amount = 32, outputAmount = 64, unit = "million_tokens", tokensPerMinute = { input = 600, output = 1200 }, note = "Audio tokens only. Token rates per minute come from https://developers.openai.com/api/docs/guides/realtime-costs.md" }
+replaces = true
+
+[[claims]]
+models = ["gpt-realtime"]
+field = "price"
+source = "https://developers.openai.com/api/docs/pricing.md"
+quote = "gpt-realtime | Audio | $32.00 | $64.00 | $0.40"
+value = { amount = 32, outputAmount = 64, unit = "million_tokens", tokensPerMinute = { input = 600, output = 1200 }, note = "Audio tokens only. Token rates per minute come from https://developers.openai.com/api/docs/guides/realtime-costs.md" }
+replaces = true
+
+[[claims]]
+models = ["gpt-realtime-1.5"]
+field = "imageInput"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-1.5.md"
+quote = "Input modalities: text, audio, image"
+value = {}
+
+[[claims]]
+models = ["gpt-realtime-2.1-mini"]
+field = "imageInput"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini.md"
+quote = "Input modalities: text, audio, image"
+value = {}
+
+[[claims]]
+models = ["gpt-realtime-2"]
+field = "imageInput"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.md"
+quote = "Input modalities: text, audio, image"
+value = {}
+
+[[claims]]
+models = ["gpt-realtime"]
+field = "imageInput"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime.md"
+quote = "Input modalities: text, audio, image"
+value = {}
+
+[[claims]]
+models = ["gpt-realtime-2"]
+field = "reasoning"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.md"
+quote = "GPT-Realtime-2 supports speech-to-speech interactions with configurable reasoning effort, stronger instruction following, and more reliable tool use for complex voice-agent workflows."
+value = { field = { path = "reasoning.effort" } }
+
+[[claims]]
+models = ["gpt-realtime-1.5"]
+field = "translation"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-1.5.md"
+quote = "| Realtime translation | `v1/realtime/translations` | Not supported |"
+value = { supported = false }
+
+[[claims]]
+models = ["gpt-realtime-2.1-mini"]
+field = "translation"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini.md"
+quote = "| Realtime translation | `v1/realtime/translations` | Not supported |"
+value = { supported = false }
+
+[[claims]]
+models = ["gpt-realtime-2.1"]
+field = "translation"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.1.md"
+quote = "| Realtime translation | `v1/realtime/translations` | Not supported |"
+value = { supported = false }
+
+[[claims]]
+models = ["gpt-realtime-2"]
+field = "translation"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.md"
+quote = "| Realtime translation | `v1/realtime/translations` | Not supported |"
+value = { supported = false }
+
+[[claims]]
+models = ["gpt-realtime-mini"]
+field = "translation"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-mini.md"
+quote = "| Realtime translation | `v1/realtime/translations` | Not supported |"
+value = { supported = false }
+
+[[claims]]
+models = ["gpt-realtime"]
+field = "translation"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime.md"
+quote = "| Realtime translation | `v1/realtime/translations` | Not supported |"
+value = { supported = false }
+
+[[claims]]
+models = ["gpt-realtime-2.1-mini"]
+field = "webrtc"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini.md"
+quote = "It supports audio and text inputs over WebRTC, WebSocket, or SIP connections and improves alphanumeric recognition over GPT-Realtime-2."
+value = {}
+
+[[claims]]
+models = ["gpt-realtime"]
+field = "webrtc"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime.md"
+quote = "This is our first general-availability realtime model, capable of responding to audio and text inputs in realtime over WebRTC, WebSocket, or SIP connections."
+value = {}
+
+[[claims]]
+models = ["gpt-realtime-2.1-mini"]
+field = "sip"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini.md"
+quote = "It supports audio and text inputs over WebRTC, WebSocket, or SIP connections and improves alphanumeric recognition over GPT-Realtime-2."
+value = {}
+
+[[claims]]
+models = ["gpt-realtime"]
+field = "sip"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime.md"
+quote = "This is our first general-availability realtime model, capable of responding to audio and text inputs in realtime over WebRTC, WebSocket, or SIP connections."
+value = {}
+
+[[claims]]
+models = ["gpt-realtime-1.5", "gpt-realtime-2.1-mini", "gpt-realtime-2", "gpt-realtime-mini", "gpt-realtime", "gpt-realtime-2.1"]
+field = "fullDuplex"
+source = "https://developers.openai.com/api/docs/guides/realtime"
+quote = "For full-duplex conversations with a separate delegated backend, see GPT-Live"
+value = { supported = false, note = "Turn-based with barge-in." }
+
+[[claims]]
+models = ["gpt-realtime-1.5", "gpt-realtime-2.1-mini", "gpt-realtime-2", "gpt-realtime-mini", "gpt-realtime"]
+field = "instructions"
+source = "https://developers.openai.com/api/docs/guides/realtime-conversations"
+quote = "Send a session.update event with session.type set to realtime and the new instructions in session.instructions ."
+value = { field = { path = "instructions" } }
+
+[[claims]]
+models = ["gpt-realtime-1.5", "gpt-realtime-2.1-mini", "gpt-realtime-2", "gpt-realtime-mini", "gpt-realtime"]
+field = "outputTranscript"
+source = "https://developers.openai.com/api/docs/guides/realtime-conversations"
+quote = "Choose one output modality: audio produces audio with its transcript, and text produces text only."
+value = { always = true }
+
+[[claims]]
+models = ["gpt-realtime-1.5", "gpt-realtime-2.1-mini", "gpt-realtime-2", "gpt-realtime-mini", "gpt-realtime"]
+field = "interruption"
+source = "https://developers.openai.com/api/docs/guides/realtime-vad"
+quote = "The create_response and interrupt_response fields are only used in speech-to-speech conversations."
+value = { field = { path = "audio.input.turn_detection.interrupt_response" } }
+
+[[claims]]
+models = ["gpt-realtime-1.5", "gpt-realtime-2.1-mini", "gpt-realtime-2", "gpt-realtime-mini", "gpt-realtime"]
+field = "turnDetection"
+source = "https://developers.openai.com/api/docs/guides/realtime-vad"
+quote = "Learn about automatic voice activity detection in the Realtime API."
+value = { field = { path = "audio.input.turn_detection.type" } }
+
+[[claims]]
+models = ["gpt-realtime-1.5", "gpt-realtime-2.1-mini", "gpt-realtime-2", "gpt-realtime-mini", "gpt-realtime"]
+field = "inputTranscript"
+source = "https://developers.openai.com/api/docs/guides/realtime-conversations"
+quote = "Send an input_audio_buffer.commit event, this will commit the audio written to the input buffer and kick off input transcription (if enabled)."
+value = { field = { path = "audio.input.transcription" } }
+
+[[claims]]
+models = ["gpt-realtime-1.5", "gpt-realtime-2.1-mini", "gpt-realtime-2", "gpt-realtime-mini", "gpt-realtime"]
+field = "voice"
+source = "https://developers.openai.com/api/docs/guides/realtime-webrtc.md"
+quote = "audio: { output: { voice: \"marin\" } }"
+value = { field = { path = "audio.output.voice" } }
+
+[[claims]]
+models = ["gpt-realtime-1.5", "gpt-realtime-2"]
+field = "webrtc"
+source = "https://developers.openai.com/api/docs/guides/realtime-conversations"
+quote = "Once you have connected to the Realtime API through either WebRTC or WebSocket , you can call a Realtime model"
+value = {}
+
+[[claims]]
+models = ["gpt-realtime-whisper"]
+field = "turnDetection"
+source = "https://developers.openai.com/api/docs/guides/realtime-vad"
+quote = "For gpt-live-transcribe and gpt-realtime-whisper , omit turn detection or set it to null ."
+value = { supported = false }

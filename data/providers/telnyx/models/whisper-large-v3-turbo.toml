@@ -13,3 +13,43 @@ synced = ["model", "released", "openWeights", "price"]
 amount = 0.9
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/whisper"
+
+[undocumented]
+languages = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+keyterms = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+prompt = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+numSpeakers = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+diarizationThreshold = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+noVerbatim = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+tagAudioEvents = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+entityDetection = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+entityRedaction = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+entityRedactionMode = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+numbersFormat = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/models"
+codeSwitching = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+translation = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+interimResults = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+turnDetection = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+
+[features.language]
+field = { path = "language" }
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+
+[features.diarize]
+supported = false
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/models"
+
+[features.timestampGranularities]
+supported = false
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/response"
+
+[features.useMultiChannel]
+supported = false
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/models"
+
+[features.languageDetection]
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/models"
+
+[features.confidence]
+supported = false
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/response"

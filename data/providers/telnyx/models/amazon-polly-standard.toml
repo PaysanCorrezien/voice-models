@@ -7,9 +7,53 @@ checked = "2026-12-22"
 source = "artificial-analysis-tts"
 released = "2016-11-30"
 openWeights = false
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
-amount = 9
+amount = 6
 unit = "million_characters"
-source = "artificial-analysis-tts"
+source = "https://telnyx.com/pricing/text-to-speech"
+
+[undocumented]
+instructions = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+emotion = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+voiceCloning = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+timestamps = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+seed = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+voiceDesign = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+multiSpeaker = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+
+[features.voice]
+field = { path = "voice" }
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
+
+[features.language]
+field = { path = "voice_settings.language_code" }
+source = "https://developers.telnyx.com/docs/voice/tts/providers/aws"
+
+[features.speed]
+field = { syntax = "<prosody rate=\"...\">text</prosody>" }
+source = "https://developers.telnyx.com/docs/voice/tts/providers/aws/ssml-tags"
+
+[features.stream]
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/response"
+
+[features.outputFormat]
+field = { path = "voice_settings.output_format" }
+source = "https://developers.telnyx.com/docs/voice/tts/providers/aws"
+
+[features.sampleRate]
+field = { path = "voice_settings.sample_rate" }
+source = "https://developers.telnyx.com/docs/voice/tts/providers/aws"
+
+[features.pronunciation]
+field = { path = "pronunciation_dict_id" }
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
+
+[features.streamInput]
+note = "WebSocket endpoint only."
+source = "https://developers.telnyx.com/docs/voice/tts/websocket-streaming/messages"
+
+[features.ssml]
+field = { path = "text_type", whenTrue = "ssml" }
+source = "https://developers.telnyx.com/docs/voice/tts/providers/aws"

@@ -1,0 +1,409 @@
+provider = "telnyx"
+
+[[claims]]
+models = ["nova-2"]
+field = "price"
+source = "https://telnyx.com/pricing/speech-to-text"
+quote = "Deepgram Nova 2 STT $0.005 per minute"
+value = { amount = 0.3, unit = "hour" }
+replaces = true
+
+[[claims]]
+models = ["nova-3"]
+field = "price"
+source = "https://telnyx.com/pricing/speech-to-text"
+quote = "Deepgram Nova 3 STT $0.005 per minute"
+value = { amount = 0.3, unit = "hour" }
+replaces = true
+
+[[claims]]
+models = ["amazon-polly-standard"]
+field = "price"
+source = "https://telnyx.com/pricing/text-to-speech"
+quote = "Standard TTS (Amazon Polly) $0.000006 per character"
+value = { amount = 6, unit = "million_characters" }
+replaces = true
+
+[[claims]]
+models = ["amazon-polly-neural"]
+field = "price"
+source = "https://telnyx.com/pricing/text-to-speech"
+quote = "Neural Voices TTS (Amazon Polly) $0.000024 per character"
+value = { amount = 24, unit = "million_characters" }
+replaces = true
+
+[[claims]]
+models = ["minimax-speech-2.8-turbo"]
+field = "price"
+source = "https://telnyx.com/pricing/text-to-speech"
+quote = "MiniMax speech-2.8-turbo TTS $0.00004 per character"
+value = { amount = 40, unit = "million_characters" }
+replaces = true
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "price"
+source = "https://telnyx.com/pricing/text-to-speech"
+quote = "Telnyx TTS $0.000003 per character"
+value = { amount = 3, unit = "million_characters" }
+replaces = true
+
+[[claims]]
+models = ["nova-2"]
+field = "languageCount"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+quote = "deepgram/nova-2 supports ~33 plus multi"
+value = { count = 33, atLeast = true }
+
+[[claims]]
+models = ["nova-3"]
+field = "languageCount"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+quote = "deepgram/nova-3 supports ~49 languages plus multi"
+value = { count = 49, atLeast = true }
+
+[[claims]]
+models = ["nova-2", "nova-3", "whisper-large-v3-turbo"]
+field = "language"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+quote = "The language of the audio to be transcribed."
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["nova-2", "nova-3", "whisper-large-v3-turbo"]
+field = "languages"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3", "whisper-large-v3-turbo"]
+field = "keyterms"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3", "whisper-large-v3-turbo"]
+field = "prompt"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "diarize"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+quote = "Set diarize: true to label who speaks each word. Works with all deepgram/* models"
+value = { field = { path = "model_config.diarize" } }
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "diarize"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/models"
+quote = "Diarization No No Yes (via model_config)"
+value = { supported = false }
+
+[[claims]]
+models = ["nova-2", "nova-3", "whisper-large-v3-turbo"]
+field = "numSpeakers"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3", "whisper-large-v3-turbo"]
+field = "diarizationThreshold"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "timestampGranularities"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/response"
+quote = "Segment-level + word-level (from Deepgram response)"
+value = { values = ["segment", "word"], note = "Ask for response_format verbose_json." }
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "timestampGranularities"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/response"
+quote = "The Whisper models ( openai/whisper-large-v3-turbo , openai/whisper-tiny ) return text only regardless of response_format"
+value = { supported = false }
+
+[[claims]]
+models = ["nova-2", "nova-3", "whisper-large-v3-turbo"]
+field = "noVerbatim"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3", "whisper-large-v3-turbo"]
+field = "tagAudioEvents"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3", "whisper-large-v3-turbo"]
+field = "entityDetection"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3", "whisper-large-v3-turbo"]
+field = "entityRedaction"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3", "whisper-large-v3-turbo"]
+field = "entityRedactionMode"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "useMultiChannel"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+quote = "Set multichannel: true to transcribe each channel of a multichannel file"
+value = { field = { path = "model_config.multichannel" } }
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "useMultiChannel"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/models"
+quote = "Multichannel No No Yes (via model_config)"
+value = { supported = false }
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "numbersFormat"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+quote = "numerals boolean Convert spoken numbers to digits"
+value = { field = { path = "model_config.numerals" } }
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "numbersFormat"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/models"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "languageDetection"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/models"
+quote = "Default model. Multilingual. Auto-detected if language omitted."
+value = {}
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "languageDetection"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["nova-3"]
+field = "codeSwitching"
+source = "https://developers.telnyx.com/docs/voice/stt/models"
+quote = "Nova-3 supports multi mode (10 languages with code-switching)."
+value = { field = { path = "language", whenTrue = "multi" } }
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "codeSwitching"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "confidence"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/response"
+quote = "confidence float Word confidence (0.0 to 1.0)"
+value = { note = "Per word, with response_format verbose_json." }
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "confidence"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/response"
+quote = "The Whisper models ( openai/whisper-large-v3-turbo , openai/whisper-tiny ) return text only regardless of response_format"
+value = { supported = false }
+
+[[claims]]
+models = ["nova-2", "nova-3", "whisper-large-v3-turbo"]
+field = "translation"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3", "whisper-large-v3-turbo"]
+field = "interimResults"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3", "whisper-large-v3-turbo"]
+field = "turnDetection"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["amazon-polly-neural", "amazon-polly-standard", "kokoro-82m", "minimax-speech-2.8-turbo"]
+field = "voice"
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
+quote = "voice string Yes — Dot-separated voice identifier. Format: Provider.Model.VoiceId"
+value = { field = { path = "voice" } }
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "languageCount"
+source = "https://developers.telnyx.com/docs/voice/tts/providers/telnyx/kokoro"
+quote = "Lightweight, lowest-latency model. 5 languages: en, es, fr, it, pt."
+value = { count = 5 }
+
+[[claims]]
+models = ["amazon-polly-neural", "amazon-polly-standard"]
+field = "language"
+source = "https://developers.telnyx.com/docs/voice/tts/providers/aws"
+quote = "language_code string — BCP-47 language code."
+value = { field = { path = "voice_settings.language_code" } }
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "language"
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
+quote = "Ignored by other providers."
+value = { supported = false }
+
+[[claims]]
+models = ["amazon-polly-neural", "amazon-polly-standard"]
+field = "speed"
+source = "https://developers.telnyx.com/docs/voice/tts/providers/aws/ssml-tags"
+quote = "n%: a percentage change in speaking pace."
+value = { field = { syntax = "<prosody rate=\"...\">text</prosody>" } }
+
+[[claims]]
+models = ["minimax-speech-2.8-turbo"]
+field = "speed"
+source = "https://developers.telnyx.com/docs/voice/tts/providers/minimax"
+quote = "speed float — Playback speed multiplier."
+value = { field = { path = "voice_settings.speed" } }
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "speed"
+source = "https://developers.telnyx.com/docs/voice/tts/providers/telnyx/kokoro"
+quote = "No model-specific fields. Audio format is always MP3."
+value = { supported = false }
+
+[[claims]]
+models = ["amazon-polly-neural", "amazon-polly-standard", "kokoro-82m", "minimax-speech-2.8-turbo"]
+field = "instructions"
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+documented = false
+
+[[claims]]
+models = ["amazon-polly-neural", "amazon-polly-standard", "kokoro-82m", "minimax-speech-2.8-turbo"]
+field = "emotion"
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+documented = false
+
+[[claims]]
+models = ["amazon-polly-neural", "amazon-polly-standard", "kokoro-82m"]
+field = "voiceCloning"
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+documented = false
+
+[[claims]]
+models = ["amazon-polly-neural", "amazon-polly-standard", "kokoro-82m", "minimax-speech-2.8-turbo"]
+field = "timestamps"
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+documented = false
+
+[[claims]]
+models = ["amazon-polly-neural", "amazon-polly-standard", "kokoro-82m", "minimax-speech-2.8-turbo"]
+field = "stream"
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/response"
+quote = "With output_type: \"binary_output\" (or omitted), the response is raw audio over HTTP chunked transfer encoding:"
+value = {}
+
+[[claims]]
+models = ["amazon-polly-neural", "amazon-polly-standard"]
+field = "outputFormat"
+source = "https://developers.telnyx.com/docs/voice/tts/providers/aws"
+quote = "output_format string — Polly output format."
+value = { field = { path = "voice_settings.output_format" } }
+
+[[claims]]
+models = ["minimax-speech-2.8-turbo"]
+field = "outputFormat"
+source = "https://developers.telnyx.com/docs/voice/tts/providers/minimax"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "outputFormat"
+source = "https://developers.telnyx.com/docs/voice/tts/providers/telnyx/kokoro"
+quote = "Audio format is always MP3."
+value = { always = true, values = ["mp3"] }
+
+[[claims]]
+models = ["amazon-polly-neural", "amazon-polly-standard"]
+field = "sampleRate"
+source = "https://developers.telnyx.com/docs/voice/tts/providers/aws"
+quote = "sample_rate string — Sample rate in Hz."
+value = { field = { path = "voice_settings.sample_rate" } }
+
+[[claims]]
+models = ["kokoro-82m", "minimax-speech-2.8-turbo"]
+field = "sampleRate"
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+documented = false
+
+[[claims]]
+models = ["amazon-polly-neural", "amazon-polly-standard", "kokoro-82m", "minimax-speech-2.8-turbo"]
+field = "seed"
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+documented = false
+
+[[claims]]
+models = ["amazon-polly-neural", "amazon-polly-standard", "kokoro-82m", "minimax-speech-2.8-turbo"]
+field = "pronunciation"
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
+quote = "UUID of a custom pronunciation dictionary. Word replacements are applied before synthesis."
+value = { field = { path = "pronunciation_dict_id" } }
+
+[[claims]]
+models = ["amazon-polly-neural", "amazon-polly-standard", "kokoro-82m", "minimax-speech-2.8-turbo"]
+field = "voiceDesign"
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+documented = false
+
+[[claims]]
+models = ["amazon-polly-neural", "amazon-polly-standard", "kokoro-82m", "minimax-speech-2.8-turbo"]
+field = "multiSpeaker"
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+documented = false
+
+[[claims]]
+models = ["amazon-polly-neural", "amazon-polly-standard", "kokoro-82m", "minimax-speech-2.8-turbo"]
+field = "streamInput"
+source = "https://developers.telnyx.com/docs/voice/tts/websocket-streaming/messages"
+quote = "When true , immediately synthesizes all buffered text without waiting for a sentence boundary."
+value = { note = "WebSocket endpoint only." }
+
+[[claims]]
+models = ["amazon-polly-neural", "amazon-polly-standard"]
+field = "ssml"
+source = "https://developers.telnyx.com/docs/voice/tts/providers/aws"
+quote = "text_type string text text or ssml. Polly supports SSML for fine-grained prosody control."
+value = { field = { path = "text_type", whenTrue = "ssml" } }
+
+[[claims]]
+models = ["kokoro-82m", "minimax-speech-2.8-turbo"]
+field = "ssml"
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
+quote = "SSML is supported by AWS Polly and Azure."
+value = { supported = false }
+
+[[claims]]
+models = ["minimax-speech-2.8-turbo"]
+field = "language"
+source = "https://developers.telnyx.com/docs/voice/tts/providers/minimax"
+quote = "language_boost string — Language emphasis for multilingual synthesis."
+value = { field = { path = "voice_settings.language_boost" } }
