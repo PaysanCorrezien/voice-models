@@ -1,0 +1,134 @@
+provider = "rime"
+
+[[claims]]
+models = ["mist-v3"]
+field = "languageCount"
+source = "https://docs.rime.ai/docs/models.md"
+quote = "Mist v3 serves English, French, German, and Spanish."
+value = { count = 4, codes = ["en", "fr", "de", "es"] }
+
+[[claims]]
+models = ["coda"]
+field = "price"
+source = "https://www.rime.ai/pricing"
+quote = "Coda v2 Text to speech $0.050 / min"
+value = { amount = 0.05, unit = "minute", official = "$0.050 / min", note = "Coda v2." }
+
+[[claims]]
+models = ["mist-v3"]
+field = "streamInput"
+source = "https://docs.rime.ai/api-reference/mistv3/websocket-v1"
+quote = "to send text and receive Mist v3 audio on one persistent connection"
+value = {}
+
+[[claims]]
+models = ["mist-v3"]
+field = "voiceCloning"
+source = "https://docs.rime.ai/platform/voice-cloning"
+quote = "Order an enterprise voice clone trained on Coda or Mist."
+value = { note = "Made to order by Rime, on Growth and Enterprise plans." }
+
+[[claims]]
+models = ["prism"]
+field = "voiceCloning"
+source = "https://docs.rime.ai/platform/voice-cloning"
+documented = false
+
+[[claims]]
+models = ["mist-v3"]
+field = "instructions"
+source = "https://docs.rime.ai/api-reference/mistv3/http.md"
+documented = false
+
+[[claims]]
+models = ["mist-v3"]
+field = "emotion"
+source = "https://docs.rime.ai/api-reference/mistv3/http.md"
+documented = false
+
+[[claims]]
+models = ["mist-v3"]
+field = "seed"
+source = "https://docs.rime.ai/api-reference/mistv3/http.md"
+documented = false
+
+[[claims]]
+models = ["mist-v3"]
+field = "price"
+source = "https://www.rime.ai/pricing"
+quote = "Mist v3 Text to speech $0.030 / min"
+value = { amount = 0.03, unit = "minute", source = "https://www.rime.ai/pricing" }
+
+[[claims]]
+models = ["mist-v3"]
+field = "voice"
+source = "https://docs.rime.ai/api-reference/mistv3/http.md"
+quote = "speaker string"
+value = { field = { path = "speaker" } }
+
+[[claims]]
+models = ["mist-v3"]
+field = "language"
+source = "https://docs.rime.ai/api-reference/mistv3/http.md"
+quote = "lang string (default: en) If provided, the language must match the language spoken by the selected speaker."
+value = { field = { path = "lang" } }
+
+[[claims]]
+models = ["mist-v3"]
+field = "speed"
+source = "https://docs.rime.ai/api-reference/mistv3/http.md"
+quote = "timeScaleFactor number (default: 1.0) The time scaling factor. Accepted range is 0.4 to 2.5."
+value = { field = { path = "timeScaleFactor" }, limits = { min = 0.4, max = 2.5 }, note = "Values below 1.0 speed up speech; values above 1.0 slow it down." }
+
+[[claims]]
+models = ["mist-v3"]
+field = "stream"
+source = "https://docs.rime.ai/api-reference/mistv3/http.md"
+quote = "Mist v3 streaming HTTP endpoint: low-latency TTS with the updated Mist engine."
+value = { note = "HTTP streaming." }
+
+[[claims]]
+models = ["mist-v3"]
+field = "outputFormat"
+source = "https://docs.rime.ai/api-reference/mistv3/http.md"
+quote = "The endpoint streams audio in the format you name in the Accept header."
+value = { field = { path = "Accept" }, values = ["audio/webm;codecs=opus", "audio/ogg;codecs=opus", "audio/mpeg", "audio/wav", "audio/L16", "audio/PCMU"] }
+
+[[claims]]
+models = ["mist-v3"]
+field = "sampleRate"
+source = "https://docs.rime.ai/api-reference/mistv3/http.md"
+quote = "samplingRate number (default: 24000) The sampling rate (Hz)."
+value = { field = { path = "samplingRate" } }
+
+[[claims]]
+models = ["mist-v3"]
+field = "timestamps"
+source = "https://docs.rime.ai/api-reference/mistv3/websocket-v1.md"
+quote = "Set timestamps.enable to true in start to get the time of each spoken word."
+value = { field = { path = "start.timestamps.enable" }, note = "WebSocket only." }
+
+[[claims]]
+models = ["mist-v3"]
+field = "voiceDesign"
+source = "https://docs.rime.ai/api-reference/mistv3/http.md"
+documented = false
+
+[[claims]]
+models = ["mist-v3"]
+field = "multiSpeaker"
+source = "https://docs.rime.ai/api-reference/mistv3/http.md"
+documented = false
+
+[[claims]]
+models = ["mist-v3"]
+field = "ssml"
+source = "https://docs.rime.ai/api-reference/mistv3/http.md"
+documented = false
+
+[[claims]]
+models = ["mist-v3"]
+field = "pronunciation"
+source = "https://docs.rime.ai/docs/models.md"
+quote = "inline pronunciation control"
+value = { field = { path = "start.mistParameters.phonemizeBetweenBrackets" }, note = "Inline pronunciation overrides are supported for English only." }

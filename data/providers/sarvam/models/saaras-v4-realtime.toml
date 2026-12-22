@@ -6,12 +6,30 @@ description = "Sarvam speech to text model."
 checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/saaras"
 openWeights = false
-synced = ["model", "openWeights", "price"]
+synced = ["model", "openWeights"]
 
 [price]
-amount = 0.313
+amount = 0.317
 unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/saaras"
+estimated = true
+official = "₹0.49 per minute"
+note = "Pay as you go, before tax. Converted at the ECB rate of 22 December 2026, 92.8 rupees per dollar."
+source = "https://docs.sarvam.ai/api/getting-started/pricing.md"
+
+[languages]
+count = 23
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+
+[undocumented]
+languages = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+numSpeakers = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+numbersFormat = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+confidence = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+diarizationThreshold = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+tagAudioEvents = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+entityDetection = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+entityRedaction = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+entityRedactionMode = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
 
 [features.keyterms]
 source = "https://docs.sarvam.ai/api/api-guides-tutorials/models/saaras"
@@ -37,3 +55,24 @@ note = "Batch API only."
 
 [features.interimResults]
 source = "https://docs.sarvam.ai/api/api-guides-tutorials/speech-to-text/overview"
+
+[features.noVerbatim]
+field = { path = "mode" }
+note = "Disfluencies are kept only in verbatim mode."
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+
+[features.language]
+field = { path = "language_code" }
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+
+[features.prompt]
+field = { path = "prompt" }
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+
+[features.useMultiChannel]
+supported = false
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+
+[features.turnDetection]
+field = { path = "endpointing" }
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"

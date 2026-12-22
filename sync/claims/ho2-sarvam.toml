@@ -1,0 +1,104 @@
+provider = "sarvam"
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "languageCount"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+quote = "BCP-47 language code of the input audio. Required."
+value = { count = 23 }
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "languages"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "noVerbatim"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+quote = "verbatim : Exact transcription in the original script (includes disfluencies)."
+value = { field = { path = "mode" }, note = "Disfluencies are kept only in verbatim mode." }
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "price"
+source = "https://docs.sarvam.ai/api/getting-started/pricing.md"
+quote = "| Speech to Text (REST, realtime streaming, batch) | ₹0.49"
+value = { amount = 0.317, unit = "hour", estimated = true, official = "₹0.49 per minute", note = "Pay as you go, before tax. Converted at the ECB rate of 22 December 2026, 92.8 rupees per dollar." }
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "numSpeakers"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "numbersFormat"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "confidence"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "language"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+quote = "BCP-47 language code of the input audio. Required."
+value = { field = { path = "language_code" } }
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "prompt"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+quote = "Optional context/terminology hint to bias decoding."
+value = { field = { path = "prompt" } }
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "useMultiChannel"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+quote = "Audio encoding of the input stream. Mono only."
+value = { supported = false }
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "turnDetection"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+quote = "Voice Activity Detection automatically detects turn boundaries."
+value = { field = { path = "endpointing" } }
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "diarizationThreshold"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "tagAudioEvents"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "entityDetection"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "entityRedaction"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "entityRedactionMode"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false

@@ -9,14 +9,6 @@ value = { amount = 10, unit = "million_characters" }
 replaces = true
 
 [[claims]]
-models = ["falcon-2"]
-field = "price"
-source = "https://murf.ai/text-to-speech"
-quote = "Murf Falcon is one of the fastest TTS models in production, priced at $0.01 per 1,000 characters (about 1 cent per minute of speech)."
-value = { amount = 10, unit = "million_characters" }
-replaces = true
-
-[[claims]]
 models = ["falcon-2.1"]
 field = "languageCount"
 source = "https://murf.ai/api/docs/voice-agents/prompting-falcon"

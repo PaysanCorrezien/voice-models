@@ -3,6 +3,68 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Rime text to speech model."
-checked = "2026-12-23"
+checked = "2026-12-22"
 source = "https://docs.rime.ai/docs/models"
 openWeights = false
+
+[languages]
+count = 4
+codes = ["en", "fr", "de", "es"]
+source = "https://docs.rime.ai/docs/models.md"
+
+[price]
+amount = 0.03
+unit = "minute"
+source = "https://www.rime.ai/pricing"
+
+[undocumented]
+instructions = "https://docs.rime.ai/api-reference/mistv3/http.md"
+emotion = "https://docs.rime.ai/api-reference/mistv3/http.md"
+seed = "https://docs.rime.ai/api-reference/mistv3/http.md"
+voiceDesign = "https://docs.rime.ai/api-reference/mistv3/http.md"
+multiSpeaker = "https://docs.rime.ai/api-reference/mistv3/http.md"
+ssml = "https://docs.rime.ai/api-reference/mistv3/http.md"
+
+[features.streamInput]
+source = "https://docs.rime.ai/api-reference/mistv3/websocket-v1"
+
+[features.voiceCloning]
+note = "Made to order by Rime, on Growth and Enterprise plans."
+source = "https://docs.rime.ai/platform/voice-cloning"
+
+[features.voice]
+field = { path = "speaker" }
+source = "https://docs.rime.ai/api-reference/mistv3/http.md"
+
+[features.language]
+field = { path = "lang" }
+source = "https://docs.rime.ai/api-reference/mistv3/http.md"
+
+[features.speed]
+field = { path = "timeScaleFactor" }
+limits = { min = 0.4, max = 2.5 }
+note = "Values below 1.0 speed up speech; values above 1.0 slow it down."
+source = "https://docs.rime.ai/api-reference/mistv3/http.md"
+
+[features.stream]
+note = "HTTP streaming."
+source = "https://docs.rime.ai/api-reference/mistv3/http.md"
+
+[features.outputFormat]
+field = { path = "Accept" }
+values = ["audio/webm;codecs=opus", "audio/ogg;codecs=opus", "audio/mpeg", "audio/wav", "audio/L16", "audio/PCMU"]
+source = "https://docs.rime.ai/api-reference/mistv3/http.md"
+
+[features.sampleRate]
+field = { path = "samplingRate" }
+source = "https://docs.rime.ai/api-reference/mistv3/http.md"
+
+[features.timestamps]
+field = { path = "start.timestamps.enable" }
+note = "WebSocket only."
+source = "https://docs.rime.ai/api-reference/mistv3/websocket-v1.md"
+
+[features.pronunciation]
+field = { path = "start.mistParameters.phonemizeBetweenBrackets" }
+note = "Inline pronunciation overrides are supported for English only."
+source = "https://docs.rime.ai/docs/models.md"

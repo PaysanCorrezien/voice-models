@@ -147,6 +147,7 @@ rhasspy = "piper"
 "Kokoro 82M" = "Kokoro-82M"
 
 [names.mistral]
+"Voxtral Mini Transcribe" = false
 "Voxtral TTS 3" = "Voxtral Mini TTS 3"
 "Voxtral Mini TTS" = "Voxtral Mini TTS 2603"
 "Voxtral Small 24B 2507 STT" = "Voxtral Small 24B 2507"
@@ -170,6 +171,7 @@ rhasspy = "piper"
 
 [names.murf]
 "Murf Speech Gen 2" = false
+"Falcon 2" = false
 
 [names.nvidia]
 "Nemotron 3 ASR 80ms" = "Nemotron 3 ASR"

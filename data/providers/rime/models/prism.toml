@@ -20,6 +20,7 @@ source = "https://docs.rime.ai/docs/prism/overview.md"
 [undocumented]
 imageInput = "https://docs.rime.ai/api-reference/prism/websocket"
 translation = "https://docs.rime.ai/api-reference/prism/websocket"
+voiceCloning = "https://docs.rime.ai/platform/voice-cloning"
 
 [features.voice]
 source = "https://docs.rime.ai/api-reference/prism/websocket.md"

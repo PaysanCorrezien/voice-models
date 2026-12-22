@@ -1,0 +1,8 @@
+provider = "deepslate"
+
+[[claims]]
+models = ["deepslate-opal"]
+field = "voice"
+source = "https://docs.deepslate.eu/api-reference/realtime.md"
+quote = "You can reference a hosted voice by ID"
+value = { field = { path = "ttsConfiguration.hosted.voiceRef.voiceId" } }

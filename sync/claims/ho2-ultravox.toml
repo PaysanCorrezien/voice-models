@@ -1,0 +1,87 @@
+provider = "ultravox"
+
+[[claims]]
+models = ["ultravox-v0.7"]
+field = "released"
+source = "https://docs.ultravox.ai/changelog/news.md"
+quote = "### 2025-12-03 - Ultravox v0.7 Model"
+value = "2025-12-03"
+
+[[claims]]
+models = ["ultravox-v0.7"]
+field = "languageCount"
+source = "https://docs.ultravox.ai/overview.md"
+quote = "Support for 26 spoken languages"
+value = { count = 26 }
+
+[[claims]]
+models = ["ultravox-v0.7"]
+field = "interruption"
+source = "https://docs.ultravox.ai/noise/understanding-vad.md"
+quote = "The minimum duration of user speech required to interrupt the agent when it's speaking."
+value = { field = { path = "vadSettings.minimumInterruptionDuration" } }
+
+[[claims]]
+models = ["ultravox-v0.7"]
+field = "turnDetection"
+source = "https://docs.ultravox.ai/noise/understanding-vad.md"
+quote = "Our neural VAD model makes intelligent predictions about conversation state and turn-taking patterns."
+value = { field = { path = "vadSettings.turnEndpointDelay" } }
+
+[[claims]]
+models = ["ultravox-v0.7"]
+field = "voiceCloning"
+source = "https://docs.ultravox.ai/voices/cloning"
+quote = "You can create a custom voice by uploading an audio sample using the Create (Clone) Voice endpoint."
+value = {}
+
+[[claims]]
+models = ["ultravox-v0.7"]
+field = "inputTranscript"
+source = "https://docs.ultravox.ai/apps/datamessages.md"
+quote = "A message containing text transcripts of user and agent utterances."
+value = { note = "From a separate transcription model." }
+
+[[claims]]
+models = ["ultravox-v0.7"]
+field = "outputTranscript"
+source = "https://docs.ultravox.ai/apps/datamessages.md"
+quote = "A message containing text transcripts of user and agent utterances."
+value = {}
+
+[[claims]]
+models = ["ultravox-v0.7"]
+field = "sip"
+source = "https://docs.ultravox.ai/telephony/sip.md"
+quote = "This guide explains how to set up both incoming and outgoing SIP calls with Ultravox agents."
+value = {}
+
+[[claims]]
+models = ["ultravox-v0.7"]
+field = "fullDuplex"
+source = "https://docs.ultravox.ai/api-reference/calls/calls-post.md"
+documented = false
+
+[[claims]]
+models = ["ultravox-v0.7"]
+field = "imageInput"
+source = "https://docs.ultravox.ai/api-reference/calls/calls-post.md"
+documented = false
+
+[[claims]]
+models = ["ultravox-v0.7"]
+field = "reasoning"
+source = "https://docs.ultravox.ai/api-reference/calls/calls-post.md"
+documented = false
+
+[[claims]]
+models = ["ultravox-v0.7"]
+field = "translation"
+source = "https://docs.ultravox.ai/api-reference/calls/calls-post.md"
+documented = false
+
+[[claims]]
+models = ["ultravox-v0.7"]
+field = "sessionResume"
+source = "https://docs.ultravox.ai/api-reference/calls/calls-post.md"
+documented = false

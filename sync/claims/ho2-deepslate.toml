@@ -1,0 +1,59 @@
+provider = "deepslate"
+
+[[claims]]
+models = ["deepslate-opal"]
+field = "fullDuplex"
+source = "https://docs.deepslate.eu/api-reference/realtime.md"
+documented = false
+
+[[claims]]
+models = ["deepslate-opal"]
+field = "translation"
+source = "https://docs.deepslate.eu/api-reference/realtime.md"
+documented = false
+
+[[claims]]
+models = ["deepslate-opal"]
+field = "instructions"
+source = "https://docs.deepslate.eu/api-reference/realtime.md"
+quote = "\"systemPrompt\": \"You are a helpful assistant.\""
+value = { field = { path = "initializeSessionRequest.inferenceConfiguration.systemPrompt" } }
+
+[[claims]]
+models = ["deepslate-opal"]
+field = "language"
+source = "https://docs.deepslate.eu/api-reference/realtime.md"
+quote = "\"language\": \"en\""
+value = { field = { path = "initializeSessionRequest.inferenceConfiguration.language" } }
+
+[[claims]]
+models = ["deepslate-opal"]
+field = "inputTranscript"
+source = "https://docs.deepslate.eu/websocket.md"
+quote = "UserTranscriptionResult"
+value = { note = "Asynchronous user transcription is returned as a WebSocket message." }
+
+[[claims]]
+models = ["deepslate-opal"]
+field = "outputTranscript"
+source = "https://docs.deepslate.eu/websocket.md"
+quote = "ModelTextFragment"
+value = { note = "Text fragments are emitted for assistant turns, whether or not TTS is configured." }
+
+[[claims]]
+models = ["deepslate-opal"]
+field = "imageInput"
+source = "https://docs.deepslate.eu/api-reference/realtime.md"
+documented = false
+
+[[claims]]
+models = ["deepslate-opal"]
+field = "reasoning"
+source = "https://docs.deepslate.eu/api-reference/realtime.md"
+documented = false
+
+[[claims]]
+models = ["deepslate-opal"]
+field = "sessionResume"
+source = "https://docs.deepslate.eu/api-reference/realtime.md"
+documented = false

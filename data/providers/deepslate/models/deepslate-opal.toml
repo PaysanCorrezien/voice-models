@@ -8,6 +8,13 @@ source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
 
+[undocumented]
+fullDuplex = "https://docs.deepslate.eu/api-reference/realtime.md"
+translation = "https://docs.deepslate.eu/api-reference/realtime.md"
+imageInput = "https://docs.deepslate.eu/api-reference/realtime.md"
+reasoning = "https://docs.deepslate.eu/api-reference/realtime.md"
+sessionResume = "https://docs.deepslate.eu/api-reference/realtime.md"
+
 [features.tools]
 source = "https://docs.deepslate.eu/websocket.md"
 
@@ -25,3 +32,23 @@ source = "https://docs.deepslate.eu/webrtc.md"
 
 [features.sip]
 source = "https://docs.deepslate.eu/api-reference/sip-credentials/update.md"
+
+[features.instructions]
+field = { path = "initializeSessionRequest.inferenceConfiguration.systemPrompt" }
+source = "https://docs.deepslate.eu/api-reference/realtime.md"
+
+[features.language]
+field = { path = "initializeSessionRequest.inferenceConfiguration.language" }
+source = "https://docs.deepslate.eu/api-reference/realtime.md"
+
+[features.inputTranscript]
+note = "Asynchronous user transcription is returned as a WebSocket message."
+source = "https://docs.deepslate.eu/websocket.md"
+
+[features.outputTranscript]
+note = "Text fragments are emitted for assistant turns, whether or not TTS is configured."
+source = "https://docs.deepslate.eu/websocket.md"
+
+[features.voice]
+field = { path = "ttsConfiguration.hosted.voiceRef.voiceId" }
+source = "https://docs.deepslate.eu/api-reference/realtime.md"

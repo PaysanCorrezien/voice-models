@@ -5,11 +5,23 @@ type = "s2s"
 name = "Ultravox v0.7"
 description = "Ultravox voice agent model."
 source = "https://docs.ultravox.ai/api-reference/agents/agents-calls-post.md"
+released = "2025-12-03"
 
 [price]
 amount = 0.05
 unit = "minute"
 source = "https://www.ultravox.ai/pricing"
+
+[languages]
+count = 26
+source = "https://docs.ultravox.ai/overview.md"
+
+[undocumented]
+fullDuplex = "https://docs.ultravox.ai/api-reference/calls/calls-post.md"
+imageInput = "https://docs.ultravox.ai/api-reference/calls/calls-post.md"
+reasoning = "https://docs.ultravox.ai/api-reference/calls/calls-post.md"
+translation = "https://docs.ultravox.ai/api-reference/calls/calls-post.md"
+sessionResume = "https://docs.ultravox.ai/api-reference/calls/calls-post.md"
 
 [features.voice]
 source = "https://docs.ultravox.ai/api-reference/agents/agents-scheduled-batches-created-calls-list.md"
@@ -28,3 +40,24 @@ source = "https://docs.ultravox.ai/tutorials/clienttools.md"
 
 [features.webrtc]
 source = "https://docs.ultravox.ai/api-reference/agents/agents-scheduled-batches-scheduled-calls-list.md"
+
+[features.interruption]
+field = { path = "vadSettings.minimumInterruptionDuration" }
+source = "https://docs.ultravox.ai/noise/understanding-vad.md"
+
+[features.turnDetection]
+field = { path = "vadSettings.turnEndpointDelay" }
+source = "https://docs.ultravox.ai/noise/understanding-vad.md"
+
+[features.voiceCloning]
+source = "https://docs.ultravox.ai/voices/cloning"
+
+[features.inputTranscript]
+note = "From a separate transcription model."
+source = "https://docs.ultravox.ai/apps/datamessages.md"
+
+[features.outputTranscript]
+source = "https://docs.ultravox.ai/apps/datamessages.md"
+
+[features.sip]
+source = "https://docs.ultravox.ai/telephony/sip.md"
