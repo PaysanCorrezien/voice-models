@@ -1,0 +1,137 @@
+provider = "modulate"
+
+[[claims]]
+models = ["modulate-stt-english-vfast", "modulate-stt-streaming-english"]
+field = "language"
+source = "https://docs.modulate.ai/get-started/stt"
+quote = "Language hint ✓ ✓ — — ✓"
+value = { supported = false }
+
+[[claims]]
+models = ["modulate-stt-english-vfast", "modulate-stt-streaming-english"]
+field = "languages"
+source = "https://docs.modulate.ai/get-started/stt"
+quote = "Language hint ✓ ✓ — — ✓"
+value = { supported = false }
+
+[[claims]]
+models = ["modulate-stt-english-vfast", "modulate-stt-streaming-english"]
+field = "keyterms"
+source = "https://docs.modulate.ai/get-started/stt"
+quote = "Custom vocabulary ✓ ✓ — — —"
+value = { supported = false }
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "noVerbatim"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "noVerbatim"
+source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "tagAudioEvents"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "tagAudioEvents"
+source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "entityDetection"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "entityDetection"
+source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "entityRedaction"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+quote = "No emotion detection, accent detection, or PII/PHI tagging."
+value = { supported = false }
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "entityRedactionMode"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+quote = "No emotion detection, accent detection, or PII/PHI tagging."
+value = { supported = false }
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "useMultiChannel"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "useMultiChannel"
+source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "numbersFormat"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "numbersFormat"
+source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast", "modulate-stt-streaming-english"]
+field = "languageDetection"
+source = "https://docs.modulate.ai/get-started/stt"
+quote = "English Fast Transcription (deprecated) is English-only and tuned for throughput and latency."
+value = { supported = false }
+
+[[claims]]
+models = ["modulate-stt-english-vfast", "modulate-stt-streaming-english"]
+field = "codeSwitching"
+source = "https://docs.modulate.ai/get-started/stt"
+quote = "English Fast Transcription (deprecated) is English-only and tuned for throughput and latency."
+value = { supported = false }
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "interimResults"
+source = "https://docs.modulate.ai/get-started/stt"
+quote = "Partial transcripts — ✓ (opt-in partial_results ) — ✓ (every ~1.5 s) —"
+value = { supported = false }
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "turnDetection"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "entityRedaction"
+source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
+quote = "No emotion detection, accent detection, or PII/PHI tagging."
+value = { supported = false }
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "entityRedactionMode"
+source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
+quote = "No emotion detection, accent detection, or PII/PHI tagging."
+value = { supported = false }

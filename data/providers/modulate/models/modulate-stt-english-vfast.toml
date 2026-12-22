@@ -21,6 +21,12 @@ source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
 numSpeakers = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
 diarizationThreshold = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
 translation = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+noVerbatim = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+tagAudioEvents = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+entityDetection = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+useMultiChannel = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+numbersFormat = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+turnDetection = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
 
 [features.diarize]
 source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
@@ -33,3 +39,35 @@ values = ["word"]
 
 [features.confidence]
 source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+
+[features.language]
+supported = false
+source = "https://docs.modulate.ai/get-started/stt"
+
+[features.languages]
+supported = false
+source = "https://docs.modulate.ai/get-started/stt"
+
+[features.keyterms]
+supported = false
+source = "https://docs.modulate.ai/get-started/stt"
+
+[features.entityRedaction]
+supported = false
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+
+[features.entityRedactionMode]
+supported = false
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+
+[features.languageDetection]
+supported = false
+source = "https://docs.modulate.ai/get-started/stt"
+
+[features.codeSwitching]
+supported = false
+source = "https://docs.modulate.ai/get-started/stt"
+
+[features.interimResults]
+supported = false
+source = "https://docs.modulate.ai/get-started/stt"

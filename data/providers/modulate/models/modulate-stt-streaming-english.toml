@@ -22,6 +22,11 @@ source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
 numSpeakers = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
 diarizationThreshold = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
 translation = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+noVerbatim = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
+tagAudioEvents = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
+entityDetection = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
+useMultiChannel = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
+numbersFormat = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
 
 [features.diarize]
 source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast.md"
@@ -37,3 +42,31 @@ source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast.md"
 
 [features.interimResults]
 source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast.md"
+
+[features.language]
+supported = false
+source = "https://docs.modulate.ai/get-started/stt"
+
+[features.languages]
+supported = false
+source = "https://docs.modulate.ai/get-started/stt"
+
+[features.keyterms]
+supported = false
+source = "https://docs.modulate.ai/get-started/stt"
+
+[features.languageDetection]
+supported = false
+source = "https://docs.modulate.ai/get-started/stt"
+
+[features.codeSwitching]
+supported = false
+source = "https://docs.modulate.ai/get-started/stt"
+
+[features.entityRedaction]
+supported = false
+source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
+
+[features.entityRedactionMode]
+supported = false
+source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
