@@ -1,0 +1,255 @@
+provider = "smallest"
+
+[[claims]]
+models = ["pulse-pro"]
+field = "languages"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "pulse-pro : English only, leaderboard-ranked accuracy, raw bytes or audio-by-URL; supports async via webhook_url ."
+value = { supported = false }
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "keyterms"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+quote = "Boost recognition of specific words or phrases for this session."
+value = { field = { path = "keywords" } }
+
+[[claims]]
+models = ["pulse-pro"]
+field = "keyterms"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "Pulse only. Boost recognition of specific words or phrases for this request."
+value = { supported = false }
+
+[[claims]]
+models = ["pulse-pro", "pulse-realtime", "pulse"]
+field = "prompt"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro", "pulse-realtime", "pulse"]
+field = "numSpeakers"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro", "pulse-realtime", "pulse"]
+field = "noVerbatim"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro", "pulse-realtime", "pulse"]
+field = "entityDetection"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro"]
+field = "entityRedactionMode"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "Pulse only. Applies with ?model=pulse ; Pulse Pro ignores it and returns the transcript unredacted."
+value = { supported = false }
+
+[[claims]]
+models = ["pulse-realtime", "pulse"]
+field = "entityRedactionMode"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "Tokens use the shape [ENTITYTYPE_N] where N is a per-entity sequential index"
+value = { values = ["[ENTITYTYPE_N]"] }
+
+[[claims]]
+models = ["pulse-pro", "pulse-realtime", "pulse"]
+field = "useMultiChannel"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro", "pulse"]
+field = "numbersFormat"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "numbersFormat"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+quote = "With itn_normalize=true, hi converts numbers to digits whether they are spoken in Hindi or English"
+value = { field = { path = "itn_normalize", whenTrue = true } }
+
+[[claims]]
+models = ["pulse-pro"]
+field = "languageDetection"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "Not available on pulse-pro or on streaming."
+value = { supported = false }
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "languageDetection"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+quote = "multi-eu auto-detects across en , de , es , ru , it , fr , nl , pt ."
+value = { field = { path = "language" }, note = "Pass a group code such as multi-eu. There is no plain auto." }
+
+[[claims]]
+models = ["pulse-pro"]
+field = "codeSwitching"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "Pulse Pro is English only. Pass language=en."
+value = { supported = false }
+
+[[claims]]
+models = ["pulse", "pulse-realtime"]
+field = "codeSwitching"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+quote = "multi-south-indic auto-detects across ta , te , kn , ml , and English code-switching."
+value = { field = { path = "language" }, note = "Pass a group code such as multi-south-indic." }
+
+[[claims]]
+models = ["pulse-pro", "pulse-realtime", "pulse"]
+field = "translation"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro", "pulse"]
+field = "interimResults"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "Use this endpoint when you have a complete audio file (call recording, voicemail, podcast episode) and want the transcript back in one response."
+value = { supported = false }
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "interimResults"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+quote = "Partial results stream back while audio is still arriving."
+value = { always = true }
+
+[[claims]]
+models = ["pulse-pro", "pulse"]
+field = "turnDetection"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "turnDetection"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+quote = "Finalize the current utterance on trailing silence. On by default."
+value = { field = { path = "endpointing" } }
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "languageCount"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+quote = "Supported single-language codes: en , hi , hi-dev , de , es , ru , it , fr , nl , pt , zh , yue , ja , ko , gu , mr , or , bn , ta , te , kn , ml ."
+value = { count = 22 }
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "language"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+quote = "Language code for transcription. This endpoint is Streaming (Real-Time, WebSocket)."
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "diarize"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+quote = "Enable speaker diarization to identify different speakers in the audio. Enterprise-only on streaming (real-time) STT; contact sales to enable it."
+value = { field = { path = "diarize" } }
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "timestampGranularities"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+quote = "Include word-level timestamps in transcription events."
+value = { field = { path = "word_timestamps", whenTrue = true }, values = ["word"] }
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "entityRedaction"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+quote = "Redact personally identifiable information from the transcript."
+value = { field = { path = "redact_pii", whenTrue = true } }
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "confidence"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+quote = "Include word-level timestamps in transcription events."
+value = { field = { path = "word_timestamps", whenTrue = true } }
+
+[[claims]]
+models = ["lightning-v3.1-pro", "lightning-v3.1"]
+field = "instructions"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+documented = false
+
+[[claims]]
+models = ["lightning-v3.1-pro", "lightning-v3.1"]
+field = "emotion"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+documented = false
+
+[[claims]]
+models = ["lightning-v3.1-pro"]
+field = "voiceCloning"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+quote = "Cloned voice IDs ( voice_* ) work on lightning_v3.1_pro"
+value = {}
+
+[[claims]]
+models = ["lightning-v3.1-pro", "lightning-v3.1"]
+field = "timestamps"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/tts"
+quote = "Set word_timestamps: true to receive per-word timing events"
+value = { field = { path = "word_timestamps", whenTrue = true }, note = "WebSocket only." }
+
+[[claims]]
+models = ["lightning-v3.1-pro", "lightning-v3.1"]
+field = "stream"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech-sse"
+quote = "Synthesize speech and stream the audio back over Server-Sent Events."
+value = {}
+
+[[claims]]
+models = ["lightning-v3.1-pro", "lightning-v3.1"]
+field = "seed"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+documented = false
+
+[[claims]]
+models = ["lightning-v3.1-pro", "lightning-v3.1"]
+field = "multiSpeaker"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+documented = false
+
+[[claims]]
+models = ["lightning-v3.1-pro", "lightning-v3.1"]
+field = "streamInput"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/tts"
+quote = "Real-time text-to-speech over a persistent WebSocket connection."
+value = { note = "WebSocket endpoint." }
+
+[[claims]]
+models = ["lightning-v3.1"]
+field = "pronunciation"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+quote = "Available on lightning_v3.1_pro."
+value = { supported = false }
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "languages"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+quote = "Language code for transcription."
+value = { supported = false }
+
+[[claims]]
+models = ["pulse"]
+field = "languages"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "Always pass language ."
+value = { supported = false }

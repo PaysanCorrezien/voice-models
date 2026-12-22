@@ -13,6 +13,71 @@ amount = 0.24
 unit = "hour"
 source = "https://smallest.ai/pricing"
 
+[languages]
+count = 22
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+
 [undocumented]
 diarizationThreshold = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
 tagAudioEvents = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+prompt = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+numSpeakers = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+noVerbatim = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+entityDetection = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+useMultiChannel = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+translation = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
+[features.keyterms]
+field = { path = "keywords" }
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+
+[features.entityRedactionMode]
+values = ["[ENTITYTYPE_N]"]
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
+[features.numbersFormat]
+field = { path = "itn_normalize", whenTrue = true }
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+
+[features.languageDetection]
+field = { path = "language" }
+note = "Pass a group code such as multi-eu. There is no plain auto."
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+
+[features.codeSwitching]
+field = { path = "language" }
+note = "Pass a group code such as multi-south-indic."
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+
+[features.interimResults]
+always = true
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+
+[features.turnDetection]
+field = { path = "endpointing" }
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+
+[features.language]
+field = { path = "language" }
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+
+[features.diarize]
+field = { path = "diarize" }
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+
+[features.timestampGranularities]
+field = { path = "word_timestamps", whenTrue = true }
+values = ["word"]
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+
+[features.entityRedaction]
+field = { path = "redact_pii", whenTrue = true }
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+
+[features.confidence]
+field = { path = "word_timestamps", whenTrue = true }
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+
+[features.languages]
+supported = false
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"

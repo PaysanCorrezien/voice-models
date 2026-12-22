@@ -21,6 +21,10 @@ source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesiz
 [undocumented]
 voiceDesign = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
 ssml = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+instructions = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+emotion = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+seed = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+multiSpeaker = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
 
 [features.voice]
 field = { path = "voice_id" }
@@ -45,3 +49,18 @@ source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesiz
 [features.pronunciation]
 field = { path = "pronunciation_dicts" }
 source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+
+[features.voiceCloning]
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+
+[features.timestamps]
+field = { path = "word_timestamps", whenTrue = true }
+note = "WebSocket only."
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/tts"
+
+[features.stream]
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech-sse"
+
+[features.streamInput]
+note = "WebSocket endpoint."
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/tts"

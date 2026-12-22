@@ -21,6 +21,14 @@ source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcrib
 [undocumented]
 diarizationThreshold = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
 tagAudioEvents = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+prompt = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+numSpeakers = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+noVerbatim = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+entityDetection = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+useMultiChannel = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+numbersFormat = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+translation = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+turnDetection = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
 
 [features.entityRedaction]
 source = "https://docs.smallest.ai/changelog/pulse-stt/llms.txt"
@@ -40,4 +48,28 @@ source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcrib
 
 [features.diarize]
 field = { path = "diarize", whenTrue = true }
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
+[features.languages]
+supported = false
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
+[features.keyterms]
+supported = false
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
+[features.entityRedactionMode]
+supported = false
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
+[features.languageDetection]
+supported = false
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
+[features.codeSwitching]
+supported = false
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
+[features.interimResults]
+supported = false
 source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"

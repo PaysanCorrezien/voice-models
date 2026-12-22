@@ -20,6 +20,14 @@ source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcrib
 [undocumented]
 diarizationThreshold = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
 tagAudioEvents = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+prompt = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+numSpeakers = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+noVerbatim = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+entityDetection = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+useMultiChannel = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+numbersFormat = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+translation = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+turnDetection = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
 
 [features.keyterms]
 source = "https://docs.smallest.ai/changelog/pulse-stt/llms.txt"
@@ -45,4 +53,21 @@ source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcrib
 
 [features.languageDetection]
 field = { path = "language", whenTrue = "auto" }
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
+[features.entityRedactionMode]
+values = ["[ENTITYTYPE_N]"]
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
+[features.codeSwitching]
+field = { path = "language" }
+note = "Pass a group code such as multi-south-indic."
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+
+[features.interimResults]
+supported = false
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
+[features.languages]
+supported = false
 source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
