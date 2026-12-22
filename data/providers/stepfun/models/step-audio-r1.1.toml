@@ -6,9 +6,9 @@ description = "StepFun speech to speech model."
 checked = "2026-12-22"
 source = "artificial-analysis-s2s"
 released = "2026-01-14"
-openWeights = false
+openWeights = true
 weights = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1"
-synced = ["model", "released", "openWeights", "weights", "price"]
+synced = ["model", "released", "weights", "price"]
 
 [price]
 amount = 0.063996

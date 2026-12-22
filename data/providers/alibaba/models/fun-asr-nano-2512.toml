@@ -18,6 +18,20 @@ source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
 [undocumented]
 diarizationThreshold = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
 codeSwitching = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+price = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+languages = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+prompt = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+numSpeakers = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+noVerbatim = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+tagAudioEvents = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+entityDetection = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+entityRedaction = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+entityRedactionMode = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+useMultiChannel = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+confidence = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+translation = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+interimResults = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+turnDetection = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
 
 [features.languageDetection]
 field = { path = "language", whenTrue = "auto" }
@@ -29,4 +43,17 @@ source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
 
 [features.language]
 field = { path = "language" }
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+
+[features.numbersFormat]
+field = { path = "itn" }
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+
+[features.timestampGranularities]
+note = "One timing per token."
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+
+[features.diarize]
+supported = false
+note = "Needs a separate speaker model."
 source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"

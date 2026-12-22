@@ -15,8 +15,34 @@ count = 10
 codes = ["zh", "en", "ja", "ko", "de", "fr", "ru", "pt", "es", "it"]
 source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
 
+[undocumented]
+price = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+speed = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+emotion = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+timestamps = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+outputFormat = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+sampleRate = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+seed = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+voiceDesign = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+multiSpeaker = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+ssml = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+instructions = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+pronunciation = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+
 [features.stream]
 source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
 
 [features.voiceCloning]
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
+
+[features.language]
+field = { path = "language" }
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+
+[features.voice]
+field = { path = "speaker" }
+note = "Uses the CustomVoice checkpoint."
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
+
+[features.streamInput]
 source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"

@@ -6,13 +6,12 @@ description = "Alibaba speech to speech model."
 checked = "2026-12-22"
 source = "artificial-analysis-s2s"
 released = "2025-09-20"
-openWeights = false
+openWeights = true
 weights = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
-synced = ["model", "released", "openWeights", "weights", "languages", "price"]
+synced = ["model", "released", "weights", "price"]
 
 [languages]
-count = 1
-codes = ["en"]
+count = 10
 source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
 
 [price]
@@ -24,6 +23,14 @@ source = "artificial-analysis-s2s"
 [undocumented]
 sip = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
 sessionResume = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+fullDuplex = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+interruption = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+turnDetection = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+voiceCloning = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+language = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+inputTranscript = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+reasoning = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+webrtc = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
 
 [features.voice]
 source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct/raw/main/README.md"
@@ -37,4 +44,10 @@ source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
 
 [features.instructions]
 field = { syntax = "System prompt text" }
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+
+[features.outputTranscript]
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+
+[features.translation]
 source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"

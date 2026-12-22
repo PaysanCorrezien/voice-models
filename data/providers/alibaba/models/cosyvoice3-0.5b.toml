@@ -15,6 +15,17 @@ count = 9
 codes = ["zh", "en", "fr", "es", "ja", "ko", "it", "ru", "de"]
 source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
 
+[undocumented]
+price = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+voice = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+timestamps = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+outputFormat = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+sampleRate = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+seed = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+voiceDesign = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+multiSpeaker = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+ssml = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+
 [features.voiceCloning]
 source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512/raw/main/README.md"
 
@@ -28,4 +39,16 @@ source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512/raw/main/R
 source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512/raw/main/README.md"
 
 [features.instructions]
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512/raw/main/README.md"
+
+[features.speed]
+note = "Set in the instruction."
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512/raw/main/README.md"
+
+[features.emotion]
+note = "Set in the instruction."
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512/raw/main/README.md"
+
+[features.language]
+note = "Set in the instruction."
 source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512/raw/main/README.md"

@@ -18,6 +18,28 @@ source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
 [undocumented]
 sip = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
 sessionResume = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+price = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+fullDuplex = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+interruption = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+turnDetection = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+voiceCloning = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+language = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+inputTranscript = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+reasoning = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+translation = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+webrtc = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+tools = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
 
 [features.imageInput]
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+
+[features.voice]
+field = { path = "speaker" }
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+
+[features.outputTranscript]
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+
+[features.instructions]
+field = { syntax = "System prompt text" }
 source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"

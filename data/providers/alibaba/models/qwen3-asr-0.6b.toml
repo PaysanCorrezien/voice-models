@@ -17,6 +17,21 @@ source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
 [undocumented]
 diarizationThreshold = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
 codeSwitching = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+price = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+prompt = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+diarize = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+numSpeakers = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+noVerbatim = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+tagAudioEvents = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+entityDetection = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+entityRedaction = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+entityRedactionMode = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+useMultiChannel = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+numbersFormat = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+confidence = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+translation = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+turnDetection = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+keyterms = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
 
 [features.timestampGranularities]
 source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B/raw/main/README.md"
@@ -28,3 +43,7 @@ source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B/raw/main/README.md"
 [features.language]
 field = { path = "language" }
 source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+
+[features.interimResults]
+note = "Only with the vLLM backend."
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"

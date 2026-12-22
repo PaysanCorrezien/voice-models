@@ -1,0 +1,867 @@
+provider = "alibaba"
+
+[[claims]]
+models = ["qwen3-omni-30b-a3b-instruct"]
+field = "languageCount"
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+quote = "19 speech input languages, and 10 speech output languages"
+value = { count = 10 }
+replaces = true
+
+[[claims]]
+models = ["qwen2.5-omni-7b"]
+field = "voice"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+quote = "Users can use the speaker parameter of generate function to specify the voice type."
+value = { field = { path = "speaker" } }
+
+[[claims]]
+models = ["qwen2.5-omni-7b"]
+field = "outputTranscript"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+quote = "The model supports both text and audio outputs"
+value = {}
+
+[[claims]]
+models = ["qwen3-omni-30b-a3b-instruct"]
+field = "outputTranscript"
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+quote = "The model supports both text and audio outputs."
+value = {}
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "numbersFormat"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+quote = "itn= True"
+value = { field = { path = "itn" } }
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "timestampGranularities"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+quote = "Read token timestamps"
+value = { note = "One timing per token." }
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "diarize"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+quote = "For speaker labels, combine the recognizer with a speaker model"
+value = { supported = false, note = "Needs a separate speaker model." }
+
+[[claims]]
+models = ["qwen3-asr-0.6b", "qwen3-asr-1.7b"]
+field = "interimResults"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+quote = "Qwen3-ASR fully supports streaming inference."
+value = { note = "Only with the vLLM backend." }
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "language"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+quote = "language=\"auto\""
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["cosyvoice3-0.5b"]
+field = "speed"
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512/raw/main/README.md"
+quote = "Supports various instructions such as languages, dialects, emotions, speed, volume, etc."
+value = { note = "Set in the instruction." }
+
+[[claims]]
+models = ["cosyvoice3-0.5b"]
+field = "emotion"
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512/raw/main/README.md"
+quote = "Supports various instructions such as languages, dialects, emotions, speed, volume, etc."
+value = { note = "Set in the instruction." }
+
+[[claims]]
+models = ["cosyvoice3-0.5b"]
+field = "language"
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512/raw/main/README.md"
+quote = "Supports various instructions such as languages, dialects, emotions, speed, volume, etc."
+value = { note = "Set in the instruction." }
+
+[[claims]]
+models = ["qwen3-tts-0.6b"]
+field = "language"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+quote = "language= \"English\""
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["qwen3-tts-0.6b"]
+field = "voice"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
+quote = "Qwen3-TTS-12Hz-0.6B-CustomVoice | Supports 9 premium timbres"
+value = { field = { path = "speaker" }, note = "Uses the CustomVoice checkpoint." }
+
+[[claims]]
+models = ["qwen3-tts-0.6b", "qwen3-tts-1.7b"]
+field = "streamInput"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
+quote = "It can output the first audio packet immediately after a single character is input"
+value = {}
+
+[[claims]]
+models = ["qwen3-tts-1.7b"]
+field = "languageCount"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
+quote = "Qwen3-TTS covers 10 major languages"
+value = { count = 10 }
+
+[[claims]]
+models = ["qwen3-tts-1.7b"]
+field = "voiceDesign"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
+quote = "Performs voice design based on user-provided descriptions."
+value = { field = { path = "instruct" }, note = "Uses the VoiceDesign checkpoint." }
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "price"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-7b"]
+field = "price"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+documented = false
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "fullDuplex"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-7b"]
+field = "fullDuplex"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-omni-30b-a3b-instruct"]
+field = "fullDuplex"
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+documented = false
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "interruption"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-7b"]
+field = "interruption"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-omni-30b-a3b-instruct"]
+field = "interruption"
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+documented = false
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "turnDetection"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-7b"]
+field = "turnDetection"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-omni-30b-a3b-instruct"]
+field = "turnDetection"
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+documented = false
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "instructions"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+documented = false
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "voice"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+documented = false
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "voiceCloning"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-7b"]
+field = "voiceCloning"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-omni-30b-a3b-instruct"]
+field = "voiceCloning"
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+documented = false
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "language"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-7b"]
+field = "language"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-omni-30b-a3b-instruct"]
+field = "language"
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+documented = false
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "inputTranscript"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-7b"]
+field = "inputTranscript"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-omni-30b-a3b-instruct"]
+field = "inputTranscript"
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+documented = false
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "outputTranscript"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+documented = false
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "imageInput"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+documented = false
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "reasoning"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-7b"]
+field = "reasoning"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-omni-30b-a3b-instruct"]
+field = "reasoning"
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+documented = false
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "translation"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-7b"]
+field = "translation"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+documented = false
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "webrtc"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-7b"]
+field = "webrtc"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-omni-30b-a3b-instruct"]
+field = "webrtc"
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-7b"]
+field = "tools"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "price"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "price"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "price"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "price"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "languages"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "languages"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "prompt"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "prompt"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "prompt"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "prompt"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "diarize"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "diarize"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "diarize"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "numSpeakers"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "numSpeakers"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "numSpeakers"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "numSpeakers"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "timestampGranularities"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "noVerbatim"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "noVerbatim"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "noVerbatim"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "noVerbatim"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "entityDetection"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "entityDetection"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "entityDetection"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "entityDetection"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "entityRedaction"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "entityRedaction"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "entityRedaction"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "entityRedaction"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "useMultiChannel"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "useMultiChannel"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "useMultiChannel"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "useMultiChannel"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "numbersFormat"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "numbersFormat"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "confidence"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "confidence"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "confidence"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "confidence"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "translation"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "translation"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "translation"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "translation"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "interimResults"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "interimResults"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "turnDetection"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "turnDetection"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "turnDetection"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "turnDetection"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "keyterms"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "keyterms"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "keyterms"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["cosyvoice3-0.5b"]
+field = "price"
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-0.6b"]
+field = "price"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+documented = false
+
+[[claims]]
+models = ["cosyvoice3-0.5b"]
+field = "voice"
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-0.6b"]
+field = "speed"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-1.7b"]
+field = "speed"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-0.6b"]
+field = "emotion"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+documented = false
+
+[[claims]]
+models = ["cosyvoice3-0.5b"]
+field = "timestamps"
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-0.6b"]
+field = "timestamps"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-1.7b"]
+field = "timestamps"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["cosyvoice3-0.5b"]
+field = "outputFormat"
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-0.6b"]
+field = "outputFormat"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-1.7b"]
+field = "outputFormat"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["cosyvoice3-0.5b"]
+field = "sampleRate"
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-0.6b"]
+field = "sampleRate"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-1.7b"]
+field = "sampleRate"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["cosyvoice3-0.5b"]
+field = "seed"
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-0.6b"]
+field = "seed"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-1.7b"]
+field = "seed"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["cosyvoice3-0.5b"]
+field = "voiceDesign"
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-0.6b"]
+field = "voiceDesign"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+documented = false
+
+[[claims]]
+models = ["cosyvoice3-0.5b"]
+field = "multiSpeaker"
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-0.6b"]
+field = "multiSpeaker"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-1.7b"]
+field = "multiSpeaker"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["cosyvoice3-0.5b"]
+field = "ssml"
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-0.6b"]
+field = "ssml"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-1.7b"]
+field = "ssml"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-0.6b"]
+field = "instructions"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-0.6b"]
+field = "pronunciation"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-1.7b"]
+field = "pronunciation"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-7b"]
+field = "instructions"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+quote = "If users need audio output, the system prompt must be set as"
+value = { field = { syntax = "System prompt text" } }
+
+[[claims]]
+models = ["qwen3-omni-30b-a3b-instruct"]
+field = "translation"
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+quote = "Speech-to-Text / Speech-to-Speech translation."
+value = {}

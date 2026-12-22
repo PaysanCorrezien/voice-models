@@ -18,6 +18,22 @@ source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
 [undocumented]
 diarizationThreshold = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
 codeSwitching = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+price = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+languages = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+prompt = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+diarize = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+numSpeakers = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+timestampGranularities = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+noVerbatim = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+entityDetection = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+entityRedaction = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+entityRedactionMode = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+useMultiChannel = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+confidence = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+translation = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+interimResults = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+turnDetection = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+keyterms = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
 
 [features.tagAudioEvents]
 source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
@@ -28,3 +44,7 @@ source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
 [features.numbersFormat]
 source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
 field = { path = "use_itn" }
+
+[features.language]
+field = { path = "language" }
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
