@@ -14,3 +14,15 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 45
 codes = ["af", "ar", "bn", "bs", "ca", "ceb", "cs", "da", "de", "el", "en", "es", "eu", "fa", "fi", "fil", "fr", "hi", "hr", "hu", "id", "is", "it", "ja", "ko", "lt", "lv", "mk", "ms", "mt", "nb", "nl", "pl", "pt", "ro", "ru", "sq", "sr", "sv", "th", "tr", "uk", "vi", "yue", "zh"]
 source = "https://huggingface.co/Reson8/Rumble-2-Flash"
+
+[price]
+amount = 0.0122
+unit = "hour"
+estimated = true
+official = "€0.0114 per hour"
+note = "Converted at the ECB rate of 22 December 2026, $1.069 per euro."
+source = "https://www.reson8.dev/pricing"
+
+[features.language]
+field = { path = "language" }
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"

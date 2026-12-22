@@ -14,5 +14,26 @@ amount = 0.24
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/pulse-pro"
 
+[languages]
+count = 1
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
 [features.entityRedaction]
 source = "https://docs.smallest.ai/changelog/pulse-stt/llms.txt"
+
+[features.language]
+field = { path = "language" }
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
+[features.timestampGranularities]
+field = { path = "word_timestamps", whenTrue = true }
+values = ["word"]
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
+[features.confidence]
+field = { path = "word_timestamps", whenTrue = true }
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
+[features.diarize]
+field = { path = "diarize", whenTrue = true }
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"

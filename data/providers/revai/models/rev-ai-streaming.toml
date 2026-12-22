@@ -13,6 +13,10 @@ amount = 0.2
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/revai"
 
+[languages]
+count = 9
+source = "https://docs.rev.ai/api/streaming/changelog.md"
+
 [features.language]
 source = "https://docs.rev.ai/api/streaming/requests.md"
 field = { path = "language" }

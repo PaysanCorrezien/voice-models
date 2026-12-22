@@ -11,3 +11,38 @@ synced = ["model", "price"]
 amount = 1.34
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/reson8"
+
+[features.language]
+field = { path = "language" }
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+
+[features.keyterms]
+field = { path = "phrases" }
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+
+[features.diarize]
+addOn = { perHour = 0.026 }
+note = "€0.024 per hour on Rumble-2, converted at $1.069 per euro."
+field = { path = "diarize" }
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+
+[features.numSpeakers]
+field = { path = "max_speakers" }
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+
+[features.timestampGranularities]
+values = ["word"]
+field = { path = "include_timestamps" }
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+
+[features.noVerbatim]
+field = { path = "filler_mode" }
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+
+[features.confidence]
+field = { path = "include_confidence" }
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+
+[features.languageDetection]
+always = true
+source = "https://docs.reson8.dev/speech-to-text/features/languages/"

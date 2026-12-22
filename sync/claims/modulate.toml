@@ -1,0 +1,16 @@
+provider = "modulate"
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "languageCount"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+quote = "Fast, accurate English speech-to-text via HTTP POST."
+value = { count = 1 }
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "languageCount"
+source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
+quote = "Low-latency English speech-to-text over WebSocket."
+value = { count = 1 }
+

@@ -1,0 +1,106 @@
+provider = "reson8"
+
+[[claims]]
+models = ["resonant-1", "resonant-1-realtime", "rumble-2", "rumble-2-realtime", "rumble-2-flash"]
+field = "language"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+quote = "Language to transcribe. Recommended for best quality."
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["rumble-2", "rumble-2-realtime"]
+field = "keyterms"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+quote = "Comma-separated phrases to bias transcription toward, up to 250."
+value = { field = { path = "phrases" } }
+
+[[claims]]
+models = ["resonant-1", "resonant-1-realtime"]
+field = "keyterms"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+quote = "Comma-separated phrases to bias transcription toward, up to 250."
+value = { field = { path = "phrases" } }
+
+[[claims]]
+models = ["rumble-2", "rumble-2-realtime", "resonant-1", "resonant-1-realtime"]
+field = "diarize"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+quote = "Enable speaker diarization . Splits the response into per-speaker segments"
+value = { addOn = { perHour = 0.026 }, note = "€0.024 per hour on Rumble-2, converted at $1.069 per euro.", field = { path = "diarize" } }
+
+[[claims]]
+models = ["rumble-2", "rumble-2-realtime", "resonant-1", "resonant-1-realtime"]
+field = "numSpeakers"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+quote = "Maximum number of distinct speakers (1-8)."
+value = { field = { path = "max_speakers" } }
+
+[[claims]]
+models = ["rumble-2", "rumble-2-realtime", "resonant-1", "resonant-1-realtime"]
+field = "timestampGranularities"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+quote = "Include start_ms and duration_ms on transcripts and words"
+value = { values = ["word"], field = { path = "include_timestamps" } }
+
+[[claims]]
+models = ["rumble-2", "rumble-2-realtime", "resonant-1", "resonant-1-realtime"]
+field = "noVerbatim"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+quote = "Controls filler words in the transcript: clean removes them, natural lets the model decide, and verbatim preserves them."
+value = { field = { path = "filler_mode" } }
+
+[[claims]]
+models = ["rumble-2", "rumble-2-realtime"]
+field = "numbersFormat"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+quote = "How numbers are written: digits (“25”) or words (“twenty-five”). Only supported by rumble-2"
+value = { field = { path = "number_format" } }
+
+[[claims]]
+models = ["rumble-2", "rumble-2-realtime", "resonant-1", "resonant-1-realtime"]
+field = "confidence"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+quote = "Include confidence on words"
+value = { field = { path = "include_confidence" } }
+
+[[claims]]
+models = ["rumble-2-realtime", "resonant-1-realtime"]
+field = "interimResults"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+quote = "Include interim (partial) results and the is_final flag"
+value = { field = { path = "include_interim" } }
+
+[[claims]]
+models = ["rumble-2", "rumble-2-realtime", "resonant-1", "resonant-1-realtime"]
+field = "languageDetection"
+source = "https://docs.reson8.dev/speech-to-text/features/languages/"
+quote = "When omitted, the server auto-detects each utterance independently"
+value = { always = true }
+
+[[claims]]
+models = ["rumble-2-realtime", "resonant-1-realtime"]
+field = "turnDetection"
+source = "https://docs.reson8.dev/api/speech-to-text/turns/"
+quote = "Turn-level speech-to-text over WebSocket. The server emits events at turn boundaries."
+value = { supported = true }
+
+[[claims]]
+models = ["rumble-2"]
+field = "price"
+source = "https://www.reson8.dev/pricing"
+quote = "Prerecorded Covered by free credits €0.16 / h"
+value = { amount = 0.171, unit = "hour", estimated = true, official = "€0.16 per hour", note = "Converted at the ECB rate of 22 December 2026, $1.069 per euro." }
+
+[[claims]]
+models = ["rumble-2-realtime"]
+field = "price"
+source = "https://www.reson8.dev/pricing"
+quote = "Realtime / Turns Same rate on both Covered by free credits €0.24 / h"
+value = { amount = 0.2566, unit = "hour", estimated = true, official = "€0.24 per hour", note = "Converted at the ECB rate of 22 December 2026, $1.069 per euro." }
+
+[[claims]]
+models = ["rumble-2-flash"]
+field = "price"
+source = "https://www.reson8.dev/pricing"
+quote = "Prerecorded Covered by free credits €0.0114 / h"
+value = { amount = 0.0122, unit = "hour", estimated = true, official = "€0.0114 per hour", note = "Converted at the ECB rate of 22 December 2026, $1.069 per euro." }

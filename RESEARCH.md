@@ -12,7 +12,7 @@ bun run claims apply sync/claims/reson8.toml
 
 A researcher without network access works from the mirror. Whoever has network runs `mirror` first; `check` then reads the same cached pages.
 
-Write answers in `sync/claims/<provider>.toml`, one file per provider. Don't edit the model files by hand. `apply` opens each source, checks that the quote is on the page, and writes nothing for the provider if any claim fails. The claims file is committed as evidence.
+Write answers in `sync/claims/<provider>.toml`, one file per provider, or several such as `google-cloud.toml` for a large one. Don't edit the model files by hand. `apply` opens each source, checks that the quote is on the page, and writes nothing for the provider if any claim fails. The claims file is committed as evidence.
 
 ```toml
 provider = "example"

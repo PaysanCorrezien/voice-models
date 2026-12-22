@@ -22,6 +22,18 @@ estimated = true
 [limits]
 session = "10 minutes"
 
+[undocumented]
+prompt = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+numSpeakers = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+diarizationThreshold = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+tagAudioEvents = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+entityDetection = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+entityRedaction = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+entityRedactionMode = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+useMultiChannel = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+confidence = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+translation = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+
 [features.language]
 source = "live-guide"
 field = { path = "setup.inputAudioTranscription.languageCodes", as = "list" }
@@ -50,3 +62,15 @@ source = "live"
 
 [features.interimResults]
 source = "https://aistudio.google.com/docs/models/gemini-transcribe-live-1.md"
+
+[features.turnDetection]
+always = true
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+
+[features.languageDetection]
+always = true
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+
+[features.codeSwitching]
+always = true
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"

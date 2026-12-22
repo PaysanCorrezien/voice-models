@@ -1,15 +1,36 @@
 name = "Lightning v3.1"
 type = "tts"
 modes = ["batch"]
-status = "ga"
+status = "deprecated"
+shutdown = "2026-11-30"
 description = "Smallest AI text to speech model."
 checked = "2026-12-22"
 source = "artificial-analysis-tts"
 released = "2026-03-24"
 openWeights = false
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
-amount = 25
+amount = 17.5
 unit = "million_characters"
-source = "artificial-analysis-tts"
+source = "https://smallest.ai/pricing"
+
+[features.voice]
+field = { path = "voice_id" }
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+
+[features.language]
+field = { path = "language" }
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+
+[features.speed]
+field = { path = "speed" }
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+
+[features.sampleRate]
+field = { path = "sample_rate" }
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+
+[features.outputFormat]
+field = { path = "output_format" }
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"

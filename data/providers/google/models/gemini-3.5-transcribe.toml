@@ -16,6 +16,25 @@ estimated = true
 source = "https://ai.google.dev/gemini-api/docs/pricing.md.txt"
 official = "$2.00 per 1M audio input tokens; $12.00 per 1M text output tokens; effective blended rate approximately $0.005 per minute"
 
+[languages]
+count = 85
+atLeast = true
+source = "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md"
+
+[undocumented]
+prompt = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+numSpeakers = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+diarizationThreshold = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+tagAudioEvents = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+entityDetection = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+entityRedaction = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+entityRedactionMode = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+useMultiChannel = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+confidence = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+translation = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+interimResults = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+turnDetection = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+
 [features.languageDetection]
 source = "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md"
 
@@ -39,3 +58,15 @@ note = "Attribution for 3 or more speakers is experimental."
 
 [features.noVerbatim]
 source = "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md"
+
+[features.language]
+field = { path = "generation_config.transcription_config.language_codes", as = "first" }
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+
+[features.languages]
+field = { path = "generation_config.transcription_config.language_codes", as = "list" }
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+
+[features.numbersFormat]
+note = "Applied in smart mode, not in verbatim mode."
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"

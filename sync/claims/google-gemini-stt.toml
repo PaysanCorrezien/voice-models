@@ -1,0 +1,204 @@
+provider = "google"
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live", "gemini-3.5-transcribe"]
+field = "languageCount"
+source = "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md"
+quote = "It automatically detects 85+ languages"
+value = { count = 85, atLeast = true }
+
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "language"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+quote = "If you know the language in advance, specify BCP-47 language codes in `language_codes` to improve transcription accuracy"
+value = { field = { path = "generation_config.transcription_config.language_codes", as = "first" } }
+
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "languages"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+quote = "If you know the language in advance, specify BCP-47 language codes in `language_codes` to improve transcription accuracy"
+value = { field = { path = "generation_config.transcription_config.language_codes", as = "list" } }
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "language"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+quote = "Provide explicit BCP-47 language codes (for example, `[\"es-ES\"]` for Spanish or `[\"fr-FR\"]` for French) to bias recognition toward specific languages"
+value = { field = { path = "setup.inputAudioTranscription.languageCodes", as = "first" } }
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "languages"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+quote = "Provide explicit BCP-47 language codes (for example, `[\"es-ES\"]` for Spanish or `[\"fr-FR\"]` for French) to bias recognition toward specific languages"
+value = { field = { path = "setup.inputAudioTranscription.languageCodes", as = "list" } }
+
+# These fields are absent from the model's complete transcription/live API request schema.
+[[claims]]
+models = ["gemini-3.5-transcribe", "gemini-transcribe-1"]
+field = "prompt"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live", "gemini-transcribe-live-1"]
+field = "prompt"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe", "gemini-transcribe-1"]
+field = "numSpeakers"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live", "gemini-transcribe-live-1"]
+field = "numSpeakers"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe", "gemini-transcribe-1"]
+field = "diarizationThreshold"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live", "gemini-transcribe-live-1"]
+field = "diarizationThreshold"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe", "gemini-transcribe-1"]
+field = "tagAudioEvents"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live", "gemini-transcribe-live-1"]
+field = "tagAudioEvents"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe", "gemini-transcribe-1"]
+field = "entityDetection"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live", "gemini-transcribe-live-1"]
+field = "entityDetection"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe", "gemini-transcribe-1"]
+field = "entityRedaction"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live", "gemini-transcribe-live-1"]
+field = "entityRedaction"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe", "gemini-transcribe-1"]
+field = "entityRedactionMode"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live", "gemini-transcribe-live-1"]
+field = "entityRedactionMode"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe", "gemini-transcribe-1"]
+field = "useMultiChannel"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live", "gemini-transcribe-live-1"]
+field = "useMultiChannel"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe", "gemini-transcribe-1"]
+field = "numbersFormat"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+quote = "**Formatting and normalization:** Applies capitalization, punctuation, and inverse text normalization (such as converting \"twenty six million dollars\" to \"$26M\")."
+value = { note = "Applied in smart mode, not in verbatim mode." }
+
+[[claims]]
+models = ["gemini-3.5-transcribe", "gemini-transcribe-1"]
+field = "confidence"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live", "gemini-transcribe-live-1"]
+field = "confidence"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe", "gemini-transcribe-1"]
+field = "translation"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live", "gemini-transcribe-live-1"]
+field = "translation"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe", "gemini-transcribe-1"]
+field = "interimResults"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "interimResults"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+quote = "**`interim_input_transcription`**: low-latency, speculative partial hypotheses updated while the speaker is actively talking."
+value = { always = true }
+
+[[claims]]
+models = ["gemini-3.5-transcribe", "gemini-transcribe-1"]
+field = "turnDetection"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live", "gemini-transcribe-live-1"]
+field = "turnDetection"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+quote = "Automatic VAD (Default)\n\nServer-side automatic Voice Activity Detection detects when a speaker starts and stops talking while filtering background noise and chatter."
+value = { always = true }
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "languageDetection"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+quote = "Omit `language_codes` or pass `language_codes=[]` to detect spoken languages automatically across 88 languages, including multilingual speech and code-switching."
+value = { always = true }
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "codeSwitching"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+quote = "Omit `language_codes` or pass `language_codes=[]` to detect spoken languages automatically across 88 languages, including multilingual speech and code-switching."
+value = { always = true }

@@ -1,0 +1,22 @@
+provider = "revai"
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "languageCount"
+source = "https://docs.rev.ai/api/asynchronous/transcribers.md"
+quote = "It supports English only and has full feature parity with our older v1 ASR model."
+value = { count = 1 }
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "price"
+source = "https://www.rev.ai/pricing"
+quote = "Reverb Transcription $0.20 per hour Languages: English"
+value = { amount = 0.2, unit = "hour" }
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "languageCount"
+source = "https://docs.rev.ai/api/streaming/changelog.md"
+quote = "The 8 languages for the Streaming Speech-to-Text API are out of Open Beta and in General Availability: French, German, Italian, Japanese, Korean, Mandarin, Portuguese, and Spanish."
+value = { count = 9 }

@@ -1,0 +1,127 @@
+provider = "smallest"
+
+[[claims]]
+models = ["pulse-pro"]
+field = "languageCount"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "Pulse Pro is English only. Pass language=en ."
+value = { count = 1 }
+
+[[claims]]
+models = ["pulse"]
+field = "languageCount"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "multilingual transcription (21 streaming + 34 pre-recorded languages)"
+value = { count = 34 }
+
+[[claims]]
+models = ["pulse-pro", "pulse"]
+field = "language"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "Language of the audio file."
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["pulse-pro"]
+field = "timestampGranularities"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "Include the per-word words[] array in the response. Each entry carries the recognized word , its start / end timestamps, and a per-word confidence score (0.0 to 1.0)."
+value = { field = { path = "word_timestamps", whenTrue = true }, values = ["word"] }
+
+[[claims]]
+models = ["pulse-pro", "pulse"]
+field = "confidence"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "Each entry carries the recognized word , its start / end timestamps, and a per-word confidence score (0.0 to 1.0)."
+value = { field = { path = "word_timestamps", whenTrue = true } }
+
+[[claims]]
+models = ["pulse-pro"]
+field = "diarize"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "Multi-speaker identification. Adds per-word and per-utterance speaker labels."
+value = { field = { path = "diarize", whenTrue = true } }
+
+[[claims]]
+models = ["pulse"]
+field = "languageDetection"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "Automatic detection ( auto , beta, US region only). Pass language=auto on model=pulse and the spoken language is detected from the audio"
+value = { field = { path = "language", whenTrue = "auto" } }
+
+[[claims]]
+models = ["lightning-v3.1-pro"]
+field = "languageCount"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+quote = "On lightning_v3.1_pro : 31 supported languages:"
+value = { count = 31 }
+
+[[claims]]
+models = ["lightning-v3.1", "lightning-v3.1-pro"]
+field = "voice"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+quote = "The voice identifier to use for speech generation."
+value = { field = { path = "voice_id" } }
+
+[[claims]]
+models = ["lightning-v3.1", "lightning-v3.1-pro"]
+field = "language"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+quote = "Language code for synthesis. Influences pronunciation, number/date normalization, and phoneme selection."
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["lightning-v3.1", "lightning-v3.1-pro"]
+field = "speed"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+quote = "The speed of the generated speech."
+value = { field = { path = "speed" } }
+
+[[claims]]
+models = ["lightning-v3.1", "lightning-v3.1-pro"]
+field = "sampleRate"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+quote = "The sample rate for the generated audio."
+value = { field = { path = "sample_rate" } }
+
+[[claims]]
+models = ["lightning-v3.1", "lightning-v3.1-pro"]
+field = "outputFormat"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+quote = "Format of the returned audio."
+value = { field = { path = "output_format" } }
+
+[[claims]]
+models = ["lightning-v3.1-pro"]
+field = "pronunciation"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+quote = "The IDs of the pronunciation dictionaries to use for speech generation. Available on lightning_v3.1_pro ."
+value = { field = { path = "pronunciation_dicts" } }
+
+[[claims]]
+models = ["pulse"]
+field = "price"
+source = "https://smallest.ai/pricing"
+quote = "Pulse (pre-recorded) ~$ 0.003 /minute"
+value = { amount = 0.18, unit = "hour" }
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "price"
+source = "https://smallest.ai/pricing"
+quote = "Pulse (realtime) ~$ 0.004 /minute"
+value = { amount = 0.24, unit = "hour" }
+
+[[claims]]
+models = ["lightning-v3.1"]
+field = "price"
+source = "https://smallest.ai/pricing"
+quote = "Lightning V3.1 ~$ 0.175 / 10 K characters"
+value = { amount = 17.5, unit = "million_characters" }
+
+[[claims]]
+models = ["lightning-v3.1-pro"]
+field = "price"
+source = "https://smallest.ai/pricing"
+quote = "Lightning V3.1 Pro ~$ 0.195 / 10 K characters"
+value = { amount = 19.5, unit = "million_characters" }

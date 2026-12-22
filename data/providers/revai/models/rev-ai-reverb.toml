@@ -7,12 +7,16 @@ checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/revai"
 released = "2022-01-14"
 openWeights = false
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
 amount = 0.2
 unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/revai"
+source = "https://www.rev.ai/pricing"
+
+[languages]
+count = 1
+source = "https://docs.rev.ai/api/asynchronous/transcribers.md"
 
 [features.diarize]
 source = "https://docs.rev.ai/api/features.md"

@@ -6,12 +6,16 @@ description = "Smallest AI speech to text model."
 checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/smallestai"
 released = "2026-02-18"
-synced = ["model", "released", "price"]
+synced = ["model", "released"]
 
 [price]
 amount = 0.18
 unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/smallestai"
+source = "https://smallest.ai/pricing"
+
+[languages]
+count = 34
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
 
 [features.keyterms]
 source = "https://docs.smallest.ai/changelog/pulse-stt/llms.txt"
@@ -26,3 +30,15 @@ values = ["word"]
 [features.entityRedaction]
 source = "https://docs.smallest.ai/changelog/pulse-stt/llms.txt"
 note = "English and Hindi."
+
+[features.language]
+field = { path = "language" }
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
+[features.confidence]
+field = { path = "word_timestamps", whenTrue = true }
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
+[features.languageDetection]
+field = { path = "language", whenTrue = "auto" }
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"

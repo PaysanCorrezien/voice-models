@@ -28,6 +28,20 @@ features = ["noVerbatim", "diarize", "timestampGranularities"]
 note = "The clean transcript mode cannot return speaker labels or timestamps."
 source = "transcription"
 
+[undocumented]
+prompt = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+numSpeakers = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+diarizationThreshold = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+tagAudioEvents = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+entityDetection = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+entityRedaction = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+entityRedactionMode = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+useMultiChannel = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+confidence = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+translation = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+interimResults = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+turnDetection = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+
 [features.language]
 source = "transcription"
 
@@ -54,3 +68,7 @@ source = "https://aistudio.google.com/docs/models/gemini-transcribe-1.md"
 
 [features.codeSwitching]
 source = "https://aistudio.google.com/docs/models/gemini-transcribe-1.md"
+
+[features.numbersFormat]
+note = "Applied in smart mode, not in verbatim mode."
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"

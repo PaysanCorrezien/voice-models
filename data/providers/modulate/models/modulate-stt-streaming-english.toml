@@ -14,6 +14,10 @@ amount = 0.05
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/modulate"
 
+[languages]
+count = 1
+source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
+
 [features.diarize]
 source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast.md"
 field = { path = "diarize" }
