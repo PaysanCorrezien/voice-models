@@ -1,0 +1,67 @@
+provider = "groq"
+
+[[claims]]
+models = ["canopylabs/orpheus-arabic-saudi", "canopylabs/orpheus-v1-english"]
+field = "language"
+source = "https://console.groq.com/docs/text-to-speech/orpheus"
+documented = false
+
+[[claims]]
+models = ["canopylabs/orpheus-arabic-saudi", "canopylabs/orpheus-v1-english"]
+field = "instructions"
+source = "https://console.groq.com/docs/text-to-speech/orpheus"
+documented = false
+
+[[claims]]
+models = ["canopylabs/orpheus-arabic-saudi", "canopylabs/orpheus-v1-english"]
+field = "voiceCloning"
+source = "https://console.groq.com/docs/text-to-speech/orpheus"
+documented = false
+
+[[claims]]
+models = ["canopylabs/orpheus-arabic-saudi", "canopylabs/orpheus-v1-english"]
+field = "timestamps"
+source = "https://console.groq.com/docs/text-to-speech/orpheus"
+documented = false
+
+[[claims]]
+models = ["canopylabs/orpheus-arabic-saudi", "canopylabs/orpheus-v1-english"]
+field = "stream"
+source = "https://console.groq.com/docs/text-to-speech/orpheus"
+documented = false
+
+[[claims]]
+models = ["canopylabs/orpheus-arabic-saudi", "canopylabs/orpheus-v1-english"]
+field = "seed"
+source = "https://console.groq.com/docs/text-to-speech/orpheus"
+documented = false
+
+[[claims]]
+models = ["canopylabs/orpheus-arabic-saudi", "canopylabs/orpheus-v1-english"]
+field = "pronunciation"
+source = "https://console.groq.com/docs/text-to-speech/orpheus"
+documented = false
+
+[[claims]]
+models = ["canopylabs/orpheus-arabic-saudi", "canopylabs/orpheus-v1-english"]
+field = "voiceDesign"
+source = "https://console.groq.com/docs/text-to-speech/orpheus"
+documented = false
+
+[[claims]]
+models = ["canopylabs/orpheus-arabic-saudi", "canopylabs/orpheus-v1-english"]
+field = "multiSpeaker"
+source = "https://console.groq.com/docs/text-to-speech/orpheus"
+documented = false
+
+[[claims]]
+models = ["canopylabs/orpheus-arabic-saudi", "canopylabs/orpheus-v1-english"]
+field = "streamInput"
+source = "https://console.groq.com/docs/text-to-speech/orpheus"
+documented = false
+
+[[claims]]
+models = ["canopylabs/orpheus-arabic-saudi", "canopylabs/orpheus-v1-english"]
+field = "ssml"
+source = "https://console.groq.com/docs/text-to-speech/orpheus"
+documented = false

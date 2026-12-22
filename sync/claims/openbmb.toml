@@ -1,0 +1,348 @@
+provider = "openbmb"
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "price"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "price"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxcpm2"]
+field = "price"
+source = "https://huggingface.co/openbmb/VoxCPM2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "tools"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "tools"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "languageCount"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6/raw/main/README.md"
+quote = "bilingual real-time speech conversation with configurable voices"
+value = { count = 2, codes = ["en", "zh"] }
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "languageCount"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5/raw/main/README.md"
+quote = "bilingual real-time speech conversation with configurable voices"
+value = { count = 2, codes = ["en", "zh"] }
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "inputTranscript"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6/raw/main/README.md"
+quote = "Please listen to the audio snippet carefully and transcribe the content."
+value = { note = "As a separate transcription task." }
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "inputTranscript"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5/raw/main/README.md"
+quote = "Please listen to the audio snippet carefully and transcribe the content."
+value = { note = "As a separate transcription task." }
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "outputTranscript"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6/raw/main/README.md"
+quote = "sampling_rate = r.sampling_rate\n        txt = r.text"
+value = {}
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "translation"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6/raw/main/README.md"
+quote = "ASR with EN(same as AST zh2en)"
+value = { note = "Speech translation by prompt, between Chinese and English." }
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "translation"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5/raw/main/README.md"
+quote = "ASR (English, or AST ZH→EN)"
+value = { note = "Speech translation by prompt, between Chinese and English." }
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "webrtc"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5/raw/main/README.md"
+quote = "WebRTC_Demo"
+value = { note = "In the official web demo." }
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "turnDetection"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxcpm2"]
+field = "language"
+source = "https://huggingface.co/openbmb/VoxCPM2/raw/main/README.md"
+quote = "no language tag needed"
+value = { supported = false }
+
+[[claims]]
+models = ["voxcpm2"]
+field = "speed"
+source = "https://huggingface.co/openbmb/VoxCPM2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxcpm2"]
+field = "sampleRate"
+source = "https://huggingface.co/openbmb/VoxCPM2/raw/main/README.md"
+quote = "48kHz Studio-Quality Output"
+value = { values = ["48000"], always = true }
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "fullDuplex"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+documented = false
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "fullDuplex"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+quote = "MiniCPM-o 4.5 can process real-time, continuous video and audio input streams simultaneously while generating concurrent text and speech output streams in an end-to-end fashion, without mutual blocking."
+value = {}
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "interruption"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+documented = false
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "interruption"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+documented = false
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "turnDetection"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+documented = false
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "instructions"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+quote = "Configurable Speech Modeling Design. We devise a multimodal system prompt, including traditional text system prompt, and a new audio system prompt to determine the assistant voice."
+value = {}
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "instructions"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+quote = "Configurable Speech Modeling Design. We inherent the multimodal system prompt design of MiniCPM-o 2.6, which includes a traditional text system prompt, and a new audio system prompt to determine the assistant voice."
+value = {}
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "voice"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+quote = "MiniCPM-o 2.6 supports bilingual real-time speech conversation with configurable voices in English and Chinese."
+value = { field = { path = "ref_audio" } }
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "voice"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+quote = "MiniCPM-o 4.5 supports bilingual real-time speech conversation with configurable voices in English and Chinese."
+value = { field = { path = "ref_audio" } }
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "voiceCloning"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+quote = "It also allows for fun features such as emotion/speed/style control, end-to-end voice cloning, role play, etc."
+value = { field = { path = "ref_audio" } }
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "voiceCloning"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+quote = "The model also allows for fun features such as voice cloning and role play via a simple reference audio clip"
+value = { field = { path = "ref_audio" } }
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "language"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+quote = "sys_msg = model.get_sys_prompt(ref_audio=ref_audio, mode= 'omni' , language= 'en' )"
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "language"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+quote = "sys_msg = model.get_sys_prompt(ref_audio=ref_audio_path, mode= \"omni\" , language= \"en\" )"
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "outputTranscript"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+quote = "while generating concurrent text and speech output streams in an end-to-end fashion"
+value = {}
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "imageInput"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+quote = "MiniCPM-o 2.6 can accept continous video and audio streams independent of user queries"
+value = {}
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "imageInput"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+quote = "MiniCPM-o 4.5 can process real-time, continuous video and audio input streams simultaneously"
+value = {}
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "reasoning"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+documented = false
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "reasoning"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+quote = "It supports instruct and thinking modes in a single model"
+value = { field = { path = "enable_thinking" } }
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "webrtc"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+documented = false
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "sip"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+documented = false
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "sip"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+documented = false
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "sessionResume"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+documented = false
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "sessionResume"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+documented = false
+
+[[claims]]
+models = ["voxcpm2"]
+field = "voice"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+quote = "reference_wav_path= \"speaker.wav\" ,"
+value = { field = { path = "reference_wav_path" } }
+
+[[claims]]
+models = ["voxcpm2"]
+field = "instructions"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+quote = "text= \"(A young woman, gentle and sweet voice)Hello, welcome to VoxCPM2!\" ,"
+value = { field = { path = "text" }, note = "Voice description is placed in parentheses at the start of the text." }
+
+[[claims]]
+models = ["voxcpm2"]
+field = "emotion"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+quote = "text= \"(slightly faster, cheerful tone)This is a cloned voice with style control.\" ,"
+value = { field = { path = "text" }, note = "Style directions are placed in parentheses at the start of the text." }
+
+[[claims]]
+models = ["voxcpm2"]
+field = "voiceCloning"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+quote = "Ultimate Cloning — Provide reference audio + its transcript for audio-continuation cloning; every vocal nuance faithfully reproduced"
+value = { field = { path = "prompt_wav_path" } }
+
+[[claims]]
+models = ["voxcpm2"]
+field = "timestamps"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+documented = false
+
+[[claims]]
+models = ["voxcpm2"]
+field = "stream"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+quote = "for chunk in model.generate_streaming(text= \"Streaming is easy with VoxCPM!\" ):"
+value = {}
+
+[[claims]]
+models = ["voxcpm2"]
+field = "outputFormat"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+documented = false
+
+[[claims]]
+models = ["voxcpm2"]
+field = "seed"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+documented = false
+
+[[claims]]
+models = ["voxcpm2"]
+field = "pronunciation"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+documented = false
+
+[[claims]]
+models = ["voxcpm2"]
+field = "voiceDesign"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+quote = "text= \"(A young woman, gentle and sweet voice)Hello, welcome to VoxCPM2!\" ,"
+value = { field = { path = "text" }, note = "Voice description is placed in parentheses at the start of the text." }
+
+[[claims]]
+models = ["voxcpm2"]
+field = "multiSpeaker"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+documented = false
+
+[[claims]]
+models = ["voxcpm2"]
+field = "streamInput"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+documented = false
+
+[[claims]]
+models = ["voxcpm2"]
+field = "ssml"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+documented = false

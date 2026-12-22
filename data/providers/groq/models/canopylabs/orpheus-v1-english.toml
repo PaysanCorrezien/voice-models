@@ -19,6 +19,19 @@ source = "pricing"
 [limits]
 characters = 200
 
+[undocumented]
+language = "https://console.groq.com/docs/text-to-speech/orpheus"
+instructions = "https://console.groq.com/docs/text-to-speech/orpheus"
+voiceCloning = "https://console.groq.com/docs/text-to-speech/orpheus"
+timestamps = "https://console.groq.com/docs/text-to-speech/orpheus"
+stream = "https://console.groq.com/docs/text-to-speech/orpheus"
+seed = "https://console.groq.com/docs/text-to-speech/orpheus"
+pronunciation = "https://console.groq.com/docs/text-to-speech/orpheus"
+voiceDesign = "https://console.groq.com/docs/text-to-speech/orpheus"
+multiSpeaker = "https://console.groq.com/docs/text-to-speech/orpheus"
+streamInput = "https://console.groq.com/docs/text-to-speech/orpheus"
+ssml = "https://console.groq.com/docs/text-to-speech/orpheus"
+
 [features.voice]
 source = "orpheus"
 example = "troy"

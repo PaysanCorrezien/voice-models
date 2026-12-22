@@ -9,3 +9,56 @@ released = "2026-02-03"
 openWeights = true
 weights = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
 synced = ["model", "released", "openWeights", "weights"]
+
+[languages]
+count = 2
+codes = ["en", "zh"]
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5/raw/main/README.md"
+
+[undocumented]
+price = "https://huggingface.co/openbmb/MiniCPM-o-4_5/raw/main/README.md"
+tools = "https://huggingface.co/openbmb/MiniCPM-o-4_5/raw/main/README.md"
+turnDetection = "https://huggingface.co/openbmb/MiniCPM-o-4_5/raw/main/README.md"
+interruption = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+sip = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+sessionResume = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+
+[features.inputTranscript]
+note = "As a separate transcription task."
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5/raw/main/README.md"
+
+[features.translation]
+note = "Speech translation by prompt, between Chinese and English."
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5/raw/main/README.md"
+
+[features.webrtc]
+note = "In the official web demo."
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5/raw/main/README.md"
+
+[features.fullDuplex]
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+
+[features.instructions]
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+
+[features.voice]
+field = { path = "ref_audio" }
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+
+[features.voiceCloning]
+field = { path = "ref_audio" }
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+
+[features.language]
+field = { path = "language" }
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+
+[features.outputTranscript]
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+
+[features.imageInput]
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+
+[features.reasoning]
+field = { path = "enable_thinking" }
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"

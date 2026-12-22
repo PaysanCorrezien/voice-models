@@ -14,3 +14,49 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 30
 codes = ["zh", "en", "ar", "my", "da", "nl", "fi", "fr", "de", "el", "he", "hi", "id", "it", "ja", "km", "ko", "lo", "ms", "no", "pl", "pt", "ru", "es", "sw", "sv", "tl", "th", "tr", "vi"]
 source = "https://huggingface.co/openbmb/VoxCPM2"
+
+[undocumented]
+price = "https://huggingface.co/openbmb/VoxCPM2/raw/main/README.md"
+speed = "https://huggingface.co/openbmb/VoxCPM2/raw/main/README.md"
+timestamps = "https://huggingface.co/openbmb/VoxCPM2"
+outputFormat = "https://huggingface.co/openbmb/VoxCPM2"
+seed = "https://huggingface.co/openbmb/VoxCPM2"
+pronunciation = "https://huggingface.co/openbmb/VoxCPM2"
+multiSpeaker = "https://huggingface.co/openbmb/VoxCPM2"
+streamInput = "https://huggingface.co/openbmb/VoxCPM2"
+ssml = "https://huggingface.co/openbmb/VoxCPM2"
+
+[features.language]
+supported = false
+source = "https://huggingface.co/openbmb/VoxCPM2/raw/main/README.md"
+
+[features.sampleRate]
+values = ["48000"]
+always = true
+source = "https://huggingface.co/openbmb/VoxCPM2/raw/main/README.md"
+
+[features.voice]
+field = { path = "reference_wav_path" }
+source = "https://huggingface.co/openbmb/VoxCPM2"
+
+[features.instructions]
+field = { path = "text" }
+note = "Voice description is placed in parentheses at the start of the text."
+source = "https://huggingface.co/openbmb/VoxCPM2"
+
+[features.emotion]
+field = { path = "text" }
+note = "Style directions are placed in parentheses at the start of the text."
+source = "https://huggingface.co/openbmb/VoxCPM2"
+
+[features.voiceCloning]
+field = { path = "prompt_wav_path" }
+source = "https://huggingface.co/openbmb/VoxCPM2"
+
+[features.stream]
+source = "https://huggingface.co/openbmb/VoxCPM2"
+
+[features.voiceDesign]
+field = { path = "text" }
+note = "Voice description is placed in parentheses at the start of the text."
+source = "https://huggingface.co/openbmb/VoxCPM2"
