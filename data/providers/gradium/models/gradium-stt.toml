@@ -7,12 +7,31 @@ checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/gradium"
 released = "2025-12-02"
 openWeights = false
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
-amount = 0.78
+amount = 0.2664
 unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/gradium"
+official = "2 credits per second"
+note = "M plan at $37 per 1M credits. XS works out at $50 and S at $39."
+source = "https://gradium.ai/pricing"
+
+[languages]
+count = 15
+source = "https://docs.gradium.ai/guides/languages"
+
+[undocumented]
+prompt = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
+diarize = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
+numSpeakers = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
+diarizationThreshold = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
+noVerbatim = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
+tagAudioEvents = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
+entityDetection = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
+entityRedaction = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
+entityRedactionMode = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
+useMultiChannel = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
+confidence = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
 
 [features.language]
 source = "https://docs.gradium.ai/guides/speech-to-text-overview.md"
@@ -24,3 +43,28 @@ source = "https://docs.gradium.ai/guides/speech-to-text-overview.md"
 [features.keyterms]
 source = "https://docs.gradium.ai/guides/transcription-settings.md"
 field = { path = "json_config.keywords", as = "list" }
+
+[features.languages]
+supported = false
+source = "https://docs.gradium.ai/guides/transcription-settings"
+
+[features.timestampGranularities]
+values = ["segment"]
+source = "https://docs.gradium.ai/guides/speech-to-text"
+
+[features.numbersFormat]
+note = "Applied automatically."
+source = "https://docs.gradium.ai/guides/release-notes/2026-11"
+
+[features.codeSwitching]
+supported = false
+source = "https://docs.gradium.ai/guides/transcription-settings"
+
+[features.translation]
+supported = false
+note = "A separate model, stt-translate, translates."
+source = "https://docs.gradium.ai/guides/speech-to-text-overview"
+
+[features.turnDetection]
+supported = false
+source = "https://docs.gradium.ai/guides/speech-to-text-overview"

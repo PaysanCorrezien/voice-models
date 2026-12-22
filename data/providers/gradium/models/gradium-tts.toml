@@ -1,18 +1,29 @@
 name = "Gradium TTS"
 type = "tts"
-modes = ["batch"]
+modes = ["batch", "realtime"]
 status = "ga"
 description = "Gradium text to speech model."
 checked = "2026-12-22"
 source = "artificial-analysis-tts"
 released = "2026-08-31"
 openWeights = false
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
-amount = 47.78
+amount = 37
 unit = "million_characters"
-source = "artificial-analysis-tts"
+official = "1 credit per character"
+note = "M plan at $37 per 1M credits. XS works out at $50 and S at $39."
+source = "https://gradium.ai/pricing"
+
+[languages]
+count = 15
+source = "https://docs.gradium.ai/guides/languages"
+
+[undocumented]
+instructions = "https://docs.gradium.ai/api-reference/endpoint/tts-post"
+emotion = "https://docs.gradium.ai/api-reference/endpoint/tts-post"
+seed = "https://docs.gradium.ai/api-reference/endpoint/tts-post"
 
 [features.voice]
 source = "https://docs.gradium.ai/api-reference/endpoint/tts-websocket.md"
@@ -41,3 +52,19 @@ source = "https://docs.gradium.ai/api-reference/endpoint/create-pronunciation.md
 [features.ssml]
 supported = false
 source = "https://docs.gradium.ai/guides/voices/voice-design.md"
+
+[features.speed]
+field = { path = "json_config.padding_bonus" }
+source = "https://docs.gradium.ai/guides/voice-settings"
+
+[features.stream]
+source = "https://docs.gradium.ai/guides/text-to-speech-rest"
+
+[features.sampleRate]
+values = ["8000", "16000", "22050", "24000", "44100", "48000"]
+field = { path = "output_format" }
+source = "https://docs.gradium.ai/api-reference/endpoint/tts-post"
+
+[features.multiSpeaker]
+supported = false
+source = "https://docs.gradium.ai/api-reference/endpoint/tts-websocket"

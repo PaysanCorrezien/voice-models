@@ -1,0 +1,183 @@
+provider = "gradium"
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "languageCount"
+source = "https://docs.gradium.ai/guides/languages"
+quote = "Text-to-Speech, Speech-to-Text, voice cloning and Voice Design work in 45+ accents across 15 languages."
+value = { count = 15 }
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "languages"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+quote = "For audio that mixes languages, set the dominant one. When no single language predominates, or the language is not known ahead of time, pass \"any\" and the model detects it from the audio."
+value = { supported = false }
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "prompt"
+source = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "diarize"
+source = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "numSpeakers"
+source = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "diarizationThreshold"
+source = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "timestampGranularities"
+source = "https://docs.gradium.ai/guides/speech-to-text"
+quote = "iter_text() yields TextWithTimestamps segments."
+value = { values = ["segment"] }
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "noVerbatim"
+source = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "tagAudioEvents"
+source = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "entityDetection"
+source = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "entityRedaction"
+source = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "entityRedactionMode"
+source = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "useMultiChannel"
+source = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "numbersFormat"
+source = "https://docs.gradium.ai/guides/release-notes/2026-11"
+quote = "The default speech-to-text model now transcribes speech more accurately across all supported languages and improves number formatting in transcripts."
+value = { note = "Applied automatically." }
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "codeSwitching"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+quote = "For audio that mixes languages, set the dominant one."
+value = { supported = false }
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "confidence"
+source = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "translation"
+source = "https://docs.gradium.ai/guides/speech-to-text-overview"
+quote = "\"default\" — a standard transcription model. The transcription is produced in the language of the audio. Set language in json_config, or pass \"any\" to auto-detect. \"stt-translate\" — a translating transcription model."
+value = { supported = false, note = "A separate model, stt-translate, translates." }
+
+[[claims]]
+models = ["gradium-stt"]
+field = "turnDetection"
+source = "https://docs.gradium.ai/guides/speech-to-text-overview"
+quote = "If you’re transcribing pre-recorded audio and don’t need VAD, REST is the simpler path. Move to WebSocket when you need live audio, turn-taking, or in-stream flush."
+value = { supported = false }
+
+[[claims]]
+models = ["gradium-tts"]
+field = "languageCount"
+source = "https://docs.gradium.ai/guides/languages"
+quote = "Text-to-Speech, Speech-to-Text, voice cloning and Voice Design work in 45+ accents across 15 languages."
+value = { count = 15 }
+
+[[claims]]
+models = ["gradium-tts"]
+field = "speed"
+source = "https://docs.gradium.ai/guides/voice-settings"
+quote = "padding_bonus -2.0 – 4.0 0.0 Speech speed. Negative values are faster, positive values are slower."
+value = { field = { path = "json_config.padding_bonus" } }
+
+[[claims]]
+models = ["gradium-tts"]
+field = "instructions"
+source = "https://docs.gradium.ai/api-reference/endpoint/tts-post"
+documented = false
+
+[[claims]]
+models = ["gradium-tts"]
+field = "emotion"
+source = "https://docs.gradium.ai/api-reference/endpoint/tts-post"
+documented = false
+
+[[claims]]
+models = ["gradium-tts"]
+field = "stream"
+source = "https://docs.gradium.ai/guides/text-to-speech-rest"
+quote = "only_audio: false (or omitted): the response is a JSON stream using the same message format as the WebSocket endpoint, including audio (base64), text (with timestamps), and error."
+value = {}
+
+[[claims]]
+models = ["gradium-tts"]
+field = "sampleRate"
+source = "https://docs.gradium.ai/api-reference/endpoint/tts-post"
+quote = "pcm_8000, pcm_16000, pcm_22050, pcm_24000, pcm_44100, pcm_48000"
+value = { values = ["8000", "16000", "22050", "24000", "44100", "48000"], field = { path = "output_format" } }
+
+[[claims]]
+models = ["gradium-tts"]
+field = "seed"
+source = "https://docs.gradium.ai/api-reference/endpoint/tts-post"
+documented = false
+
+[[claims]]
+models = ["gradium-tts"]
+field = "multiSpeaker"
+source = "https://docs.gradium.ai/api-reference/endpoint/tts-websocket"
+quote = "additional_voice_ids string[] No full-duplex-tts only. Voice IDs of the second and third speakers; voice_id is the first. Single-voice models reject this field."
+value = { supported = false }
+
+[[claims]]
+models = ["gradium-stt", "gradium-stt-realtime"]
+field = "price"
+source = "https://gradium.ai/pricing"
+quote = "Speech-to-Text 2 credits per second, 1 hour of audio corresponds to 7,200 credits."
+value = { amount = 0.2664, unit = "hour", official = "2 credits per second", note = "M plan at $37 per 1M credits. XS works out at $50 and S at $39." }
+
+[[claims]]
+models = ["gradium-tts"]
+field = "price"
+source = "https://gradium.ai/pricing"
+quote = "Text-to-Speech 1 credit per character"
+value = { amount = 37, unit = "million_characters", official = "1 credit per character", note = "M plan at $37 per 1M credits. XS works out at $50 and S at $39." }
