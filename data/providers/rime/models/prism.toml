@@ -5,12 +5,21 @@ type = "s2s"
 name = "Prism"
 description = "Rime speech to speech model for calls."
 source = "https://docs.rime.ai/docs/prism/overview.md"
+released = "2026-10-28"
 
 [price]
 amount = 0.064
 unit = "minute"
 source = "https://rime.ai/pricing"
 note = "Scale plan."
+
+[languages]
+count = 3
+source = "https://docs.rime.ai/docs/prism/overview.md"
+
+[undocumented]
+imageInput = "https://docs.rime.ai/api-reference/prism/websocket"
+translation = "https://docs.rime.ai/api-reference/prism/websocket"
 
 [features.voice]
 source = "https://docs.rime.ai/api-reference/prism/websocket.md"
@@ -23,3 +32,41 @@ field = { path = "session.instructions" }
 [features.tools]
 source = "https://docs.rime.ai/api-reference/prism/websocket.md"
 field = { path = "session.tools" }
+
+[features.fullDuplex]
+supported = false
+source = "https://www.rime.ai/pricing"
+
+[features.interruption]
+field = { path = "turn_detection.interrupt_response" }
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+
+[features.turnDetection]
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+
+[features.language]
+values = ["en", "es", "de"]
+field = { path = "language" }
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+
+[features.inputTranscript]
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+
+[features.outputTranscript]
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+
+[features.reasoning]
+field = { path = "reasoning.effort" }
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+
+[features.webrtc]
+supported = false
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+
+[features.sip]
+supported = false
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+
+[features.sessionResume]
+supported = false
+source = "https://docs.rime.ai/docs/prism/overview.md"

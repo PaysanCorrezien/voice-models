@@ -1,7 +1,8 @@
 name = "Mist V2"
 type = "tts"
 modes = ["batch"]
-status = "ga"
+status = "deprecated"
+shutdown = "2026-12-03"
 description = "Rime text to speech model."
 checked = "2026-12-22"
 source = "artificial-analysis-tts"
@@ -13,3 +14,12 @@ synced = ["model", "released", "openWeights", "price"]
 amount = 31.13
 unit = "million_characters"
 source = "artificial-analysis-tts"
+
+[languages]
+count = 4
+source = "https://docs.rime.ai/docs/migrate-legacy-mist.md"
+
+[features.speed]
+field = { path = "speedAlpha" }
+note = "Reversed: lower is faster."
+source = "https://docs.rime.ai/docs/migrate-legacy-mist.md"

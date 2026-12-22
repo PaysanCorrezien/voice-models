@@ -7,12 +7,25 @@ checked = "2026-12-22"
 source = "artificial-analysis-tts"
 released = "2026-10-22"
 openWeights = false
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
-amount = 50
-unit = "million_characters"
-source = "artificial-analysis-tts"
+amount = 0.05
+unit = "minute"
+note = "Pay as you go. The Scale plan pays $0.04."
+source = "https://www.rime.ai/pricing"
+
+[languages]
+count = 10
+source = "https://www.rime.ai/pricing"
+
+[undocumented]
+instructions = "https://docs.rime.ai/api-reference/coda/http.md"
+emotion = "https://docs.rime.ai/api-reference/coda/http.md"
+seed = "https://docs.rime.ai/api-reference/coda/http.md"
+voiceDesign = "https://docs.rime.ai/api-reference/coda/http.md"
+multiSpeaker = "https://docs.rime.ai/api-reference/coda/http.md"
+ssml = "https://docs.rime.ai/api-reference/coda/http.md"
 
 [features.pronunciation]
 source = "https://docs.rime.ai/platform/pronunciation-control.md"
@@ -39,3 +52,16 @@ field = { path = "audioParameters.audioFormat" }
 
 [features.streamInput]
 source = "https://docs.rime.ai/api-reference/coda/websocket-v1.md"
+
+[features.speed]
+field = { path = "timeScaleFactor" }
+note = "Reversed: lower is faster."
+source = "https://docs.rime.ai/api-reference/coda/http.md"
+
+[features.sampleRate]
+field = { path = "samplingRate" }
+source = "https://docs.rime.ai/api-reference/coda/http.md"
+
+[features.timestamps]
+note = "WebSocket only, English and Spanish. Times are estimated."
+source = "https://docs.rime.ai/api-reference/coda/websockets-json.md"

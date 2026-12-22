@@ -14,6 +14,18 @@ amount = 50
 unit = "million_characters"
 source = "artificial-analysis-tts"
 
+[languages]
+count = 10
+source = "https://docs.rime.ai/docs/models"
+
+[undocumented]
+instructions = "https://docs.rime.ai/api-reference/coda/http.md"
+emotion = "https://docs.rime.ai/api-reference/coda/http.md"
+seed = "https://docs.rime.ai/api-reference/coda/http.md"
+voiceDesign = "https://docs.rime.ai/api-reference/coda/http.md"
+multiSpeaker = "https://docs.rime.ai/api-reference/coda/http.md"
+ssml = "https://docs.rime.ai/api-reference/coda/http.md"
+
 [features.pronunciation]
 source = "https://docs.rime.ai/platform/pronunciation-control.md"
 field = { path = "customLexicon" }
@@ -39,3 +51,16 @@ field = { path = "audioParameters.audioFormat" }
 
 [features.streamInput]
 source = "https://docs.rime.ai/api-reference/coda/websocket-v1.md"
+
+[features.speed]
+field = { path = "timeScaleFactor" }
+note = "Reversed: lower is faster."
+source = "https://docs.rime.ai/api-reference/coda/http.md"
+
+[features.sampleRate]
+field = { path = "samplingRate" }
+source = "https://docs.rime.ai/api-reference/coda/http.md"
+
+[features.timestamps]
+note = "WebSocket only, English and Spanish. Times are estimated."
+source = "https://docs.rime.ai/api-reference/coda/websockets-json.md"

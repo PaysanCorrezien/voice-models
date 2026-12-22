@@ -1,0 +1,190 @@
+provider = "rime"
+
+[[claims]]
+models = ["prism"]
+field = "languageCount"
+source = "https://docs.rime.ai/docs/prism/overview.md"
+quote = "Language | English, Spanish, or German, one per session."
+value = { count = 3 }
+
+[[claims]]
+models = ["prism"]
+field = "released"
+source = "https://docs.rime.ai/docs/changelog"
+quote = "2026-10-28 Prism, Rime’s speech-to-speech model for voice agents, is now available:"
+value = "2026-10-28"
+
+[[claims]]
+models = ["prism"]
+field = "fullDuplex"
+source = "https://www.rime.ai/pricing"
+quote = "Turn taking Half duplex at launch, with interruption handling"
+value = { supported = false }
+
+[[claims]]
+models = ["prism"]
+field = "interruption"
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+quote = "turn_detection.interrupt_response boolean true Sets whether the caller’s speech during a reply interrupts the reply."
+value = { field = { path = "turn_detection.interrupt_response" } }
+
+[[claims]]
+models = ["prism"]
+field = "turnDetection"
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+quote = "Prism finds the end of each caller turn"
+value = {}
+
+[[claims]]
+models = ["prism"]
+field = "language"
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+quote = "language string \"en\" The language of the session, as a BCP 47 tag: \"en\", \"es\", or \"de\"."
+value = { values = ["en", "es", "de"], field = { path = "language" } }
+
+[[claims]]
+models = ["prism"]
+field = "inputTranscript"
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+quote = "Receive conversation.item.input_audio_transcription.* The caller’s words, for display"
+value = {}
+
+[[claims]]
+models = ["prism"]
+field = "outputTranscript"
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+quote = "The reply text holds every word of the reply audio"
+value = {}
+
+[[claims]]
+models = ["prism"]
+field = "reasoning"
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+quote = "reasoning.effort string \"none\" How much the model thinks before each reply: \"none\", \"low\", \"medium\", or \"max\"."
+value = { field = { path = "reasoning.effort" } }
+
+[[claims]]
+models = ["prism"]
+field = "imageInput"
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+documented = false
+
+[[claims]]
+models = ["prism"]
+field = "translation"
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+documented = false
+
+[[claims]]
+models = ["prism"]
+field = "webrtc"
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+quote = "OpenAI SDKs, ephemeral keys, WebRTC, or SIP Not available. Connect from your backend with the Rime SDK or a WebSocket client."
+value = { supported = false }
+
+[[claims]]
+models = ["prism"]
+field = "sip"
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+quote = "OpenAI SDKs, ephemeral keys, WebRTC, or SIP Not available. Connect from your backend with the Rime SDK or a WebSocket client."
+value = { supported = false }
+
+[[claims]]
+models = ["prism"]
+field = "sessionResume"
+source = "https://docs.rime.ai/docs/prism/overview.md"
+quote = "A dropped connection does not resume on its own."
+value = { supported = false }
+
+[[claims]]
+models = ["coda-v2"]
+field = "price"
+source = "https://www.rime.ai/pricing"
+quote = "Coda v2 Text to speech $0.050 / min"
+value = { amount = 0.05, unit = "minute", note = "Pay as you go. The Scale plan pays $0.04." }
+replaces = true
+
+[[claims]]
+models = ["coda-v2"]
+field = "languageCount"
+source = "https://www.rime.ai/pricing"
+quote = "Coda v2 English, Spanish, Portuguese, French, German, Italian, Dutch, Japanese, Arabic, Hindi"
+value = { count = 10 }
+
+[[claims]]
+models = ["coda"]
+field = "languageCount"
+source = "https://docs.rime.ai/docs/models"
+quote = "Ten cloud API languages: English, Arabic, Dutch, French, German, Hindi, Italian, Japanese, Portuguese, and Spanish."
+value = { count = 10 }
+
+[[claims]]
+models = ["coda", "coda-v2"]
+field = "speed"
+source = "https://docs.rime.ai/api-reference/coda/http.md"
+quote = "Values above 1.0 slow the audio down, and values below 1.0 speed it up."
+value = { field = { path = "timeScaleFactor" }, note = "Reversed: lower is faster." }
+
+[[claims]]
+models = ["coda", "coda-v2"]
+field = "sampleRate"
+source = "https://docs.rime.ai/api-reference/coda/http.md"
+quote = "The sampling rate (Hz)."
+value = { field = { path = "samplingRate" } }
+
+[[claims]]
+models = ["coda", "coda-v2"]
+field = "timestamps"
+source = "https://docs.rime.ai/api-reference/coda/websockets-json.md"
+quote = "The server sends one `timestamps` event per synthesis request"
+value = { note = "WebSocket only, English and Spanish. Times are estimated." }
+
+[[claims]]
+models = ["mist-v2"]
+field = "languageCount"
+source = "https://docs.rime.ai/docs/migrate-legacy-mist.md"
+quote = "Mist v3 serves the same four languages as Mist v2: English, French, German, and Spanish."
+value = { count = 4 }
+
+[[claims]]
+models = ["mist-v2"]
+field = "speed"
+source = "https://docs.rime.ai/docs/migrate-legacy-mist.md"
+quote = "On Mist v2, `speedAlpha` below 1.0 is faster."
+value = { field = { path = "speedAlpha" }, note = "Reversed: lower is faster." }
+
+[[claims]]
+models = ["coda", "coda-v2"]
+field = "instructions"
+source = "https://docs.rime.ai/api-reference/coda/http.md"
+documented = false
+
+[[claims]]
+models = ["coda", "coda-v2"]
+field = "emotion"
+source = "https://docs.rime.ai/api-reference/coda/http.md"
+documented = false
+
+[[claims]]
+models = ["coda", "coda-v2"]
+field = "seed"
+source = "https://docs.rime.ai/api-reference/coda/http.md"
+documented = false
+
+[[claims]]
+models = ["coda", "coda-v2"]
+field = "voiceDesign"
+source = "https://docs.rime.ai/api-reference/coda/http.md"
+documented = false
+
+[[claims]]
+models = ["coda", "coda-v2"]
+field = "multiSpeaker"
+source = "https://docs.rime.ai/api-reference/coda/http.md"
+documented = false
+
+[[claims]]
+models = ["coda", "coda-v2"]
+field = "ssml"
+source = "https://docs.rime.ai/api-reference/coda/http.md"
+documented = false
