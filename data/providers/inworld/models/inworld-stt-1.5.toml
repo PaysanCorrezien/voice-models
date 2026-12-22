@@ -6,11 +6,28 @@ description = "Inworld speech to text model."
 checked = "2026-12-22"
 source = "https://openrouter.ai/inworld/inworld-stt-1.5"
 synced = ["model", "price"]
+released = "2026-12-17"
 
 [price]
 amount = 0.1
 unit = "hour"
 source = "https://openrouter.ai/inworld/inworld-stt-1.5"
+
+[languages]
+count = 30
+source = "https://docs.inworld.ai/stt/languages"
+
+[undocumented]
+numSpeakers = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+diarizationThreshold = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+noVerbatim = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+tagAudioEvents = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+entityDetection = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+entityRedaction = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+entityRedactionMode = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+useMultiChannel = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+numbersFormat = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+translation = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
 
 [features.diarize]
 source = "https://docs.inworld.ai/stt/speaker-diarization.md"
@@ -38,3 +55,22 @@ field = { path = "transcribeConfig.prompts", as = "list" }
 [features.language]
 source = "https://docs.inworld.ai/stt/best-practices.md"
 field = { path = "transcribeConfig.language" }
+
+[features.languages]
+supported = false
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+
+[features.prompt]
+supported = false
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+
+[features.languageDetection]
+field = { path = "transcribeConfig.language", whenUnset = {  } }
+source = "https://docs.inworld.ai/stt/languages"
+
+[features.codeSwitching]
+source = "https://docs.inworld.ai/stt/languages"
+
+[features.confidence]
+supported = false
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"

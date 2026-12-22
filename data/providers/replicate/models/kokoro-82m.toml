@@ -13,3 +13,27 @@ synced = ["model", "released", "openWeights", "price"]
 amount = 0.65
 unit = "million_characters"
 source = "artificial-analysis-tts"
+
+[undocumented]
+language = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+instructions = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+emotion = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+voiceCloning = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+timestamps = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+stream = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+outputFormat = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+sampleRate = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+seed = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+pronunciation = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+voiceDesign = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+multiSpeaker = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+streamInput = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+ssml = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+
+[features.voice]
+field = { path = "voice" }
+source = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+
+[features.speed]
+field = { path = "speed" }
+source = "https://replicate.com/jaaari/kokoro-82m/llms.txt"

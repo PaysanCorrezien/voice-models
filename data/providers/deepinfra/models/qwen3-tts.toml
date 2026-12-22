@@ -7,9 +7,48 @@ checked = "2026-12-22"
 source = "artificial-analysis-tts"
 released = "2026-01-22"
 openWeights = false
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
 amount = 20
 unit = "million_characters"
-source = "artificial-analysis-tts"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+
+[languages]
+count = 10
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+
+[undocumented]
+speed = "https://deepinfra.com/Qwen/Qwen3-TTS"
+emotion = "https://deepinfra.com/Qwen/Qwen3-TTS"
+timestamps = "https://deepinfra.com/Qwen/Qwen3-TTS"
+sampleRate = "https://deepinfra.com/Qwen/Qwen3-TTS"
+seed = "https://deepinfra.com/Qwen/Qwen3-TTS"
+pronunciation = "https://deepinfra.com/Qwen/Qwen3-TTS"
+multiSpeaker = "https://deepinfra.com/Qwen/Qwen3-TTS"
+streamInput = "https://deepinfra.com/Qwen/Qwen3-TTS"
+ssml = "https://deepinfra.com/Qwen/Qwen3-TTS"
+
+[features.voice]
+field = { path = "voice" }
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+
+[features.language]
+field = { path = "language" }
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+
+[features.instructions]
+field = { path = "instruct" }
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+
+[features.voiceCloning]
+note = "Add a recording at /v1/voices/add, then pass its voice_id as voice."
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+
+[features.stream]
+supported = true
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+
+[features.outputFormat]
+values = ["wav", "mp3", "flac", "pcm"]
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"

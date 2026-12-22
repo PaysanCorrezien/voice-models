@@ -13,3 +13,42 @@ synced = ["model", "released", "openWeights", "price"]
 amount = 0.166
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/whisper"
+
+[undocumented]
+languages = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+keyterms = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+prompt = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+numSpeakers = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+diarizationThreshold = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+noVerbatim = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+tagAudioEvents = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+entityDetection = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+entityRedaction = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+entityRedactionMode = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+useMultiChannel = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+numbersFormat = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+codeSwitching = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+confidence = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+interimResults = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+turnDetection = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+
+[features.language]
+field = { path = "language" }
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+
+[features.diarize]
+field = { path = "diarise_audio" }
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+
+[features.timestampGranularities]
+values = ["segment", "word"]
+field = { path = "timestamp" }
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+
+[features.languageDetection]
+field = { path = "language", whenTrue = "None" }
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+
+[features.translation]
+field = { path = "task", whenTrue = "translate" }
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"

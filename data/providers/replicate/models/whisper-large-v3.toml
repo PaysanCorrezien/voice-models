@@ -13,3 +13,40 @@ synced = ["model", "released", "openWeights", "price"]
 amount = 0.182
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/whisper"
+
+[undocumented]
+languages = "https://replicate.com/openai/whisper/llms.txt"
+keyterms = "https://replicate.com/openai/whisper/llms.txt"
+diarize = "https://replicate.com/openai/whisper/llms.txt"
+numSpeakers = "https://replicate.com/openai/whisper/llms.txt"
+diarizationThreshold = "https://replicate.com/openai/whisper/llms.txt"
+noVerbatim = "https://replicate.com/openai/whisper/llms.txt"
+tagAudioEvents = "https://replicate.com/openai/whisper/llms.txt"
+entityDetection = "https://replicate.com/openai/whisper/llms.txt"
+entityRedaction = "https://replicate.com/openai/whisper/llms.txt"
+entityRedactionMode = "https://replicate.com/openai/whisper/llms.txt"
+useMultiChannel = "https://replicate.com/openai/whisper/llms.txt"
+numbersFormat = "https://replicate.com/openai/whisper/llms.txt"
+codeSwitching = "https://replicate.com/openai/whisper/llms.txt"
+interimResults = "https://replicate.com/openai/whisper/llms.txt"
+turnDetection = "https://replicate.com/openai/whisper/llms.txt"
+
+[features.language]
+field = { path = "language" }
+source = "https://replicate.com/openai/whisper/llms.txt"
+
+[features.prompt]
+field = { path = "initial_prompt" }
+source = "https://replicate.com/openai/whisper/llms.txt"
+
+[features.timestampGranularities]
+values = ["segment"]
+source = "https://replicate.com/openai/whisper"
+
+[features.languageDetection]
+field = { path = "language", whenTrue = "auto" }
+source = "https://replicate.com/openai/whisper/llms.txt"
+
+[features.translation]
+field = { path = "translate" }
+source = "https://replicate.com/openai/whisper/llms.txt"

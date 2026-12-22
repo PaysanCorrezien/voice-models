@@ -6,12 +6,28 @@ description = "Inworld speech to text model."
 checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/inworld"
 openWeights = false
-synced = ["model", "openWeights", "price"]
+synced = ["model", "openWeights"]
 
 [price]
-amount = 0.15
+amount = 0.1
 unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/inworld"
+source = "https://inworld.ai/pricing"
+
+[languages]
+count = 30
+source = "https://docs.inworld.ai/stt/languages"
+
+[undocumented]
+numSpeakers = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+diarizationThreshold = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+noVerbatim = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+tagAudioEvents = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+entityDetection = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+entityRedaction = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+entityRedactionMode = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+useMultiChannel = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+numbersFormat = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+translation = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
 
 [features.language]
 source = "https://docs.inworld.ai/stt/best-practices.md"
@@ -20,3 +36,39 @@ field = { path = "transcribeConfig.language" }
 [features.keyterms]
 source = "https://docs.inworld.ai/stt/best-practices.md"
 field = { path = "transcribeConfig.prompts", as = "list" }
+
+[features.languages]
+supported = false
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+
+[features.prompt]
+supported = false
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+
+[features.languageDetection]
+field = { path = "transcribeConfig.language", whenUnset = {  } }
+source = "https://docs.inworld.ai/stt/languages"
+
+[features.codeSwitching]
+source = "https://docs.inworld.ai/stt/languages"
+
+[features.confidence]
+supported = false
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+
+[features.diarize]
+field = { path = "transcribeConfig.enableSpeakerDiarization" }
+source = "https://docs.inworld.ai/stt/speaker-diarization"
+
+[features.timestampGranularities]
+field = { path = "transcribeConfig.includeWordTimestamps", whenTrue = true }
+values = ["word"]
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+
+[features.interimResults]
+always = true
+source = "https://docs.inworld.ai/stt/turn-detection"
+
+[features.turnDetection]
+always = true
+source = "https://docs.inworld.ai/stt/turn-detection"

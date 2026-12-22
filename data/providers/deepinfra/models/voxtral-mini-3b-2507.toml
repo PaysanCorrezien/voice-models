@@ -7,9 +7,57 @@ checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/mistral"
 released = "2025-07-15"
 openWeights = true
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
-amount = 0.06
-unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/mistral"
+amount = 0.001
+unit = "minute"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+
+[languages]
+count = 8
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+
+[undocumented]
+languages = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+numSpeakers = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+diarizationThreshold = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+tagAudioEvents = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+entityDetection = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+entityRedaction = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+entityRedactionMode = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+useMultiChannel = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+codeSwitching = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+confidence = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+keyterms = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+diarize = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+noVerbatim = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+numbersFormat = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+
+[features.language]
+field = { path = "language" }
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+
+[features.prompt]
+field = { path = "initial_prompt" }
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+
+[features.timestampGranularities]
+values = ["segment", "word"]
+field = { path = "chunk_level" }
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+
+[features.languageDetection]
+field = { path = "language", whenUnset = {  } }
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+
+[features.translation]
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+
+[features.interimResults]
+supported = false
+source = "https://docs.deepinfra.com/apis/realtime-transcription"
+
+[features.turnDetection]
+supported = false
+source = "https://docs.deepinfra.com/apis/realtime-transcription"

@@ -13,3 +13,50 @@ synced = ["model", "released", "openWeights", "price"]
 amount = 0.635
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/whisper"
+
+[undocumented]
+languages = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+keyterms = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+diarizationThreshold = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+noVerbatim = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+tagAudioEvents = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+entityDetection = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+entityRedaction = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+entityRedactionMode = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+useMultiChannel = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+numbersFormat = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+codeSwitching = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+confidence = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+interimResults = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+turnDetection = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+
+[features.language]
+field = { path = "language" }
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+
+[features.prompt]
+field = { path = "initial_prompt" }
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+
+[features.diarize]
+field = { path = "diarization" }
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+
+[features.numSpeakers]
+field = { path = "min_speakers" }
+note = "max_speakers sets the upper bound."
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+
+[features.timestampGranularities]
+values = ["segment", "word"]
+field = { path = "align_output" }
+note = "align_output adds word timings; segments always have them."
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+
+[features.languageDetection]
+field = { path = "language", whenTrue = "None" }
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+
+[features.translation]
+field = { path = "task", whenTrue = "translate" }
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"

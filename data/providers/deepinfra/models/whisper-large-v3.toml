@@ -7,9 +7,54 @@ checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/whisper"
 released = "2023-11-06"
 openWeights = true
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
-amount = 0.027
-unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/whisper"
+amount = 0.00045
+unit = "minute"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+
+[undocumented]
+languages = "https://deepinfra.com/openai/whisper-large-v3"
+numSpeakers = "https://deepinfra.com/openai/whisper-large-v3"
+diarizationThreshold = "https://deepinfra.com/openai/whisper-large-v3"
+tagAudioEvents = "https://deepinfra.com/openai/whisper-large-v3"
+entityDetection = "https://deepinfra.com/openai/whisper-large-v3"
+entityRedaction = "https://deepinfra.com/openai/whisper-large-v3"
+entityRedactionMode = "https://deepinfra.com/openai/whisper-large-v3"
+useMultiChannel = "https://deepinfra.com/openai/whisper-large-v3"
+codeSwitching = "https://deepinfra.com/openai/whisper-large-v3"
+confidence = "https://deepinfra.com/openai/whisper-large-v3"
+keyterms = "https://deepinfra.com/openai/whisper-large-v3"
+diarize = "https://deepinfra.com/openai/whisper-large-v3"
+noVerbatim = "https://deepinfra.com/openai/whisper-large-v3"
+numbersFormat = "https://deepinfra.com/openai/whisper-large-v3"
+
+[features.language]
+field = { path = "language" }
+source = "https://deepinfra.com/openai/whisper-large-v3"
+
+[features.prompt]
+field = { path = "initial_prompt" }
+source = "https://deepinfra.com/openai/whisper-large-v3"
+
+[features.timestampGranularities]
+values = ["segment", "word"]
+field = { path = "chunk_level" }
+source = "https://deepinfra.com/openai/whisper-large-v3"
+
+[features.languageDetection]
+field = { path = "language", whenUnset = {  } }
+source = "https://deepinfra.com/openai/whisper-large-v3"
+
+[features.translation]
+note = "Set task to translate, or use the audio/translations endpoint."
+source = "https://deepinfra.com/openai/whisper-large-v3"
+
+[features.interimResults]
+supported = false
+source = "https://docs.deepinfra.com/apis/realtime-transcription"
+
+[features.turnDetection]
+supported = false
+source = "https://docs.deepinfra.com/apis/realtime-transcription"

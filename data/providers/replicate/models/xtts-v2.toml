@@ -13,3 +13,30 @@ synced = ["model", "released", "openWeights", "price"]
 amount = 40.44
 unit = "million_characters"
 source = "artificial-analysis-tts"
+
+[languages]
+count = 13
+source = "https://replicate.com/lucataco/xtts-v2"
+
+[undocumented]
+speed = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+instructions = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+emotion = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+timestamps = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+stream = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+outputFormat = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+sampleRate = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+seed = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+pronunciation = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+voiceDesign = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+multiSpeaker = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+streamInput = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+ssml = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+
+[features.language]
+field = { path = "language" }
+source = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+
+[features.voiceCloning]
+field = { path = "speaker" }
+source = "https://replicate.com/lucataco/xtts-v2/llms.txt"

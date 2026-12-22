@@ -1,0 +1,721 @@
+provider = "deepinfra"
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "price"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+quote = "$0.99 / 1M characters"
+value = { amount = 0.99, unit = "million_characters", source = "https://deepinfra.com/hexgrad/Kokoro-82M" }
+replaces = true
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "price"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+quote = "$20.00 / 1M characters"
+value = { amount = 20, unit = "million_characters", source = "https://deepinfra.com/Qwen/Qwen3-TTS" }
+replaces = true
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "price"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+quote = "$0.00100 / minute"
+value = { amount = 0.001, unit = "minute", source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507" }
+replaces = true
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "price"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+quote = "$0.00300 / minute"
+value = { amount = 0.003, unit = "minute", source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507" }
+replaces = true
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "price"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+quote = "$0.00045 / minute"
+value = { amount = 0.00045, unit = "minute", source = "https://deepinfra.com/openai/whisper-large-v3" }
+replaces = true
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "voice"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+quote = "Select the desired voice for the speech output. You can select multiple to combine and mix voices."
+value = { field = { path = "voice" } }
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "speed"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+quote = "Speed of the speech (Default: empty, 0.25 ≤ speed ≤ 4)"
+value = { field = { path = "speed" }, limits = { speed = 4 } }
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "timestamps"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+quote = "Whether to return timestamps"
+value = { field = { path = "return_timestamps" } }
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "stream"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+quote = "Whether to stream the output"
+value = { field = { path = "stream" } }
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "sampleRate"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+quote = "Sample rate for the output audio. (Default: empty)"
+value = { field = { path = "sample_rate" } }
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "outputFormat"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+quote = "Select the desired format for the speech output. Supported formats include mp3, opus, flac, wav, and pcm."
+value = { field = { path = "output_format" }, values = ["mp3", "opus", "flac", "wav", "pcm"] }
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "language"
+source = "https://docs.deepinfra.com/api-reference/text-to-speech/text-to-speech"
+quote = "\"language_code\": \"<string>\""
+value = { field = { path = "language_code" } }
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "languageCount"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+quote = "Qwen3-TTS is an advanced text-to-speech model by Alibaba&#x27;s Qwen team, delivering stable, expressive, and low-latency speech generation across 10 languages."
+value = { count = 10 }
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "voice"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+quote = "Preset voice name (Vivian, Serena, etc.) or a voice_id from /v1/voices/add for voice cloning."
+value = { field = { path = "voice" } }
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "language"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+quote = "Select the desired language for the speech output. Use Auto for auto-detection."
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "instructions"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+quote = "Natural language instruction for tone/emotion control (e.g. \"angry tone\", \"whispering\", \"speak slowly\"). (Default: empty)"
+value = { field = { path = "instruct" } }
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "voiceCloning"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+quote = "Preset voice name (Vivian, Serena, etc.) or a voice_id from /v1/voices/add for voice cloning."
+value = { note = "Add a recording at /v1/voices/add, then pass its voice_id as voice." }
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "stream"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+quote = "Streaming support — real-time PCM streaming with ~97ms first-byte latency"
+value = { supported = true }
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "outputFormat"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+quote = "Multiple output formats — WAV, MP3, FLAC, PCM"
+value = { values = ["wav", "mp3", "flac", "pcm"] }
+
+[[claims]]
+models = ["voxtral-mini-3b-2507", "voxtral-small-24b-2507"]
+field = "languageCount"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+quote = "Natively multilingual : Automatic language detection and state-of-the-art performance in the world’s most widely used languages (English, Spanish, French, Portuguese, Hindi, German, Dutch, Italian)"
+value = { count = 8 }
+
+[[claims]]
+models = ["voxtral-mini-3b-2507", "voxtral-small-24b-2507"]
+field = "language"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+quote = "language that the audio is in; uses detected language if None; use two-letter language code (ISO 639-1) (e.g. en, de, ja)"
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["voxtral-mini-3b-2507", "voxtral-small-24b-2507"]
+field = "prompt"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+quote = "optional text to provide as a prompt for the first window.. (Default: empty)"
+value = { field = { path = "initial_prompt" } }
+
+[[claims]]
+models = ["voxtral-mini-3b-2507", "voxtral-small-24b-2507"]
+field = "timestampGranularities"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+quote = "chunk level, either &#x27;segment&#x27; or &#x27;word&#x27;"
+value = { values = ["segment", "word"], field = { path = "chunk_level" } }
+
+[[claims]]
+models = ["voxtral-mini-3b-2507", "voxtral-small-24b-2507"]
+field = "languageDetection"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+quote = "language that the audio is in; uses detected language if None; use two-letter language code (ISO 639-1) (e.g. en, de, ja)"
+value = { field = { path = "language", whenUnset = {} } }
+
+[[claims]]
+models = ["voxtral-mini-3b-2507", "voxtral-small-24b-2507"]
+field = "translation"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+quote = "It excels at speech transcription, translation and audio understanding."
+value = {}
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "language"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+quote = "language that the audio is in; uses detected language if None; use two-letter language code (ISO 639-1) (e.g. en, de, ja)"
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "prompt"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+quote = "optional text to provide as a prompt for the first window.. (Default: empty)"
+value = { field = { path = "initial_prompt" } }
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "timestampGranularities"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+quote = "chunk level, either &#x27;segment&#x27; or &#x27;word&#x27;"
+value = { values = ["segment", "word"], field = { path = "chunk_level" } }
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "languageDetection"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+quote = "language that the audio is in; uses detected language if None; use two-letter language code (ISO 639-1) (e.g. en, de, ja)"
+value = { field = { path = "language", whenUnset = {} } }
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "translation"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+quote = "Whisper is a general-purpose speech recognition model. It is trained on a large dataset of diverse audio and is also a multi-task model that can perform multilingual speech recognition as well as speech translation and language identification."
+value = { note = "Set task to translate, or use the audio/translations endpoint." }
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "price"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+quote = "$0.00200 / minute"
+value = { amount = 0.002, unit = "minute", source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B" }
+replaces = true
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "languageCount"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+quote = "for offline transcription in 40 languages"
+value = { count = 40 }
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "language"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+quote = "for transcribe, the language of the audio; for translate, the target language (default en); two-letter ISO 639-1 code"
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "keyterms"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+quote = "context terms (names, vocabulary) added to the instruction"
+value = { field = { path = "initial_prompt" } }
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "prompt"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+quote = "instruction for the model, sent in place of the default transcription instruction (a readable transcript without fillers)"
+value = { field = { path = "instruction" } }
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "diarize"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+quote = "label every word and segment with a speaker (speaker_0, speaker_1, ...) that stays the same across the whole recording; transcribe only"
+value = { field = { path = "diarize" } }
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "timestampGranularities"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+quote = "chunk level, either &#x27;segment&#x27; or &#x27;word&#x27;"
+value = { values = ["segment", "word"], field = { path = "chunk_level" } }
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "noVerbatim"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+quote = "the default transcription instruction (a readable transcript without fillers)"
+value = { note = "On by default. Send your own instruction to keep the fillers." }
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "numbersFormat"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+quote = "Write all numbers with digits."
+value = { note = "Ask for it in instruction." }
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "translation"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+quote = "For a translation instruction set task=translate, since timestamps only fit a transcript."
+value = { field = { path = "task", whenTrue = "translate" } }
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "languages"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "numSpeakers"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "diarizationThreshold"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "tagAudioEvents"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "entityDetection"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "entityRedaction"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "entityRedactionMode"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "useMultiChannel"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "codeSwitching"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "confidence"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "languages"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "numSpeakers"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "diarizationThreshold"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "tagAudioEvents"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "entityDetection"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "entityRedaction"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "entityRedactionMode"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "useMultiChannel"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "codeSwitching"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "confidence"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "keyterms"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "diarize"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "noVerbatim"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "numbersFormat"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "languages"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "numSpeakers"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "diarizationThreshold"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "tagAudioEvents"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "entityDetection"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "entityRedaction"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "entityRedactionMode"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "useMultiChannel"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "codeSwitching"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "confidence"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "keyterms"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "diarize"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "noVerbatim"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "numbersFormat"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "languages"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "numSpeakers"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "diarizationThreshold"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "tagAudioEvents"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "entityDetection"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "entityRedaction"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "entityRedactionMode"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "useMultiChannel"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "codeSwitching"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "confidence"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "keyterms"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "diarize"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "noVerbatim"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "numbersFormat"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe", "whisper-large-v3", "voxtral-mini-3b-2507", "voxtral-small-24b-2507"]
+field = "interimResults"
+source = "https://docs.deepinfra.com/apis/realtime-transcription"
+quote = "Currently nvidia/Nemo3-ASR-Streaming is served over realtime sessions."
+value = { supported = false }
+
+[[claims]]
+models = ["nemotron-3.5-transcribe", "whisper-large-v3", "voxtral-mini-3b-2507", "voxtral-small-24b-2507"]
+field = "turnDetection"
+source = "https://docs.deepinfra.com/apis/realtime-transcription"
+quote = "Currently nvidia/Nemo3-ASR-Streaming is served over realtime sessions."
+value = { supported = false }
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "instructions"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "emotion"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "voiceCloning"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "seed"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "pronunciation"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "voiceDesign"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "multiSpeaker"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "streamInput"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "ssml"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "speed"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "emotion"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "timestamps"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "sampleRate"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "seed"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "pronunciation"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "multiSpeaker"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "streamInput"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "ssml"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+documented = false

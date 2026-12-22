@@ -7,9 +7,50 @@ checked = "2026-12-22"
 source = "artificial-analysis-tts"
 released = "2025-01-27"
 openWeights = true
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
-amount = 0.62
+amount = 0.99
 unit = "million_characters"
-source = "artificial-analysis-tts"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+
+[undocumented]
+instructions = "https://deepinfra.com/hexgrad/Kokoro-82M"
+emotion = "https://deepinfra.com/hexgrad/Kokoro-82M"
+voiceCloning = "https://deepinfra.com/hexgrad/Kokoro-82M"
+seed = "https://deepinfra.com/hexgrad/Kokoro-82M"
+pronunciation = "https://deepinfra.com/hexgrad/Kokoro-82M"
+voiceDesign = "https://deepinfra.com/hexgrad/Kokoro-82M"
+multiSpeaker = "https://deepinfra.com/hexgrad/Kokoro-82M"
+streamInput = "https://deepinfra.com/hexgrad/Kokoro-82M"
+ssml = "https://deepinfra.com/hexgrad/Kokoro-82M"
+
+[features.voice]
+field = { path = "voice" }
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+
+[features.speed]
+field = { path = "speed" }
+limits = { speed = 4 }
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+
+[features.timestamps]
+field = { path = "return_timestamps" }
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+
+[features.stream]
+field = { path = "stream" }
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+
+[features.sampleRate]
+field = { path = "sample_rate" }
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+
+[features.outputFormat]
+field = { path = "output_format" }
+values = ["mp3", "opus", "flac", "wav", "pcm"]
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+
+[features.language]
+field = { path = "language_code" }
+source = "https://docs.deepinfra.com/api-reference/text-to-speech/text-to-speech"

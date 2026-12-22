@@ -7,9 +7,66 @@ checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/nvidia"
 released = "2026-10-28"
 openWeights = true
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
-amount = 0.12
-unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/nvidia"
+amount = 0.002
+unit = "minute"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+
+[languages]
+count = 40
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+
+[undocumented]
+languages = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+numSpeakers = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+diarizationThreshold = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+tagAudioEvents = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+entityDetection = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+entityRedaction = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+entityRedactionMode = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+useMultiChannel = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+codeSwitching = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+confidence = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+
+[features.language]
+field = { path = "language" }
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+
+[features.keyterms]
+field = { path = "initial_prompt" }
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+
+[features.prompt]
+field = { path = "instruction" }
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+
+[features.diarize]
+field = { path = "diarize" }
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+
+[features.timestampGranularities]
+values = ["segment", "word"]
+field = { path = "chunk_level" }
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+
+[features.noVerbatim]
+note = "On by default. Send your own instruction to keep the fillers."
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+
+[features.numbersFormat]
+note = "Ask for it in instruction."
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+
+[features.translation]
+field = { path = "task", whenTrue = "translate" }
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+
+[features.interimResults]
+supported = false
+source = "https://docs.deepinfra.com/apis/realtime-transcription"
+
+[features.turnDetection]
+supported = false
+source = "https://docs.deepinfra.com/apis/realtime-transcription"

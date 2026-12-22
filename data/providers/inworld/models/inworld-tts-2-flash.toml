@@ -7,12 +7,19 @@ checked = "2026-12-22"
 source = "artificial-analysis-tts"
 released = "2026-08-25"
 openWeights = false
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
-amount = 10.42
+amount = 15
 unit = "million_characters"
-source = "artificial-analysis-tts"
+source = "https://inworld.ai/pricing"
+
+[languages]
+count = 470
+source = "https://docs.inworld.ai/tts/capabilities/multilingual"
+
+[undocumented]
+seed = "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech"
 
 [features.instructions]
 supported = false
@@ -46,3 +53,23 @@ source = "https://docs.inworld.ai/tts/instant-voice-cloning.md"
 
 [features.voiceDesign]
 source = "https://docs.inworld.ai/tts/voice-design.md"
+
+[features.speed]
+field = { path = "audioConfig.speakingRate" }
+source = "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech"
+
+[features.emotion]
+supported = false
+source = "https://docs.inworld.ai/release-notes/tts"
+
+[features.outputFormat]
+field = { path = "audioConfig.audioEncoding" }
+source = "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech"
+
+[features.sampleRate]
+field = { path = "audioConfig.sampleRateHertz" }
+source = "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech"
+
+[features.ssml]
+field = { syntax = "<break time=\"Xs\" />" }
+source = "https://docs.inworld.ai/tts/capabilities/pause-controls"

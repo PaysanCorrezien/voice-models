@@ -13,3 +13,27 @@ synced = ["model", "released", "openWeights", "price"]
 amount = 0.321
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/nvidia"
+
+[undocumented]
+language = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+languages = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+keyterms = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+numSpeakers = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+diarizationThreshold = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+noVerbatim = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+tagAudioEvents = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+entityDetection = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+entityRedaction = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+entityRedactionMode = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+useMultiChannel = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+numbersFormat = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+languageDetection = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+codeSwitching = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+translation = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+interimResults = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+turnDetection = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+
+[features.timestampGranularities]
+values = ["segment"]
+field = { path = "include_timestamps" }
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"

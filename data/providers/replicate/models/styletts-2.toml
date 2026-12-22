@@ -13,3 +13,25 @@ synced = ["model", "released", "openWeights", "price"]
 amount = 2.82
 unit = "million_characters"
 source = "artificial-analysis-tts"
+
+[undocumented]
+language = "https://replicate.com/adirik/styletts2/llms.txt"
+speed = "https://replicate.com/adirik/styletts2/llms.txt"
+instructions = "https://replicate.com/adirik/styletts2/llms.txt"
+timestamps = "https://replicate.com/adirik/styletts2/llms.txt"
+stream = "https://replicate.com/adirik/styletts2/llms.txt"
+sampleRate = "https://replicate.com/adirik/styletts2/llms.txt"
+seed = "https://replicate.com/adirik/styletts2/llms.txt"
+pronunciation = "https://replicate.com/adirik/styletts2/llms.txt"
+voiceDesign = "https://replicate.com/adirik/styletts2/llms.txt"
+multiSpeaker = "https://replicate.com/adirik/styletts2/llms.txt"
+streamInput = "https://replicate.com/adirik/styletts2/llms.txt"
+ssml = "https://replicate.com/adirik/styletts2/llms.txt"
+
+[features.voiceCloning]
+field = { path = "reference" }
+source = "https://replicate.com/adirik/styletts2/llms.txt"
+
+[features.outputFormat]
+values = ["mp3"]
+source = "https://replicate.com/adirik/styletts2"

@@ -1,0 +1,217 @@
+provider = "inworld"
+
+[[claims]]
+models = ["stt-1-realtime", "stt-1"]
+field = "price"
+source = "https://inworld.ai/pricing"
+quote = "STT 1 $0.10/hr"
+value = { amount = 0.1, unit = "hour" }
+replaces = true
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "languageCount"
+source = "https://docs.inworld.ai/stt/languages"
+quote = "The Inworld STT models (inworld/inworld-stt-1.5 and inworld/inworld-stt-1) support 30 languages for speech recognition."
+value = { count = 30 }
+
+[[claims]]
+models = ["inworld-stt-1.5"]
+field = "released"
+source = "https://docs.inworld.ai/release-notes/stt"
+quote = "December 17, 2026\nSTT-1.5\nLaunched inworld/inworld-stt-1.5, the latest Inworld STT model."
+value = "2026-12-17"
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "languages"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+quote = "language string\nLanguage hint in ISO 639 format (e.g., \"en\", \"ja\"). Biases the model toward the specified language during automatic language detection."
+value = { supported = false }
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "prompt"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+quote = "prompts string[]\nCustom vocabulary / key terms. An array of context strings (names, jargon, acronyms) that bias the model toward recognizing these terms."
+value = { supported = false }
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "numSpeakers"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "diarizationThreshold"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "noVerbatim"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "tagAudioEvents"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "entityDetection"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "entityRedaction"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "entityRedactionMode"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "useMultiChannel"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "numbersFormat"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "languageDetection"
+source = "https://docs.inworld.ai/stt/languages"
+quote = "The model detects the spoken language from the audio."
+value = { field = { path = "transcribeConfig.language", whenUnset = {} } }
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "codeSwitching"
+source = "https://docs.inworld.ai/stt/languages"
+quote = "You can switch languages during a conversation without changing the hint."
+value = {}
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "confidence"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+quote = "Recognition confidence score for this word, ranging from 0.0 to 1.0. Not currently populated: the synchronous and streaming endpoints return 0, and asynchronous results omit the field."
+value = { supported = false }
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "translation"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+documented = false
+
+[[claims]]
+models = ["stt-1"]
+field = "diarize"
+source = "https://docs.inworld.ai/stt/speaker-diarization"
+quote = "Diarization is available on the WebSocket streaming endpoint and on asynchronous transcription. Set both fields in transcribeConfig:"
+value = { field = { path = "transcribeConfig.enableSpeakerDiarization" } }
+
+[[claims]]
+models = ["stt-1"]
+field = "timestampGranularities"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+quote = "includeWordTimestamps boolean\nIf true, includes per-word timing information in the response."
+value = { field = { path = "transcribeConfig.includeWordTimestamps", whenTrue = true }, values = ["word"] }
+
+[[claims]]
+models = ["stt-1"]
+field = "interimResults"
+source = "https://docs.inworld.ai/stt/turn-detection"
+quote = "As you stream audio, the server returns interim (partial) transcription results."
+value = { always = true }
+
+[[claims]]
+models = ["stt-1"]
+field = "turnDetection"
+source = "https://docs.inworld.ai/stt/turn-detection"
+quote = "With Inworld STT streaming (inworld/inworld-stt-1.5 or inworld/inworld-stt-1), turn detection runs by default — no configuration required:"
+value = { always = true }
+
+[[claims]]
+models = ["inworld-tts-2-flash"]
+field = "price"
+source = "https://inworld.ai/pricing"
+quote = "Realtime TTS-2 Flash $15"
+value = { amount = 15, unit = "million_characters" }
+replaces = true
+
+[[claims]]
+models = ["inworld-tts-2"]
+field = "price"
+source = "https://inworld.ai/pricing"
+quote = "Realtime TTS-2 $20"
+value = { amount = 20, unit = "million_characters" }
+replaces = true
+
+[[claims]]
+models = ["inworld-tts-2-flash", "inworld-tts-2"]
+field = "languageCount"
+source = "https://docs.inworld.ai/tts/capabilities/multilingual"
+quote = "The Realtime TTS-2 models accept 623 language and locale codes (BCP-47) in the language field, covering 470 languages — from broad languages like es (Spanish) to regional locales like es-MX (Mexican Spanish)."
+value = { count = 470 }
+
+[[claims]]
+models = ["inworld-tts-2-flash"]
+field = "speed"
+source = "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech"
+quote = "speakingRate number Speaking rate/speed, in the range [0.5, 1.5]."
+value = { field = { path = "audioConfig.speakingRate" } }
+
+[[claims]]
+models = ["inworld-tts-2-flash"]
+field = "emotion"
+source = "https://docs.inworld.ai/release-notes/tts"
+quote = "Steering instructions and Professional Voice Cloning are supported on inworld-tts-2 only — use it when you need directed, contextually aware delivery. Non-verbal tags like [laugh] work on both models."
+value = { supported = false }
+
+[[claims]]
+models = ["inworld-tts-2"]
+field = "emotion"
+source = "https://docs.inworld.ai/tts/best-practices/prompting-for-tts-2"
+quote = "These let the LLM direct the speech&#x27;s emotion, pacing, volume, and vocal style."
+value = { field = { syntax = "[tag] text" } }
+
+[[claims]]
+models = ["inworld-tts-2-flash"]
+field = "outputFormat"
+source = "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech"
+quote = "The desired output format of the synthesized audio. Defaults to MP3 ."
+value = { field = { path = "audioConfig.audioEncoding" } }
+
+[[claims]]
+models = ["inworld-tts-2-flash", "inworld-tts-2"]
+field = "sampleRate"
+source = "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech"
+quote = "sampleRateHertz integer\nThe synthesis sample rate (in hertz) for this audio. Accepts values within the range [8000, 48000]."
+value = { field = { path = "audioConfig.sampleRateHertz" } }
+
+[[claims]]
+models = ["inworld-tts-2-flash", "inworld-tts-2"]
+field = "seed"
+source = "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech"
+documented = false
+
+[[claims]]
+models = ["inworld-tts-2-flash", "inworld-tts-2"]
+field = "ssml"
+source = "https://docs.inworld.ai/tts/capabilities/pause-controls"
+quote = "The TTS API and Inworld Portal support SSML <break time=\"1s\" /> in text input for streaming, non-streaming, and WebSocket requests, in all languages."
+value = { field = { syntax = "<break time=\"Xs\" />" } }

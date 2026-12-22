@@ -13,3 +13,32 @@ synced = ["model", "released", "openWeights", "price"]
 amount = 8.33
 unit = "million_characters"
 source = "artificial-analysis-tts"
+
+[languages]
+count = 6
+source = "https://replicate.com/chenxwh/openvoice"
+
+[undocumented]
+instructions = "https://replicate.com/chenxwh/openvoice/llms.txt"
+timestamps = "https://replicate.com/chenxwh/openvoice/llms.txt"
+stream = "https://replicate.com/chenxwh/openvoice/llms.txt"
+outputFormat = "https://replicate.com/chenxwh/openvoice/llms.txt"
+sampleRate = "https://replicate.com/chenxwh/openvoice/llms.txt"
+seed = "https://replicate.com/chenxwh/openvoice/llms.txt"
+pronunciation = "https://replicate.com/chenxwh/openvoice/llms.txt"
+voiceDesign = "https://replicate.com/chenxwh/openvoice/llms.txt"
+multiSpeaker = "https://replicate.com/chenxwh/openvoice/llms.txt"
+streamInput = "https://replicate.com/chenxwh/openvoice/llms.txt"
+ssml = "https://replicate.com/chenxwh/openvoice/llms.txt"
+
+[features.language]
+field = { path = "language" }
+source = "https://replicate.com/chenxwh/openvoice/llms.txt"
+
+[features.speed]
+field = { path = "speed" }
+source = "https://replicate.com/chenxwh/openvoice/llms.txt"
+
+[features.voiceCloning]
+field = { path = "audio" }
+source = "https://replicate.com/chenxwh/openvoice/llms.txt"
