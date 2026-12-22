@@ -61,3 +61,7 @@ source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
 [features.interimResults]
 always = true
 source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+
+[features.languages]
+supported = false
+source = "https://docs.cartesia.ai/use-the-api/stt/languages"

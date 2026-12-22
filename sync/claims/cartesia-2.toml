@@ -1,0 +1,15 @@
+provider = "cartesia"
+
+[[claims]]
+models = ["ink-2"]
+field = "languages"
+source = "https://docs.cartesia.ai/use-the-api/stt/languages"
+quote = "ink-2 doesn’t take hints. It returns an error event if you pass them."
+value = { supported = false }
+
+[[claims]]
+models = ["ink-whisper"]
+field = "languages"
+source = "https://docs.cartesia.ai/use-the-api/stt/languages"
+quote = "Language hints and detected languages are available on ink-preview only."
+value = { supported = false }

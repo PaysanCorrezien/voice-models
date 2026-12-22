@@ -48,3 +48,7 @@ note = "Always returned on the live endpoint."
 [features.keyterms]
 supported = false
 source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+
+[features.languages]
+supported = false
+source = "https://docs.cartesia.ai/use-the-api/stt/languages"
