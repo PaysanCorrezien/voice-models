@@ -8,19 +8,24 @@ source = "artificial-analysis-tts"
 released = "2026-06-04"
 openWeights = true
 weights = "https://huggingface.co/bosonai/higgs-tts-3-4b"
-synced = ["model", "released", "openWeights", "weights", "languages", "price"]
+synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
 count = 100
 source = "https://huggingface.co/bosonai/higgs-tts-3-4b"
 
 [price]
-amount = 15
+amount = 14
 unit = "million_characters"
-source = "artificial-analysis-tts"
+source = "https://docs.boson.ai/pricing"
 
 [undocumented]
 onDevice = "https://huggingface.co/bosonai/higgs-tts-3-4b"
+instructions = "https://docs.boson.ai/api-reference/audio/create-a-speech.md"
+seed = "https://docs.boson.ai/api-reference/audio/create-a-speech.md"
+voiceDesign = "https://docs.boson.ai/api-reference/audio/create-a-speech.md"
+multiSpeaker = "https://docs.boson.ai/api-reference/audio/create-a-speech.md"
+ssml = "https://docs.boson.ai/api-reference/audio/create-a-speech.md"
 
 [features.voice]
 source = "https://docs.boson.ai/api-reference/tts/speech-live.md"
@@ -38,3 +43,32 @@ source = "https://docs.boson.ai/models/higgs-tts/overview.md"
 
 [features.stream]
 source = "https://docs.boson.ai/models/higgs-tts/overview.md"
+
+[features.language]
+supported = true
+field = { path = "language" }
+source = "https://docs.boson.ai/models/higgs-tts/languages"
+
+[features.speed]
+supported = true
+field = { syntax = "<|prosody:speed_fast|>" }
+source = "https://docs.boson.ai/models/higgs-tts/tags"
+
+[features.timestamps]
+supported = true
+field = { path = "timestamps" }
+source = "https://docs.boson.ai/models/higgs-tts/overview"
+
+[features.sampleRate]
+supported = true
+field = { path = "sample_rate" }
+source = "https://docs.boson.ai/api-reference/audio/create-a-speech.md"
+
+[features.pronunciation]
+supported = true
+field = { path = "pronunciation_dictionary" }
+source = "https://docs.boson.ai/models/higgs-tts/overview"
+
+[features.streamInput]
+supported = true
+source = "https://docs.boson.ai/models/higgs-tts/streaming"

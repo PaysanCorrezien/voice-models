@@ -1,0 +1,91 @@
+provider = "zoom"
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro", "zoom-scribe-v2.1-pro-live"]
+field = "languageCount"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
+quote = "| `zoom-scribe-en-pro`       | English"
+value = { count = 1, codes = ["en"] }
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro", "zoom-scribe-v2.1-pro-live"]
+field = "languages"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
+quote = "| `zoom-scribe-en-pro`       | English"
+value = { supported = false }
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro", "zoom-scribe-v2.1-pro-live"]
+field = "languageDetection"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
+quote = "| `zoom-scribe-en-pro`       | English"
+value = { supported = false }
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro", "zoom-scribe-v2.1-pro-live"]
+field = "codeSwitching"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
+quote = "| `zoom-scribe-en-pro`       | English"
+value = { supported = false }
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro", "zoom-scribe-v2.1-pro-live"]
+field = "keyterms"
+source = "https://developers.zoom.us/docs/ai-services/scribe/custom-vocabulary.md"
+quote = "Include up to 100 phrases in `config.vocabulary.phrases`."
+value = { field = { path = "config.vocabulary.phrases" }, limits = { maxItems = 100 } }
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro", "zoom-scribe-v2.1-pro-live"]
+field = "diarize"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
+quote = "Identifies speakers. When `false`, `speaker` is an empty string."
+value = { field = { path = "config.diarization" } }
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "timestampGranularities"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
+quote = "Includes word-level start and end offsets."
+value = { field = { path = "config.word_time_offsets" }, values = ["word", "segment"] }
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "useMultiChannel"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
+quote = "Processes stereo channels independently."
+value = { field = { path = "config.channel_separation" } }
+
+[[claims]]
+models = ["zoom-scribe-v2.1-pro-live"]
+field = "interimResults"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
+quote = "Enables Captions: partial transcription results before a transcript item is completed."
+value = { field = { path = "config.interim_results" }, note = "In preview." }
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "turnDetection"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
+quote = "Use `auto` to split audio into segments at pauses in speech (voice activity detection)"
+value = { supported = false, note = "Splits recordings at pauses, but there is no turn detection." }
+
+[[claims]]
+models = ["zoom-scribe-v2.1-pro-live", "zoom-scribe-live"]
+field = "turnDetection"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+quote = "`input_audio_buffer.speech_stopped`"
+value = { always = true }
+
+[[claims]]
+models = ["zoom-scribe-live"]
+field = "languageCount"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
+quote = "| `zoom-scribe-multilingual` | Ten languages"
+value = { count = 10, codes = ["en", "ar", "zh", "fr", "de", "it", "ja", "ko", "pt", "es"] }
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro", "zoom-scribe-v2.1-pro-live", "zoom-scribe-live"]
+field = "noVerbatim"
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
+documented = false

@@ -15,6 +15,12 @@ unit = "minute"
 estimated = true
 source = "https://docs.boson.ai/pricing.md"
 
+[undocumented]
+sip = "https://docs.boson.ai/api-reference/realtime/overview"
+languageCount = "https://docs.boson.ai/models/higgs-realtime/overview.md"
+translation = "https://docs.boson.ai/api-reference/realtime/client-events"
+sessionResume = "https://docs.boson.ai/models/higgs-realtime/guides/connections-and-sessions"
+
 [features.fullDuplex]
 source = "https://docs.boson.ai/models/higgs-realtime/overview.md"
 always = true
@@ -46,3 +52,20 @@ source = "https://docs.boson.ai/models/higgs-realtime/guides/reasoning.md"
 
 [features.imageInput]
 source = "https://docs.boson.ai/api-reference/realtime/client-events.md"
+
+[features.voice]
+field = { path = "audio.output.voice" }
+source = "https://docs.boson.ai/models/higgs-realtime/guides/audio-and-voices.md"
+
+[features.instructions]
+field = { path = "instructions" }
+source = "https://docs.boson.ai/models/higgs-realtime/guides/audio-and-voices.md"
+
+[features.language]
+field = { syntax = "audio.input.transcription.language" }
+note = "Only for the input transcript."
+source = "https://docs.boson.ai/api-reference/realtime/client-events.md"
+
+[features.voiceCloning]
+supported = true
+source = "https://docs.boson.ai/models/higgs-realtime/overview"

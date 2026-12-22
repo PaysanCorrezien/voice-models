@@ -5,12 +5,32 @@ status = "ga"
 description = "AssemblyAI speech to text model."
 checked = "2026-12-22"
 source = "https://openrouter.ai/assemblyai/universal-3-6-pro"
-synced = ["model", "price"]
+synced = ["model"]
 
 [price]
 amount = 0.3
 unit = "hour"
-source = "https://openrouter.ai/assemblyai/universal-3-6-pro"
+official = "$0.30 /hr"
+note = "Sync API. Prompting adds $0.05 per hour."
+source = "https://www.assemblyai.com/pricing"
+
+[languages]
+count = 32
+source = "https://www.assemblyai.com/docs/sync-stt/getting-started/transcribe-a-short-audio-file"
+
+[undocumented]
+languageDetection = "https://www.assemblyai.com/docs/sync-stt/language-selection"
+diarize = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+numSpeakers = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+diarizationThreshold = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+noVerbatim = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+tagAudioEvents = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+entityDetection = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+entityRedaction = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+entityRedactionMode = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+useMultiChannel = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+numbersFormat = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+translation = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
 
 [features.language]
 source = "https://www.assemblyai.com/docs/llms-full/sync-stt-1.txt"
@@ -30,3 +50,21 @@ values = ["word"]
 [features.confidence]
 source = "https://www.assemblyai.com/docs/llms-full/sync-stt-1.txt"
 always = true
+
+[features.languages]
+supported = true
+field = { path = "language_codes" }
+source = "https://www.assemblyai.com/docs/sync-stt/language-selection"
+
+[features.codeSwitching]
+supported = true
+field = { path = "language_codes" }
+source = "https://www.assemblyai.com/docs/sync-stt/language-selection"
+
+[features.interimResults]
+supported = false
+source = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+
+[features.turnDetection]
+supported = false
+source = "https://www.assemblyai.com/docs/sync-stt/getting-started/transcribe-a-short-audio-file"

@@ -1,0 +1,115 @@
+provider = "assemblyai"
+
+[[claims]]
+models = ["universal-3-6-pro"]
+field = "price"
+source = "https://www.assemblyai.com/pricing"
+quote = "Flagship transcription accuracy delivered in a single call."
+value = { amount = 0.3, unit = "hour", official = "$0.30 /hr", note = "Sync API. Prompting adds $0.05 per hour." }
+
+[[claims]]
+models = ["universal-3-6-pro"]
+field = "languageDetection"
+source = "https://www.assemblyai.com/docs/sync-stt/language-selection"
+documented = false
+
+[[claims]]
+models = ["universal-3-6-pro"]
+field = "languageCount"
+source = "https://www.assemblyai.com/docs/sync-stt/getting-started/transcribe-a-short-audio-file"
+quote = "It transcribes with state-of-the-art accuracy in 32 languages."
+value = { count = 32 }
+
+[[claims]]
+models = ["universal-3-6-pro"]
+field = "languages"
+source = "https://www.assemblyai.com/docs/sync-stt/language-selection"
+quote = "Supported languages"
+value = { supported = true, field = { path = "language_codes" } }
+
+[[claims]]
+models = ["universal-3-6-pro"]
+field = "diarize"
+source = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+documented = false
+
+[[claims]]
+models = ["universal-3-6-pro"]
+field = "numSpeakers"
+source = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+documented = false
+
+[[claims]]
+models = ["universal-3-6-pro"]
+field = "diarizationThreshold"
+source = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+documented = false
+
+[[claims]]
+models = ["universal-3-6-pro"]
+field = "noVerbatim"
+source = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+documented = false
+
+[[claims]]
+models = ["universal-3-6-pro"]
+field = "tagAudioEvents"
+source = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+documented = false
+
+[[claims]]
+models = ["universal-3-6-pro"]
+field = "entityDetection"
+source = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+documented = false
+
+[[claims]]
+models = ["universal-3-6-pro"]
+field = "entityRedaction"
+source = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+documented = false
+
+[[claims]]
+models = ["universal-3-6-pro"]
+field = "entityRedactionMode"
+source = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+documented = false
+
+[[claims]]
+models = ["universal-3-6-pro"]
+field = "useMultiChannel"
+source = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+documented = false
+
+[[claims]]
+models = ["universal-3-6-pro"]
+field = "numbersFormat"
+source = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+documented = false
+
+[[claims]]
+models = ["universal-3-6-pro"]
+field = "codeSwitching"
+source = "https://www.assemblyai.com/docs/sync-stt/language-selection"
+quote = "For multilingual or code-switching audio, pass an array of codes instead of a single code."
+value = { supported = true, field = { path = "language_codes" } }
+
+[[claims]]
+models = ["universal-3-6-pro"]
+field = "translation"
+source = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+documented = false
+
+[[claims]]
+models = ["universal-3-6-pro"]
+field = "interimResults"
+source = "https://www.assemblyai.com/docs/api-reference/sync-api/transcribe"
+quote = "No polling required."
+value = { supported = false }
+
+[[claims]]
+models = ["universal-3-6-pro"]
+field = "turnDetection"
+source = "https://www.assemblyai.com/docs/sync-stt/getting-started/transcribe-a-short-audio-file"
+quote = "Voice agent pipelines that handle turn detection externally and submit completed utterances for transcription."
+value = { supported = false }

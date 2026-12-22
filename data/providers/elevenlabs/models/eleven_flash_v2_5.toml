@@ -23,6 +23,7 @@ characters = 40000
 
 [undocumented]
 instructions = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+multiSpeaker = "https://elevenlabs.io/docs/overview/capabilities/text-to-speech"
 
 [features.voice]
 source = "tts-api"
@@ -68,3 +69,12 @@ source = "https://elevenlabs.io/docs/api-reference/text-to-speech"
 [features.ssml]
 note = "Break tags. Phoneme tags only on Flash v2 and Turbo v2 in English."
 source = "https://elevenlabs.io/text-to-speech"
+
+[features.emotion]
+supported = false
+note = "Follows the wording of the text; delivery notes are read aloud."
+source = "https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices"
+
+[features.voiceDesign]
+note = "Through the separate Voice Design model."
+source = "https://elevenlabs.io/docs/changelog"

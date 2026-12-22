@@ -1,0 +1,132 @@
+provider = "boson-ai"
+
+[[claims]]
+models = ["higgs-realtime"]
+field = "sip"
+source = "https://docs.boson.ai/api-reference/realtime/overview"
+documented = false
+
+[[claims]]
+models = ["higgs-realtime"]
+field = "languageCount"
+source = "https://docs.boson.ai/models/higgs-realtime/overview.md"
+documented = false
+
+[[claims]]
+models = ["higgs-realtime"]
+field = "voice"
+source = "https://docs.boson.ai/models/higgs-realtime/guides/audio-and-voices.md"
+quote = "Select the assistant's voice with `audio.output.voice`"
+value = { field = { path = "audio.output.voice" } }
+
+[[claims]]
+models = ["higgs-realtime"]
+field = "instructions"
+source = "https://docs.boson.ai/models/higgs-realtime/guides/audio-and-voices.md"
+quote = "To adjust delivery (pace, tone, energy), prompt the model via `instructions`"
+value = { field = { path = "instructions" } }
+
+[[claims]]
+models = ["higgs-realtime"]
+field = "language"
+source = "https://docs.boson.ai/api-reference/realtime/client-events.md"
+quote = "`language` is an optional ISO-639-1 hint."
+value = { field = { syntax = "audio.input.transcription.language" }, note = "Only for the input transcript." }
+
+[[claims]]
+models = ["higgs-realtime"]
+field = "voiceCloning"
+source = "https://docs.boson.ai/models/higgs-realtime/overview"
+quote = "or your own cloned voice"
+value = { supported = true }
+
+[[claims]]
+models = ["higgs-realtime"]
+field = "translation"
+source = "https://docs.boson.ai/api-reference/realtime/client-events"
+documented = false
+
+[[claims]]
+models = ["higgs-realtime"]
+field = "sessionResume"
+source = "https://docs.boson.ai/models/higgs-realtime/guides/connections-and-sessions"
+documented = false
+
+[[claims]]
+models = ["higgs-audio-v3-tts"]
+field = "price"
+source = "https://docs.boson.ai/pricing"
+quote = "Text input | $0.014 / 1K characters"
+value = { amount = 14, unit = "million_characters" }
+
+[[claims]]
+models = ["higgs-audio-v3-tts"]
+field = "language"
+source = "https://docs.boson.ai/models/higgs-tts/languages"
+quote = "The optional language field tells text normalization how to read out numbers, dates, currency, and abbreviations."
+value = { supported = true, field = { path = "language" } }
+
+[[claims]]
+models = ["higgs-audio-v3-tts"]
+field = "speed"
+source = "https://docs.boson.ai/models/higgs-tts/tags"
+quote = "prosody:… including speed, pause, pitch, and expressiveness."
+value = { supported = true, field = { syntax = "<|prosody:speed_fast|>" } }
+
+[[claims]]
+models = ["higgs-audio-v3-tts"]
+field = "instructions"
+source = "https://docs.boson.ai/api-reference/audio/create-a-speech.md"
+documented = false
+
+[[claims]]
+models = ["higgs-audio-v3-tts"]
+field = "timestamps"
+source = "https://docs.boson.ai/models/higgs-tts/overview"
+quote = "Timestamps — get the time each token is spoken, mapped back to your input, with the audio or as it streams."
+value = { supported = true, field = { path = "timestamps" } }
+
+[[claims]]
+models = ["higgs-audio-v3-tts"]
+field = "sampleRate"
+source = "https://docs.boson.ai/api-reference/audio/create-a-speech.md"
+quote = "Sample rate of the audio, in Hz."
+value = { supported = true, field = { path = "sample_rate" } }
+
+[[claims]]
+models = ["higgs-audio-v3-tts"]
+field = "seed"
+source = "https://docs.boson.ai/api-reference/audio/create-a-speech.md"
+documented = false
+
+[[claims]]
+models = ["higgs-audio-v3-tts"]
+field = "pronunciation"
+source = "https://docs.boson.ai/models/higgs-tts/overview"
+quote = "Use pronunciation_dictionary to set how specific words are spoken, such as brand names, people’s names, and acronyms."
+value = { supported = true, field = { path = "pronunciation_dictionary" } }
+
+[[claims]]
+models = ["higgs-audio-v3-tts"]
+field = "voiceDesign"
+source = "https://docs.boson.ai/api-reference/audio/create-a-speech.md"
+documented = false
+
+[[claims]]
+models = ["higgs-audio-v3-tts"]
+field = "multiSpeaker"
+source = "https://docs.boson.ai/api-reference/audio/create-a-speech.md"
+documented = false
+
+[[claims]]
+models = ["higgs-audio-v3-tts"]
+field = "streamInput"
+source = "https://docs.boson.ai/models/higgs-tts/streaming"
+quote = "The text arrives in pieces, such as an LLM reply in a voice agent or live captions."
+value = { supported = true }
+
+[[claims]]
+models = ["higgs-audio-v3-tts"]
+field = "ssml"
+source = "https://docs.boson.ai/api-reference/audio/create-a-speech.md"
+documented = false

@@ -13,6 +13,11 @@ amount = 0.4
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/zoom-scribe"
 
+[languages]
+count = 1
+codes = ["en"]
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
+
 [undocumented]
 prompt = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
 numSpeakers = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
@@ -24,6 +29,7 @@ entityRedactionMode = "https://developers.zoom.us/docs/ai-services/scribe/speech
 numbersFormat = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
 confidence = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
 translation = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+noVerbatim = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
 
 [features.language]
 field = { path = "config.language" }
@@ -36,3 +42,33 @@ source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuratio
 [features.useMultiChannel]
 supported = false
 source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+
+[features.languages]
+supported = false
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
+
+[features.languageDetection]
+supported = false
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
+
+[features.codeSwitching]
+supported = false
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
+
+[features.keyterms]
+field = { path = "config.vocabulary.phrases" }
+limits = { maxItems = 100 }
+source = "https://developers.zoom.us/docs/ai-services/scribe/custom-vocabulary.md"
+
+[features.diarize]
+field = { path = "config.diarization" }
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
+
+[features.interimResults]
+field = { path = "config.interim_results" }
+note = "In preview."
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
+
+[features.turnDetection]
+always = true
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"

@@ -1,0 +1,84 @@
+provider = "elevenlabs"
+
+[[claims]]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven_flash_v2_5", "eleven_multilingual_v2"]
+field = "emotion"
+source = "https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices"
+quote = "however the model will still speak out the emotional delivery guides"
+value = { supported = false, note = "Follows the wording of the text; delivery notes are read aloud." }
+
+[[claims]]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven_flash_v2_5", "eleven_multilingual_v2"]
+field = "voiceDesign"
+source = "https://elevenlabs.io/docs/changelog"
+quote = "also work with every other text to speech model"
+value = { note = "Through the separate Voice Design model." }
+
+[[claims]]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5"]
+field = "voiceCloning"
+source = "https://elevenlabs.io/docs/overview/capabilities/text-to-speech"
+quote = "Instant voice cloning for quick voice replication"
+value = {}
+
+[[claims]]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven_flash_v2_5", "eleven_multilingual_v2"]
+field = "multiSpeaker"
+source = "https://elevenlabs.io/docs/overview/capabilities/text-to-speech"
+documented = false
+
+[[claims]]
+models = ["eleven_v3", "eleven_v4"]
+field = "streamInput"
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech"
+documented = false
+
+[[claims]]
+models = ["eleven-realtime-v1-max", "eleven-realtime-v1-mini"]
+field = "sip"
+source = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+quote = "along with channels such as phone and web"
+value = { note = "Phone calls through ElevenAgents." }
+
+[[claims]]
+models = ["eleven-realtime-v1-mini"]
+field = "reasoning"
+source = "https://elevenlabs.io/docs/eleven-agents/customization/realtime-models"
+quote = "Reasoning effort agent.prompt.reasoning_effort"
+value = { supported = false, note = "Managed by ElevenLabs." }
+
+[[claims]]
+models = ["eleven-realtime-v1-max", "eleven-realtime-v1-mini"]
+field = "fullDuplex"
+source = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+documented = false
+
+[[claims]]
+models = ["eleven-realtime-v1-max", "eleven-realtime-v1-mini"]
+field = "voiceCloning"
+source = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+documented = false
+
+[[claims]]
+models = ["eleven-realtime-v1-max", "eleven-realtime-v1-mini"]
+field = "imageInput"
+source = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+documented = false
+
+[[claims]]
+models = ["eleven-realtime-v1-max", "eleven-realtime-v1-mini"]
+field = "translation"
+source = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+documented = false
+
+[[claims]]
+models = ["eleven-realtime-v1-max", "eleven-realtime-v1-mini"]
+field = "webrtc"
+source = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+documented = false
+
+[[claims]]
+models = ["eleven-realtime-v1-max", "eleven-realtime-v1-mini"]
+field = "sessionResume"
+source = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+documented = false

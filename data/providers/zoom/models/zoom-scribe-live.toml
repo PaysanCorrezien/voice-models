@@ -13,6 +13,11 @@ amount = 0.25
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/zoom-scribe"
 
+[languages]
+count = 10
+codes = ["en", "ar", "zh", "fr", "de", "it", "ja", "ko", "pt", "es"]
+source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
+
 [undocumented]
 prompt = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
 numSpeakers = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
@@ -24,6 +29,7 @@ entityRedactionMode = "https://developers.zoom.us/docs/ai-services/scribe/speech
 numbersFormat = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
 confidence = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
 translation = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
+noVerbatim = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
 
 [features.language]
 field = { path = "config.language" }
@@ -60,3 +66,7 @@ source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuratio
 [features.codeSwitching]
 note = "With the zoom-scribe-multilingual model."
 source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode/"
+
+[features.turnDetection]
+always = true
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"

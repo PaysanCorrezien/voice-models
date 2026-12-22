@@ -24,6 +24,7 @@ characters = 100000
 
 [undocumented]
 instructions = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+streamInput = "https://elevenlabs.io/docs/api-reference/text-to-speech"
 
 [features.voice]
 source = "tts-api"

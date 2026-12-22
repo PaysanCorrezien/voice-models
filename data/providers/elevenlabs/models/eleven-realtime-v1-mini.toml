@@ -19,6 +19,14 @@ count = 90
 atLeast = true
 source = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
 
+[undocumented]
+fullDuplex = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+voiceCloning = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+imageInput = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+translation = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+webrtc = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+sessionResume = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+
 [features.interruption]
 source = "https://elevenlabs.io/docs/overview/models.md"
 always = true
@@ -45,3 +53,12 @@ source = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
 
 [features.outputTranscript]
 source = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+
+[features.sip]
+note = "Phone calls through ElevenAgents."
+source = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+
+[features.reasoning]
+supported = false
+note = "Managed by ElevenLabs."
+source = "https://elevenlabs.io/docs/eleven-agents/customization/realtime-models"
