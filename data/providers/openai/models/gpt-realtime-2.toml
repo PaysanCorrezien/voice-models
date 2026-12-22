@@ -2,6 +2,7 @@ name = "GPT-Realtime-2"
 type = "s2s"
 modes = ["realtime"]
 status = "deprecated"
+shutdown = "2027-06-01"
 description = "OpenAI speech to speech model."
 checked = "2026-12-22"
 source = "artificial-analysis-s2s"

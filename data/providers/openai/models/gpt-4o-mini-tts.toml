@@ -18,6 +18,21 @@ note = "Assumes 1,250 audio tokens per minute of speech."
 [limits]
 inputTokens = 2000
 
+[languages]
+count = 57
+source = "https://developers.openai.com/api/docs/guides/text-to-speech"
+
+[undocumented]
+language = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+emotion = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+timestamps = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+sampleRate = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+seed = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+pronunciation = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+multiSpeaker = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+streamInput = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+ssml = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+
 [features.voice]
 source = "tts"
 example = "coral"
@@ -31,3 +46,15 @@ values = ["mp3", "opus", "aac", "flac", "wav", "pcm"]
 
 [features.instructions]
 source = "tts"
+
+[features.speed]
+field = { path = "speed" }
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+
+[features.voiceCloning]
+note = "Approved customers only. Send the voice as { id }."
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+
+[features.voiceDesign]
+supported = false
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"

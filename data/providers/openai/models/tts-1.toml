@@ -15,6 +15,21 @@ amount = 15
 unit = "million_characters"
 source = "pricing"
 
+[languages]
+count = 57
+source = "https://developers.openai.com/api/docs/guides/text-to-speech"
+
+[undocumented]
+language = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+emotion = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+timestamps = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+sampleRate = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+seed = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+pronunciation = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+multiSpeaker = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+streamInput = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+ssml = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+
 [features.voice]
 source = "tts"
 example = "coral"
@@ -28,3 +43,11 @@ values = ["mp3", "opus", "aac", "flac", "wav", "pcm"]
 
 [features.speed]
 source = "tts"
+
+[features.instructions]
+supported = false
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+
+[features.voiceDesign]
+supported = false
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
