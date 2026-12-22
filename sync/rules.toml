@@ -61,6 +61,8 @@ rhasspy = "piper"
 "Nova 2.0 Sonic" = "Nova 2 Sonic"
 
 [names.assemblyai]
+"Universal-3.5 Pro" = false
+"Universal 3.5 Pro" = false
 "Universal" = false
 "Universal-3.6 Pro Realtime - Min Latency" = "Universal-3.6 Pro Realtime"
 "Universal-3.6 Pro Realtime - Max Accuracy" = "Universal-3.6 Pro Realtime"
@@ -239,7 +241,7 @@ rhasspy = "piper"
 "Polly Standard" = "Amazon Polly Standard"
 
 [names.thinking-machines]
-"Inkling Interaction (Inkling 2)" = "Inkling 2 Interaction"
+"Inkling Interaction (Inkling 2)" = "Inkling Interaction"
 
 [names.together]
 "Whisper Large v3, together.ai" = "Whisper Large v3"
@@ -287,6 +289,10 @@ rhasspy = "piper"
 [names.nyralabs]
 "CrisperWhisper2.0_large" = "CrisperWhisper 2.0 Large"
 "CrisperWhisper2.0_turbo" = "CrisperWhisper 2.0 Turbo"
+
+[names.rime]
+"Mist V2" = false
+"Mist v2" = false
 
 [names.piper]
 "piper-voices" = "Piper"

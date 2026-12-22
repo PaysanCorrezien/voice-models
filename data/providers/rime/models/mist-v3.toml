@@ -1,0 +1,8 @@
+name = "Mist v3"
+type = "tts"
+modes = ["batch"]
+status = "ga"
+description = "Rime text to speech model."
+checked = "2026-12-23"
+source = "https://docs.rime.ai/docs/models"
+openWeights = false
