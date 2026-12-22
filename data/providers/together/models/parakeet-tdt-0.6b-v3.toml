@@ -7,9 +7,52 @@ checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/nvidia"
 released = "2025-08-14"
 openWeights = true
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
 amount = 0.09
 unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/nvidia"
+source = "https://docs.together.ai/docs/serverless/models"
+
+[undocumented]
+languageCount = "https://docs.together.ai/reference/audio-transcriptions"
+languages = "https://docs.together.ai/reference/audio-transcriptions"
+keyterms = "https://docs.together.ai/reference/audio-transcriptions"
+diarizationThreshold = "https://docs.together.ai/reference/audio-transcriptions"
+noVerbatim = "https://docs.together.ai/reference/audio-transcriptions"
+tagAudioEvents = "https://docs.together.ai/reference/audio-transcriptions"
+entityDetection = "https://docs.together.ai/reference/audio-transcriptions"
+entityRedaction = "https://docs.together.ai/reference/audio-transcriptions"
+entityRedactionMode = "https://docs.together.ai/reference/audio-transcriptions"
+useMultiChannel = "https://docs.together.ai/reference/audio-transcriptions"
+numbersFormat = "https://docs.together.ai/reference/audio-transcriptions"
+codeSwitching = "https://docs.together.ai/reference/audio-transcriptions"
+confidence = "https://docs.together.ai/reference/audio-transcriptions"
+translation = "https://docs.together.ai/reference/audio-transcriptions"
+interimResults = "https://docs.together.ai/reference/audio-transcriptions"
+turnDetection = "https://docs.together.ai/reference/audio-transcriptions"
+
+[features.language]
+field = { path = "language" }
+source = "https://docs.together.ai/reference/audio-transcriptions"
+
+[features.prompt]
+supported = false
+source = "https://docs.together.ai/reference/audio-transcriptions"
+
+[features.diarize]
+field = { path = "diarize" }
+source = "https://docs.together.ai/reference/audio-transcriptions"
+
+[features.numSpeakers]
+field = { path = "min_speakers" }
+source = "https://docs.together.ai/reference/audio-transcriptions"
+
+[features.timestampGranularities]
+field = { path = "timestamp_granularities" }
+values = ["segment", "word"]
+source = "https://docs.together.ai/reference/audio-transcriptions"
+
+[features.languageDetection]
+field = { path = "language", whenTrue = "auto" }
+source = "https://docs.together.ai/reference/audio-transcriptions"

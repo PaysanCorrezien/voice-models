@@ -7,3 +7,41 @@ checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/nvidia-nemotron-asr-streaming"
 openWeights = true
 synced = ["model", "openWeights"]
+
+[price]
+amount = 0.27
+unit = "hour"
+source = "https://docs.together.ai/docs/serverless/models"
+
+[undocumented]
+languageCount = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+language = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+languages = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+keyterms = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+prompt = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+diarize = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+numSpeakers = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+diarizationThreshold = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+timestampGranularities = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+noVerbatim = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+tagAudioEvents = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+entityDetection = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+entityRedaction = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+entityRedactionMode = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+useMultiChannel = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+numbersFormat = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+languageDetection = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+codeSwitching = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+translation = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+
+[features.interimResults]
+always = true
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+
+[features.turnDetection]
+field = { path = "turn_detection" }
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+
+[features.confidence]
+note = "Log probabilities, when the server sends them."
+source = "https://docs.together.ai/docs/inference/transcription/streaming"
