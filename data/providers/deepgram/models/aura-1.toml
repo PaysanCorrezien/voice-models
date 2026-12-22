@@ -30,3 +30,6 @@ source = "tts-features"
 
 [features.stream]
 source = "tts-features"
+
+[features.pronunciation]
+source = "https://developers.deepgram.com/docs/tts-voice-controls"

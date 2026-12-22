@@ -1,0 +1,305 @@
+provider = "google"
+
+[[claims]]
+models = ["gemini-2.5-flash-native-audio"]
+field = "price"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash-native-audio-preview-12-2025.md.txt"
+quote = "$3.00 (audio / video)"
+value = { amount = 3.0, unit = "million_tokens", outputAmount = 12.0 }
+
+[[claims]]
+models = ["gemini-3.1-flash-live-preview"]
+field = "price"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-live-preview.md.txt"
+quote = "$3.00 or $0.005/min (audio)"
+value = { amount = 0.005, unit = "minute", outputAmount = 0.018 }
+
+[[claims]]
+models = ["gemini-live-1"]
+field = "languageCount"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-live-1.md.txt"
+quote = "across more than 70 languages"
+value = { count = 70, atLeast = true }
+
+[[claims]]
+models = ["gemini-3.8-live-extended-thinking", "gemini-3.8-live"]
+field = "released"
+source = "https://ai.google.dev/gemini-api/docs/changelog.md.txt"
+quote = "September 15, 2026"
+value = "2026-09-15"
+
+[[claims]]
+models = ["gemini-4-live", "gemini-4-live-translate"]
+field = "released"
+source = "https://ai.google.dev/gemini-api/docs/changelog.md.txt"
+quote = "December 2, 2026"
+value = "2026-12-02"
+
+[[claims]]
+models = ["gemini-live-1"]
+field = "released"
+source = "https://ai.google.dev/gemini-api/docs/changelog.md.txt"
+quote = "December 16, 2026"
+value = "2026-12-16"
+
+[[claims]]
+models = ["gemini-live-duplex-1"]
+field = "released"
+source = "https://ai.google.dev/gemini-api/docs/changelog.md.txt"
+quote = "December 16, 2026"
+value = "2026-12-16"
+
+[[claims]]
+models = ["gemini-4-live-translate"]
+field = "language"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"
+quote = "Set `target_language_code`"
+value = { field = { path = "target_language_code" } }
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live", "gemini-transcribe-live-1"]
+field = "prompt"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live", "gemini-transcribe-live-1"]
+field = "numSpeakers"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live", "gemini-transcribe-live-1"]
+field = "diarizationThreshold"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live", "gemini-transcribe-live-1"]
+field = "tagAudioEvents"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live", "gemini-transcribe-live-1"]
+field = "entityDetection"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live", "gemini-transcribe-live-1"]
+field = "entityRedaction"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live", "gemini-transcribe-live-1"]
+field = "entityRedactionMode"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live", "gemini-transcribe-live-1"]
+field = "useMultiChannel"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live", "gemini-transcribe-live-1"]
+field = "confidence"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live", "gemini-transcribe-live-1"]
+field = "translation"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-flash-native-audio"]
+field = "sip"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash-native-audio-preview-12-2025.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.1-flash-live-preview"]
+field = "sip"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-live-preview.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-live-extended-thinking"]
+field = "sip"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-live-extended-thinking.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-live"]
+field = "sip"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-4-live-translate"]
+field = "sip"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-4-live-translate.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-4-live"]
+field = "sip"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-4-live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-live-1"]
+field = "sip"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-live-1.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-live-duplex-1"]
+field = "sip"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-live-duplex-1.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-flash-native-audio", "gemini-3.1-flash-live-preview", "gemini-3.8-live-extended-thinking", "gemini-3.8-live", "gemini-4-live", "gemini-live-1", "gemini-live-duplex-1"]
+field = "instructions"
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+quote = "`system_instruction`"
+value = { field = { path = "system_instruction" } }
+
+[[claims]]
+models = ["gemini-4-live-translate"]
+field = "instructions"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"
+quote = "You can pass `system_instruction` (`systemInstruction` in WebSockets) during session setup to guide how the model translates speech."
+value = { field = { path = "system_instruction" } }
+
+[[claims]]
+models = ["gemini-2.5-flash-native-audio", "gemini-3.1-flash-live-preview", "gemini-3.8-live-extended-thinking", "gemini-3.8-live"]
+field = "voiceCloning"
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+quote = "30 preset voices."
+value = { supported = false }
+
+[[claims]]
+models = ["gemini-4-live-translate"]
+field = "voiceCloning"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-4-live-translate.md.txt"
+quote = "(`POST /v1beta/voices`) are not supported."
+value = { supported = false, note = "The model mirrors each speaker's own voice by default; saved custom voices are not accepted." }
+
+[[claims]]
+models = ["gemini-2.5-flash-native-audio", "gemini-3.1-flash-live-preview", "gemini-3.8-live-extended-thinking"]
+field = "interruption"
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+quote = "When VAD detects an interruption, the ongoing generation is canceled"
+value = { always = true }
+
+[[claims]]
+models = ["gemini-2.5-flash-native-audio", "gemini-3.1-flash-live-preview", "gemini-3.8-live-extended-thinking", "gemini-3.8-live", "gemini-4-live"]
+field = "inputTranscript"
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+quote = "To enable transcription of the model's audio input, send"
+value = { field = { path = "input_audio_transcription" } }
+
+[[claims]]
+models = ["gemini-2.5-flash-native-audio", "gemini-3.1-flash-live-preview", "gemini-3.8-live-extended-thinking", "gemini-3.8-live", "gemini-4-live"]
+field = "outputTranscript"
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+quote = "To enable transcription of the model's audio output, send"
+value = { field = { path = "output_audio_transcription" } }
+
+[[claims]]
+models = ["gemini-4-live-translate"]
+field = "inputTranscript"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"
+quote = "input_audio_transcription=types.AudioTranscriptionConfig()"
+value = { field = { path = "input_audio_transcription" } }
+
+[[claims]]
+models = ["gemini-4-live-translate"]
+field = "outputTranscript"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"
+quote = "output_audio_transcription=types.AudioTranscriptionConfig()"
+value = { field = { path = "output_audio_transcription" } }
+
+[[claims]]
+models = ["gemini-3.1-flash-live-preview", "gemini-3.8-live-extended-thinking"]
+field = "imageInput"
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+quote = "The model's turn includes detected audio activity and all video frames."
+value = {}
+
+[[claims]]
+models = ["gemini-2.5-flash-native-audio"]
+field = "imageInput"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash-native-audio-preview-12-2025.md.txt"
+quote = "(audio / video)"
+value = {}
+
+[[claims]]
+models = ["gemini-4-live-translate"]
+field = "imageInput"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"
+quote = "Input is limited to audio to ensure strict real-time latency thresholds."
+value = { supported = false }
+
+[[claims]]
+models = ["gemini-4-live-translate"]
+field = "voice"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-4-live-translate.md.txt"
+quote = "You can instead select a preset voice from the extended voice library (over 2,000 preset voices) in `speechConfig`"
+value = { field = { path = "speechConfig" } }
+
+[[claims]]
+models = ["gemini-4-live-translate"]
+field = "tools"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"
+quote = "supports system instructions to guide translation, with no support for tools."
+value = { supported = false }
+
+[[claims]]
+models = ["gemini-4-live-translate"]
+field = "reasoning"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-4-live-translate.md.txt"
+quote = "[**Thinking**](/docs/thinking) not-supported"
+value = { supported = false }
+
+[[claims]]
+models = ["gemini-4-live-translate"]
+field = "webrtc"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-4-live-translate.md.txt"
+quote = "available through the [Live API](/docs/live-api) (`BidiGenerateContent` / `BidiGenerateContentConstrained` over WebSockets)"
+value = { supported = false }
+
+[[claims]]
+models = ["gemini-2.5-flash-native-audio", "gemini-3.1-flash-live-preview"]
+field = "fullDuplex"
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+quote = "`BidiGenerateContent` (WebSocket) only. Turn-based dialogue."
+value = { supported = false }
+
+[[claims]]
+models = ["gemini-3.8-live-extended-thinking"]
+field = "fullDuplex"
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+quote = "`BidiGenerateContent` (WebSocket) only. Turn-based dialogue with background reasoning."
+value = { supported = false }
+
+[[claims]]
+models = ["gemini-2.5-flash-native-audio", "gemini-3.1-flash-live-preview", "gemini-3.8-live-extended-thinking", "gemini-3.8-live", "gemini-4-live", "gemini-live-1"]
+field = "sessionResume"
+source = "https://ai.google.dev/gemini-api/docs/live-api/session-management.md.txt"
+quote = "On `BidiGenerateContent`, resumption handle tokens are valid for 2 hours after"
+value = { field = { path = "session_resumption" } }
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "numbersFormat"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+quote = "Automatically formats lists, bullet points, numbers, dates, and paragraph breaks."
+value = { note = "Applied in smart mode, not in verbatim mode." }

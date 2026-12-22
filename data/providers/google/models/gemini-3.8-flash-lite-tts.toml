@@ -21,6 +21,11 @@ estimated = true
 note = "Introductory price until the end of 2026."
 next = { from = "2027-01-01", amount = 1.08 }
 
+[undocumented]
+timestamps = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-lite-tts.md.txt"
+seed = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-lite-tts.md.txt"
+streamInput = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-lite-tts.md.txt"
+
 [features.voice]
 source = "speech"
 example = "Kore"
@@ -46,3 +51,10 @@ note = "WAV when unset."
 source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
 field = { path = "speech_config.speakers" }
 limits = { speakers = 2 }
+
+[features.emotion]
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-tts.md.txt"
+
+[features.sampleRate]
+field = { path = "response_format.sample_rate" }
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"

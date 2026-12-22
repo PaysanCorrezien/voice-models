@@ -13,3 +13,14 @@ synced = ["model", "released", "openWeights"]
 amount = 10
 unit = "million_characters"
 source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+
+[features.voice]
+field = { path = "input.voice" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+
+[features.language]
+field = { path = "input.language_type" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+
+[features.stream]
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"

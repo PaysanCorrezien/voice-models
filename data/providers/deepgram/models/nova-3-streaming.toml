@@ -51,3 +51,7 @@ source = "streaming"
 
 [features.numbersFormat]
 source = "streaming"
+
+[features.interimResults]
+field = { path = "interim_results" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"

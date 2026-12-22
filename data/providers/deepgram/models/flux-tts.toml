@@ -33,3 +33,14 @@ source = "tts-features"
 
 [features.stream]
 source = "flux-batch"
+
+[features.speed]
+field = { path = "speed" }
+source = "https://developers.deepgram.com/docs/flux-tts/client-messages"
+
+[features.pronunciation]
+source = "https://developers.deepgram.com/docs/flux-tts/feature-overview"
+
+[features.ssml]
+supported = false
+source = "https://developers.deepgram.com/docs/flux-tts/feature-overview"

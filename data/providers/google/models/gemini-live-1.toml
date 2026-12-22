@@ -7,6 +7,7 @@ checked = "2026-12-22"
 source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
+released = "2026-12-16"
 
 [price]
 amount = 0.005
@@ -14,6 +15,14 @@ outputAmount = 0.018
 unit = "minute"
 source = "https://aistudio.google.com/docs/models/gemini-live-1.md"
 estimated = true
+
+[languages]
+count = 70
+atLeast = true
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-live-1.md.txt"
+
+[undocumented]
+sip = "https://ai.google.dev/gemini-api/docs/models/gemini-live-1.md.txt"
 
 [features.interruption]
 source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
@@ -58,3 +67,11 @@ field = { path = "output_audio_transcription" }
 [features.language]
 source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
 field = { path = "speech_config.language_code" }
+
+[features.instructions]
+field = { path = "system_instruction" }
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.sessionResume]
+field = { path = "session_resumption" }
+source = "https://ai.google.dev/gemini-api/docs/live-api/session-management.md.txt"

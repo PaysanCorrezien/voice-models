@@ -1,0 +1,15 @@
+provider = "assemblyai"
+
+[[claims]]
+models = ["assemblyai-tts-1-1", "assemblyai-tts-1"]
+field = "ssml"
+source = "https://www.assemblyai.com/docs/llms-full/text-to-speech-3.txt"
+quote = "There is no speed, pitch, volume, emotion, style, or stability parameter on the WebSocket API, and no pronunciation dictionary or SSML support on either API."
+value = { supported = false }
+
+[[claims]]
+models = ["assemblyai-tts-1-1", "assemblyai-tts-1"]
+field = "streamInput"
+source = "https://www.assemblyai.com/docs/tts/api-reference/websocket-api"
+quote = "Streaming TTS WebSocket API"
+value = {}

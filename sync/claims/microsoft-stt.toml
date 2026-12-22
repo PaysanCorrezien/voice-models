@@ -1,0 +1,127 @@
+provider = "microsoft"
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "languageCount"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+quote = "Azure LLM Speech supports more than 100 languages"
+value = { count = 100, atLeast = true }
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "language"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+quote = "The locales field is optional. Azure LLM Speech is multilingual and automatically detects the languages in your audio when you omit this field."
+value = { field = { path = "locales", as = "first" } }
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "prompt"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+quote = "Custom prompting can optionally be included to guide the output style for the transcribe or translate task."
+value = { field = { path = "enhancedMode.prompt" } }
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "diarize"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+quote = "Diarization"
+value = { field = { path = "diarization.enabled" } }
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "keyterms"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+quote = "phraseList\":{\"phrases\":[\"Kenichi Kumatani\",\"John McDonough\"]}"
+value = { field = { path = "phraseList.phrases", as = "list" } }
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "timestampGranularities"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+quote = "Segment-level timestamps ✅ ✅ ✅ Word-level timestamps ✅ ✅ ✅"
+value = { always = true, values = ["segment", "word"] }
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "languageDetection"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+quote = "Azure LLM Speech is multilingual and automatically detects the languages in your audio when you omit this field."
+value = { always = true }
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "confidence"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+quote = "confidence isn't available and is always 0."
+value = { supported = false }
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "interimResults"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-speech-recognition-results"
+quote = "Recognizing events will provide intermediate results that are subject to change while an audio stream is being processed."
+value = { always = true }
+
+[[claims]]
+models = ["mai-transcribe-2.5", "mai-transcribe-2"]
+field = "noVerbatim"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+quote = "clean removes fillers to produce readable captions, notes, and published transcripts."
+value = { field = { path = "enhancedMode.modelOptions.transcribeStyle", whenTrue = "clean" } }
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "useMultiChannel"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+quote = "Channel (stereo) ✅ ✅ ❌"
+value = {}
+
+[[claims]]
+models = ["mai-transcribe-2"]
+field = "useMultiChannel"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+quote = "Channel (stereo) ✅ ✅ ❌"
+value = { supported = false }
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "translation"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+quote = "Translation ❌ ✅ (multimodal model) ❌"
+value = {}
+
+[[claims]]
+models = ["azure-speech", "mai-transcribe-2"]
+field = "translation"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+quote = "Translation ❌ ✅ (multimodal model) ❌"
+value = { supported = false }
+
+[[claims]]
+models = ["azure-speech", "mai-transcribe-2"]
+field = "prompt"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+quote = "Custom prompting ❌ ❌ ❌"
+value = { supported = false }
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "languageDetection"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-identification"
+quote = "You provide candidate languages with the AutoDetectSourceLanguageConfig object."
+value = {}
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "languages"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-identification"
+quote = "You provide candidate languages with the AutoDetectSourceLanguageConfig object."
+value = { field = { syntax = "AutoDetectSourceLanguageConfig.fromLanguages" } }
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "codeSwitching"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-identification"
+quote = "Speech supports both at-start and continuous language identification (LID)."
+value = { note = "Needs continuous language identification." }

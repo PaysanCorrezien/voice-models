@@ -13,3 +13,44 @@ synced = ["model", "released", "openWeights", "price"]
 amount = 9.15
 unit = "million_characters"
 source = "artificial-analysis-tts"
+
+[languages]
+count = 87
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[undocumented]
+timestamps = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+seed = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.instructions]
+field = { syntax = "natural-language prompt" }
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.emotion]
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.stream]
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.outputFormat]
+values = ["LINEAR16", "ALAW", "MULAW", "MP3", "OGG_OPUS"]
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.sampleRate]
+field = { path = "audioConfig.sampleRateHertz" }
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.streamInput]
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.voice]
+field = { path = "voice.name" }
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.language]
+field = { path = "voice.languageCode" }
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.multiSpeaker]
+supported = false
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"

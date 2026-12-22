@@ -12,3 +12,15 @@ synced = ["model", "openWeights"]
 amount = 0.324
 unit = "hour"
 source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+
+[undocumented]
+diarizationThreshold = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speech-recognition.md"
+codeSwitching = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speech-recognition.md"
+
+[features.timestampGranularities]
+supported = false
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speech-recognition.md"
+
+[features.turnDetection]
+field = { path = "session.turn_detection" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speech-recognition.md"

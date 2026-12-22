@@ -13,3 +13,13 @@ outputAmount = 0.47
 unit = "million_tokens"
 note = "Singapore International table; input and output token prices, respectively."
 source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+
+[features.noVerbatim]
+source = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+
+[features.diarize]
+source = "https://www.alibabacloud.com/help/en/model-studio/asr-model.md"
+
+[features.keyterms]
+field = { path = "parameters.vocabulary" }
+source = "https://www.alibabacloud.com/help/en/model-studio/improve-asr-accuracy.md"

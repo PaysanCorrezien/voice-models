@@ -5,6 +5,7 @@ type = "s2s"
 name = "Gemini 4 Live Translate"
 description = "Google live speech translation model."
 source = "https://aistudio.google.com/docs/models/gemini-4-live-translate.md"
+released = "2026-12-02"
 
 [languages]
 count = 70
@@ -18,6 +19,50 @@ unit = "minute"
 estimated = true
 source = "https://aistudio.google.com/docs/models/gemini-4-live-translate.md"
 
+[undocumented]
+sip = "https://ai.google.dev/gemini-api/docs/models/gemini-4-live-translate.md.txt"
+
 [features.translation]
 always = true
 source = "https://aistudio.google.com/docs/models/gemini-4-live-translate.md"
+
+[features.language]
+field = { path = "target_language_code" }
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"
+
+[features.instructions]
+field = { path = "system_instruction" }
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"
+
+[features.voiceCloning]
+supported = false
+note = "The model mirrors each speaker's own voice by default; saved custom voices are not accepted."
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-4-live-translate.md.txt"
+
+[features.inputTranscript]
+field = { path = "input_audio_transcription" }
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"
+
+[features.outputTranscript]
+field = { path = "output_audio_transcription" }
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"
+
+[features.imageInput]
+supported = false
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"
+
+[features.voice]
+field = { path = "speechConfig" }
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-4-live-translate.md.txt"
+
+[features.tools]
+supported = false
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"
+
+[features.reasoning]
+supported = false
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-4-live-translate.md.txt"
+
+[features.webrtc]
+supported = false
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-4-live-translate.md.txt"

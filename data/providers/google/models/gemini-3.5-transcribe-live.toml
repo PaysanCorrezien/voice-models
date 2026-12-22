@@ -22,16 +22,16 @@ atLeast = true
 source = "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md"
 
 [undocumented]
-prompt = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
-numSpeakers = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
-diarizationThreshold = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
-tagAudioEvents = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
-entityDetection = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
-entityRedaction = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
-entityRedactionMode = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
-useMultiChannel = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
-confidence = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
-translation = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+prompt = "https://ai.google.dev/api/live.md.txt"
+numSpeakers = "https://ai.google.dev/api/live.md.txt"
+diarizationThreshold = "https://ai.google.dev/api/live.md.txt"
+tagAudioEvents = "https://ai.google.dev/api/live.md.txt"
+entityDetection = "https://ai.google.dev/api/live.md.txt"
+entityRedaction = "https://ai.google.dev/api/live.md.txt"
+entityRedactionMode = "https://ai.google.dev/api/live.md.txt"
+useMultiChannel = "https://ai.google.dev/api/live.md.txt"
+confidence = "https://ai.google.dev/api/live.md.txt"
+translation = "https://ai.google.dev/api/live.md.txt"
 
 [features.languageDetection]
 source = "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md"

@@ -38,3 +38,10 @@ note = "Redacts numbers only."
 
 [features.numbersFormat]
 source = "flux-features"
+
+[features.turnDetection]
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+
+[features.confidence]
+always = true
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"

@@ -45,3 +45,11 @@ always = true
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
 always = true
 values = ["word"]
+
+[features.translation]
+supported = false
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+
+[features.prompt]
+supported = false
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"

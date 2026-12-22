@@ -1,0 +1,155 @@
+provider = "alibaba"
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus", "qwen-audio-3.1-tts-flash", "qwen-audio-3.1-tts-plus"]
+field = "voice"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+quote = "The ID of the voice that `model` uses for synthesis."
+value = { field = { path = "input.voice" } }
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus", "qwen-audio-3.1-tts-flash", "qwen-audio-3.1-tts-plus"]
+field = "language"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+quote = "Specifies the language in which to read the input text."
+value = { field = { path = "input.language_hints" } }
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus", "qwen-audio-3.1-tts-flash", "qwen-audio-3.1-tts-plus"]
+field = "speed"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+quote = "Speaking rate. Range: \\[0.5, 2.0]."
+value = { field = { path = "input.rate" } }
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus", "qwen-audio-3.1-tts-flash", "qwen-audio-3.1-tts-plus"]
+field = "instructions"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+quote = "An instruction controlling dialect, emotion, or role."
+value = { field = { path = "input.instruction" } }
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus", "qwen-audio-3.1-tts-flash", "qwen-audio-3.1-tts-plus"]
+field = "timestamps"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+quote = "Set to `true` to receive word-level start and end times in `output.sentence.words`."
+value = { field = { path = "input.word_timestamp_enabled" } }
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus", "qwen-audio-3.1-tts-flash", "qwen-audio-3.1-tts-plus"]
+field = "outputFormat"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+quote = "Audio encoding. Valid values: `mp3`, `pcm`, `wav`, and `opus`."
+value = { field = { path = "input.format" } }
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus", "qwen-audio-3.1-tts-flash", "qwen-audio-3.1-tts-plus"]
+field = "sampleRate"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+quote = "Audio sample rate in Hz. Valid values: 8000, 12000, 16000, 22050, 24000, 44100, and 48000."
+value = { field = { path = "input.sample_rate" } }
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus", "qwen-audio-3.1-tts-flash", "qwen-audio-3.1-tts-plus"]
+field = "seed"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+quote = "The random seed used during generation to control variation in the synthesized output."
+value = { field = { path = "input.seed" } }
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus", "qwen-audio-3.1-tts-flash", "qwen-audio-3.1-tts-plus"]
+field = "stream"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+quote = "Set the header to `enable` to stream synthesis results over SSE."
+value = { field = { path = "headers.X-DashScope-SSE", whenTrue = "enable" } }
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus", "qwen-audio-3.1-tts-flash", "qwen-audio-3.1-tts-plus"]
+field = "voiceCloning"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+quote = "Custom voice: Use the ID returned by [voice cloning](/help/en/model-studio/voice-clone-design-http-api)"
+value = {}
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus", "qwen-audio-3.1-tts-flash", "qwen-audio-3.1-tts-plus"]
+field = "voiceDesign"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+quote = "Custom voice: Use the ID returned by [voice cloning](/help/en/model-studio/voice-clone-design-http-api) or [voice design](/help/en/model-studio/voice-design-api-references)."
+value = {}
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus", "qwen-audio-3.1-tts-flash", "qwen-audio-3.1-tts-plus"]
+field = "pronunciation"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+quote = "Adjusts how specific terms are spoken. Supply a Pinyin pronunciation to correct how a word sounds"
+value = { field = { path = "input.pronunciation" } }
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus", "qwen-audio-3.1-tts-flash", "qwen-audio-3.1-tts-plus"]
+field = "ssml"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+quote = "For SSML, set `enable_ssml` to `true`."
+value = { field = { path = "input.enable_ssml", whenTrue = true } }
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "voice"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+quote = "voice string (Required)"
+value = { field = { path = "input.voice" } }
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "language"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+quote = "language_type string (Optional)"
+value = { field = { path = "input.language_type" } }
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "stream"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+quote = "Streaming output"
+value = {}
+
+[[claims]]
+models = ["qwen3-tts-1.7b"]
+field = "voice"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
+quote = "passing a single string or a batch list, along with `language`, `speaker`, and optional `instruct`."
+value = { field = { path = "speaker" } }
+
+[[claims]]
+models = ["qwen3-tts-1.7b"]
+field = "language"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
+quote = "passing a single string or a batch list, along with `language`, `speaker`, and optional `instruct`."
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["qwen3-tts-1.7b"]
+field = "emotion"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
+quote = "instruct=\"用特别愤怒的语气说\""
+value = { field = { path = "instruct" } }
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-next"]
+field = "multiSpeaker"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-tts-next.md"
+quote = "The model supports a wide range of tasks, including multilingual TTS, single-speaker speech, multi-speaker dialogue, podcasts, cinematic soundscapes, ambient audio, and sound effects."
+value = {}
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-next"]
+field = "stream"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-tts-next.md"
+quote = "Non-streaming"
+value = { supported = false }
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-next"]
+field = "outputFormat"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-tts-next.md"
+quote = "Output formats</td><td style={{ verticalAlign: \"top\" }}>WAV, MP3, and PCM"
+value = { values = ["wav", "mp3", "pcm"] }

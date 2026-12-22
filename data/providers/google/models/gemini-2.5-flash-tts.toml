@@ -16,3 +16,43 @@ estimated = true
 official = "$10.00 per 1M audio tokens out"
 note = "At 25 audio tokens per second. Text input is extra."
 source = "https://ai.google.dev/gemini-api/docs/pricing.md.txt"
+
+[languages]
+count = 87
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[undocumented]
+timestamps = "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash-preview-tts.md.txt"
+seed = "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash-preview-tts.md.txt"
+
+[features.instructions]
+field = { syntax = "natural-language prompt" }
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.emotion]
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.stream]
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.outputFormat]
+values = ["LINEAR16", "ALAW", "MULAW", "MP3", "OGG_OPUS"]
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.sampleRate]
+field = { path = "audioConfig.sampleRateHertz" }
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.streamInput]
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.voice]
+field = { path = "voice.name" }
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.language]
+field = { path = "voice.languageCode" }
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.multiSpeaker]
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"

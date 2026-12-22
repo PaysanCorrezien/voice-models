@@ -7,12 +7,16 @@ checked = "2026-12-22"
 source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
+released = "2026-12-16"
 
 [price]
 amount = 0.09
 unit = "minute"
 source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
 estimated = true
+
+[undocumented]
+sip = "https://ai.google.dev/gemini-api/docs/models/gemini-live-duplex-1.md.txt"
 
 [features.fullDuplex]
 source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
@@ -56,4 +60,8 @@ source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
 field = { path = "thinking_level" }
 
 [features.tools]
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.instructions]
+field = { path = "system_instruction" }
 source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"

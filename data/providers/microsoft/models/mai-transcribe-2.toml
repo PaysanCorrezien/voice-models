@@ -39,3 +39,19 @@ source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai
 [features.timestampGranularities]
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 values = ["word"]
+
+[features.noVerbatim]
+field = { path = "enhancedMode.modelOptions.transcribeStyle", whenTrue = "clean" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+
+[features.useMultiChannel]
+supported = false
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+
+[features.translation]
+supported = false
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+
+[features.prompt]
+supported = false
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"

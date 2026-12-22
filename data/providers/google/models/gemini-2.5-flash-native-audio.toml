@@ -6,13 +6,16 @@ description = "Google speech to speech model."
 checked = "2026-12-22"
 source = "artificial-analysis-s2s"
 openWeights = false
-synced = ["model", "openWeights", "price"]
+synced = ["model", "openWeights"]
 
 [price]
-amount = 0.3456
-outputAmount = 1.3824
-unit = "hour"
-source = "artificial-analysis-s2s"
+amount = 3
+unit = "million_tokens"
+outputAmount = 12
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash-native-audio-preview-12-2025.md.txt"
+
+[undocumented]
+sip = "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash-native-audio-preview-12-2025.md.txt"
 
 [features.voice]
 source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
@@ -31,3 +34,34 @@ source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
 [features.reasoning]
 source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
 field = { path = "thinking_budget" }
+
+[features.instructions]
+field = { path = "system_instruction" }
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.voiceCloning]
+supported = false
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.interruption]
+always = true
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.inputTranscript]
+field = { path = "input_audio_transcription" }
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.outputTranscript]
+field = { path = "output_audio_transcription" }
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.imageInput]
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash-native-audio-preview-12-2025.md.txt"
+
+[features.fullDuplex]
+supported = false
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.sessionResume]
+field = { path = "session_resumption" }
+source = "https://ai.google.dev/gemini-api/docs/live-api/session-management.md.txt"

@@ -14,3 +14,19 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 4
 codes = ["zh", "en", "ja", "yue"]
 source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+
+[undocumented]
+diarizationThreshold = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+codeSwitching = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+
+[features.languageDetection]
+field = { path = "language", whenTrue = "auto" }
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+
+[features.keyterms]
+field = { path = "hotwords" }
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+
+[features.language]
+field = { path = "language" }
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"

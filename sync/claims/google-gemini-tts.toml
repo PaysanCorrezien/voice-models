@@ -1,0 +1,211 @@
+provider = "google"
+
+[[claims]]
+models = ["gemini-2.5-flash-tts", "gemini-2.5-flash-lite-tts", "gemini-2.5-pro-tts", "gemini-3.1-flash-tts"]
+field = "instructions"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "using text-based prompts"
+value = { field = { syntax = "natural-language prompt" } }
+
+[[claims]]
+models = ["gemini-2.5-flash-tts", "gemini-2.5-flash-lite-tts", "gemini-2.5-pro-tts", "gemini-3.1-flash-tts"]
+field = "emotion"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "They can also\nperform with specific emotions and produce accents when requested."
+value = {}
+
+[[claims]]
+models = ["gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts"]
+field = "emotion"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-tts.md.txt"
+quote = "inline vocal events (`<laugh>`, `<sigh>`, `<short pause>`)"
+value = {}
+
+[[claims]]
+models = ["gemini-3.1-flash-tts"]
+field = "voiceCloning"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+quote = "| [Gemini 3.1 Flash TTS Preview](/docs/models/gemini-3.1-flash-tts-preview) | ✔️ | ✔️ | — | — | — |"
+value = { supported = false }
+
+[[claims]]
+models = ["gemini-2.5-pro-tts"]
+field = "voiceCloning"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+quote = "| [Gemini 2.5 Pro Preview TTS](/docs/models/gemini-2.5-pro-preview-tts) | ✔️ | ✔️ | — | — | — |"
+value = { supported = false }
+
+[[claims]]
+models = ["gemini-2.5-flash-tts"]
+field = "timestamps"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash-preview-tts.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-flash-lite-tts"]
+field = "timestamps"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-pro-tts"]
+field = "timestamps"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-pro-preview-tts.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.1-flash-tts"]
+field = "timestamps"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-tts-preview.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-flash-lite-tts"]
+field = "timestamps"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-lite-tts.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-flash-tts"]
+field = "timestamps"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-tts.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-flash-tts"]
+field = "seed"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash-preview-tts.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-flash-lite-tts"]
+field = "seed"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-pro-tts"]
+field = "seed"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-pro-preview-tts.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.1-flash-tts"]
+field = "seed"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-tts-preview.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-flash-lite-tts"]
+field = "seed"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-lite-tts.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-flash-tts"]
+field = "seed"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-tts.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-flash-tts", "gemini-2.5-flash-lite-tts", "gemini-2.5-pro-tts", "gemini-3.1-flash-tts"]
+field = "stream"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "Streaming : PCM (default), ALAW , MULAW , OGG_OPUS"
+value = {}
+
+[[claims]]
+models = ["gemini-2.5-flash-tts", "gemini-2.5-flash-lite-tts", "gemini-2.5-pro-tts", "gemini-3.1-flash-tts"]
+field = "outputFormat"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "Unary : LINEAR16 (default), ALAW , MULAW , MP3 , OGG_OPUS"
+value = { values = ["LINEAR16", "ALAW", "MULAW", "MP3", "OGG_OPUS"] }
+
+[[claims]]
+models = ["gemini-2.5-flash-tts", "gemini-2.5-flash-lite-tts", "gemini-2.5-pro-tts", "gemini-3.1-flash-tts"]
+field = "sampleRate"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "Audio sample rate : Select the sample rate in hertz (Hz)."
+value = { field = { path = "audioConfig.sampleRateHertz" } }
+
+[[claims]]
+models = ["gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts"]
+field = "sampleRate"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+quote = "You can also optionally specify `sample_rate`"
+value = { field = { path = "response_format.sample_rate" } }
+
+[[claims]]
+models = ["gemini-3.1-flash-tts"]
+field = "voiceDesign"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+quote = "| [Gemini 3.1 Flash TTS Preview](/docs/models/gemini-3.1-flash-tts-preview) | ✔️ | ✔️ | — | — | — |"
+value = { supported = false }
+
+[[claims]]
+models = ["gemini-2.5-pro-tts"]
+field = "voiceDesign"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+quote = "| [Gemini 2.5 Pro Preview TTS](/docs/models/gemini-2.5-pro-preview-tts) | ✔️ | ✔️ | — | — | — |"
+value = { supported = false }
+
+[[claims]]
+models = ["gemini-2.5-pro-tts", "gemini-3.1-flash-tts"]
+field = "multiSpeaker"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "Speaker number support\nSingle, multi-speaker (dialogue)"
+value = {}
+
+[[claims]]
+models = ["gemini-2.5-flash-tts", "gemini-2.5-flash-lite-tts", "gemini-2.5-pro-tts", "gemini-3.1-flash-tts"]
+field = "streamInput"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "If you must stream text in multiple chunks, Cloud Text-to-Speech API supports"
+value = {}
+
+[[claims]]
+models = ["gemini-3.8-flash-lite-tts"]
+field = "streamInput"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-lite-tts.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-flash-tts"]
+field = "streamInput"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-tts.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-flash-tts", "gemini-2.5-flash-lite-tts", "gemini-2.5-pro-tts", "gemini-3.1-flash-tts"]
+field = "languageCount"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "Gemini-TTS supports the following languages"
+value = { count = 87 }
+
+[[claims]]
+models = ["gemini-2.5-flash-tts", "gemini-2.5-flash-lite-tts", "gemini-2.5-pro-tts", "gemini-3.1-flash-tts"]
+field = "voice"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "\"name\": \"Kore\""
+value = { field = { path = "voice.name" } }
+
+[[claims]]
+models = ["gemini-2.5-flash-tts", "gemini-2.5-flash-lite-tts", "gemini-2.5-pro-tts", "gemini-3.1-flash-tts"]
+field = "language"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "\"languageCode\": \"en-us\""
+value = { field = { path = "voice.languageCode" } }
+
+[[claims]]
+models = ["gemini-2.5-flash-tts"]
+field = "multiSpeaker"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "Speaker number support Single, multi-speaker"
+value = {}
+
+[[claims]]
+models = ["gemini-2.5-flash-lite-tts"]
+field = "multiSpeaker"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "Speaker number support Single Supported output audio formats"
+value = { supported = false }

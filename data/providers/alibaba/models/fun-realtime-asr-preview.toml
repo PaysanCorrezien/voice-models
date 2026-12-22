@@ -11,3 +11,10 @@ synced = ["model", "price"]
 amount = 0.169
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/alibaba"
+
+[undocumented]
+diarizationThreshold = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime-websocket-api.md"
+
+[features.codeSwitching]
+always = true
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"

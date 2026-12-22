@@ -1,0 +1,151 @@
+provider = "alibaba"
+
+[[claims]]
+models = ["qwen3-asr-0.6b", "qwen3-asr-1.7b"]
+field = "languageCount"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+quote = "The Qwen3-ASR family includes Qwen3-ASR-1.7B and Qwen3-ASR-0.6B, which support language identification and ASR for 52 languages and dialects."
+value = { count = 52 }
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "languageDetection"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+quote = "upload it and select Fun-ASR-Nano and Auto."
+value = { field = { path = "language", whenTrue = "auto" } }
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "timestampGranularities"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speech-recognition.md"
+quote = "Qwen3-ASR-Flash-Realtime does not return transcript timestamps."
+value = { supported = false }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "noVerbatim"
+source = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+quote = "qwen-audio-3.1-asr-flash supports native text polishing to improve readability by organizing filler words, repetitions, and self-corrections."
+value = {}
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "keyterms"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+quote = "The hotword 开放时间 helps distinguish similar-sounding phrases."
+value = { field = { path = "hotwords" } }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "diarize"
+source = "https://www.alibabacloud.com/help/en/model-studio/asr-model.md"
+quote = "qwen-audio-3.1-asr-flash and qwen-audio-3.1-asr-flash-filetrans support this feature."
+value = {}
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "turnDetection"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speech-recognition.md"
+quote = "Set `silence_duration_ms` and `threshold` in `session.turn_detection` to adjust the silence threshold and detection sensitivity."
+value = { field = { path = "session.turn_detection" } }
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["fun-realtime-asr-preview"]
+field = "diarizationThreshold"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime-websocket-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "diarizationThreshold"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speech-recognition.md"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "codeSwitching"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "codeSwitching"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "codeSwitching"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "codeSwitching"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speech-recognition.md"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "codeSwitching"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "language"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+quote = "The language argument guides transcription with the loaded weights."
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["fun-realtime-asr-preview"]
+field = "codeSwitching"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+quote = "Fun-ASR supports seamless switching between Chinese and English"
+value = { always = true }
+
+[[claims]]
+models = ["qwen3-asr-0.6b", "qwen3-asr-1.7b"]
+field = "language"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+quote = "language=[ \"Chinese\" , \"English\" ], # can also be set to None for automatic language detection"
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message", "qwen-audio-3.1-asr-flash"]
+field = "keyterms"
+source = "https://www.alibabacloud.com/help/en/model-studio/improve-asr-accuracy.md"
+quote = "Set `parameters.vocabulary` to a JSON object whose keys are hotword strings and whose values are integer weights."
+value = { field = { path = "parameters.vocabulary" } }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "turnDetection"
+source = "https://www.alibabacloud.com/help/en/model-studio/real-time-speech-recognition-user-guide.md"
+quote = "Set `max_sentence_silence` to adjust the silence threshold."
+value = { field = { path = "max_sentence_silence" } }

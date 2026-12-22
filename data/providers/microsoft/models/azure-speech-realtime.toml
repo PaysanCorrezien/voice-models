@@ -12,3 +12,18 @@ synced = ["model", "openWeights"]
 amount = 1
 unit = "hour"
 source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
+
+[features.interimResults]
+always = true
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-speech-recognition-results"
+
+[features.languageDetection]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-identification"
+
+[features.languages]
+field = { syntax = "AutoDetectSourceLanguageConfig.fromLanguages" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-identification"
+
+[features.codeSwitching]
+note = "Needs continuous language identification."
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-identification"

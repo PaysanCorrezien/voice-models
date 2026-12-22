@@ -1,0 +1,50 @@
+provider = "deepgram"
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "turnDetection"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+quote = "End-of-turn confidence required to finish a turn."
+value = {}
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "confidence"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+quote = "\"confidence\": 0.96"
+value = { always = true }
+
+[[claims]]
+models = ["nova-3-streaming"]
+field = "interimResults"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+quote = "interim_results enum Optional Defaults to false"
+value = { field = { path = "interim_results" } }
+
+[[claims]]
+models = ["flux-tts"]
+field = "speed"
+source = "https://developers.deepgram.com/docs/flux-tts/client-messages"
+quote = "speed number no Speech-rate multiplier. 0.5 to 1.5 for English voices and 0.85 to 1.15 for other languages, in 0.05 increments"
+value = { field = { path = "speed" } }
+
+[[claims]]
+models = ["flux-tts"]
+field = "pronunciation"
+source = "https://developers.deepgram.com/docs/flux-tts/feature-overview"
+quote = "Inline pronunciation (IPA, Early Access) on both transports"
+value = {}
+
+[[claims]]
+models = ["aura-1", "aura-2"]
+field = "pronunciation"
+source = "https://developers.deepgram.com/docs/tts-voice-controls"
+quote = "Pronunciation control"
+value = {}
+
+[[claims]]
+models = ["flux-tts"]
+field = "ssml"
+source = "https://developers.deepgram.com/docs/flux-tts/feature-overview"
+quote = "Recognized SSML / competitor tags are stripped with an INPUT_MARKUP_STRIPPED warning; synthesis continues."
+value = { supported = false }

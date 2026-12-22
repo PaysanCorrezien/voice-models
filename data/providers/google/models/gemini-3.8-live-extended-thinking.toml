@@ -7,6 +7,7 @@ checked = "2026-12-22"
 source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
+released = "2026-09-15"
 
 [price]
 amount = 0.005
@@ -14,6 +15,9 @@ outputAmount = 0.018
 unit = "minute"
 source = "https://aistudio.google.com/docs/models/gemini-3.8-live-extended-thinking.md"
 estimated = true
+
+[undocumented]
+sip = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-live-extended-thinking.md.txt"
 
 [features.reasoning]
 source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
@@ -32,3 +36,34 @@ source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
 [features.webrtc]
 supported = false
 source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.instructions]
+field = { path = "system_instruction" }
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.voiceCloning]
+supported = false
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.interruption]
+always = true
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.inputTranscript]
+field = { path = "input_audio_transcription" }
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.outputTranscript]
+field = { path = "output_audio_transcription" }
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.imageInput]
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.fullDuplex]
+supported = false
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.sessionResume]
+field = { path = "session_resumption" }
+source = "https://ai.google.dev/gemini-api/docs/live-api/session-management.md.txt"

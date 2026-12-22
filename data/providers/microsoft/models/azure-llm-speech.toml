@@ -11,3 +11,43 @@ synced = ["model"]
 amount = 0.36
 unit = "hour"
 source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
+
+[languages]
+count = 100
+atLeast = true
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+
+[features.language]
+field = { path = "locales", as = "first" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+
+[features.prompt]
+field = { path = "enhancedMode.prompt" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+
+[features.diarize]
+field = { path = "diarization.enabled" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+
+[features.keyterms]
+field = { path = "phraseList.phrases", as = "list" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+
+[features.timestampGranularities]
+always = true
+values = ["segment", "word"]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+
+[features.languageDetection]
+always = true
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+
+[features.confidence]
+supported = false
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+
+[features.useMultiChannel]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+
+[features.translation]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"

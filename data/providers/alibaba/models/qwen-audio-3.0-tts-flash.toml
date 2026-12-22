@@ -14,3 +14,53 @@ source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
 
 [features.emotion]
 source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts"
+
+[features.voice]
+field = { path = "input.voice" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+
+[features.language]
+field = { path = "input.language_hints" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+
+[features.speed]
+field = { path = "input.rate" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+
+[features.instructions]
+field = { path = "input.instruction" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+
+[features.timestamps]
+field = { path = "input.word_timestamp_enabled" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+
+[features.outputFormat]
+field = { path = "input.format" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+
+[features.sampleRate]
+field = { path = "input.sample_rate" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+
+[features.seed]
+field = { path = "input.seed" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+
+[features.stream]
+field = { path = "headers.X-DashScope-SSE", whenTrue = "enable" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+
+[features.voiceCloning]
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+
+[features.voiceDesign]
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+
+[features.pronunciation]
+field = { path = "input.pronunciation" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+
+[features.ssml]
+field = { path = "input.enable_ssml", whenTrue = true }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"

@@ -13,3 +13,14 @@ outputAmount = 1.87
 unit = "million_tokens"
 note = "Singapore table; input and output token prices, respectively."
 source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+
+[features.multiSpeaker]
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-tts-next.md"
+
+[features.stream]
+supported = false
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-tts-next.md"
+
+[features.outputFormat]
+values = ["wav", "mp3", "pcm"]
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-tts-next.md"

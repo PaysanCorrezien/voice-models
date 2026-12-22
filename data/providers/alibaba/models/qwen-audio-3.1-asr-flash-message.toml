@@ -21,3 +21,11 @@ note = "Off by default."
 
 [features.noVerbatim]
 source = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speech-recognition"
+
+[features.keyterms]
+field = { path = "parameters.vocabulary" }
+source = "https://www.alibabacloud.com/help/en/model-studio/improve-asr-accuracy.md"
+
+[features.turnDetection]
+field = { path = "max_sentence_silence" }
+source = "https://www.alibabacloud.com/help/en/model-studio/real-time-speech-recognition-user-guide.md"

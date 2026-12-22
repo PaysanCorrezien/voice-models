@@ -10,9 +10,21 @@ openWeights = true
 weights = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
 synced = ["model", "released", "openWeights", "weights"]
 
+[languages]
+count = 52
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+
+[undocumented]
+diarizationThreshold = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+codeSwitching = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+
 [features.timestampGranularities]
 source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B/raw/main/README.md"
 note = "Needs the separate Qwen3-ForcedAligner model."
 
 [features.languageDetection]
 source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B/raw/main/README.md"
+
+[features.language]
+field = { path = "language" }
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"

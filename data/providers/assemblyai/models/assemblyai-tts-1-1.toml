@@ -43,3 +43,10 @@ note = "Cloned voices cost the same as library voices."
 [features.timestamps]
 always = true
 source = "tts"
+
+[features.ssml]
+supported = false
+source = "https://www.assemblyai.com/docs/llms-full/text-to-speech-3.txt"
+
+[features.streamInput]
+source = "https://www.assemblyai.com/docs/tts/api-reference/websocket-api"
