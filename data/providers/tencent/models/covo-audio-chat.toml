@@ -14,3 +14,26 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 2
 codes = ["en", "zh"]
 source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+
+[undocumented]
+tools = "https://huggingface.co/tencent/Covo-Audio-Chat"
+instructions = "https://huggingface.co/tencent/Covo-Audio-Chat"
+voice = "https://huggingface.co/tencent/Covo-Audio-Chat"
+language = "https://huggingface.co/tencent/Covo-Audio-Chat"
+price = "https://huggingface.co/tencent/Covo-Audio-Chat"
+interruption = "https://huggingface.co/tencent/Covo-Audio-Chat"
+turnDetection = "https://huggingface.co/tencent/Covo-Audio-Chat"
+voiceCloning = "https://huggingface.co/tencent/Covo-Audio-Chat"
+inputTranscript = "https://huggingface.co/tencent/Covo-Audio-Chat"
+outputTranscript = "https://huggingface.co/tencent/Covo-Audio-Chat"
+imageInput = "https://huggingface.co/tencent/Covo-Audio-Chat"
+reasoning = "https://huggingface.co/tencent/Covo-Audio-Chat"
+translation = "https://huggingface.co/tencent/Covo-Audio-Chat"
+webrtc = "https://huggingface.co/tencent/Covo-Audio-Chat"
+sip = "https://huggingface.co/tencent/Covo-Audio-Chat"
+sessionResume = "https://huggingface.co/tencent/Covo-Audio-Chat"
+
+[features.fullDuplex]
+supported = false
+note = "Only in the separate FD variant."
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"

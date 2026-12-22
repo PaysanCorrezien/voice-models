@@ -9,3 +9,35 @@ released = "2026-08-18"
 openWeights = true
 weights = "https://huggingface.co/tencent/AuK"
 synced = ["model", "released", "openWeights", "weights"]
+
+[undocumented]
+voice = "https://huggingface.co/tencent/AuK"
+price = "https://huggingface.co/tencent/AuK"
+languageCount = "https://huggingface.co/tencent/AuK"
+language = "https://huggingface.co/tencent/AuK"
+timestamps = "https://huggingface.co/tencent/AuK"
+stream = "https://huggingface.co/tencent/AuK"
+outputFormat = "https://huggingface.co/tencent/AuK"
+sampleRate = "https://huggingface.co/tencent/AuK"
+seed = "https://huggingface.co/tencent/AuK"
+pronunciation = "https://huggingface.co/tencent/AuK"
+multiSpeaker = "https://huggingface.co/tencent/AuK"
+streamInput = "https://huggingface.co/tencent/AuK"
+ssml = "https://huggingface.co/tencent/AuK"
+
+[features.speed]
+note = "By editing a finished recording."
+source = "https://huggingface.co/tencent/AuK"
+
+[features.emotion]
+note = "By editing a finished recording."
+source = "https://huggingface.co/tencent/AuK"
+
+[features.instructions]
+source = "https://huggingface.co/tencent/AuK"
+
+[features.voiceCloning]
+source = "https://huggingface.co/tencent/AuK"
+
+[features.voiceDesign]
+source = "https://huggingface.co/tencent/AuK"

@@ -9,3 +9,36 @@ released = "2026-04-01"
 openWeights = true
 weights = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
 synced = ["model", "released", "openWeights", "weights"]
+
+[languages]
+count = 1
+codes = ["en"]
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+
+[undocumented]
+tools = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+voice = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+price = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+turnDetection = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+language = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+inputTranscript = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+outputTranscript = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+imageInput = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+reasoning = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+translation = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+webrtc = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+sip = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+sessionResume = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+
+[features.fullDuplex]
+always = true
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+
+[features.interruption]
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+
+[features.instructions]
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+
+[features.voiceCloning]
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"

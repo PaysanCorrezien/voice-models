@@ -1,0 +1,217 @@
+provider = "tencent"
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "tools"
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+documented = false
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "instructions"
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+documented = false
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "voice"
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+documented = false
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "language"
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+documented = false
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "fullDuplex"
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+quote = "We evolve Covo-Audio into Covo-Audio-Chat-FD, a variant with native, low-latency full-duplex capability."
+value = { supported = false, note = "Only in the separate FD variant." }
+
+[[claims]]
+models = ["auk"]
+field = "voice"
+source = "https://huggingface.co/tencent/AuK"
+documented = false
+
+[[claims]]
+models = ["auk"]
+field = "speed"
+source = "https://huggingface.co/tencent/AuK"
+quote = "Adjust the speaking rate; output length scales with the speed factor."
+value = { note = "By editing a finished recording." }
+
+[[claims]]
+models = ["auk"]
+field = "emotion"
+source = "https://huggingface.co/tencent/AuK"
+quote = "Change the emotion while preserving content and voice."
+value = { note = "By editing a finished recording." }
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "price"
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+documented = false
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "interruption"
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+documented = false
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "turnDetection"
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+documented = false
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "voiceCloning"
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+documented = false
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "inputTranscript"
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+documented = false
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "outputTranscript"
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+documented = false
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "imageInput"
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+documented = false
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "reasoning"
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+documented = false
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "translation"
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+documented = false
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "webrtc"
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+documented = false
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "sip"
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+documented = false
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "sessionResume"
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+documented = false
+
+[[claims]]
+models = ["auk"]
+field = "price"
+source = "https://huggingface.co/tencent/AuK"
+documented = false
+
+[[claims]]
+models = ["auk"]
+field = "languageCount"
+source = "https://huggingface.co/tencent/AuK"
+documented = false
+
+[[claims]]
+models = ["auk"]
+field = "language"
+source = "https://huggingface.co/tencent/AuK"
+documented = false
+
+[[claims]]
+models = ["auk"]
+field = "instructions"
+source = "https://huggingface.co/tencent/AuK"
+quote = "AuK exposes every task through the same natural-language instruction interface."
+value = {}
+
+[[claims]]
+models = ["auk"]
+field = "voiceCloning"
+source = "https://huggingface.co/tencent/AuK"
+quote = "Zero-shot TTS: Speak the target text in the voice of the reference audio."
+value = {}
+
+[[claims]]
+models = ["auk"]
+field = "timestamps"
+source = "https://huggingface.co/tencent/AuK"
+documented = false
+
+[[claims]]
+models = ["auk"]
+field = "stream"
+source = "https://huggingface.co/tencent/AuK"
+documented = false
+
+[[claims]]
+models = ["auk"]
+field = "outputFormat"
+source = "https://huggingface.co/tencent/AuK"
+documented = false
+
+[[claims]]
+models = ["auk"]
+field = "sampleRate"
+source = "https://huggingface.co/tencent/AuK"
+documented = false
+
+[[claims]]
+models = ["auk"]
+field = "seed"
+source = "https://huggingface.co/tencent/AuK"
+documented = false
+
+[[claims]]
+models = ["auk"]
+field = "pronunciation"
+source = "https://huggingface.co/tencent/AuK"
+documented = false
+
+[[claims]]
+models = ["auk"]
+field = "voiceDesign"
+source = "https://huggingface.co/tencent/AuK"
+quote = "Generate speech from a voice description alone — no reference audio."
+value = {}
+
+[[claims]]
+models = ["auk"]
+field = "multiSpeaker"
+source = "https://huggingface.co/tencent/AuK"
+documented = false
+
+[[claims]]
+models = ["auk"]
+field = "streamInput"
+source = "https://huggingface.co/tencent/AuK"
+documented = false
+
+[[claims]]
+models = ["auk"]
+field = "ssml"
+source = "https://huggingface.co/tencent/AuK"
+documented = false

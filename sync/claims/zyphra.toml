@@ -1,0 +1,220 @@
+provider = "zyphra"
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "voice"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+documented = false
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "outputFormat"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+documented = false
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "emotion"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+quote = "The conditioning setup also allows for fine control over speaking rate, pitch variation, audio quality, and emotions such as happiness, fear, sadness, and anger."
+value = { note = "Set as a conditioning value, not in the text." }
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "voice"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+quote = "The checkpoint ships 27 voices"
+value = { field = { path = "processor_kwargs.speaker_audio_codes" } }
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "voiceCloning"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+quote = "Clone a voice from an audio sample"
+value = {}
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "price"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+documented = false
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "languageCount"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+quote = "Multilingual support: Zonos-v0.1 supports English, Japanese, Chinese, French, and German"
+value = { count = 5 }
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "language"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+quote = "cond_dict = make_cond_dict(text=\"Hello, world!\", speaker=speaker, language=\"en-us\")"
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "language"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+quote = "processor_kwargs={\"language\": \"en\"}"
+value = { field = { path = "processor_kwargs.language" } }
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "speed"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+quote = "The conditioning setup also allows for fine control over speaking rate, pitch variation, audio quality, and emotions such as happiness, fear, sadness, and anger."
+value = {}
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "speed"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+quote = "\"condition_values\" : { \"speaking_rate\" : 20.0 , \"loudness\" : - 20.0 , \"fmax\" : 20000.0 },"
+value = { field = { path = "processor_kwargs.condition_values.speaking_rate" } }
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "instructions"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+documented = false
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "instructions"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+documented = false
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "emotion"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+quote = "Steer emotion, pace and delivery down to individual words for games, narration and voice assistants."
+value = {}
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "voiceCloning"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+quote = "Zero-shot TTS with voice cloning: Input desired text and a 10-30s speaker sample to generate high quality TTS output"
+value = {}
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "timestamps"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+documented = false
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "timestamps"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+documented = false
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "stream"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+documented = false
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "stream"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+quote = "Add \"references\": [{\"audio_path\": \"<reference clip>\"}] to clone a voice, or \"stream\": true, \"response_format\": \"pcm\" to stream 44.1 kHz audio as it is generated."
+value = { field = { path = "stream" }, note = "Available through the SGLang-Omni /v1/audio/speech endpoint." }
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "outputFormat"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+quote = "Add \"references\": [{\"audio_path\": \"<reference clip>\"}] to clone a voice, or \"stream\": true, \"response_format\": \"pcm\" to stream 44.1 kHz audio as it is generated."
+value = { field = { path = "response_format" }, note = "Available through the SGLang-Omni /v1/audio/speech endpoint." }
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "sampleRate"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+quote = "The model outputs speech natively at 44kHz."
+value = { always = true }
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "sampleRate"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+quote = "Add \"references\": [{\"audio_path\": \"<reference clip>\"}] to clone a voice, or \"stream\": true, \"response_format\": \"pcm\" to stream 44.1 kHz audio as it is generated."
+value = { always = true, note = "The cited SGLang-Omni endpoint streams 44.1 kHz audio." }
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "seed"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+documented = false
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "seed"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+documented = false
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "pronunciation"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+documented = false
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "pronunciation"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+documented = false
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "voiceDesign"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+documented = false
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "voiceDesign"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+quote = "Clone a voice from an audio sample, or design a character by shaping age, accent and vocal texture."
+value = {}
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "multiSpeaker"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+documented = false
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "multiSpeaker"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+documented = false
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "streamInput"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+documented = false
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "streamInput"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+documented = false
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "ssml"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+documented = false
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "ssml"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+documented = false

@@ -1,0 +1,114 @@
+provider = "krafton"
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "tools"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "voice"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "languageCount"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+quote = "simultaneous listen-and-speak conversation in English"
+value = { count = 1, codes = ["en"] }
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "price"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "fullDuplex"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+quote = "Raon-SpeechChat-9B is a full-duplex speech language model that enables real-time, simultaneous listen-and-speak conversation in English."
+value = { always = true }
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "interruption"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+quote = "Built on top of Raon-Speech-9B , it extends the base model with full-duplex decoding — the model can listen to a user and generate speech responses at the same time, supporting natural turn-taking, backchannels (\"uh-huh\", \"mm-hmm\"), and barge-in handling."
+value = {}
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "turnDetection"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "instructions"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+quote = "Persona-Driven Conversations : 17 built-in personas with customizable system prompts, context injection, and persona catalog support."
+value = {}
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "voiceCloning"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+quote = "Speaker Voice Conditioning : Optional speaker reference audio for voice cloning via ECAPA-TDNN embeddings."
+value = {}
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "language"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "inputTranscript"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "outputTranscript"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "imageInput"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "reasoning"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "translation"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "webrtc"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "sip"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "sessionResume"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false

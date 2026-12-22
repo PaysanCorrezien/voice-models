@@ -14,3 +14,49 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 43
 codes = ["en", "fr", "es", "de", "it", "pt", "nl", "pl", "ru", "sv", "tr", "uk", "cs", "da", "fi", "el", "hu", "no", "ro", "sk", "bg", "zh", "ja", "ko", "ar", "he", "vi", "id", "th", "tl", "ms", "ka", "hi", "bn", "ta", "te", "mr", "gu", "kn", "ml", "pa", "or", "ur"]
 source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+
+[undocumented]
+price = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+instructions = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+timestamps = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+seed = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+pronunciation = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+multiSpeaker = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+streamInput = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+ssml = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+
+[features.voice]
+field = { path = "processor_kwargs.speaker_audio_codes" }
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+
+[features.voiceCloning]
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+
+[features.language]
+field = { path = "processor_kwargs.language" }
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+
+[features.speed]
+field = { path = "processor_kwargs.condition_values.speaking_rate" }
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+
+[features.emotion]
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+
+[features.stream]
+field = { path = "stream" }
+note = "Available through the SGLang-Omni /v1/audio/speech endpoint."
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+
+[features.outputFormat]
+field = { path = "response_format" }
+note = "Available through the SGLang-Omni /v1/audio/speech endpoint."
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+
+[features.sampleRate]
+always = true
+note = "The cited SGLang-Omni endpoint streams 44.1 kHz audio."
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+
+[features.voiceDesign]
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"

@@ -8,9 +8,44 @@ source = "artificial-analysis-tts"
 released = "2025-02-06"
 openWeights = true
 weights = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
-synced = ["model", "released", "openWeights", "weights", "price"]
+synced = ["model", "released", "openWeights", "weights"]
 
 [price]
 amount = 20
 unit = "million_characters"
 source = "artificial-analysis-tts"
+
+[languages]
+count = 5
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+
+[undocumented]
+voice = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+outputFormat = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+instructions = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+timestamps = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+stream = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+seed = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+pronunciation = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+voiceDesign = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+multiSpeaker = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+streamInput = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+ssml = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+
+[features.emotion]
+note = "Set as a conditioning value, not in the text."
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+
+[features.language]
+field = { path = "language" }
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+
+[features.speed]
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+
+[features.voiceCloning]
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+
+[features.sampleRate]
+always = true
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
