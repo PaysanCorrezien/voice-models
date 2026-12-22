@@ -6,10 +6,11 @@ description = "Alibaba speech to speech model."
 checked = "2026-12-22"
 source = "artificial-analysis-s2s"
 openWeights = false
-synced = ["model", "openWeights", "price"]
+synced = ["model", "openWeights"]
 
 [price]
-amount = 0.0331247
-outputAmount = 0.177148
-unit = "hour"
-source = "artificial-analysis-s2s"
+amount = 6.4
+outputAmount = 24
+unit = "million_tokens"
+note = "Singapore International realtime table. The four columns are input text, input audio, output text, and output audio; amount and outputAmount record the audio token rates."
+source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"

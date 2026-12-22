@@ -1,0 +1,82 @@
+provider = "alibaba"
+docs = "https://www.alibabacloud.com/help/en/model-studio/"
+
+# Pricing evidence uses the International (Singapore) tables in Model Studio.
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "price"
+source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+quote = "qwen3-asr-flash-realtime\nInternational\n$0.000090/s"
+value = { amount = 0.324, unit = "hour" }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "price"
+source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+quote = "qwen-audio-3.1-asr-flash International 0.15 USD/million tokens 0.47 USD/million tokens"
+value = { amount = 0.15, outputAmount = 0.47, unit = "million_tokens", note = "Singapore International table; input and output token prices, respectively." }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "price"
+source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+quote = "qwen-audio-3.1-asr-flash-message International USD 0.93 USD 0.70"
+value = { amount = 0.93, outputAmount = 0.70, unit = "million_tokens", note = "Singapore International table; input and output token prices, respectively." }
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash"]
+field = "price"
+source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+quote = "qwen-audio-3.0-tts-flash\nInternational\n$0.15"
+value = { amount = 15, unit = "million_characters" }
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-plus"]
+field = "price"
+source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+quote = "qwen-audio-3.0-tts-plus\nInternational\n$0.2"
+value = { amount = 20, unit = "million_characters" }
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-plus"]
+field = "price"
+source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+quote = "qwen-audio-3.1-tts-plus\nInternational\n$0.3"
+value = { amount = 30, unit = "million_characters" }
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "price"
+source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+quote = "qwen3-tts-flash\nInternational\n$0.1"
+value = { amount = 10, unit = "million_characters" }
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash"]
+field = "price"
+source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+quote = "qwen-audio-3.0-realtime-flash\nInternational\n$0.23\n$0.93\n$0.7\n$1.87"
+value = { amount = 0.93, outputAmount = 1.87, unit = "million_tokens", note = "Singapore International realtime table. The four columns are input text, input audio, output text, and output audio; amount and outputAmount record the audio token rates." }
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-plus"]
+field = "price"
+source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+quote = "qwen-audio-3.0-realtime-plus\nInternational\n$0.8\n$6.4\n$6.4\n$24"
+value = { amount = 6.4, outputAmount = 24, unit = "million_tokens", note = "Singapore International realtime table. The four columns are input text, input audio, output text, and output audio; amount and outputAmount record the audio token rates." }
+
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-flash"]
+field = "price"
+source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+quote = "qwen-audio-3.1-tts-flash 0.23 USD 1.87 USD 1 million tokens"
+value = { amount = 0.23, outputAmount = 1.87, unit = "million_tokens", note = "Singapore International table; input and output token prices, respectively." }
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-next"]
+field = "price"
+source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+quote = "qwen-audio-3.1-tts-next 0.93 1.87 1 million tokens"
+value = { amount = 0.93, outputAmount = 1.87, unit = "million_tokens", note = "Singapore table; input and output token prices, respectively." }
+

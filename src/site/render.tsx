@@ -317,7 +317,7 @@ function ModelTable(props: { catalog: Catalog; models: CatalogModel[]; type: Mod
                     <a class="primary-link" href={modelHref(model)}>{model.name}</a> <StatusBadge model={model} />
                   </td>
                   {props.filters && <td data-sort={catalog.providers[model.provider]!.name}><ProviderLink provider={catalog.providers[model.provider]!} /></td>}
-                  <td class="numeric" data-price data-sort={base} title={price ? [officialPrice(price), price.note].filter(Boolean).join(". ") : undefined}>{price ? formatPrice(base, estimated) : <Missing model={model} field="price" />}</td>
+                  <td class="numeric" data-price data-sort={base} title={price ? [officialPrice(price), price.note].filter(Boolean).join(". ") : undefined}>{!price ? <Missing model={model} field="price" /> : base === undefined ? <a class="mark unknown" href={price.source} target="_blank" rel="noopener noreferrer">per token</a> : formatPrice(base, estimated)}</td>
                   {type !== "s2s" && <td>{modeText(model)}</td>}
                   <td class="numeric" data-sort={model.languages?.count ?? ""}>{languageCount(model) ?? <Missing model={model} field="languageCount" />}</td>
                   <td class="date" data-sort={model.released ?? ""}>{model.released ?? <Missing model={model} field="released" />}</td>

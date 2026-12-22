@@ -1,0 +1,37 @@
+provider = "cohere"
+docs = "https://docs.cohere.com"
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "noVerbatim"
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+quote = "Earlier models such as `cohere-transcribe-03-2026` return an error when `clean` is set."
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-2", "transcribe-2-nano"]
+field = "noVerbatim"
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+quote = "Controls whether disfluencies such as filler words and repetitions are kept. `verbatim` keeps them, `clean` removes them."
+value = { field = { path = "transcript_mode" }, values = ["verbatim", "clean"] }
+
+[[claims]]
+models = ["transcribe-2-nano"]
+field = "prompt"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+quote = "No unstructured prompting."
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-2-nano"]
+field = "keyterms"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+quote = "custom vocabulary lists are not supported."
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-2-nano"]
+field = "diarize"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+quote = "The model does not attribute words to speakers; pair it with an external diarization model for multi-speaker audio."
+value = { supported = false }

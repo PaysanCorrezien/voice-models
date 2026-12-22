@@ -1,0 +1,76 @@
+provider = "google"
+docs = "https://ai.google.dev/gemini-api/docs"
+
+# Prices first. Gemini API audio-token prices stay in token units; the official
+# page also provides blended minute estimates for transcription models.
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "price"
+source = "https://ai.google.dev/gemini-api/docs/pricing.md.txt"
+quote = "effective blended\nrate of ~$0.005 per min for Transcribe."
+value = { amount = 0.005, unit = "minute", estimated = true, source = "https://ai.google.dev/gemini-api/docs/pricing.md.txt", official = "$2.00 per 1M audio input tokens; $12.00 per 1M text output tokens; effective blended rate approximately $0.005 per minute" }
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "price"
+source = "https://ai.google.dev/gemini-api/docs/pricing.md.txt"
+quote = "effective blended\nrate of ~$0.009 per min for Live Transcribe."
+value = { amount = 0.009, unit = "minute", estimated = true, source = "https://ai.google.dev/gemini-api/docs/pricing.md.txt", official = "$3.50 per 1M audio input tokens; $21.00 per 1M text output tokens; effective blended rate approximately $0.009 per minute" }
+
+[[claims]]
+models = ["chirp-3-hd"]
+field = "price"
+source = "https://cloud.google.com/text-to-speech/pricing"
+quote = "US$0.00003 per character (US$30 per 1 million characters)"
+value = { amount = 30, unit = "million_characters", source = "https://cloud.google.com/text-to-speech/pricing" }
+
+[[claims]]
+models = ["wavenet-voices"]
+field = "price"
+source = "https://cloud.google.com/text-to-speech/pricing"
+quote = "US$0.000004 per character (US$4 per 1 million characters)"
+value = { amount = 4, unit = "million_characters", source = "https://cloud.google.com/text-to-speech/pricing" }
+
+[[claims]]
+models = ["standard-voices"]
+field = "price"
+source = "https://cloud.google.com/text-to-speech/pricing"
+quote = "US$0.000004 per character (US$4 per 1 million characters)"
+value = { amount = 4, unit = "million_characters", source = "https://cloud.google.com/text-to-speech/pricing" }
+
+[[claims]]
+models = ["studio-voices"]
+field = "price"
+source = "https://cloud.google.com/text-to-speech/pricing"
+quote = "US$0.00016 per character (US$160 per 1 million characters)"
+value = { amount = 160, unit = "million_characters", source = "https://cloud.google.com/text-to-speech/pricing" }
+
+[[claims]]
+models = ["neural2-voices"]
+field = "price"
+source = "https://cloud.google.com/text-to-speech/pricing"
+quote = "US$0.000016 per character (US$16 per 1 million characters)"
+value = { amount = 16, unit = "million_characters", source = "https://cloud.google.com/text-to-speech/pricing" }
+
+# Gemini API transcription capabilities, from Gemini documentation only.
+[[claims]]
+models = ["gemini-3.1-flash-tts"]
+field = "price"
+source = "https://ai.google.dev/gemini-api/docs/pricing.md.txt"
+quote = "$20.00 (audio)"
+value = { amount = 1.8, unit = "hour", estimated = true, official = "$20.00 per 1M audio tokens out", note = "At 25 audio tokens per second. Text input is extra." }
+
+[[claims]]
+models = ["gemini-2.5-pro-tts"]
+field = "price"
+source = "https://ai.google.dev/gemini-api/docs/pricing.md.txt"
+quote = "$20.00 (audio)"
+value = { amount = 1.8, unit = "hour", estimated = true, official = "$20.00 per 1M audio tokens out", note = "At 25 audio tokens per second. Text input is extra." }
+
+[[claims]]
+models = ["gemini-2.5-flash-tts"]
+field = "price"
+source = "https://ai.google.dev/gemini-api/docs/pricing.md.txt"
+quote = "$10.00 (audio)"
+value = { amount = 0.9, unit = "hour", estimated = true, official = "$10.00 per 1M audio tokens out", note = "At 25 audio tokens per second. Text input is extra." }
+

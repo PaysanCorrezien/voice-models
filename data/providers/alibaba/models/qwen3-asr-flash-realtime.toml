@@ -6,9 +6,9 @@ description = "Alibaba speech to text model."
 checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/qwen3-asr"
 openWeights = false
-synced = ["model", "openWeights", "price"]
+synced = ["model", "openWeights"]
 
 [price]
 amount = 0.324
 unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/qwen3-asr"
+source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"

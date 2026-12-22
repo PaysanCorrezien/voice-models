@@ -6,12 +6,14 @@ description = "Alibaba speech to text model."
 checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/qwen3-asr"
 openWeights = false
-synced = ["model", "openWeights", "price"]
+synced = ["model", "openWeights"]
 
 [price]
-amount = 0.0426
-unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/qwen3-asr"
+amount = 0.93
+outputAmount = 0.7
+unit = "million_tokens"
+note = "Singapore International table; input and output token prices, respectively."
+source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
 
 [features.interimResults]
 source = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speech-recognition"

@@ -7,9 +7,12 @@ checked = "2026-12-22"
 source = "artificial-analysis-tts"
 released = "2025-12-10"
 openWeights = false
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
-amount = 9.15
-unit = "million_characters"
-source = "artificial-analysis-tts"
+amount = 0.9
+unit = "hour"
+estimated = true
+official = "$10.00 per 1M audio tokens out"
+note = "At 25 audio tokens per second. Text input is extra."
+source = "https://ai.google.dev/gemini-api/docs/pricing.md.txt"

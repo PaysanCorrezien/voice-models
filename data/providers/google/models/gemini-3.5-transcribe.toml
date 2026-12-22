@@ -7,12 +7,14 @@ checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/gemini"
 released = "2026-08-26"
 openWeights = false
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
-amount = 0.3
-unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/gemini"
+amount = 0.005
+unit = "minute"
+estimated = true
+source = "https://ai.google.dev/gemini-api/docs/pricing.md.txt"
+official = "$2.00 per 1M audio input tokens; $12.00 per 1M text output tokens; effective blended rate approximately $0.005 per minute"
 
 [features.languageDetection]
 source = "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md"

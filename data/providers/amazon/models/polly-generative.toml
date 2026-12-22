@@ -7,12 +7,12 @@ checked = "2026-12-22"
 source = "artificial-analysis-tts"
 released = "2024-05-08"
 openWeights = false
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
 amount = 30
 unit = "million_characters"
-source = "artificial-analysis-tts"
+source = "https://aws.amazon.com/polly/pricing/"
 
 [features.voice]
 source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"

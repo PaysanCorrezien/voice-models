@@ -1,0 +1,74 @@
+provider = "amazon"
+docs = "https://docs.aws.amazon.com/"
+
+[[claims]]
+models = ["polly-standard"]
+field = "price"
+source = "https://aws.amazon.com/polly/pricing/"
+quote = "Amazon Polly’s Standard voices are priced at $4.00 per 1 million characters"
+value = { amount = 4, unit = "million_characters" }
+
+[[claims]]
+models = ["polly-neural"]
+field = "price"
+source = "https://aws.amazon.com/polly/pricing/"
+quote = "Amazon Polly’s Neural voices are priced at $16.00 per 1 million characters"
+value = { amount = 16, unit = "million_characters" }
+
+[[claims]]
+models = ["polly-long-form"]
+field = "price"
+source = "https://aws.amazon.com/polly/pricing/"
+quote = "Amazon Polly’s Long-Form voices are priced at $100.00 per 1 million characters"
+value = { amount = 100, unit = "million_characters" }
+
+[[claims]]
+models = ["polly-generative"]
+field = "price"
+source = "https://aws.amazon.com/polly/pricing/"
+quote = "Amazon Polly’s Generative voices are priced at $30 per 1 million characters"
+value = { amount = 30, unit = "million_characters" }
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "entityRedactionMode"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+quote = "Redacts all personally identifiable information (PII) identified in your transcript."
+value = { field = { path = "ContentRedactionType", whenTrue = "PII" } }
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "price"
+source = "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/transcribe/current/us-east-1/index.json"
+quote = "$0.0001 per second for TranscribeAudio in US East (N. Virginia)"
+value = { amount = 0.36, unit = "hour", official = "$0.0001 per second", note = "US East, first 250,000 minutes a month." }
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "price"
+source = "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/transcribe/current/us-east-1/index.json"
+quote = "$0.0001667 per second for StreamingAudio in US East (N. Virginia)"
+value = { amount = 0.6, unit = "hour", official = "$0.0001667 per second", note = "US East, first 250,000 minutes a month." }
+
+[[claims]]
+models = ["nova-2-sonic"]
+field = "price"
+source = "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-east-1/index.json"
+quote = "$0.003 per 1K tokens for USE1-NovaSonic2.0-speech-input-tokens in US East (N. Virginia)"
+value = { amount = 3, outputAmount = 12, unit = "million_tokens", note = "Speech tokens in US East. Text tokens cost less." }
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "entityRedaction"
+replaces = true
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+quote = "Makes it possible to redact specified personally identifiable information (PII) in"
+value = { addOn = { perHour = 0.144 }, note = "US East surcharge from the AWS price list: https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/transcribe/current/us-east-1/index.json", field = { path = "ContentRedaction.PiiEntityTypes", as = "list" } }
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "entityRedaction"
+replaces = true
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+quote = "Redacts all personally identifiable information (PII) identified in your transcript."
+value = { addOn = { perHour = 0.144 }, note = "US East surcharge from the AWS price list: https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/transcribe/current/us-east-1/index.json", field = { path = "ContentRedactionType", whenTrue = "PII" } }

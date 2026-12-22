@@ -7,12 +7,14 @@ checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/aws"
 released = "2023-11-26"
 openWeights = false
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
 amount = 0.36
 unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/aws"
+official = "$0.0001 per second"
+note = "US East, first 250,000 minutes a month."
+source = "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/transcribe/current/us-east-1/index.json"
 
 [features.language]
 source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
@@ -31,8 +33,10 @@ source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTr
 field = { path = "LanguageOptions", as = "list" }
 
 [features.entityRedaction]
-source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+addOn = { perHour = 0.144 }
+note = "US East surcharge from the AWS price list: https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/transcribe/current/us-east-1/index.json"
 field = { path = "ContentRedaction.PiiEntityTypes", as = "list" }
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
 
 [features.diarize]
 source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_Settings.html"

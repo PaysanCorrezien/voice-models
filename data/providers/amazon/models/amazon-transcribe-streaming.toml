@@ -6,12 +6,14 @@ description = "Amazon speech to text model."
 checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/aws"
 openWeights = false
-synced = ["model", "openWeights", "price"]
+synced = ["model", "openWeights"]
 
 [price]
 amount = 0.6
 unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/aws"
+official = "$0.0001667 per second"
+note = "US East, first 250,000 minutes a month."
+source = "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/transcribe/current/us-east-1/index.json"
 
 [features.language]
 source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
@@ -34,8 +36,10 @@ source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streami
 field = { path = "EnableChannelIdentification" }
 
 [features.entityRedaction]
-source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+addOn = { perHour = 0.144 }
+note = "US East surcharge from the AWS price list: https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/transcribe/current/us-east-1/index.json"
 field = { path = "ContentRedactionType", whenTrue = "PII" }
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
 
 [features.entityDetection]
 source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
@@ -58,3 +62,7 @@ values = ["word"]
 [features.confidence]
 source = "https://docs.aws.amazon.com/transcribe/latest/dg/how-it-works.html"
 always = true
+
+[features.entityRedactionMode]
+field = { path = "ContentRedactionType", whenTrue = "PII" }
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"

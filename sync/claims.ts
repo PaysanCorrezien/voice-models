@@ -13,6 +13,7 @@ const Claim = z.strictObject({
   source: z.url({ protocol: /^https$/ }),
   quote: z.string().min(8).optional(),
   documented: z.boolean().default(true),
+  replaces: z.boolean().default(false),
   value: z.unknown().optional(),
 });
 const Claims = z.strictObject({ provider: z.string(), docs: z.url().optional(), claims: z.array(Claim) });
@@ -38,6 +39,7 @@ async function read(url: string): Promise<string> {
   const response = await fetch(url, { signal: AbortSignal.timeout(30_000), headers: { "user-agent": "Mozilla/5.0" } });
   if (!response.ok) throw new Error(`${url}: ${response.status}`);
   const text = await response.text();
+  if (text.length < 10_000 && /captcha/i.test(text)) throw new Error(`${url}: the site asks for a CAPTCHA`);
   await Bun.write(file, text);
   return text;
 }
@@ -95,8 +97,8 @@ async function apply(file: string, dryRun: boolean): Promise<number> {
         continue;
       }
       const model = edited.get(at) ?? (TOML.parse(await Bun.file(at).text()) as ModelInput);
-      if (!claim.documented && answered(model, claim.field)) {
-        problems.push(`${provider} claim ${index + 1}: ${id} already documents ${claim.field}`);
+      if (!claim.replaces && answered(model, claim.field) && !model.synced?.includes(factKey(claim.field) ?? "")) {
+        problems.push(`${provider} claim ${index + 1}: ${id} already answers ${claim.field}; drop the claim, or set replaces = true to correct it`);
         continue;
       }
       const next = write(model, claim);

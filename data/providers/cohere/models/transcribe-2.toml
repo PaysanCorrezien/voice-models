@@ -51,3 +51,8 @@ source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/READM
 [features.useMultiChannel]
 supported = false
 source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0/raw/main/README.md"
+
+[features.noVerbatim]
+field = { path = "transcript_mode" }
+values = ["verbatim", "clean"]
+source = "https://docs.cohere.com/reference/create-audio-transcription"

@@ -6,3 +6,10 @@ description = "Alibaba text to speech model."
 checked = "2026-12-22"
 source = "https://openrouter.ai/qwen/qwen-audio-3.1-tts-next"
 synced = ["model"]
+
+[price]
+amount = 0.93
+outputAmount = 1.87
+unit = "million_tokens"
+note = "Singapore table; input and output token prices, respectively."
+source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"

@@ -35,3 +35,20 @@ always = true
 source = "https://docs.cohere.com/v2/changelog.md"
 field = { path = "timestamp_granularities", as = "list" }
 values = ["word"]
+
+[features.noVerbatim]
+field = { path = "transcript_mode" }
+values = ["verbatim", "clean"]
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+
+[features.prompt]
+supported = false
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+
+[features.keyterms]
+supported = false
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+
+[features.diarize]
+supported = false
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"

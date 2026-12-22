@@ -62,6 +62,8 @@ value = "2026-09-18"
 
 `data/features.toml` defines each feature. `src/schema.ts` lists the keys `value` accepts (`Support` and `Price`). `data/providers/mistral` is a complete example.
 
+`apply` refuses to overwrite an answer that already has a source. Add `replaces = true` to a claim only to correct a wrong answer.
+
 ## Rules
 
 - Use the provider's own pages: API reference, guides, pricing, changelog, model card. Never Artificial Analysis, OpenRouter, blogs or search snippets.
