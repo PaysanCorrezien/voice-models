@@ -9,6 +9,12 @@ released = "2026-07-19"
 openWeights = false
 synced = ["model", "released", "openWeights"]
 
+[price]
+amount = 22
+unit = "million_characters"
+note = "Azure lists one price for its HD voices."
+source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
+
 [features.emotion]
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
 field = { syntax = "<mstts:express-as style=\"excited\">text</mstts:express-as>" }

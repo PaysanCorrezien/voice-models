@@ -14,3 +14,14 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 10
 codes = ["en", "zh", "es", "pt", "de", "ja", "ko", "fr", "ru", "it"]
 source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+
+[features.keyterms]
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+
+[features.diarize]
+always = true
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+
+[features.interimResults]
+always = true
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"

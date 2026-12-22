@@ -13,6 +13,10 @@ amount = 0.1
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/azure"
 
+[languages]
+count = 65
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+
 [features.diarize]
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 field = { path = "definition.diarization.enabled" }

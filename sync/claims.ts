@@ -20,7 +20,9 @@ const Claims = z.strictObject({ provider: z.string(), docs: z.url().optional(), 
 
 const ENTITIES: Record<string, string> = { lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", amp: "&" };
 const letters = (text: string) => text.toLowerCase().replace(/[^\p{L}\p{N}$%.]+/gu, "");
+const AZURE_PRICE = /<span class='price-data[^>]*"us-east":([\d.]+)[^>]*><span class='price-value'>\$-/g;
 const strip = (html: string) => html
+  .replace(AZURE_PRICE, (_, amount: string) => `$${Number(amount)} `)
   .replace(/<[^>]{0,2000}>/g, " ")
   .replace(/&(lt|gt|quot|apos|nbsp|amp);/g, (_, name: string) => ENTITIES[name]!)
   .replace(/&#(\d+);/g, (_, code: string) => String.fromCodePoint(Number(code)));

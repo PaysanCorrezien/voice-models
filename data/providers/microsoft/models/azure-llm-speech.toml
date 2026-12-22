@@ -5,9 +5,9 @@ status = "ga"
 description = "Microsoft speech to text model."
 checked = "2026-12-22"
 source = "https://openrouter.ai/microsoft/azure-llm-speech"
-synced = ["model", "price"]
+synced = ["model"]
 
 [price]
 amount = 0.36
 unit = "hour"
-source = "https://openrouter.ai/microsoft/azure-llm-speech"
+source = "https://azure.microsoft.com/en-us/pricing/details/speech/"

@@ -1,0 +1,99 @@
+provider = "microsoft"
+
+[[claims]]
+models = ["azure-speech"]
+field = "price"
+source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
+quote = "Fast Transcription: $0.36 per hour"
+value = { amount = 0.36, unit = "hour", note = "Fast transcription. Batch transcription is $0.18 per hour." }
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "price"
+source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
+quote = "LLM Speech Transcription $0.36 per hour"
+value = { amount = 0.36, unit = "hour" }
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "price"
+source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
+quote = "Real-time Transcription: $1 per hour"
+value = { amount = 1, unit = "hour" }
+
+[[claims]]
+models = ["mai-transcribe-2"]
+field = "price"
+source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
+quote = "MAI Transcribe-2: $0.1 per hour"
+value = { amount = 0.1, unit = "hour", note = "Promotional price until 31 December 2026." }
+
+[[claims]]
+models = ["mai-transcribe-1.5"]
+field = "price"
+source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
+quote = "MAI Transcribe-1.5: $0.36 per hour"
+value = { amount = 0.36, unit = "hour" }
+
+[[claims]]
+models = ["azure-neural"]
+field = "price"
+source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
+quote = "Neural/Neural HD Flash (real-time and batch): $15 per 1M characters"
+value = { amount = 15, unit = "million_characters" }
+
+[[claims]]
+models = ["azure-hd-2.5", "azure-dragon-hd-omni"]
+field = "price"
+source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
+quote = "Neural HD (real-time, partner voices and batch) 4 : $22 per 1M characters"
+value = { amount = 22, unit = "million_characters", note = "Azure lists one price for its HD voices." }
+
+[[claims]]
+models = ["mai-voice-2", "mai-voice-2.1"]
+field = "price"
+source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
+quote = "MAI-Voice: $22 per 1M characters"
+value = { amount = 22, unit = "million_characters", note = "Azure lists one price for MAI-Voice." }
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "keyterms"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+quote = "Users can provide customized hotwords, such as names and technical terms, to improve recognition of domain-specific content."
+value = {}
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "diarize"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+quote = "VibeVoice-ASR-Streaming is a unified streaming ASR model that transcribes Who (Speaker) said What (Content)"
+value = { always = true }
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "interimResults"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+quote = "Continuously transcribes who said what as speech arrives."
+value = { always = true }
+
+[[claims]]
+models = ["mai-transcribe-2"]
+field = "languageCount"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+quote = "MAI-Transcribe-2 supports 60 languages"
+value = { count = 60 }
+
+[[claims]]
+models = ["mai-transcribe-2.5"]
+field = "languageCount"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+quote = "MAI-Transcribe-2.5 supports 65 languages"
+value = { count = 65 }
+
+[[claims]]
+models = ["mai-voice-2.1", "mai-voice-2.1-flash"]
+field = "languageCount"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
+quote = "MAI-Voice-2.1 produces natural, expressive speech from text or a short reference clip, with built-in guardrails ensuring only authorized, consented voices can be used. It delivers stable, high-fidelity output that preserves speaker consistency across audiobooks, podcasts, and lectures in 23 different languages."
+value = { count = 23 }

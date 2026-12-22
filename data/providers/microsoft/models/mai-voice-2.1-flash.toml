@@ -12,6 +12,10 @@ amount = 15
 unit = "million_characters"
 source = "https://openrouter.ai/microsoft/mai-voice-2.1-flash"
 
+[languages]
+count = 23
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
+
 [features.emotion]
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
 field = { syntax = "<mstts:express-as style=\"excited\">text</mstts:express-as>" }

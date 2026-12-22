@@ -6,12 +6,13 @@ description = "Microsoft speech to text model."
 checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/azure"
 openWeights = false
-synced = ["model", "openWeights", "price"]
+synced = ["model", "openWeights"]
 
 [price]
 amount = 0.36
 unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/azure"
+note = "Fast transcription. Batch transcription is $0.18 per hour."
+source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
 
 [features.diarize]
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"

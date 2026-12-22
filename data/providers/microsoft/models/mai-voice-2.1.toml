@@ -5,12 +5,17 @@ status = "ga"
 description = "Microsoft text to speech model."
 checked = "2026-12-22"
 source = "https://openrouter.ai/microsoft/mai-voice-2.1"
-synced = ["model", "price"]
+synced = ["model"]
 
 [price]
 amount = 22
 unit = "million_characters"
-source = "https://openrouter.ai/microsoft/mai-voice-2.1"
+note = "Azure lists one price for MAI-Voice."
+source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
+
+[languages]
+count = 23
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
 
 [features.emotion]
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
