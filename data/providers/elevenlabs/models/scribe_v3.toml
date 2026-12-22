@@ -28,6 +28,11 @@ features = ["diarize", "useMultiChannel"]
 note = "Speaker labels cannot be combined with separate channels."
 source = "stt-api"
 
+[undocumented]
+prompt = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+interimResults = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+turnDetection = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+
 [features.language]
 source = "stt-api"
 
@@ -71,3 +76,21 @@ source = "stt-api"
 
 [features.numbersFormat]
 source = "stt-api"
+
+[features.languages]
+field = { path = "secondary_language_codes" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+
+[features.languageDetection]
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+
+[features.codeSwitching]
+field = { path = "secondary_language_codes" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+
+[features.confidence]
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+
+[features.translation]
+supported = false
+source = "https://elevenlabs.io/docs/overview/capabilities/speech-to-text"

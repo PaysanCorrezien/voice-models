@@ -13,6 +13,20 @@ amount = 0.96
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/google"
 
+[languages]
+count = 83
+source = "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages"
+
+[undocumented]
+diarizationThreshold = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+noVerbatim = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+tagAudioEvents = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+entityDetection = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+entityRedaction = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+entityRedactionMode = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+numbersFormat = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+codeSwitching = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+
 [features.diarize]
 supported = false
 source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
@@ -25,4 +39,24 @@ values = ["segment"]
 source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
 
 [features.languageDetection]
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+
+[features.language]
+field = { path = "languageCodes" }
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+
+[features.useMultiChannel]
+field = { path = "features.multiChannelMode" }
+source = "https://docs.cloud.google.com/speech-to-text/docs/multi-channel"
+
+[features.languages]
+field = { path = "languageCodes", as = "list" }
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+
+[features.prompt]
+note = "Preview."
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+
+[features.confidence]
+supported = false
 source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"

@@ -5,9 +5,58 @@ status = "ga"
 description = "ElevenLabs text to speech model."
 checked = "2026-12-22"
 source = "https://openrouter.ai/elevenlabs/eleven-turbo-v2"
-synced = ["model", "price"]
+synced = ["model"]
 
 [price]
 amount = 40
 unit = "million_characters"
-source = "https://openrouter.ai/elevenlabs/eleven-turbo-v2"
+source = "https://elevenlabs.io/pricing/api"
+
+[languages]
+count = 1
+source = "https://elevenlabs.io/docs/overview/models"
+
+[undocumented]
+instructions = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+
+[features.voice]
+field = { path = "voice_id" }
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+
+[features.language]
+field = { path = "language_code" }
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+
+[features.speed]
+field = { path = "voice_settings.speed" }
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+
+[features.timestamps]
+field = { syntax = "POST /v1/text-to-speech/{voice_id}/with-timestamps" }
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert-with-timestamps.md"
+
+[features.stream]
+source = "https://elevenlabs.io/docs/api-reference/streaming.md"
+
+[features.outputFormat]
+field = { path = "output_format" }
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+
+[features.sampleRate]
+field = { path = "output_format" }
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+
+[features.seed]
+field = { path = "seed" }
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+
+[features.pronunciation]
+field = { path = "pronunciation_dictionary_locators" }
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+
+[features.streamInput]
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech"
+
+[features.ssml]
+note = "Break tags. Phoneme tags only on Flash v2 and Turbo v2 in English."
+source = "https://elevenlabs.io/text-to-speech"

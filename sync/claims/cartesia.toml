@@ -1,0 +1,330 @@
+provider = "cartesia"
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "language"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+quote = "Both detect the language automatically."
+value = { supported = false }
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "prompt"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "prompt"
+source = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "diarize"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "diarize"
+source = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "numSpeakers"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "numSpeakers"
+source = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "diarizationThreshold"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "diarizationThreshold"
+source = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "noVerbatim"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "noVerbatim"
+source = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "tagAudioEvents"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "tagAudioEvents"
+source = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "entityDetection"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "entityDetection"
+source = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "entityRedaction"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "entityRedaction"
+source = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "entityRedactionMode"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "entityRedactionMode"
+source = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "useMultiChannel"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "useMultiChannel"
+source = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "numbersFormat"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "numbersFormat"
+source = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "codeSwitching"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "codeSwitching"
+source = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "confidence"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "confidence"
+source = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "translation"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "translation"
+source = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "languageDetection"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+quote = "Both detect the language automatically."
+value = { always = true }
+
+[[claims]]
+models = ["ink-whisper"]
+field = "languageDetection"
+source = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "turnDetection"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+quote = "Realtime speech transcription with built-in turn detection"
+value = { always = true }
+
+[[claims]]
+models = ["ink-whisper"]
+field = "turnDetection"
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "keyterms"
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+quote = "Change keyterms or language hints mid-stream (ink-preview only)"
+value = { supported = false }
+
+[[claims]]
+models = ["sonic-3.5", "sonic-3"]
+field = "price"
+source = "https://cartesia.ai/pricing"
+quote = "Sonic text-to-speech: 1 credit per character, about 750 to 800 credits per minute of audio."
+value = { amount = 38, unit = "million_characters", official = "1 credit per character", note = "Scale plan at $38 per 1M credits." }
+
+[[claims]]
+models = ["sonic-3.5"]
+field = "languageCount"
+source = "https://docs.cartesia.ai/build-with-cartesia/tts-models/sonic-3-5"
+quote = "Sonic 3.5 text-to-speech model has sub-90ms latency and native support for 42 languages."
+value = { count = 42 }
+
+[[claims]]
+models = ["sonic-3"]
+field = "languageCount"
+source = "https://docs.cartesia.ai/build-with-cartesia/tts-models/older-models"
+quote = "sonic-3-2026-01-12 January 12, 2026 en, de, es, fr, ja, pt, zh, hi, ko, it, nl, pl, ru, sv, tr, tl, bg, ro, ar, cs, el, fi, hr, ms, sk, da, ta, uk, hu, no, vi, bn, th, he, ka, id, te, gu, kn, ml, mr, pa Stable"
+value = { count = 42 }
+
+[[claims]]
+models = ["sonic-3.5"]
+field = "instructions"
+source = "https://docs.cartesia.ai/api-reference/tts/sse"
+documented = false
+
+[[claims]]
+models = ["sonic-3.6"]
+field = "instructions"
+source = "https://docs.cartesia.ai/api-reference/tts/bytes"
+documented = false
+
+[[claims]]
+models = ["sonic-3"]
+field = "instructions"
+source = "https://docs.cartesia.ai/api-reference/tts/bytes"
+documented = false
+
+[[claims]]
+models = ["sonic-3.5"]
+field = "seed"
+source = "https://docs.cartesia.ai/api-reference/tts/sse"
+documented = false
+
+[[claims]]
+models = ["sonic-3.6"]
+field = "seed"
+source = "https://docs.cartesia.ai/api-reference/tts/bytes"
+documented = false
+
+[[claims]]
+models = ["sonic-3"]
+field = "seed"
+source = "https://docs.cartesia.ai/api-reference/tts/bytes"
+documented = false
+
+[[claims]]
+models = ["sonic-3.5"]
+field = "voiceDesign"
+source = "https://docs.cartesia.ai/api-reference/tts/sse"
+documented = false
+
+[[claims]]
+models = ["sonic-3.6"]
+field = "voiceDesign"
+source = "https://docs.cartesia.ai/api-reference/tts/bytes"
+documented = false
+
+[[claims]]
+models = ["sonic-3"]
+field = "voiceDesign"
+source = "https://docs.cartesia.ai/api-reference/tts/bytes"
+documented = false
+
+[[claims]]
+models = ["sonic-3.5"]
+field = "multiSpeaker"
+source = "https://docs.cartesia.ai/api-reference/tts/sse"
+documented = false
+
+[[claims]]
+models = ["sonic-3.6"]
+field = "multiSpeaker"
+source = "https://docs.cartesia.ai/api-reference/tts/bytes"
+documented = false
+
+[[claims]]
+models = ["sonic-3"]
+field = "multiSpeaker"
+source = "https://docs.cartesia.ai/api-reference/tts/bytes"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "released"
+source = "https://docs.cartesia.ai/build-with-cartesia/stt/older-models"
+quote = "ink-whisper-2025-06-04 June 4, 2025 en"
+value = "2025-06-04"
+
+[[claims]]
+models = ["ink-whisper"]
+field = "languageCount"
+source = "https://docs.cartesia.ai/build-with-cartesia/stt/older-models"
+quote = "ink-whisper-2025-06-04 June 4, 2025 en , zh , de , es , ru , ko , fr , ja , pt , tr , pl , ca , nl , ar , sv , it , id , hi , fi , vi , he , uk , el , ms , cs , ro , da , hu , ta , no , th , ur , hr , bg , lt , la , mi , ml , cy , sk , te , fa , lv , bn , sr , az , sl , kn , et , mk , br , eu , is , hy , ne , mn , bs , kk , sq , sw , gl , mr , pa , si , km , sn , yo , so , af , oc , ka , be , tg , sd , gu , am , yi , lo , uz , fo , ht , ps , tk , nn , mt , sa , lb , my , bo , tl , mg , as , tt , haw , ln , ha , ba , jw , su , yue Stable"
+value = { count = 100 }
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "interimResults"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+quote = "\"type\" : \"turn.update\""
+value = { always = true }
+
+[[claims]]
+models = ["sonic-3", "sonic-3.5", "sonic-3.6"]
+field = "ssml"
+source = "https://docs.cartesia.ai/build-with-cartesia/capability-guides/ssml-tags.md"
+quote = "The supported tags are `speed`, `volume`, `emotion`, `break`, and `spell`."
+value = { note = "A small set of tags inside the transcript." }

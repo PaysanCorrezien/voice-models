@@ -11,3 +11,15 @@ synced = ["model", "price"]
 amount = 15
 unit = "million_characters"
 source = "https://openrouter.ai/microsoft/mai-voice-2-flash"
+
+[languages]
+count = 15
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes"
+
+[features.voice]
+field = { path = "voice.name" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes"
+
+[features.voiceCloning]
+note = "Gated access."
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes"

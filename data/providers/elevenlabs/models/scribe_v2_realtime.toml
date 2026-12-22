@@ -7,6 +7,7 @@ checked = "2026-12-22"
 source = "models"
 openWeights = false
 synced = ["openWeights"]
+released = "2025-11-12"
 
 [languages]
 count = 90
@@ -17,6 +18,12 @@ source = "models"
 amount = 0.22
 unit = "hour"
 source = "pricing"
+
+[undocumented]
+numSpeakers = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+diarizationThreshold = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+tagAudioEvents = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+numbersFormat = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
 
 [features.language]
 source = "realtime-api"
@@ -50,3 +57,34 @@ source = "realtime-api"
 
 [features.useMultiChannel]
 source = "realtime-api"
+
+[features.languages]
+field = { path = "secondary_languages" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+
+[features.languageDetection]
+field = { path = "include_language_detection" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+
+[features.codeSwitching]
+supported = false
+source = "https://elevenlabs.io/docs/overview/capabilities/speech-to-text"
+
+[features.confidence]
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+
+[features.translation]
+supported = false
+source = "https://elevenlabs.io/docs/overview/capabilities/speech-to-text"
+
+[features.interimResults]
+always = true
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+
+[features.turnDetection]
+field = { path = "commit_strategy" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+
+[features.entityRedactionMode]
+field = { path = "entity_redaction_mode" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"

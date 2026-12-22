@@ -14,3 +14,25 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 1
 codes = ["en"]
 source = "https://huggingface.co/google/medasr"
+
+[undocumented]
+language = "https://huggingface.co/google/medasr"
+prompt = "https://huggingface.co/google/medasr"
+numSpeakers = "https://huggingface.co/google/medasr"
+diarizationThreshold = "https://huggingface.co/google/medasr"
+noVerbatim = "https://huggingface.co/google/medasr"
+tagAudioEvents = "https://huggingface.co/google/medasr"
+entityRedactionMode = "https://huggingface.co/google/medasr"
+numbersFormat = "https://huggingface.co/google/medasr"
+codeSwitching = "https://huggingface.co/google/medasr"
+translation = "https://huggingface.co/google/medasr"
+interimResults = "https://huggingface.co/google/medasr"
+turnDetection = "https://huggingface.co/google/medasr"
+keyterms = "https://huggingface.co/google/medasr"
+diarize = "https://huggingface.co/google/medasr"
+timestampGranularities = "https://huggingface.co/google/medasr"
+languageDetection = "https://huggingface.co/google/medasr"
+
+[features.useMultiChannel]
+supported = false
+source = "https://huggingface.co/google/medasr"

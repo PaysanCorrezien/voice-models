@@ -1,0 +1,428 @@
+provider = "microsoft"
+
+[[claims]]
+models = ["azure-neural"]
+field = "languageCount"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-speech-synthesis"
+quote = "Speech feature in the Speech service supports more than 400 voices and more than 140 languages and variants."
+value = { count = 140, atLeast = true }
+
+[[claims]]
+models = ["mai-voice-2-flash"]
+field = "languageCount"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes"
+quote = "It delivers high-fidelity, natural, and expressive speech across 15 languages and supports gated instant voice cloning."
+value = { count = 15 }
+
+[[claims]]
+models = ["azure-neural"]
+field = "voice"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-speech-synthesis"
+quote = "The output voice. To get a list of voices available for your Speech service endpoint, see the Voice List API."
+value = { field = { syntax = "SpeechSynthesisVoiceName" } }
+
+[[claims]]
+models = ["azure-hd-2.5"]
+field = "voice"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "The Azure Speech HD voice values use the format voicename:DragonHD:version."
+value = { field = { path = "voice.name" } }
+
+[[claims]]
+models = ["azure-dragon-hd-omni"]
+field = "voice"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "Dragon HD Omni voices follow the naming pattern: languagelocale-voicename:DragonHDOmniLatestNeural."
+value = { field = { syntax = "<voice name=\"...:DragonHDOmniLatestNeural\">" } }
+
+[[claims]]
+models = ["mai-voice-2-flash"]
+field = "voice"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes"
+quote = "en-US-Ethan:MAI-Voice-2-Flash"
+value = { field = { path = "voice.name" } }
+
+[[claims]]
+models = ["mai-voice-1"]
+field = "voice"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes"
+quote = "en-us-Jasper:MAI-Voice-1"
+value = { field = { syntax = "SpeechSynthesisLanguage" } }
+
+[[claims]]
+models = ["azure-neural"]
+field = "language"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-speech-synthesis"
+quote = "If you only set SpeechSynthesisLanguage, the default voice for the specified locale speaks."
+value = { field = { path = "SpeechSynthesisLanguage" } }
+
+[[claims]]
+models = ["azure-hd-2.5"]
+field = "language"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "<lang xml:lang>\nSpecifies the speaking language.\nYes\nYes"
+value = { field = { path = "lang.xml:lang" } }
+
+[[claims]]
+models = ["azure-dragon-hd-omni"]
+field = "language"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "All Dragon HD Omni voices support multiple languages with automatic language detection. You can also use the <lang xml:lang> tag to explicitly specify the speaking language and accent."
+value = { field = { path = "lang.xml:lang" } }
+
+[[claims]]
+models = ["mai-voice-2.1", "mai-voice-2.1-flash"]
+field = "language"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
+quote = "The following SSML synthesizes a greeting in Spanish (Mexico) by using es-MX-Valeria:MAI-Voice-2.1-Flash."
+value = { field = { path = "speak.xml:lang" } }
+
+[[claims]]
+models = ["azure-neural"]
+field = "speed"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
+quote = "Indicates the speaking rate of the text. Speaking rate can be applied at the word or sentence level. The rate changes should be within 0.5 to 2 times the original audio."
+value = { field = { syntax = "<prosody rate=\"1.2\">text</prosody>" } }
+
+[[claims]]
+models = ["azure-dragon-hd-omni"]
+field = "speed"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "cfg_scale | 1.4 | 1.0–2.0 | Adjusts relevance and speech speed"
+value = { field = { path = "cfg_scale" } }
+
+[[claims]]
+models = ["azure-hd-2.5"]
+field = "speed"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "<prosody>\nAdjusts pitch, contour, range, rate, and volume.\nNo\nNo"
+value = { supported = false }
+
+[[claims]]
+models = ["azure-dragon-hd-omni"]
+field = "instructions"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "Dragon HD Omni supports advanced style control by using the mstts:express-as element with natural language descriptions."
+value = { field = { path = "mstts:express-as" } }
+
+[[claims]]
+models = ["azure-neural"]
+field = "voiceCloning"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/personal-voice-overview"
+quote = "With personal voice, you can enable your users to get AI generated replication of their own voices in a few seconds."
+value = { field = { syntax = "WordBoundary event" } }
+
+[[claims]]
+models = ["azure-hd-2.5"]
+field = "timestamps"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "<bookmark>\nGets the offset of each marker in the audio stream.\nNo\nNo"
+value = { field = { syntax = "WordBoundary event" } }
+
+[[claims]]
+models = ["azure-neural"]
+field = "timestamps"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-speech-synthesis"
+quote = "Signals that a word boundary was received. This event is raised at the beginning of each new spoken word, punctuation, and sentence. The event reports the current word's time offset, in ticks, from the beginning of the output audio."
+value = { field = { path = "synthesis_word_boundary" } }
+
+[[claims]]
+models = ["azure-neural"]
+field = "stream"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-lower-speech-synthesis-latency"
+quote = "Synthesizing event:"
+value = {}
+
+[[claims]]
+models = ["azure-dragon-hd-omni"]
+field = "stream"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "Real-time or batch synthesis\nReal-time only\nReal-time and batch synthesis\nReal-time and batch synthesis"
+value = {}
+
+[[claims]]
+models = ["azure-neural"]
+field = "outputFormat"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech"
+quote = "X-Microsoft-OutputFormat\nSpecifies the audio output format. For a complete list of accepted values, see Audio outputs.\nRequired"
+value = { field = { path = "X-Microsoft-OutputFormat" } }
+
+[[claims]]
+models = ["azure-hd-2.5", "azure-dragon-hd-omni"]
+field = "outputFormat"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "Speech output audio format\nop​us, mp3, pcm, truesilk\nop​us, mp3, pcm, truesilk\nop​us, mp3, pcm, truesilk"
+value = { values = ["opus", "mp3", "pcm", "truesilk"] }
+
+[[claims]]
+models = ["azure-neural"]
+field = "sampleRate"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech"
+quote = "audio-24khz-160kbitrate-mono-mp3"
+value = { field = { path = "X-Microsoft-OutputFormat" } }
+
+[[claims]]
+models = ["azure-hd-2.5", "azure-dragon-hd-omni"]
+field = "sampleRate"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "Sample rate of synthesized audio\n8, 16, 24, and 48 kHz\n8, 16, 24, and 48 kHz\n8, 16, 24, and 48 kHz"
+value = { values = ["8000", "16000", "24000", "48000"] }
+
+[[claims]]
+models = ["azure-neural"]
+field = "pronunciation"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-pronunciation"
+quote = "You can use Speech Synthesis Markup Language (SSML) with text to speech to specify how the speech is pronounced."
+value = { field = { path = "phoneme" } }
+
+[[claims]]
+models = ["azure-hd-2.5"]
+field = "pronunciation"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "<phoneme>\nSpecifies phonetic pronunciation in SSML documents.\nYes\nNo"
+value = { field = { path = "phoneme" } }
+
+[[claims]]
+models = ["azure-dragon-hd-omni"]
+field = "pronunciation"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "<lexicon>\nDefines how multiple entities are read in SSML.\nYes (only supports alias)\nYes (only supports alias)"
+value = { field = { path = "lexicon" }, note = "Only alias pronunciation is supported." }
+
+[[claims]]
+models = ["azure-neural"]
+field = "multiSpeaker"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
+quote = "You can also use multiple voices in a single SSML document"
+value = { field = { path = "voice" } }
+
+[[claims]]
+models = ["azure-neural"]
+field = "streamInput"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-lower-speech-synthesis-latency"
+quote = "Input text streaming\nText streaming allows real-time text processing for rapid audio generation."
+value = {}
+
+[[claims]]
+models = ["azure-neural"]
+field = "ssml"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech"
+quote = "If you're using a custom voice, the body of a request can be sent as plain text (ASCII or UTF-8). Otherwise, the body of each POST request is sent as SSML."
+value = {}
+
+[[claims]]
+models = ["azure-hd-2.5", "azure-dragon-hd-omni"]
+field = "ssml"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "The Azure Speech HD voices support different SSML elements depending on the model:"
+value = { field = { path = "Content-Type" } }
+
+[[claims]]
+models = ["azure-neural"]
+field = "emotion"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
+quote = "You can use Speech Synthesis Markup Language (SSML) to specify the text to speech voice, language, name, style, and role for your speech output."
+value = { field = { path = "mstts:express-as" } }
+
+[[claims]]
+models = ["azure-hd-2.5"]
+field = "emotion"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "<mstts:express-as>\nSpecifies speaking styles and roles.\nNo\nYes"
+value = { supported = false }
+
+[[claims]]
+models = ["mai-voice-1"]
+field = "emotion"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes"
+quote = "MAI-Voice-1 is a new neural text-to-speech model built on Microsoft's in-house speech foundation models. It produces expressive, natural speech with consistent voice persona quality and supports emotion and style control via SSML mstts:express-as."
+value = { field = { path = "mstts:express-as" } }
+
+[[claims]]
+models = ["mai-voice-2.1", "mai-voice-2.1-flash"]
+field = "outputFormat"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
+quote = "--header \"X-Microsoft-OutputFormat: audio-24khz-160kbitrate-mono-mp3\""
+value = { field = { path = "X-Microsoft-OutputFormat" } }
+
+[[claims]]
+models = ["mai-voice-2.1", "mai-voice-2.1-flash"]
+field = "sampleRate"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
+quote = "--header \"X-Microsoft-OutputFormat: audio-24khz-160kbitrate-mono-mp3\""
+value = { values = ["24000"], field = { path = "X-Microsoft-OutputFormat" } }
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "timestamps"
+source = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "stream"
+source = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "outputFormat"
+source = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "sampleRate"
+source = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "seed"
+source = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "pronunciation"
+source = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "voiceDesign"
+source = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "ssml"
+source = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-realtime-0.5b"]
+field = "speed"
+source = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-realtime-0.5b"]
+field = "instructions"
+source = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-realtime-0.5b"]
+field = "timestamps"
+source = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-realtime-0.5b"]
+field = "outputFormat"
+source = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-realtime-0.5b"]
+field = "sampleRate"
+source = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-realtime-0.5b"]
+field = "seed"
+source = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-realtime-0.5b"]
+field = "pronunciation"
+source = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-realtime-0.5b"]
+field = "voiceDesign"
+source = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-realtime-0.5b"]
+field = "ssml"
+source = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
+documented = false
+
+[[claims]]
+models = ["azure-neural"]
+field = "instructions"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech"
+documented = false
+
+[[claims]]
+models = ["azure-neural"]
+field = "seed"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech"
+documented = false
+
+[[claims]]
+models = ["azure-neural"]
+field = "voiceDesign"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech"
+documented = false
+
+[[claims]]
+models = ["azure-dragon-hd-omni", "azure-hd-2.5"]
+field = "voiceCloning"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "<mstts:ttsembedding>\nSpecifies the speakerProfileId property for a personal voice.\nNo\nNo"
+value = {}
+
+[[claims]]
+models = ["azure-dragon-hd-omni"]
+field = "multiSpeaker"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "<voice>\nSpecifies the voice and optional effects ( eq_car and eq_telecomhp8k ).\nYes\nYes"
+value = { field = { path = "voice" } }
+
+[[claims]]
+models = ["mai-voice-2-flash"]
+field = "voiceCloning"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes"
+quote = "It delivers high-fidelity, natural, and expressive speech across 15 languages and supports gated instant voice cloning."
+value = { note = "Gated access." }
+
+[[claims]]
+models = ["vibevoice-realtime-0.5b"]
+field = "voice"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-realtime-0.5b.md"
+quote = "python demo/realtime_model_inference_from_file.py --model_path microsoft/VibeVoice-Realtime-0.5B --txt_path demo/text_examples/1p_vibevoice.txt --speaker_name Carter"
+value = { supported = false, note = "English only." }
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "language"
+source = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+quote = "Unsupported language – the model is trained only on English and Chinese data; outputs in other languages are unsupported and may be unintelligible or offensive."
+value = {}
+
+[[claims]]
+models = ["mai-voice-1"]
+field = "ssml"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes"
+quote = "MAI-Voice-1 is a new neural text-to-speech model built on Microsoft's in-house speech foundation models. It produces expressive, natural speech with consistent voice persona quality and supports emotion and style control via SSML mstts:express-as."
+value = { field = { path = "SSML" } }
+
+[[claims]]
+models = ["vibevoice-realtime-0.5b"]
+field = "voiceCloning"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-realtime-0.5b.md"
+quote = "To mitigate deepfake risks and ensure low latency for the first speech chunk, voice prompts are provided in an embedded format. For users requiring voice customization, please reach out to our team."
+value = { supported = false }
+
+[[claims]]
+models = ["azure-dragon-hd-omni"]
+field = "seed"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+documented = false

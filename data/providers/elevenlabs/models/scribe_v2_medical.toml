@@ -5,6 +5,7 @@ modes = ["batch"]
 description = "Scribe v2 tuned for medical and clinical audio."
 checked = "2026-12-22"
 source = "models"
+released = "2026-09-11"
 
 [languages]
 count = 90
@@ -19,6 +20,11 @@ source = "pricing"
 [limits]
 fileSize = "5 GB"
 duration = "15 hours"
+
+[undocumented]
+prompt = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+interimResults = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+turnDetection = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
 
 [features.language]
 source = "models"
@@ -41,3 +47,49 @@ source = "models"
 
 [features.entityDetection]
 source = "models"
+
+[features.languages]
+supported = false
+source = "https://elevenlabs.io/docs/overview/capabilities/speech-to-text"
+
+[features.languageDetection]
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+
+[features.codeSwitching]
+supported = false
+source = "https://elevenlabs.io/docs/overview/capabilities/speech-to-text"
+
+[features.confidence]
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+
+[features.translation]
+supported = false
+source = "https://elevenlabs.io/docs/overview/capabilities/speech-to-text"
+
+[features.numSpeakers]
+field = { path = "num_speakers" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+
+[features.diarizationThreshold]
+field = { path = "diarization_threshold" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+
+[features.tagAudioEvents]
+field = { path = "tag_audio_events" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+
+[features.entityRedaction]
+field = { path = "entity_redaction" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+
+[features.entityRedactionMode]
+field = { path = "entity_redaction_mode" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+
+[features.useMultiChannel]
+field = { path = "use_multi_channel" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+
+[features.numbersFormat]
+supported = false
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"

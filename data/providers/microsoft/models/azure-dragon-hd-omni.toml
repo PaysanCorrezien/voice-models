@@ -15,6 +15,52 @@ unit = "million_characters"
 note = "Azure lists one price for its HD voices."
 source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
 
+[undocumented]
+seed = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
 [features.emotion]
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
 field = { syntax = "<mstts:express-as style=\"excited\">text</mstts:express-as>" }
+
+[features.voice]
+field = { syntax = "<voice name=\"...:DragonHDOmniLatestNeural\">" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.language]
+field = { path = "lang.xml:lang" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.speed]
+field = { path = "cfg_scale" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.instructions]
+field = { path = "mstts:express-as" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.stream]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.outputFormat]
+values = ["opus", "mp3", "pcm", "truesilk"]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.sampleRate]
+values = ["8000", "16000", "24000", "48000"]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.pronunciation]
+field = { path = "lexicon" }
+note = "Only alias pronunciation is supported."
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.ssml]
+field = { path = "Content-Type" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.voiceCloning]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.multiSpeaker]
+field = { path = "voice" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"

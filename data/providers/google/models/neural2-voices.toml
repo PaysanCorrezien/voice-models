@@ -13,3 +13,26 @@ synced = ["model", "released", "openWeights"]
 amount = 16
 unit = "million_characters"
 source = "https://cloud.google.com/text-to-speech/pricing"
+
+[undocumented]
+seed = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/text/synthesize"
+
+[features.voice]
+field = { path = "voice.name" }
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/text/synthesize"
+
+[features.language]
+field = { path = "voice.languageCode" }
+source = "https://docs.cloud.google.com/text-to-speech/docs/ssml"
+
+[features.outputFormat]
+field = { path = "audioConfig.audioEncoding" }
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/text/synthesize"
+
+[features.pronunciation]
+field = { path = "input.ssml" }
+source = "https://docs.cloud.google.com/text-to-speech/docs/ssml"
+
+[features.ssml]
+field = { path = "input.ssml" }
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/text/synthesize"

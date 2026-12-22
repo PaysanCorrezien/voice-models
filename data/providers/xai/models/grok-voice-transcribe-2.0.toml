@@ -22,6 +22,17 @@ source = "pricing"
 [limits]
 fileSize = "500 MB"
 
+[undocumented]
+prompt = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+numSpeakers = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+diarizationThreshold = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+tagAudioEvents = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+confidence = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+translation = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+interimResults = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+turnDetection = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+languages = "https://docs.x.ai/developers/model-capabilities/audio/speech-to-text.md"
+
 [features.language]
 source = "stt"
 
@@ -47,3 +58,20 @@ values = ["pii", "pci", "phi"]
 
 [features.useMultiChannel]
 source = "stt"
+
+[features.entityRedactionMode]
+values = ["tag"]
+note = "The replacement style is fixed to typed tags such as [NAME_1]."
+source = "https://docs.x.ai/developers/model-capabilities/audio/speech-to-text.md"
+
+[features.numbersFormat]
+field = { path = "format" }
+source = "https://docs.x.ai/developers/model-capabilities/audio/speech-to-text.md"
+
+[features.languageDetection]
+always = true
+source = "https://docs.x.ai/developers/model-capabilities/audio/speech-to-text.md"
+
+[features.codeSwitching]
+always = true
+source = "https://docs.x.ai/developers/model-capabilities/audio/speech-to-text.md"

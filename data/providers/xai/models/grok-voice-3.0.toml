@@ -8,6 +8,20 @@ source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
 
+[price]
+amount = 4.8
+unit = "hour"
+source = "https://docs.x.ai/developers/pricing.md"
+
+[languages]
+count = 20
+atLeast = true
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+
+[undocumented]
+imageInput = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+translation = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+
 [features.voice]
 source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
 field = { path = "voice" }
@@ -42,3 +56,16 @@ source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-sp
 [features.tools]
 source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
 field = { path = "tools" }
+
+[features.interruption]
+note = "With server_vad turn detection."
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+
+[features.language]
+field = { path = "audio.input.transcription.language_hint" }
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+
+[features.reasoning]
+field = { path = "reasoning.effort" }
+values = ["high", "none"]
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"

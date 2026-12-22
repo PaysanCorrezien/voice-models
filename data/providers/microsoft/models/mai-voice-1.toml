@@ -8,3 +8,15 @@ source = "artificial-analysis-tts"
 released = "2026-04-02"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+
+[features.voice]
+field = { syntax = "SpeechSynthesisLanguage" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes"
+
+[features.emotion]
+field = { path = "mstts:express-as" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes"
+
+[features.ssml]
+field = { path = "SSML" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes"

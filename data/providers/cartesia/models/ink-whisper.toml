@@ -5,6 +5,7 @@ modes = ["batch", "realtime"]
 description = "Whisper adapted for live use; also takes recorded files."
 checked = "2026-12-22"
 source = "ink-older"
+released = "2025-06-04"
 
 [price]
 amount = 0.41
@@ -14,6 +15,28 @@ estimated = true
 official = "3 credits per second"
 note = "Converted at the Scale plan's $38 per 1M credits."
 
+[languages]
+count = 100
+source = "https://docs.cartesia.ai/build-with-cartesia/stt/older-models"
+
+[undocumented]
+prompt = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+diarize = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+numSpeakers = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+diarizationThreshold = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+noVerbatim = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+tagAudioEvents = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+entityDetection = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+entityRedaction = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+entityRedactionMode = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+useMultiChannel = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+numbersFormat = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+codeSwitching = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+confidence = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+translation = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+languageDetection = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+turnDetection = "https://docs.cartesia.ai/api-reference/stt/websocket"
+
 [features.language]
 source = "ink-older"
 
@@ -21,3 +44,7 @@ source = "ink-older"
 source = "word-timestamps"
 values = ["word"]
 note = "Always returned on the live endpoint."
+
+[features.keyterms]
+supported = false
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"

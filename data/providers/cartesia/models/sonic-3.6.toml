@@ -20,6 +20,12 @@ source = "pricing"
 official = "1 credit per character"
 note = "Scale plan. Startup works out at $45 and Pro at $65."
 
+[undocumented]
+instructions = "https://docs.cartesia.ai/api-reference/tts/bytes"
+seed = "https://docs.cartesia.ai/api-reference/tts/bytes"
+voiceDesign = "https://docs.cartesia.ai/api-reference/tts/bytes"
+multiSpeaker = "https://docs.cartesia.ai/api-reference/tts/bytes"
+
 [features.voice]
 source = "tts-api"
 
@@ -59,3 +65,7 @@ note = "Through a pronunciation dictionary."
 [features.streamInput]
 source = "https://docs.cartesia.ai/build-with-cartesia/capability-guides/stream-inputs-using-continuations.md"
 field = { path = "continue" }
+
+[features.ssml]
+note = "A small set of tags inside the transcript."
+source = "https://docs.cartesia.ai/build-with-cartesia/capability-guides/ssml-tags.md"

@@ -7,12 +7,24 @@ checked = "2026-12-22"
 source = "artificial-analysis-tts"
 released = "2026-05-04"
 openWeights = false
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
-amount = 49
+amount = 38
 unit = "million_characters"
-source = "artificial-analysis-tts"
+official = "1 credit per character"
+note = "Scale plan at $38 per 1M credits."
+source = "https://cartesia.ai/pricing"
+
+[languages]
+count = 42
+source = "https://docs.cartesia.ai/build-with-cartesia/tts-models/sonic-3-5"
+
+[undocumented]
+instructions = "https://docs.cartesia.ai/api-reference/tts/sse"
+seed = "https://docs.cartesia.ai/api-reference/tts/sse"
+voiceDesign = "https://docs.cartesia.ai/api-reference/tts/sse"
+multiSpeaker = "https://docs.cartesia.ai/api-reference/tts/sse"
 
 [features.speed]
 source = "https://docs.cartesia.ai/build-with-cartesia/capability-guides/volume-speed-emotion.md"
@@ -56,3 +68,7 @@ field = { path = "voice.id" }
 [features.language]
 source = "https://docs.cartesia.ai/api-reference/tts/bytes.md"
 field = { path = "language" }
+
+[features.ssml]
+note = "A small set of tags inside the transcript."
+source = "https://docs.cartesia.ai/build-with-cartesia/capability-guides/ssml-tags.md"

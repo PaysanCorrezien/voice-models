@@ -1,0 +1,226 @@
+provider = "elevenlabs"
+
+[[claims]]
+models = ["scribe_v3"]
+field = "languages"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+quote = "Additional ISO-639-1 or ISO-639-3 language codes that may be present in the audio, alongside language_code. Improves transcription accuracy for multilingual audio. Supported by scribe_v3."
+value = { field = { path = "secondary_language_codes" } }
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical"]
+field = "languages"
+source = "https://elevenlabs.io/docs/overview/capabilities/speech-to-text"
+quote = "Secondary language codes are available with Scribe v3."
+value = { supported = false }
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "languages"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+quote = "secondary_languages:\n              type: array\n              items:\n                type: string"
+value = { field = { path = "secondary_languages" } }
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "prompt"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "languageDetection"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+quote = "An ISO-639-1 or ISO-639-3 language_code corresponding to the language of the audio file. Can sometimes improve transcription performance if known beforehand. Defaults to null, in this case the language is predicted automatically."
+value = {}
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "languageDetection"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+quote = "Whether the session will include language detection in the committed transcript."
+value = { field = { path = "include_language_detection" } }
+
+[[claims]]
+models = ["scribe_v3"]
+field = "codeSwitching"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+quote = "Additional ISO-639-1 or ISO-639-3 language codes that may be present in the audio, alongside language_code. Improves transcription accuracy for multilingual audio. Supported by scribe_v3."
+value = { field = { path = "secondary_language_codes" } }
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical"]
+field = "codeSwitching"
+source = "https://elevenlabs.io/docs/overview/capabilities/speech-to-text"
+quote = "Secondary language codes are available with Scribe v3. Multilingual mode is available with Scribe v3 Live."
+value = { supported = false }
+
+[[claims]]
+models = ["scribe_v3_live"]
+field = "codeSwitching"
+source = "https://elevenlabs.io/docs/overview/models"
+quote = "With multilang_mode=true, each language is transcribed in its own script, including switches in the middle of a sentence."
+value = { field = { path = "multilang_mode" } }
+
+[[claims]]
+models = ["scribe_v2_realtime"]
+field = "codeSwitching"
+source = "https://elevenlabs.io/docs/overview/capabilities/speech-to-text"
+quote = "Multilingual mode is available with Scribe v3 Live."
+value = { supported = false }
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "confidence"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+quote = "The log of the probability with which this word was predicted. Logprobs are in range [-infinity, 0], higher logprobs indicate a higher confidence the model has in its predictions."
+value = {}
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "confidence"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+quote = "Logprobs are in range [-infinity, 0], higher logprobs indicate a higher confidence the model has in its predictions."
+value = {}
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v2_realtime", "scribe_v3", "scribe_v3_live"]
+field = "translation"
+source = "https://elevenlabs.io/docs/overview/capabilities/speech-to-text"
+quote = "Scribe does not translate. Speech is transcribed in the language it is spoken in."
+value = { supported = false }
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "interimResults"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "interimResults"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+quote = "Transcription results are streamed back as `partial_transcript` (interim) and `committed_transcript` (stable/final for that segment)"
+value = { always = true }
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "turnDetection"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "turnDetection"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+quote = "Commit strategy for speech segmentation. 'manual' (the default for all models) requires explicit commits, 'vad' automatically segments speech using silence detection, 'turn_prediction' additionally commits as soon as the model predicts the speaker has finished their turn (only for models that predict turns)."
+value = { field = { path = "commit_strategy" } }
+
+[[claims]]
+models = ["scribe_v2_medical"]
+field = "released"
+source = "https://elevenlabs.io/docs/changelog"
+quote = "September 11, 2026"
+value = "2026-09-11"
+
+[[claims]]
+models = ["scribe_v2_realtime"]
+field = "released"
+source = "https://elevenlabs.io/docs/changelog"
+quote = "November 12, 2025"
+value = "2025-11-12"
+
+[[claims]]
+models = ["scribe_v2_medical"]
+field = "numSpeakers"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+quote = "The maximum amount of speakers talking in the uploaded file. Can help with predicting who speaks when. The maximum amount of speakers that can be predicted is 32. Defaults to null, in this case the amount of speakers is set to the maximum value the model supports."
+value = { field = { path = "num_speakers" } }
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "numSpeakers"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2_medical"]
+field = "diarizationThreshold"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+quote = "Diarization threshold to apply during speaker diarization. A higher value means there will be a lower chance of one speaker being diarized as two different speakers but also a higher chance of two different speakers being diarized as one speaker (less total speakers predicted). A low value means there will be a higher chance of one speaker being diarized as two different speakers but also a lower chance of two different speakers being diarized as one speaker (more total speakers predicted). Can only be set when diarize=True and num_speakers=None."
+value = { field = { path = "diarization_threshold" } }
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "diarizationThreshold"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2_medical"]
+field = "tagAudioEvents"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+quote = "Whether to tag audio events like (laughter), (footsteps), etc. in the transcription."
+value = { field = { path = "tag_audio_events" } }
+
+[[claims]]
+models = ["scribe_v3_live"]
+field = "tagAudioEvents"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+quote = "The type of the word or sound. 'audio_event' is used for non-word sounds like laughter or footsteps."
+value = {}
+
+[[claims]]
+models = ["scribe_v2_realtime"]
+field = "tagAudioEvents"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2_medical"]
+field = "entityRedaction"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+quote = "Redact entities from the transcript text. Accepts the same format as entity_detection: 'all', a category ('pii', 'phi'), or specific entity types. Must be a subset of entity_detection."
+value = { field = { path = "entity_redaction" } }
+
+[[claims]]
+models = ["scribe_v2_medical"]
+field = "entityRedactionMode"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+quote = "How to format redacted entities. 'redacted' replaces with \\{REDACTED}, 'entity\\_type' replaces with \\{ENTITY\\_TYPE}, 'enumerated\\_entity\\_type' replaces with \\{ENTITY\\_TYPE\\_N} where N enumerates each occurrence. Only used when entity\\_redaction is set."
+value = { field = { path = "entity_redaction_mode" } }
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "entityRedactionMode"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+quote = "How to format redacted entities. 'redacted' replaces with {REDACTED}, 'entity_type' replaces with {ENTITY_TYPE}, 'enumerated_entity_type' replaces with {ENTITY_TYPE_N} where N enumerates each occurrence. Only used when entity_redaction is set."
+value = { field = { path = "entity_redaction_mode" } }
+
+[[claims]]
+models = ["scribe_v2_medical"]
+field = "useMultiChannel"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+quote = "Whether the audio file contains multiple channels where each channel contains a single speaker. When enabled, each channel is transcribed independently."
+value = { field = { path = "use_multi_channel" } }
+
+[[claims]]
+models = ["scribe_v2_medical"]
+field = "numbersFormat"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+quote = "How numbers are formatted in the transcript: 'digits' (e.g. '42') or 'words' (e.g. 'forty-two'). Supported by scribe_v3."
+value = { supported = false }
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "numbersFormat"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2"]
+field = "numbersFormat"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+quote = "How numbers are formatted in the transcript: 'digits' (e.g. '42') or 'words' (e.g. 'forty-two'). Supported by scribe_v3."
+value = { supported = false }
+replaces = true

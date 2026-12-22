@@ -1,0 +1,270 @@
+provider = "google"
+
+[[claims]]
+models = ["chirp-3-streaming", "chirp-3"]
+field = "language"
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+quote = "language_codes = [ \"en-US\" , \"fr-FR\" ], # Set language codes of the expected spoken locales"
+value = { field = { path = "languageCodes" } }
+
+[[claims]]
+models = ["medasr"]
+field = "language"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "prompt"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "numSpeakers"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming", "chirp-3"]
+field = "diarizationThreshold"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming", "chirp-3"]
+field = "noVerbatim"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "noVerbatim"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming", "chirp-3"]
+field = "tagAudioEvents"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming", "chirp-3"]
+field = "entityDetection"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming", "chirp-3"]
+field = "entityRedaction"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming", "chirp-3"]
+field = "entityRedactionMode"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming", "chirp-3"]
+field = "useMultiChannel"
+source = "https://docs.cloud.google.com/speech-to-text/docs/multi-channel"
+quote = "Multi-channel recognition is available for all audio encodings supported by Cloud STT for up to eight channels."
+value = { field = { path = "features.multiChannelMode" } }
+
+[[claims]]
+models = ["medasr"]
+field = "useMultiChannel"
+source = "https://huggingface.co/google/medasr"
+quote = "Input Modalities : Mono-channel audio 16kHz, int16 waveform"
+value = { supported = false }
+
+[[claims]]
+models = ["chirp-3-streaming", "chirp-3"]
+field = "numbersFormat"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "numbersFormat"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming", "chirp-3"]
+field = "codeSwitching"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "codeSwitching"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "translation"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "interimResults"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "turnDetection"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "keyterms"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "diarize"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "timestampGranularities"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "languageDetection"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["chirp-3-hd"]
+field = "languageCount"
+source = "https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd"
+quote = "Chirp 3: HD voices are supported in the following languages, with Punjabi (India) and Chinese (Hong Kong) available in Preview ."
+value = { count = 53 }
+
+[[claims]]
+models = ["chirp-3-hd", "neural2-voices", "standard-voices", "studio-voices", "wavenet-voices"]
+field = "voice"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/text/synthesize"
+quote = "VoiceSelectionParams"
+value = { field = { path = "voice.name" } }
+
+[[claims]]
+models = ["chirp-3-hd", "neural2-voices", "standard-voices", "studio-voices", "wavenet-voices"]
+field = "language"
+source = "https://docs.cloud.google.com/text-to-speech/docs/ssml"
+quote = "'languageCode':'en-us',"
+value = { field = { path = "voice.languageCode" } }
+
+[[claims]]
+models = ["chirp-3-hd"]
+field = "speed"
+source = "https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd"
+quote = "You can adjust the speed of generated audio using the speaking_rate"
+value = { field = { path = "audioConfig.speakingRate" } }
+
+[[claims]]
+models = ["chirp-3-hd"]
+field = "stream"
+source = "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types"
+quote = "Chirp 3: HD voices support advanced audio controls and low-latency real-time communication using text streaming ."
+value = {}
+
+[[claims]]
+models = ["chirp-3-hd", "neural2-voices", "standard-voices", "studio-voices", "wavenet-voices"]
+field = "outputFormat"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/text/synthesize"
+quote = "audioEncoding"
+value = { field = { path = "audioConfig.audioEncoding" } }
+
+[[claims]]
+models = ["chirp-3-hd", "neural2-voices", "standard-voices", "studio-voices", "wavenet-voices"]
+field = "seed"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/text/synthesize"
+documented = false
+
+[[claims]]
+models = ["chirp-3-hd"]
+field = "streamInput"
+source = "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types"
+quote = "Chirp 3: HD voices support advanced audio controls and low-latency real-time communication using text streaming ."
+value = {}
+
+[[claims]]
+models = ["neural2-voices", "standard-voices", "studio-voices", "wavenet-voices"]
+field = "pronunciation"
+source = "https://docs.cloud.google.com/text-to-speech/docs/ssml"
+quote = "You can use the <phoneme> tag to produce custom pronunciations of words"
+value = { field = { path = "input.ssml" } }
+
+[[claims]]
+models = ["neural2-voices", "standard-voices", "studio-voices", "wavenet-voices"]
+field = "ssml"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/text/synthesize"
+quote = "Required. The Synthesizer requires either plain text or SSML as input."
+value = { field = { path = "input.ssml" } }
+
+[[claims]]
+models = ["chirp-3", "chirp-3-streaming"]
+field = "languageCount"
+source = "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages"
+quote = "af-ZA\nchirp_3"
+value = { count = 83 }
+
+[[claims]]
+models = ["chirp"]
+field = "languageCount"
+source = "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages"
+quote = "af-ZA\nchirp"
+value = { count = 97 }
+
+[[claims]]
+models = ["chirp-3-streaming", "chirp-3"]
+field = "languages"
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+quote = "language_codes = [ \"en-US\" , \"fr-FR\" ], # Set language codes of the expected spoken locales"
+value = { field = { path = "languageCodes", as = "list" } }
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "prompt"
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+quote = "Provides customized transcription formatting instructions to the model."
+value = { note = "Preview." }
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "confidence"
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+quote = "The API returns a value, but it isn't truly a confidence score."
+value = { supported = false }

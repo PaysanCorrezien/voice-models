@@ -15,5 +15,18 @@ count = 2
 codes = ["en", "zh"]
 source = "https://huggingface.co/microsoft/VibeVoice-1.5B"
 
+[undocumented]
+timestamps = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+stream = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+outputFormat = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+sampleRate = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+seed = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+pronunciation = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+voiceDesign = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+ssml = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+
 [features.multiSpeaker]
 source = "https://huggingface.co/microsoft/VibeVoice-1.5B/raw/main/README.md"
+
+[features.language]
+source = "https://huggingface.co/microsoft/VibeVoice-1.5B"

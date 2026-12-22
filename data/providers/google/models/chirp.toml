@@ -13,3 +13,7 @@ synced = ["model", "released", "openWeights", "price"]
 amount = 0.96
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/google"
+
+[languages]
+count = 97
+source = "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages"

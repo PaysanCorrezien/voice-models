@@ -21,6 +21,22 @@ estimated = true
 official = "3 credits per second"
 note = "Converted at the Scale plan's $38 per 1M credits."
 
+[undocumented]
+prompt = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+diarize = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+numSpeakers = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+diarizationThreshold = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+noVerbatim = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+tagAudioEvents = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+entityDetection = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+entityRedaction = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+entityRedactionMode = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+useMultiChannel = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+numbersFormat = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+codeSwitching = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+confidence = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+translation = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+
 [features.languages]
 source = "languages"
 limits = { languages = 6 }
@@ -34,3 +50,19 @@ always = true
 source = "word-timestamps"
 values = ["word"]
 note = "On the manual endpoint."
+
+[features.language]
+supported = false
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+
+[features.languageDetection]
+always = true
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+
+[features.turnDetection]
+always = true
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+
+[features.interimResults]
+always = true
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"

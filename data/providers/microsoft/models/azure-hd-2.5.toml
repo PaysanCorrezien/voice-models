@@ -14,3 +14,42 @@ amount = 22
 unit = "million_characters"
 note = "Azure lists one price for its HD voices."
 source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
+
+[features.voice]
+field = { path = "voice.name" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.language]
+field = { path = "lang.xml:lang" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.speed]
+supported = false
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.timestamps]
+field = { syntax = "WordBoundary event" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.outputFormat]
+values = ["opus", "mp3", "pcm", "truesilk"]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.sampleRate]
+values = ["8000", "16000", "24000", "48000"]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.pronunciation]
+field = { path = "phoneme" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.ssml]
+field = { path = "Content-Type" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.emotion]
+supported = false
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.voiceCloning]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"

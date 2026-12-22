@@ -21,6 +21,9 @@ source = "pricing"
 [limits]
 characters = 40000
 
+[undocumented]
+instructions = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+
 [features.voice]
 source = "tts-api"
 example = "JBFqnCBsd6RMkjVDRZzb"
@@ -54,3 +57,14 @@ source = "tts-api"
 [features.pronunciation]
 source = "tts-api"
 note = "Through pronunciation dictionaries."
+
+[features.sampleRate]
+field = { path = "output_format" }
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+
+[features.streamInput]
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech"
+
+[features.ssml]
+note = "Break tags. Phoneme tags only on Flash v2 and Turbo v2 in English."
+source = "https://elevenlabs.io/text-to-speech"

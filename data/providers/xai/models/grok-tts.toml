@@ -21,6 +21,13 @@ source = "pricing"
 [limits]
 characters = 60000
 
+[undocumented]
+instructions = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech.md"
+seed = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech.md"
+voiceDesign = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech.md"
+multiSpeaker = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech.md"
+ssml = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech.md"
+
 [features.voice]
 source = "tts"
 example = "eve"
@@ -52,3 +59,11 @@ source = "tts"
 
 [features.sampleRate]
 source = "tts"
+
+[features.pronunciation]
+field = { path = "replace" }
+source = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech.md"
+
+[features.streamInput]
+field = { syntax = "text.delta" }
+source = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech.md"

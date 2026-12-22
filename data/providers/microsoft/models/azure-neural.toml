@@ -13,3 +13,62 @@ synced = ["model", "released", "openWeights"]
 amount = 15
 unit = "million_characters"
 source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
+
+[languages]
+count = 140
+atLeast = true
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-speech-synthesis"
+
+[undocumented]
+instructions = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech"
+seed = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech"
+voiceDesign = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech"
+
+[features.voice]
+field = { syntax = "SpeechSynthesisVoiceName" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-speech-synthesis"
+
+[features.language]
+field = { path = "SpeechSynthesisLanguage" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-speech-synthesis"
+
+[features.speed]
+field = { syntax = "<prosody rate=\"1.2\">text</prosody>" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
+
+[features.voiceCloning]
+field = { syntax = "WordBoundary event" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/personal-voice-overview"
+
+[features.timestamps]
+field = { path = "synthesis_word_boundary" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-speech-synthesis"
+
+[features.stream]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-lower-speech-synthesis-latency"
+
+[features.outputFormat]
+field = { path = "X-Microsoft-OutputFormat" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech"
+
+[features.sampleRate]
+field = { path = "X-Microsoft-OutputFormat" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech"
+
+[features.pronunciation]
+field = { path = "phoneme" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-pronunciation"
+
+[features.multiSpeaker]
+field = { path = "voice" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
+
+[features.streamInput]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-lower-speech-synthesis-latency"
+
+[features.ssml]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech"
+
+[features.emotion]
+field = { path = "mstts:express-as" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
