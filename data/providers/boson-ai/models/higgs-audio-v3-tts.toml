@@ -19,6 +19,9 @@ amount = 15
 unit = "million_characters"
 source = "artificial-analysis-tts"
 
+[undocumented]
+onDevice = "https://huggingface.co/bosonai/higgs-tts-3-4b"
+
 [features.voice]
 source = "https://docs.boson.ai/api-reference/tts/speech-live.md"
 field = { path = "voice" }

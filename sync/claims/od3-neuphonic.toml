@@ -1,0 +1,8 @@
+provider = "neuphonic"
+
+[[claims]]
+models = ["neutts-air"]
+field = "onDevice"
+source = "https://huggingface.co/neuphonic/neutts-air"
+quote = "📱Optimised for on-device deployment - provided in GGML format, ready to run on phones, laptops, or even Raspberry Pis"
+value = { note = "Designed for on-device inference on phones, laptops and Raspberry Pis." }

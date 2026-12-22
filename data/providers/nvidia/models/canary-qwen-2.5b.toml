@@ -34,6 +34,7 @@ turnDetection = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.
 timestampGranularities = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
 translation = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
 price = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
+onDevice = "https://huggingface.co/nvidia/canary-qwen-2.5b"
 
 [features.languageDetection]
 supported = false

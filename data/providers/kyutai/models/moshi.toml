@@ -15,6 +15,10 @@ count = 1
 codes = ["en"]
 source = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"
 
+[onDevice]
+note = "iPhone and Mac through MLX."
+source = "https://github.com/kyutai-labs/moshi"
+
 [undocumented]
 translation = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"
 price = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"

@@ -1,0 +1,430 @@
+provider = "nvidia"
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "language"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+quote = "language of the audio input, set `source_lang`==`target_lang` for ASR"
+value = { field = { path = "source_lang" }, values = ["en", "de", "es", "fr"] }
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "translation"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+quote = "language of the text output, choices=['en','de','es','fr']"
+value = { field = { path = "target_lang" }, values = ["en", "de", "es", "fr"] }
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "timestampGranularities"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+quote = "canary-180m-flash can also predict word-level and segment-level timestamps"
+value = { field = { path = "timestamps" }, values = ["word", "segment"], note = "Experimental." }
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "languages"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "keyterms"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "prompt"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "diarize"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "numSpeakers"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "noVerbatim"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "entityDetection"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "entityRedaction"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "useMultiChannel"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "numbersFormat"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "languageDetection"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "codeSwitching"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "confidence"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "interimResults"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "turnDetection"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "price"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "onDevice"
+source = "https://huggingface.co/nvidia/canary-180m-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "languageCount"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+quote = "is an English automatic speech recognition (ASR) model"
+value = { count = 1, codes = ["en"] }
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "interimResults"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+quote = "combining both offline and streaming inference"
+value = {}
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "useMultiChannel"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+quote = "Mono channel is required"
+value = { supported = false }
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "language"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "languages"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "keyterms"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "prompt"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "diarize"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "numSpeakers"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "timestampGranularities"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "noVerbatim"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "entityDetection"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "entityRedaction"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "numbersFormat"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "languageDetection"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "codeSwitching"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "confidence"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "translation"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "turnDetection"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "price"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "onDevice"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "turnDetection"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+quote = "signals EOU by emitting an `<EOU>` token at the end of each utterance"
+value = { always = true }
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "interimResults"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+quote = "is a streaming speech recognition model"
+value = {}
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "useMultiChannel"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+quote = "Single-channel audio in 16kHz sampling rate"
+value = { supported = false }
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "language"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "languages"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "keyterms"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "prompt"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "diarize"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "numSpeakers"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "timestampGranularities"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "noVerbatim"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "entityDetection"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "entityRedaction"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "numbersFormat"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "languageDetection"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "codeSwitching"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "confidence"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "translation"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "price"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "onDevice"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false

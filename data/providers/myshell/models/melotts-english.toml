@@ -15,6 +15,10 @@ count = 1
 codes = ["en"]
 source = "https://huggingface.co/myshell-ai/MeloTTS-English"
 
+[onDevice]
+note = "Real time on CPU."
+source = "https://huggingface.co/myshell-ai/MeloTTS-English"
+
 [undocumented]
 price = "https://huggingface.co/myshell-ai/MeloTTS-English"
 instructions = "https://huggingface.co/myshell-ai/MeloTTS-English"

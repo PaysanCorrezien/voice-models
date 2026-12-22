@@ -1,0 +1,119 @@
+provider = "liquidai"
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "onDevice"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+quote = "designed to run efficiently on phones, laptops and other edge hardware"
+value = { note = "Phones and laptops." }
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "reasoning"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+quote = "This is a **non-reasoning** model."
+value = { supported = false }
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "tools"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+quote = "Pass function schemas through `tools=...` to `apply_chat_template()`."
+value = { field = { path = "tools" } }
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "instructions"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+quote = "By default, the model selects the output modality based on the system prompt"
+value = { field = { syntax = "System prompt text" } }
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "voice"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+quote = "Perform TTS in <language> using a <gender> voice."
+value = { note = "Female or male, set in the system prompt for speech synthesis." }
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "language"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+quote = "Use one of the speech languages listed in"
+value = { note = "Set in the system prompt for transcription and speech synthesis." }
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "inputTranscript"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+quote = "To use the model for transcription, use the system prompt"
+value = { note = "As a separate transcription task." }
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "outputTranscript"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+quote = "The assistant responds in a conversational style with interleaved text and speech."
+value = { field = { path = "generation_mode" }, note = "In interleaved mode." }
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "imageInput"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+quote = "Include the image and a question in the user turn."
+value = {}
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "translation"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+quote = "Use a system prompt that specifies the source language, target language, and output format"
+value = { note = "As a separate translation task." }
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "fullDuplex"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "interruption"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "turnDetection"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "voiceCloning"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "webrtc"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "sip"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "sessionResume"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "price"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+documented = false

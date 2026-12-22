@@ -1,0 +1,15 @@
+provider = "kyutai"
+
+[[claims]]
+models = ["tts-1.6b-en_fr"]
+field = "onDevice"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+quote = "Use our example script to run Kyutai TTS on MLX."
+value = { note = "iPhone and Mac through MLX." }
+
+[[claims]]
+models = ["moshi"]
+field = "onDevice"
+source = "https://github.com/kyutai-labs/moshi"
+quote = "for on-device inference on iPhone and Mac."
+value = { note = "iPhone and Mac through MLX." }

@@ -26,6 +26,7 @@ pronunciation = "https://huggingface.co/ai4bharat/indic-parler-tts"
 multiSpeaker = "https://huggingface.co/ai4bharat/indic-parler-tts"
 streamInput = "https://huggingface.co/ai4bharat/indic-parler-tts"
 ssml = "https://huggingface.co/ai4bharat/indic-parler-tts"
+onDevice = "https://huggingface.co/ai4bharat/indic-parler-tts"
 
 [features.voice]
 note = "Name the speaker in the voice description."

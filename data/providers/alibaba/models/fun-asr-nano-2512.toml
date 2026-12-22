@@ -15,6 +15,10 @@ count = 4
 codes = ["zh", "en", "ja", "yue"]
 source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
 
+[onDevice]
+note = "Runs on a CPU with GGUF."
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+
 [undocumented]
 diarizationThreshold = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
 codeSwitching = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"

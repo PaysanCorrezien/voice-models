@@ -1,0 +1,7 @@
+provider = "krafton"
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "onDevice"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false

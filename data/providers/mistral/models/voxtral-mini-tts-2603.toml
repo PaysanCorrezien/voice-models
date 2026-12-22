@@ -32,6 +32,7 @@ voiceDesign = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/sp
 multiSpeaker = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
 streamInput = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
 ssml = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+onDevice = "https://huggingface.co/mistralai/Voxtral-4B-TTS-2603"
 
 [features.voice]
 source = "https://huggingface.co/mistralai/Voxtral-4B-TTS-2603/raw/main/README.md"

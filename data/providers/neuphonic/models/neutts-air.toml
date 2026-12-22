@@ -10,6 +10,10 @@ openWeights = true
 weights = "https://huggingface.co/neuphonic/neutts-air"
 synced = ["model", "released", "openWeights", "weights"]
 
+[onDevice]
+note = "Designed for on-device inference on phones, laptops and Raspberry Pis."
+source = "https://huggingface.co/neuphonic/neutts-air"
+
 [undocumented]
 price = "https://huggingface.co/neuphonic/neutts-air"
 languageCount = "https://huggingface.co/neuphonic/neutts-air"

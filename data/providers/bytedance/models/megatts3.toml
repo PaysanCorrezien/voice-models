@@ -15,6 +15,10 @@ count = 2
 codes = ["en", "zh"]
 source = "https://huggingface.co/ByteDance/MegaTTS3"
 
+[onDevice]
+note = "Supports CPU inference."
+source = "https://huggingface.co/ByteDance/MegaTTS3"
+
 [undocumented]
 language = "https://huggingface.co/ByteDance/MegaTTS3/raw/main/README.md"
 price = "https://huggingface.co/ByteDance/MegaTTS3/raw/main/README.md"

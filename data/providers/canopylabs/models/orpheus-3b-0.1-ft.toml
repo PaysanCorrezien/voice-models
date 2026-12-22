@@ -31,6 +31,7 @@ pronunciation = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
 voiceDesign = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
 multiSpeaker = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
 ssml = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+onDevice = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
 
 [features.speed]
 supported = false

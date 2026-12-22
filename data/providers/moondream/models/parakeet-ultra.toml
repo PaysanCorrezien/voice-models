@@ -15,6 +15,10 @@ count = 25
 codes = ["en", "de", "fr", "es", "it", "pt", "ru", "uk", "hr", "sl", "lv", "lt", "et", "fi", "sv", "da", "nl", "pl", "cs", "sk", "hu", "ro", "bg", "el", "mt"]
 source = "https://huggingface.co/moondream/parakeet-ultra"
 
+[onDevice]
+note = "Built for CPUs and Apple silicon."
+source = "https://huggingface.co/moondream/parakeet-ultra"
+
 [undocumented]
 price = "https://docs.moondream.ai/pricing"
 turnDetection = "https://docs.moondream.ai/transcription"

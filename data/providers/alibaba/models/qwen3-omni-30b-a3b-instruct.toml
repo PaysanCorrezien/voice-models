@@ -31,6 +31,7 @@ language = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
 inputTranscript = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
 reasoning = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
 webrtc = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+onDevice = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
 
 [features.voice]
 source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct/raw/main/README.md"

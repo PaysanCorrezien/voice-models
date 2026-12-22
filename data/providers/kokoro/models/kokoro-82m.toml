@@ -20,6 +20,10 @@ amount = 0.99
 unit = "million_characters"
 source = "https://openrouter.ai/hexgrad/kokoro-82m"
 
+[onDevice]
+note = "In the browser with kokoro.js."
+source = "https://raw.githubusercontent.com/hexgrad/kokoro/main/kokoro.js/README.md"
+
 [undocumented]
 outputFormat = "https://raw.githubusercontent.com/hexgrad/kokoro/main/README.md"
 instructions = "https://huggingface.co/hexgrad/Kokoro-82M"

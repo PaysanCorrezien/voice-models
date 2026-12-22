@@ -1,0 +1,7 @@
+provider = "ant-group"
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "onDevice"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+documented = false

@@ -32,6 +32,7 @@ entityRedaction = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
 entityRedactionMode = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
 useMultiChannel = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
 translation = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+onDevice = "https://huggingface.co/Reson8/Rumble-2-Flash"
 
 [features.language]
 field = { path = "language" }

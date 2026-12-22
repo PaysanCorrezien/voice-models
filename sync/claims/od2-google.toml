@@ -1,0 +1,303 @@
+provider = "google"
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "onDevice"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+quote = "targeting deployment scenarios from mobile and edge devices (E2B, E4B)"
+value = { note = "Phones and laptops." }
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "translation"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+quote = "Transcribe the following speech segment in {SOURCE_LANGUAGE}, then translate it into {TARGET_LANGUAGE}."
+value = { note = "Ask for it in the prompt." }
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "language"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+quote = "Transcribe the following speech segment in {LANGUAGE} into {LANGUAGE} text."
+value = { note = "Name it in the prompt." }
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "languageDetection"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+quote = "Transcribe the following speech segment in its original language."
+value = { note = "Ask for the original language in the prompt." }
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "numbersFormat"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+quote = "When transcribing numbers, write the digits"
+value = { note = "Ask for digits in the prompt." }
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "prompt"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+quote = "Use the following prompt structures for audio processing"
+value = { note = "The task itself is a text prompt." }
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "useMultiChannel"
+source = "https://ai.google.dev/gemma/docs/capabilities/audio"
+quote = "Audio data is processed as a single audio channel."
+value = { supported = false }
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "languages"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "keyterms"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "diarize"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "numSpeakers"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "timestampGranularities"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "noVerbatim"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "entityDetection"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "entityRedaction"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "codeSwitching"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "confidence"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "interimResults"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "turnDetection"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "price"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "languageCount"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "onDevice"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+quote = "targeting deployment scenarios from mobile and edge devices (E2B, E4B)"
+value = { note = "Phones and laptops." }
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "translation"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+quote = "Transcribe the following speech segment in {SOURCE_LANGUAGE}, then translate it into {TARGET_LANGUAGE}."
+value = { note = "Ask for it in the prompt." }
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "language"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+quote = "Transcribe the following speech segment in {LANGUAGE} into {LANGUAGE} text."
+value = { note = "Name it in the prompt." }
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "languageDetection"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+quote = "Transcribe the following speech segment in its original language."
+value = { note = "Ask for the original language in the prompt." }
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "numbersFormat"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+quote = "When transcribing numbers, write the digits"
+value = { note = "Ask for digits in the prompt." }
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "prompt"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+quote = "Use the following prompt structures for audio processing"
+value = { note = "The task itself is a text prompt." }
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "useMultiChannel"
+source = "https://ai.google.dev/gemma/docs/capabilities/audio"
+quote = "Audio data is processed as a single audio channel."
+value = { supported = false }
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "languages"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "keyterms"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "diarize"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "numSpeakers"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "timestampGranularities"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "noVerbatim"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "entityDetection"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "entityRedaction"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "codeSwitching"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "confidence"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "interimResults"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "turnDetection"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "price"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "languageCount"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false

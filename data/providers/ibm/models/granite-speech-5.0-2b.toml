@@ -15,6 +15,10 @@ count = 6
 codes = ["en", "fr", "de", "es", "pt", "ja"]
 source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
 
+[onDevice]
+note = "Through llama.cpp, or MLX on Apple silicon."
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+
 [undocumented]
 price = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
 languages = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"

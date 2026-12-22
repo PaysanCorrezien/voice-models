@@ -20,6 +20,10 @@ amount = 0.06
 unit = "hour"
 source = "https://openrouter.ai/nvidia/parakeet-tdt-0.6b-v3"
 
+[onDevice]
+note = "Runs locally with NeMo-Speech.cpp."
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+
 [undocumented]
 language = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
 prompt = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"

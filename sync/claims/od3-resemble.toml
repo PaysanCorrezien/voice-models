@@ -1,0 +1,13 @@
+provider = "resemble"
+
+[[claims]]
+models = ["chatterbox-turbo"]
+field = "onDevice"
+source = "https://huggingface.co/ResembleAI/chatterbox-turbo"
+documented = false
+
+[[claims]]
+models = ["chatterbox"]
+field = "onDevice"
+source = "https://huggingface.co/ResembleAI/chatterbox"
+documented = false

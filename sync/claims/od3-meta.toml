@@ -1,0 +1,13 @@
+provider = "meta"
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "onDevice"
+source = "https://huggingface.co/facebook/mms-1b-all"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "onDevice"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+documented = false

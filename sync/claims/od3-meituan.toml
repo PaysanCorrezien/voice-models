@@ -1,0 +1,7 @@
+provider = "meituan"
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "onDevice"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+documented = false

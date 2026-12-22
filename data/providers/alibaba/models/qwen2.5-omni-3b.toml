@@ -14,3 +14,37 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 1
 codes = ["en"]
 source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B"
+
+[onDevice]
+note = "Phones through MNN."
+source = "https://raw.githubusercontent.com/QwenLM/Qwen2.5-Omni/main/README.md"
+
+[undocumented]
+fullDuplex = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+interruption = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+turnDetection = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+tools = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+voiceCloning = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+language = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+inputTranscript = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+reasoning = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+translation = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+webrtc = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+sip = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+sessionResume = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+price = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+
+[features.voice]
+field = { path = "speaker" }
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+
+[features.imageInput]
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+
+[features.outputTranscript]
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+
+[features.instructions]
+supported = true
+note = "Spoken replies need the fixed default system prompt."
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"

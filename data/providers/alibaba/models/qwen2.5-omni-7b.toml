@@ -15,6 +15,10 @@ count = 1
 codes = ["en"]
 source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
 
+[onDevice]
+note = "Phones through MNN."
+source = "https://raw.githubusercontent.com/QwenLM/Qwen2.5-Omni/main/README.md"
+
 [undocumented]
 sip = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
 sessionResume = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"

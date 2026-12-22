@@ -1,0 +1,213 @@
+provider = "resemble"
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "voice"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+quote = "wav = model.generate(text, audio_prompt_path=\"your_10s_ref_clip.wav\")"
+value = { field = { path = "audio_prompt_path" } }
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "voiceCloning"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+quote = "wav = model.generate(text, audio_prompt_path=\"your_10s_ref_clip.wav\")"
+value = { field = { path = "audio_prompt_path" } }
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "emotion"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+quote = "allowing you to use `[cough]`, `[laugh]`, `[chuckle]`, and more"
+value = { field = { syntax = "[chuckle]" } }
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "onDevice"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+quote = "delivers high-quality speech on CPU - 3x faster than realtime on 8 cores"
+value = { note = "Runs on CPU." }
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "language"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "speed"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "instructions"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "timestamps"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "stream"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "outputFormat"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "sampleRate"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "seed"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "pronunciation"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "voiceDesign"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "multiSpeaker"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "streamInput"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "ssml"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "price"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "languageCount"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+quote = "The general-purpose Chatterbox Multilingual model supports the following languages:"
+value = { count = 23, codes = ["ar", "da", "de", "el", "en", "es", "fi", "fr", "he", "hi", "it", "ja", "ko", "ms", "nl", "no", "pl", "pt", "ru", "sv", "sw", "tr", "zh"] }
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "language"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+quote = "multilingual_model.generate(french_text, language_id=\"fr\")"
+value = { field = { path = "language_id" } }
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "voiceCloning"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+quote = "one voice cloning model that works across many languages"
+value = { field = { path = "audio_prompt_path" } }
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "voice"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+quote = "one voice cloning model that works across many languages"
+value = { field = { path = "audio_prompt_path" } }
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "speed"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "instructions"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "timestamps"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "stream"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "outputFormat"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "sampleRate"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "seed"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "pronunciation"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "voiceDesign"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "multiSpeaker"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "streamInput"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "ssml"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+documented = false

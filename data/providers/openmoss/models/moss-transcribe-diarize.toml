@@ -33,6 +33,7 @@ confidence = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/m
 translation = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
 interimResults = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
 turnDetection = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+onDevice = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
 
 [features.keyterms]
 source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"

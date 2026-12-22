@@ -22,6 +22,7 @@ translation = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni
 webrtc = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
 sip = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
 sessionResume = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+onDevice = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
 
 [features.turnDetection]
 supported = false

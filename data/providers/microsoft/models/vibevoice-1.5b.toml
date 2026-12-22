@@ -27,6 +27,7 @@ ssml = "https://huggingface.co/microsoft/VibeVoice-1.5B"
 speed = "https://huggingface.co/microsoft/VibeVoice-1.5B"
 instructions = "https://huggingface.co/microsoft/VibeVoice-1.5B"
 streamInput = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+onDevice = "https://huggingface.co/microsoft/VibeVoice-1.5B"
 
 [features.multiSpeaker]
 source = "https://huggingface.co/microsoft/VibeVoice-1.5B/raw/main/README.md"

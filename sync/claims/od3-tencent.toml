@@ -1,0 +1,13 @@
+provider = "tencent"
+
+[[claims]]
+models = ["auk"]
+field = "onDevice"
+source = "https://huggingface.co/tencent/AuK"
+documented = false
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "onDevice"
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+documented = false

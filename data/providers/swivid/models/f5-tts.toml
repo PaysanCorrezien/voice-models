@@ -10,6 +10,10 @@ openWeights = true
 weights = "https://huggingface.co/SWivid/F5-TTS"
 synced = ["model", "released", "openWeights", "weights"]
 
+[onDevice]
+note = "Apple silicon Macs through MLX."
+source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/README.md"
+
 [undocumented]
 price = "https://huggingface.co/SWivid/F5-TTS"
 languageCount = "https://huggingface.co/SWivid/F5-TTS"

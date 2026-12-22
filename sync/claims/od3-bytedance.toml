@@ -1,0 +1,8 @@
+provider = "bytedance"
+
+[[claims]]
+models = ["megatts3"]
+field = "onDevice"
+source = "https://huggingface.co/ByteDance/MegaTTS3"
+quote = "We also support cpu inference, but it may take about 30 seconds (for 10 inference steps)."
+value = { note = "Supports CPU inference." }

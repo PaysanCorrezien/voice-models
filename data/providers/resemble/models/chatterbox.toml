@@ -30,6 +30,7 @@ voiceDesign = "https://huggingface.co/ResembleAI/chatterbox"
 multiSpeaker = "https://huggingface.co/ResembleAI/chatterbox"
 streamInput = "https://huggingface.co/ResembleAI/chatterbox"
 ssml = "https://huggingface.co/ResembleAI/chatterbox"
+onDevice = "https://huggingface.co/ResembleAI/chatterbox"
 
 [features.voiceCloning]
 source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"

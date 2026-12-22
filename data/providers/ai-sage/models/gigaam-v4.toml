@@ -36,6 +36,7 @@ codeSwitching = "https://huggingface.co/ai-sage/GigaAM-v4"
 confidence = "https://huggingface.co/ai-sage/GigaAM-v4"
 translation = "https://huggingface.co/ai-sage/GigaAM-v4"
 turnDetection = "https://huggingface.co/ai-sage/GigaAM-v4"
+onDevice = "https://huggingface.co/ai-sage/GigaAM-v4"
 
 [features.timestampGranularities]
 values = ["word"]

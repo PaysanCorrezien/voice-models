@@ -14,3 +14,43 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 2
 codes = ["en", "fr"]
 source = "https://huggingface.co/kyutai/stt-1b-en_fr"
+
+[onDevice]
+note = "iPhone and Mac through MLX."
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+
+[undocumented]
+language = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+languages = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+keyterms = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+diarize = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+numSpeakers = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+diarizationThreshold = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+noVerbatim = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+tagAudioEvents = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+entityDetection = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+entityRedaction = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+entityRedactionMode = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+useMultiChannel = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+numbersFormat = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+languageDetection = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+codeSwitching = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+confidence = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+translation = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+price = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+
+[features.timestampGranularities]
+values = ["word"]
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+
+[features.interimResults]
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+
+[features.prompt]
+field = { syntax = "--prompt_text" }
+note = "Experimental."
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+
+[features.turnDetection]
+field = { syntax = "--vad" }
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"

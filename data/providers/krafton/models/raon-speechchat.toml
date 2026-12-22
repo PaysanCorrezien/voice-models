@@ -29,6 +29,7 @@ translation = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
 webrtc = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
 sip = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
 sessionResume = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+onDevice = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
 
 [features.fullDuplex]
 always = true

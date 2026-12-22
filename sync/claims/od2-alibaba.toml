@@ -1,0 +1,113 @@
+provider = "alibaba"
+
+[[claims]]
+models = ["qwen2.5-omni-3b"]
+field = "voice"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+quote = "Users can use the `speaker` parameter of `generate` function to specify the voice type."
+value = { field = { path = "speaker" } }
+
+[[claims]]
+models = ["qwen2.5-omni-3b"]
+field = "imageInput"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+quote = "designed to perceive diverse modalities, including text, images, audio, and video"
+value = {}
+
+[[claims]]
+models = ["qwen2.5-omni-3b"]
+field = "outputTranscript"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+quote = "while simultaneously generating text and natural speech responses"
+value = {}
+
+[[claims]]
+models = ["qwen2.5-omni-3b"]
+field = "instructions"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+quote = "If users need audio output, the system prompt must be set as"
+value = { supported = true, note = "Spoken replies need the fixed default system prompt." }
+
+[[claims]]
+models = ["qwen2.5-omni-3b"]
+field = "fullDuplex"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-3b"]
+field = "interruption"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-3b"]
+field = "turnDetection"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-3b"]
+field = "tools"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-3b"]
+field = "voiceCloning"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-3b"]
+field = "language"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-3b"]
+field = "inputTranscript"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-3b"]
+field = "reasoning"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-3b"]
+field = "translation"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-3b"]
+field = "webrtc"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-3b"]
+field = "sip"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-3b"]
+field = "sessionResume"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-3b"]
+field = "price"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-3b"]
+field = "onDevice"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+documented = false

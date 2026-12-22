@@ -15,6 +15,10 @@ count = 14
 codes = ["en", "zh", "ja", "ko", "de", "fr", "es", "ru", "it", "pt", "vi", "th", "ar", "yue"]
 source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
 
+[onDevice]
+note = "Runs on Apple-silicon Macs with MLX."
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+
 [undocumented]
 price = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
 translation = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"

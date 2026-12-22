@@ -15,6 +15,10 @@ count = 1
 codes = ["en"]
 source = "https://huggingface.co/distil-whisper/distil-large-v3"
 
+[onDevice]
+note = "Runs locally in a browser."
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+
 [undocumented]
 price = "https://huggingface.co/distil-whisper/distil-large-v3"
 language = "https://huggingface.co/distil-whisper/distil-large-v3"

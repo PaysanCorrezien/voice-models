@@ -1,0 +1,8 @@
+provider = "swivid"
+
+[[claims]]
+models = ["f5-tts"]
+field = "onDevice"
+source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/README.md"
+quote = "Implementation with MLX framework"
+value = { note = "Apple silicon Macs through MLX." }

@@ -1,0 +1,113 @@
+provider = "ant-group"
+
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "voice"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+quote = "The client sends this selection as Chat Completions `audio.voice"
+value = { field = { path = "audio.voice" } }
+
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "voiceCloning"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+quote = "optionally synthesize speech with built-in voices or a reference voice"
+value = {}
+
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "inputTranscript"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+quote = "The validated ASR prompt asks the model to identify the spoken language"
+value = { note = "As a separate transcription task." }
+
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "outputTranscript"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+quote = "Produces text responses and can optionally synthesize speech"
+value = {}
+
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "fullDuplex"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "interruption"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "turnDetection"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "tools"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "instructions"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "language"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "imageInput"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "reasoning"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "translation"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "webrtc"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "sip"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "sessionResume"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "price"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "onDevice"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+documented = false

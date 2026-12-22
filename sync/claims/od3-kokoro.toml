@@ -1,0 +1,8 @@
+provider = "kokoro"
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "onDevice"
+source = "https://raw.githubusercontent.com/hexgrad/kokoro/main/kokoro.js/README.md"
+quote = "100% locally in the browser"
+value = { note = "In the browser with kokoro.js." }

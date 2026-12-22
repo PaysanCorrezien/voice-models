@@ -14,3 +14,53 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 23
 codes = ["en", "ar", "zh", "fr", "de", "it", "ja", "ko", "pt", "es", "vi", "th", "id", "hi", "ru", "pl", "da", "el", "fi", "he", "nl", "sv", "tr"]
 source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B"
+
+[onDevice]
+note = "Phones and laptops."
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+
+[undocumented]
+fullDuplex = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+interruption = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+turnDetection = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+voiceCloning = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+webrtc = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+sip = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+sessionResume = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+price = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+
+[features.reasoning]
+supported = false
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+
+[features.tools]
+field = { path = "tools" }
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+
+[features.instructions]
+field = { syntax = "System prompt text" }
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+
+[features.voice]
+note = "Female or male, set in the system prompt for speech synthesis."
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+
+[features.language]
+note = "Set in the system prompt for transcription and speech synthesis."
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+
+[features.inputTranscript]
+note = "As a separate transcription task."
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+
+[features.outputTranscript]
+field = { path = "generation_mode" }
+note = "In interleaved mode."
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+
+[features.imageInput]
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+
+[features.translation]
+note = "As a separate translation task."
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"

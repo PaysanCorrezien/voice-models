@@ -1,0 +1,7 @@
+provider = "ai-sage"
+
+[[claims]]
+models = ["gigaam-v4"]
+field = "onDevice"
+source = "https://huggingface.co/ai-sage/GigaAM-v4"
+documented = false

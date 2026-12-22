@@ -1,0 +1,29 @@
+provider = "ibm"
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "onDevice"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+quote = "Usage with mlx-audio for Apple Silicon M series chips"
+value = { note = "Through llama.cpp, or MLX on Apple silicon." }
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "onDevice"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+quote = "Usage with mlx-audio for Apple Silicon M series chips"
+value = { note = "Has an MLX inference guide for Apple Silicon." }
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "onDevice"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+quote = "Usage with llama.cpp"
+value = { note = "Has llama.cpp and MLX inference guides for Apple Silicon." }
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "onDevice"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+quote = "Granite Speech 5.0 TurboCTC is a compact 470 million parameter multilingual ASR model for English, French, German, Spanish, Portuguese, Italian and Japanese with very high inference speed that is well suited for deployment on laptops, smartphones and other edge devices."
+value = { note = "Designed for laptops, smartphones and edge devices; also supports CPU inference." }

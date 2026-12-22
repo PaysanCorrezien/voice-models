@@ -1,0 +1,7 @@
+provider = "flashlabs"
+
+[[claims]]
+models = ["chroma-4b"]
+field = "onDevice"
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+documented = false

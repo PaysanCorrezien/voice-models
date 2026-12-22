@@ -1,0 +1,9 @@
+provider = "alibaba"
+
+[[claims]]
+models = ["qwen2.5-omni-3b"]
+field = "onDevice"
+source = "https://raw.githubusercontent.com/QwenLM/Qwen2.5-Omni/main/README.md"
+quote = "Qwen2.5-Omni is now supported in MNN, enabling deployment on edge devices."
+value = { note = "Phones through MNN." }
+replaces = true

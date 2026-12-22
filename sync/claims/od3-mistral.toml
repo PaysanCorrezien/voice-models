@@ -1,0 +1,26 @@
+provider = "mistral"
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "onDevice"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "onDevice"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+quote = "As a 4B-parameter model , is optimized for on-device deployment , requiring minimal hardware resources."
+value = { note = "Optimized for on-device deployment with minimal hardware." }
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "onDevice"
+source = "https://huggingface.co/mistralai/Voxtral-4B-TTS-2603"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "onDevice"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507"
+documented = false

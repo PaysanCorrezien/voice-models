@@ -15,6 +15,10 @@ count = 14
 codes = ["ar", "de", "el", "en", "es", "fr", "it", "ja", "ko", "nl", "pl", "pt", "vi", "zh"]
 source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
 
+[onDevice]
+note = "In the browser, or through MLX and transcribe.cpp."
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+
 [undocumented]
 keyterms = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
 prompt = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"

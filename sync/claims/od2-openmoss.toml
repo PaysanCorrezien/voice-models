@@ -1,0 +1,226 @@
+provider = "openmoss"
+
+[[claims]]
+models = ["moss-tts-nano-100m"]
+field = "voice"
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+quote = "supports direct reference audio input, built-in voices"
+value = {}
+
+[[claims]]
+models = ["moss-tts-nano-100m"]
+field = "voiceCloning"
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+quote = "is the friendly alias for the reference audio path used by voice cloning"
+value = { field = { syntax = "--prompt-speech" } }
+
+[[claims]]
+models = ["moss-tts-nano-100m"]
+field = "stream"
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+quote = "low realtime latency and fast first audio"
+value = {}
+
+[[claims]]
+models = ["moss-tts-nano-100m"]
+field = "sampleRate"
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+quote = "**48 kHz**, **2-channel** output"
+value = { values = ["48000"], always = true }
+
+[[claims]]
+models = ["moss-tts-nano-100m"]
+field = "onDevice"
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+quote = "streaming generation can run on a **4-core CPU**"
+value = { note = "Runs on a 4-core CPU, with an Android example." }
+
+[[claims]]
+models = ["moss-tts-nano-100m"]
+field = "language"
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-nano-100m"]
+field = "speed"
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-nano-100m"]
+field = "instructions"
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-nano-100m"]
+field = "emotion"
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-nano-100m"]
+field = "timestamps"
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-nano-100m"]
+field = "outputFormat"
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-nano-100m"]
+field = "seed"
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-nano-100m"]
+field = "pronunciation"
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-nano-100m"]
+field = "voiceDesign"
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-nano-100m"]
+field = "multiSpeaker"
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-nano-100m"]
+field = "streamInput"
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-nano-100m"]
+field = "ssml"
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-nano-100m"]
+field = "price"
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-v1.5"]
+field = "language"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+quote = "processor.build_user_message(text=text_7, language=\"French\")"
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["moss-tts-v1.5"]
+field = "voiceCloning"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+quote = "processor.build_user_message(text=text_1, reference=[ref_audio_1])"
+value = { field = { path = "reference" } }
+
+[[claims]]
+models = ["moss-tts-v1.5"]
+field = "speed"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+quote = "processor.build_user_message(text=text_2, tokens=325)"
+value = { field = { path = "tokens" }, note = "Sets the expected length of the audio, not a speed multiplier." }
+
+[[claims]]
+models = ["moss-tts-v1.5"]
+field = "pronunciation"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+quote = "# Pinyin or IPA input"
+value = { field = { syntax = "Put Pinyin or IPA pronunciation forms in the text." } }
+
+[[claims]]
+models = ["moss-tts-v1.5"]
+field = "voice"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-v1.5"]
+field = "instructions"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-v1.5"]
+field = "emotion"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-v1.5"]
+field = "timestamps"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-v1.5"]
+field = "stream"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-v1.5"]
+field = "outputFormat"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-v1.5"]
+field = "sampleRate"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-v1.5"]
+field = "seed"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-v1.5"]
+field = "voiceDesign"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-v1.5"]
+field = "multiSpeaker"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-v1.5"]
+field = "streamInput"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-v1.5"]
+field = "ssml"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-v1.5"]
+field = "price"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts-v1.5"]
+field = "onDevice"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+documented = false

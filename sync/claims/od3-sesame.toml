@@ -1,0 +1,7 @@
+provider = "sesame"
+
+[[claims]]
+models = ["csm-1b"]
+field = "onDevice"
+source = "https://huggingface.co/sesame/csm-1b"
+documented = false

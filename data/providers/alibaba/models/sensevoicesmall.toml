@@ -15,6 +15,10 @@ count = 5
 codes = ["zh", "en", "ja", "ko", "yue"]
 source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
 
+[onDevice]
+note = "Runs on a CPU."
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+
 [undocumented]
 diarizationThreshold = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
 codeSwitching = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"

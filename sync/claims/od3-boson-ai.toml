@@ -1,0 +1,7 @@
+provider = "boson-ai"
+
+[[claims]]
+models = ["higgs-audio-v3-tts"]
+field = "onDevice"
+source = "https://huggingface.co/bosonai/higgs-tts-3-4b"
+documented = false

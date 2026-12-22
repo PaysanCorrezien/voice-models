@@ -28,6 +28,7 @@ translation = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
 webrtc = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
 sip = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
 sessionResume = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+onDevice = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
 
 [features.imageInput]
 source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni/raw/main/README.md"

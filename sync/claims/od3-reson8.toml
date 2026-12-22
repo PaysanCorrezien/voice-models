@@ -1,0 +1,7 @@
+provider = "reson8"
+
+[[claims]]
+models = ["rumble-2-flash"]
+field = "onDevice"
+source = "https://huggingface.co/Reson8/Rumble-2-Flash"
+documented = false

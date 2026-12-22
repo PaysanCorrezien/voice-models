@@ -1,0 +1,7 @@
+provider = "coqui"
+
+[[claims]]
+models = ["xtts-v2"]
+field = "onDevice"
+source = "https://huggingface.co/coqui/XTTS-v2"
+documented = false

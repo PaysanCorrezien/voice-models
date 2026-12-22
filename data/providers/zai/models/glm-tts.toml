@@ -30,6 +30,7 @@ multiSpeaker = "https://huggingface.co/zai-org/GLM-TTS"
 streamInput = "https://huggingface.co/zai-org/GLM-TTS"
 ssml = "https://huggingface.co/zai-org/GLM-TTS"
 emotion = "https://huggingface.co/zai-org/GLM-TTS"
+onDevice = "https://huggingface.co/zai-org/GLM-TTS"
 
 [features.voiceCloning]
 source = "https://huggingface.co/zai-org/GLM-TTS"

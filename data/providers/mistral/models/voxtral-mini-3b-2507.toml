@@ -34,6 +34,7 @@ confidence = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/REA
 turnDetection = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
 diarize = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
 interimResults = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+onDevice = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507"
 
 [features.languageDetection]
 source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"

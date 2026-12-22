@@ -1,0 +1,7 @@
+provider = "salesforce"
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "onDevice"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+documented = false

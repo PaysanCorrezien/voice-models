@@ -1,0 +1,400 @@
+provider = "kyutai"
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "timestampGranularities"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+quote = "They return word-level timestamps."
+value = { values = ["word"] }
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "interimResults"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+quote = "Streaming inference: the models can process audio in chunks"
+value = {}
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "onDevice"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+quote = "MLX: for on-device inference on iPhone and Mac."
+value = { note = "iPhone and Mac through MLX." }
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "prompt"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+quote = "one can provide a text-, audio-, or text-audio prompt to our STT model"
+value = { field = { syntax = "--prompt_text" }, note = "Experimental." }
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "turnDetection"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+quote = "The 1B model has a semantic Voice Activity Detection (VAD) component"
+value = { field = { syntax = "--vad" } }
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "language"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "languages"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "keyterms"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "diarize"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "numSpeakers"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "diarizationThreshold"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "noVerbatim"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "tagAudioEvents"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "entityDetection"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "entityRedaction"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "entityRedactionMode"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "useMultiChannel"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "numbersFormat"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "languageDetection"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "codeSwitching"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "confidence"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "translation"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "price"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "timestampGranularities"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+quote = "They return word-level timestamps."
+value = { values = ["word"] }
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "interimResults"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+quote = "Streaming inference: the models can process audio in chunks"
+value = {}
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "onDevice"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+quote = "MLX: for on-device inference on iPhone and Mac."
+value = { note = "iPhone and Mac through MLX." }
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "prompt"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+quote = "one can provide a text-, audio-, or text-audio prompt to our STT model"
+value = { field = { syntax = "--prompt_text" }, note = "Experimental." }
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "language"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "languages"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "keyterms"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "diarize"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "numSpeakers"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "diarizationThreshold"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "noVerbatim"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "tagAudioEvents"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "entityDetection"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "entityRedaction"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "entityRedactionMode"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "useMultiChannel"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "numbersFormat"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "languageDetection"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "codeSwitching"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "confidence"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "translation"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "turnDetection"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "price"
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+documented = false
+
+[[claims]]
+models = ["pocket-tts"]
+field = "voice"
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+quote = "Modify the voice with `--voice` and the text with `--text`."
+value = { field = { syntax = "--voice" } }
+
+[[claims]]
+models = ["pocket-tts"]
+field = "language"
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+quote = "Choose a pretrained language model with `--language`"
+value = { field = { syntax = "--language" }, note = "Loads a separate model for each language." }
+
+[[claims]]
+models = ["pocket-tts"]
+field = "voiceCloning"
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+quote = "The `--voice` argument can also take a plain wav file as input for voice cloning."
+value = { field = { syntax = "--voice" } }
+
+[[claims]]
+models = ["pocket-tts"]
+field = "stream"
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+quote = "* Audio streaming"
+value = {}
+
+[[claims]]
+models = ["pocket-tts"]
+field = "outputFormat"
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+quote = "This will generate a wav file `./tts_output.wav`"
+value = { values = ["wav"] }
+
+[[claims]]
+models = ["pocket-tts"]
+field = "onDevice"
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+quote = "Can run on client-side in the browser"
+value = { note = "Runs on two CPU cores, or in the browser." }
+
+[[claims]]
+models = ["pocket-tts"]
+field = "speed"
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+documented = false
+
+[[claims]]
+models = ["pocket-tts"]
+field = "instructions"
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+documented = false
+
+[[claims]]
+models = ["pocket-tts"]
+field = "emotion"
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+documented = false
+
+[[claims]]
+models = ["pocket-tts"]
+field = "timestamps"
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+documented = false
+
+[[claims]]
+models = ["pocket-tts"]
+field = "sampleRate"
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+documented = false
+
+[[claims]]
+models = ["pocket-tts"]
+field = "seed"
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+documented = false
+
+[[claims]]
+models = ["pocket-tts"]
+field = "pronunciation"
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+documented = false
+
+[[claims]]
+models = ["pocket-tts"]
+field = "voiceDesign"
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+documented = false
+
+[[claims]]
+models = ["pocket-tts"]
+field = "multiSpeaker"
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+documented = false
+
+[[claims]]
+models = ["pocket-tts"]
+field = "streamInput"
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+documented = false
+
+[[claims]]
+models = ["pocket-tts"]
+field = "ssml"
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+documented = false
+
+[[claims]]
+models = ["pocket-tts"]
+field = "price"
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+documented = false

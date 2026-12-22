@@ -1,0 +1,8 @@
+provider = "adventists-ai"
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "onDevice"
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+quote = "Sophon-Realtime-v2-29B-MLX : Apple-silicon Macs, with its own MLX engine, about 23 GB of memory."
+value = { note = "Runs on Apple-silicon Macs with MLX." }

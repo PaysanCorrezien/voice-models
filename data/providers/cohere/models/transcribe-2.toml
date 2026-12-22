@@ -20,6 +20,10 @@ amount = 0.09
 unit = "hour"
 source = "https://openrouter.ai/cohere/transcribe-2"
 
+[onDevice]
+note = "Through llama.cpp, or MLX on Apple silicon."
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+
 [undocumented]
 numSpeakers = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
 diarizationThreshold = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"

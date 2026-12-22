@@ -31,6 +31,7 @@ voiceDesign = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
 multiSpeaker = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
 streamInput = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
 ssml = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+onDevice = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
 
 [features.emotion]
 note = "Set as a conditioning value, not in the text."

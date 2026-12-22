@@ -1,0 +1,7 @@
+provider = "sparkaudio"
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "onDevice"
+source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+documented = false

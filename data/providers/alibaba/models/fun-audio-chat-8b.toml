@@ -32,6 +32,7 @@ imageInput = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
 reasoning = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
 translation = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
 webrtc = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+onDevice = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
 
 [features.tools]
 source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"

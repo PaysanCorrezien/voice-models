@@ -1,0 +1,7 @@
+provider = "moonshotai"
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "onDevice"
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+documented = false

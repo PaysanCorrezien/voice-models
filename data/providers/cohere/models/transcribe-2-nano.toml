@@ -20,6 +20,9 @@ amount = 0.03
 unit = "hour"
 source = "https://openrouter.ai/cohere/transcribe-2-nano"
 
+[onDevice]
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+
 [undocumented]
 numSpeakers = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
 diarizationThreshold = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"

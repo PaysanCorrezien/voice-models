@@ -1,0 +1,13 @@
+provider = "ai4bharat"
+
+[[claims]]
+models = ["indic-parler-tts"]
+field = "onDevice"
+source = "https://huggingface.co/ai4bharat/indic-parler-tts"
+documented = false
+
+[[claims]]
+models = ["indic-conformer-600m-multilingual"]
+field = "onDevice"
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+documented = false

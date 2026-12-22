@@ -26,6 +26,7 @@ pronunciation = "https://huggingface.co/coqui/XTTS-v2"
 voiceDesign = "https://huggingface.co/coqui/XTTS-v2"
 streamInput = "https://huggingface.co/coqui/XTTS-v2"
 ssml = "https://huggingface.co/coqui/XTTS-v2"
+onDevice = "https://huggingface.co/coqui/XTTS-v2"
 
 [features.stream]
 source = "https://raw.githubusercontent.com/coqui-ai/TTS/dev/docs/source/models/xtts.md"

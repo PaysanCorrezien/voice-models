@@ -1,0 +1,7 @@
+provider = "breeze-blue"
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "onDevice"
+source = "https://huggingface.co/BreezeBlue/Breeze-TTS-2"
+documented = false

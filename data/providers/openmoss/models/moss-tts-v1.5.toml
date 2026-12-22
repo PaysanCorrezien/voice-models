@@ -14,3 +14,36 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 31
 codes = ["zh", "yue", "en", "ar", "cs", "da", "de", "nl", "es", "fr", "fi", "el", "he", "hi", "hu", "ja", "it", "ko", "mk", "ms", "ru", "fa", "pl", "pt", "sv", "ro", "sw", "tl", "th", "tr", "vi"]
 source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5"
+
+[undocumented]
+voice = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+instructions = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+emotion = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+timestamps = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+stream = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+outputFormat = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+sampleRate = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+seed = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+voiceDesign = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+multiSpeaker = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+streamInput = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+ssml = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+price = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+onDevice = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+
+[features.language]
+field = { path = "language" }
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+
+[features.voiceCloning]
+field = { path = "reference" }
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+
+[features.speed]
+field = { path = "tokens" }
+note = "Sets the expected length of the audio, not a speed multiplier."
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+
+[features.pronunciation]
+field = { syntax = "Put Pinyin or IPA pronunciation forms in the text." }
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"

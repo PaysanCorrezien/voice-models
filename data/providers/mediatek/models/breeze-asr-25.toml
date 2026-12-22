@@ -36,6 +36,7 @@ confidence = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
 translation = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
 interimResults = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
 turnDetection = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+onDevice = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
 
 [features.timestampGranularities]
 values = ["segment"]

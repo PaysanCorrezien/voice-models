@@ -1,0 +1,7 @@
+provider = "mediatek"
+
+[[claims]]
+models = ["breeze-asr-25"]
+field = "onDevice"
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+documented = false

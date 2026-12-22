@@ -38,3 +38,4 @@ prompt = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/ma
 diarize = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
 timestampGranularities = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
 tagAudioEvents = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+onDevice = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B"

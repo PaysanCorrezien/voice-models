@@ -14,3 +14,41 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 6
 codes = ["en", "fr", "de", "pt", "it", "es"]
 source = "https://huggingface.co/kyutai/pocket-tts"
+
+[onDevice]
+note = "Runs on two CPU cores, or in the browser."
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+
+[undocumented]
+speed = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+instructions = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+emotion = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+timestamps = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+sampleRate = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+seed = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+pronunciation = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+voiceDesign = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+multiSpeaker = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+streamInput = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+ssml = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+price = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+
+[features.voice]
+field = { syntax = "--voice" }
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+
+[features.language]
+field = { syntax = "--language" }
+note = "Loads a separate model for each language."
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+
+[features.voiceCloning]
+field = { syntax = "--voice" }
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+
+[features.stream]
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+
+[features.outputFormat]
+values = ["wav"]
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"

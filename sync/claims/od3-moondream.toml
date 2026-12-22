@@ -1,0 +1,15 @@
+provider = "moondream"
+
+[[claims]]
+models = ["parakeet-redux"]
+field = "onDevice"
+source = "https://huggingface.co/moondream/parakeet-redux"
+quote = "x86 CPU\nApple silicon"
+value = { note = "Built for x86 CPUs and Apple silicon." }
+
+[[claims]]
+models = ["parakeet-ultra"]
+field = "onDevice"
+source = "https://huggingface.co/moondream/parakeet-ultra"
+quote = "architecture, 178 MB, built for CPUs and Apple silicon."
+value = { note = "Built for CPUs and Apple silicon." }

@@ -15,6 +15,10 @@ count = 9
 codes = ["en", "es", "pt", "de", "fr", "zh", "ja", "ru", "ko"]
 source = "https://huggingface.co/higurashi-ai/Haru-4B"
 
+[onDevice]
+note = "Has an MLX implementation and native macOS app."
+source = "https://huggingface.co/higurashi-ai/Haru-4B"
+
 [undocumented]
 price = "https://huggingface.co/higurashi-ai/Haru-4B"
 interruption = "https://raw.githubusercontent.com/higurashi-ai/Haru/main/README.md"

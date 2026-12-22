@@ -15,6 +15,10 @@ count = 31
 codes = ["en", "ko", "ja", "ar", "bg", "cs", "da", "de", "el", "es", "et", "fi", "fr", "hi", "hr", "hu", "id", "it", "lt", "lv", "nl", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "tr", "uk", "vi"]
 source = "https://huggingface.co/Supertone/supertonic-3"
 
+[onDevice]
+note = "Runs on CPU with ONNX Runtime for local, browser and edge deployment."
+source = "https://huggingface.co/Supertone/supertonic-3"
+
 [undocumented]
 price = "https://huggingface.co/Supertone/supertonic-3"
 speed = "https://huggingface.co/Supertone/supertonic-3"

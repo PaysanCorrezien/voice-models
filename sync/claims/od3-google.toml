@@ -1,0 +1,7 @@
+provider = "google"
+
+[[claims]]
+models = ["medasr"]
+field = "onDevice"
+source = "https://huggingface.co/google/medasr"
+documented = false

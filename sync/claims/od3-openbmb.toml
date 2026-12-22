@@ -1,0 +1,21 @@
+provider = "openbmb"
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "onDevice"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+quote = "MiniCPM-o 2.6 can be easily used in various ways: (1) llama.cpp support for efficient CPU inference on local devices"
+value = { note = "Supports efficient CPU inference on local devices with llama.cpp." }
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "onDevice"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+quote = "Other end-side adaptation includes (1) llama.cpp and Ollama support for efficient CPU inference on local devices"
+value = { note = "Supports efficient CPU inference on local devices with llama.cpp and Ollama." }
+
+[[claims]]
+models = ["voxcpm2"]
+field = "onDevice"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+documented = false

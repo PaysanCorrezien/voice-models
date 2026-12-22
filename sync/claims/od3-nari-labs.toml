@@ -1,0 +1,7 @@
+provider = "nari-labs"
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "onDevice"
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+documented = false

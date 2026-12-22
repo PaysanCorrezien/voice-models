@@ -14,3 +14,33 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 2
 codes = ["en", "zh"]
 source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny"
+
+[undocumented]
+fullDuplex = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+interruption = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+turnDetection = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+tools = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+instructions = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+language = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+imageInput = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+reasoning = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+translation = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+webrtc = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+sip = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+sessionResume = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+price = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+onDevice = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+
+[features.voice]
+field = { path = "audio.voice" }
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+
+[features.voiceCloning]
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+
+[features.inputTranscript]
+note = "As a separate transcription task."
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+
+[features.outputTranscript]
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"

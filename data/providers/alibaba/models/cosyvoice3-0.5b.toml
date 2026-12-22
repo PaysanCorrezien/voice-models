@@ -25,6 +25,7 @@ seed = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
 voiceDesign = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
 multiSpeaker = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
 ssml = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+onDevice = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
 
 [features.voiceCloning]
 source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512/raw/main/README.md"

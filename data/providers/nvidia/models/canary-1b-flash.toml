@@ -32,6 +32,7 @@ codeSwitching = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.m
 interimResults = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
 turnDetection = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
 price = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+onDevice = "https://huggingface.co/nvidia/canary-1b-flash"
 
 [features.translation]
 source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"

@@ -1,0 +1,8 @@
+provider = "huggingface"
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "onDevice"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+quote = "As you'll see, it runs locally in your browser: no server required!"
+value = { note = "Runs locally in a browser." }

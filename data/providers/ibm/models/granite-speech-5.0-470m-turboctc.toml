@@ -15,6 +15,10 @@ count = 7
 codes = ["en", "fr", "de", "es", "pt", "it", "ja"]
 source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
 
+[onDevice]
+note = "Designed for laptops, smartphones and edge devices; also supports CPU inference."
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+
 [undocumented]
 price = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
 languages = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"

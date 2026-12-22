@@ -25,6 +25,7 @@ source = "https://docs.breezeblue.ai/concepts/pricing"
 [undocumented]
 pronunciation = "https://huggingface.co/BreezeBlue/Breeze-TTS-2"
 ssml = "https://huggingface.co/BreezeBlue/Breeze-TTS-2"
+onDevice = "https://huggingface.co/BreezeBlue/Breeze-TTS-2"
 
 [features.voice]
 field = { path = "voice_id" }

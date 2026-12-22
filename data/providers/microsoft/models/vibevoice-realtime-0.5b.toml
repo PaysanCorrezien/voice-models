@@ -27,6 +27,7 @@ voiceDesign = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
 ssml = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
 language = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
 emotion = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
+onDevice = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
 
 [features.streamInput]
 source = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B/raw/main/README.md"

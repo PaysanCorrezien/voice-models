@@ -1,0 +1,58 @@
+provider = "nvidia"
+
+[[claims]]
+models = ["canary-1b-flash"]
+field = "onDevice"
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "onDevice"
+source = "https://huggingface.co/nvidia/canary-1b-v2"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "onDevice"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
+field = "onDevice"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+quote = "Run locally with NeMo-Speech.cpp"
+value = { note = "Runs locally with NeMo-Speech.cpp." }
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "onDevice"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "onDevice"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+quote = "Run locally with NeMo-Speech.cpp"
+value = { note = "Runs locally with NeMo-Speech.cpp." }
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "onDevice"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "onDevice"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+quote = "Run locally with NeMo-Speech.cpp"
+value = { note = "Runs locally with NeMo-Speech.cpp." }
+
+[[claims]]
+models = ["personaplex"]
+field = "onDevice"
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+documented = false

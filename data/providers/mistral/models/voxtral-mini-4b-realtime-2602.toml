@@ -15,6 +15,10 @@ count = 13
 codes = ["en", "fr", "es", "de", "ru", "zh", "ja", "it", "pt", "nl", "ar", "hi", "ko"]
 source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
 
+[onDevice]
+note = "Optimized for on-device deployment with minimal hardware."
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+
 [undocumented]
 languages = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
 keyterms = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"

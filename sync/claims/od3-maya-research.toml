@@ -1,0 +1,7 @@
+provider = "maya-research"
+
+[[claims]]
+models = ["maya1"]
+field = "onDevice"
+source = "https://huggingface.co/maya-research/maya1"
+documented = false

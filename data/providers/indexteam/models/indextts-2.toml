@@ -27,6 +27,7 @@ voiceDesign = "https://huggingface.co/IndexTeam/IndexTTS-2"
 multiSpeaker = "https://huggingface.co/IndexTeam/IndexTTS-2"
 streamInput = "https://huggingface.co/IndexTeam/IndexTTS-2"
 ssml = "https://huggingface.co/IndexTeam/IndexTTS-2"
+onDevice = "https://huggingface.co/IndexTeam/IndexTTS-2"
 
 [features.pronunciation]
 note = "Chinese Pinyin only."

@@ -1,0 +1,8 @@
+provider = "k2-fsa"
+
+[[claims]]
+models = ["omnivoice"]
+field = "onDevice"
+source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
+quote = "# Apple Silicon users: use device_map=\"mps\" instead"
+value = { note = "Apple silicon Macs." }

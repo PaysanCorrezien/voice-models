@@ -1,0 +1,7 @@
+provider = "indexteam"
+
+[[claims]]
+models = ["indextts-2"]
+field = "onDevice"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2"
+documented = false

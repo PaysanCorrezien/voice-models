@@ -22,6 +22,7 @@ pronunciation = "https://huggingface.co/maya-research/maya1"
 multiSpeaker = "https://huggingface.co/maya-research/maya1"
 streamInput = "https://huggingface.co/maya-research/maya1"
 ssml = "https://huggingface.co/maya-research/maya1"
+onDevice = "https://huggingface.co/maya-research/maya1"
 
 [features.emotion]
 field = { syntax = "<laugh>" }

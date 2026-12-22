@@ -14,3 +14,37 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 20
 codes = ["zh", "en", "de", "es", "fr", "ja", "it", "he", "ko", "ru", "fa", "ar", "pl", "pt", "cs", "da", "sv", "hu", "el", "tr"]
 source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Nano-100M"
+
+[onDevice]
+note = "Runs on a 4-core CPU, with an Android example."
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+
+[undocumented]
+language = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+speed = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+instructions = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+emotion = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+timestamps = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+outputFormat = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+seed = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+pronunciation = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+voiceDesign = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+multiSpeaker = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+streamInput = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+ssml = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+price = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+
+[features.voice]
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+
+[features.voiceCloning]
+field = { syntax = "--prompt-speech" }
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+
+[features.stream]
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"
+
+[features.sampleRate]
+values = ["48000"]
+always = true
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS-Nano/main/README.md"

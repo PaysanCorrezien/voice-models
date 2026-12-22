@@ -1,0 +1,8 @@
+provider = "myshell"
+
+[[claims]]
+models = ["melotts-english"]
+field = "onDevice"
+source = "https://huggingface.co/myshell-ai/MeloTTS-English"
+quote = "Fast enough for CPU real-time inference"
+value = { note = "Real time on CPU." }

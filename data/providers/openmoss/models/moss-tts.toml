@@ -15,6 +15,10 @@ count = 20
 codes = ["zh", "en", "de", "es", "fr", "ja", "it", "he", "ko", "ru", "fa", "ar", "pl", "pt", "cs", "da", "sv", "hu", "el", "tr"]
 source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS"
 
+[onDevice]
+note = "Through llama.cpp and ONNX Runtime."
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS/main/README.md"
+
 [undocumented]
 price = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
 voice = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"

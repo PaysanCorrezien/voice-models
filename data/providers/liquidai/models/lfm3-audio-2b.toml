@@ -15,6 +15,10 @@ count = 18
 codes = ["en", "ar", "da", "de", "el", "fi", "fr", "he", "it", "ja", "ko", "nl", "pl", "pt", "es", "sv", "tr", "zh"]
 source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
 
+[onDevice]
+note = "Runs locally on laptops and edge devices."
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+
 [undocumented]
 price = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
 fullDuplex = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"

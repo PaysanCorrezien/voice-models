@@ -1,0 +1,8 @@
+provider = "supertone"
+
+[[claims]]
+models = ["supertonic-3"]
+field = "onDevice"
+source = "https://huggingface.co/Supertone/supertonic-3"
+quote = "Supertonic 3 runs fast on CPU, even compared with larger baselines measured on A100 GPU, and uses substantially less memory."
+value = { note = "Runs on CPU with ONNX Runtime for local, browser and edge deployment." }

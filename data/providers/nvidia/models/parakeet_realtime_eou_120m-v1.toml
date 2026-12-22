@@ -14,3 +14,36 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 1
 codes = ["en"]
 source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1"
+
+[undocumented]
+language = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+languages = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+keyterms = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+prompt = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+diarize = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+numSpeakers = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+diarizationThreshold = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+timestampGranularities = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+noVerbatim = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+tagAudioEvents = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+entityDetection = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+entityRedaction = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+entityRedactionMode = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+numbersFormat = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+languageDetection = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+codeSwitching = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+confidence = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+translation = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+price = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+onDevice = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+
+[features.turnDetection]
+always = true
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+
+[features.interimResults]
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+
+[features.useMultiChannel]
+supported = false
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"

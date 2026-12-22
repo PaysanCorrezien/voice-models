@@ -36,6 +36,7 @@ confidence = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual
 translation = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
 interimResults = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
 turnDetection = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+onDevice = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
 
 [features.language]
 note = "Second argument of the model call, for example \"hi\"."

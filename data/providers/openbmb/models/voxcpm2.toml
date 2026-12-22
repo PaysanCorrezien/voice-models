@@ -25,6 +25,7 @@ pronunciation = "https://huggingface.co/openbmb/VoxCPM2"
 multiSpeaker = "https://huggingface.co/openbmb/VoxCPM2"
 streamInput = "https://huggingface.co/openbmb/VoxCPM2"
 ssml = "https://huggingface.co/openbmb/VoxCPM2"
+onDevice = "https://huggingface.co/openbmb/VoxCPM2"
 
 [features.language]
 supported = false

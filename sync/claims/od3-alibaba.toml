@@ -1,0 +1,64 @@
+provider = "alibaba"
+
+[[claims]]
+models = ["qwen2.5-omni-7b"]
+field = "onDevice"
+source = "https://raw.githubusercontent.com/QwenLM/Qwen2.5-Omni/main/README.md"
+quote = "Qwen2.5-Omni is now supported in MNN, enabling deployment on edge devices."
+value = { note = "Phones through MNN." }
+
+[[claims]]
+models = ["cosyvoice3-0.5b"]
+field = "onDevice"
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "onDevice"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+quote = "Run Nano on CPU without Python with the GGUF files."
+value = { note = "Runs on a CPU with GGUF." }
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "onDevice"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "onDevice"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "onDevice"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-omni-30b-a3b-instruct"]
+field = "onDevice"
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-0.6b"]
+field = "onDevice"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-1.7b"]
+field = "onDevice"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "onDevice"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+quote = "For a standalone CPU binary, transcribe six seconds and save an SRT file or check platform downloads."
+value = { note = "Runs on a CPU." }

@@ -1,0 +1,15 @@
+provider = "liquidai"
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "onDevice"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+quote = "Key improvements include a custom, LFM based audio detokenizer, llama.cpp compatible GGUFs for CPU inference, and better ASR and TTS performance."
+value = { note = "Has llama.cpp-compatible GGUFs for CPU inference." }
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "onDevice"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+quote = "LFM3-Audio-2B is a compact, fully featured audio model that runs locally on laptops and edge devices."
+value = { note = "Runs locally on laptops and edge devices." }

@@ -29,6 +29,7 @@ pronunciation = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
 multiSpeaker = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
 streamInput = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
 ssml = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+onDevice = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
 
 [features.voiceDesign]
 note = "Set gender, pitch and speaking rate."

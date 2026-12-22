@@ -14,3 +14,35 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 1
 codes = ["en"]
 source = "https://huggingface.co/ResembleAI/chatterbox-nano"
+
+[onDevice]
+note = "Runs on CPU."
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+
+[undocumented]
+language = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+speed = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+instructions = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+timestamps = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+stream = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+outputFormat = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+sampleRate = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+seed = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+pronunciation = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+voiceDesign = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+multiSpeaker = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+streamInput = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+ssml = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+price = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+
+[features.voice]
+field = { path = "audio_prompt_path" }
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+
+[features.voiceCloning]
+field = { path = "audio_prompt_path" }
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+
+[features.emotion]
+field = { syntax = "[chuckle]" }
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"

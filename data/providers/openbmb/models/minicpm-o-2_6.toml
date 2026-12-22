@@ -15,6 +15,10 @@ count = 2
 codes = ["en", "zh"]
 source = "https://huggingface.co/openbmb/MiniCPM-o-2_6/raw/main/README.md"
 
+[onDevice]
+note = "Supports efficient CPU inference on local devices with llama.cpp."
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+
 [undocumented]
 price = "https://huggingface.co/openbmb/MiniCPM-o-2_6/raw/main/README.md"
 tools = "https://huggingface.co/openbmb/MiniCPM-o-2_6/raw/main/README.md"

@@ -32,6 +32,7 @@ translation = "https://huggingface.co/tencent/Covo-Audio-Chat"
 webrtc = "https://huggingface.co/tencent/Covo-Audio-Chat"
 sip = "https://huggingface.co/tencent/Covo-Audio-Chat"
 sessionResume = "https://huggingface.co/tencent/Covo-Audio-Chat"
+onDevice = "https://huggingface.co/tencent/Covo-Audio-Chat"
 
 [features.fullDuplex]
 supported = false

@@ -32,6 +32,7 @@ keyterms = "https://huggingface.co/google/medasr"
 diarize = "https://huggingface.co/google/medasr"
 timestampGranularities = "https://huggingface.co/google/medasr"
 languageDetection = "https://huggingface.co/google/medasr"
+onDevice = "https://huggingface.co/google/medasr"
 
 [features.useMultiChannel]
 supported = false

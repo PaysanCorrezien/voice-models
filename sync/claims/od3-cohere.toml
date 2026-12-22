@@ -1,0 +1,22 @@
+provider = "cohere"
+
+[[claims]]
+models = ["transcribe-2"]
+field = "onDevice"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+quote = "Native GGUF inference for local speech recognition."
+value = { note = "Through llama.cpp, or MLX on Apple silicon." }
+
+[[claims]]
+models = ["transcribe-2-nano"]
+field = "onDevice"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano"
+quote = "suited to on-device use, low-latency workloads, and high-volume serving"
+value = {}
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "onDevice"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+quote = "C/C++ GGUF inference on the ggml runtime with Metal, Vulkan and CUDA backends."
+value = { note = "In the browser, or through MLX and transcribe.cpp." }

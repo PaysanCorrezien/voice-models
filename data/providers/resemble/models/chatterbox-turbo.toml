@@ -15,6 +15,11 @@ count = 1
 codes = ["en"]
 source = "https://huggingface.co/ResembleAI/chatterbox-turbo"
 
+[price]
+amount = 1
+unit = "million_characters"
+source = "https://openrouter.ai/resembleai/chatterbox-turbo"
+
 [undocumented]
 price = "https://docs.resemble.ai"
 language = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
@@ -30,11 +35,7 @@ voiceDesign = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/READM
 multiSpeaker = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
 streamInput = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
 ssml = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
-
-[price]
-amount = 1
-unit = "million_characters"
-source = "https://openrouter.ai/resembleai/chatterbox-turbo"
+onDevice = "https://huggingface.co/ResembleAI/chatterbox-turbo"
 
 [features.voiceCloning]
 source = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"

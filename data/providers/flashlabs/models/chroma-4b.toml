@@ -28,6 +28,7 @@ translation = "https://huggingface.co/FlashLabs/Chroma-4B"
 webrtc = "https://huggingface.co/FlashLabs/Chroma-4B"
 sip = "https://huggingface.co/FlashLabs/Chroma-4B"
 sessionResume = "https://huggingface.co/FlashLabs/Chroma-4B"
+onDevice = "https://huggingface.co/FlashLabs/Chroma-4B"
 
 [features.language]
 supported = false

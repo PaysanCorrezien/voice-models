@@ -1,0 +1,8 @@
+provider = "openai"
+
+[[claims]]
+models = ["whisper-tiny", "whisper-base", "whisper-small", "whisper-medium", "whisper-large-v3", "whisper-large-v3-turbo"]
+field = "onDevice"
+source = "https://raw.githubusercontent.com/ggml-org/whisper.cpp/master/README.md"
+quote = "As an example, here is a video of running the model on an iPhone 13 device - fully offline, on-device"
+value = { note = "Computers, phones and browsers through whisper.cpp." }

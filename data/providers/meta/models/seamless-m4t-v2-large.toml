@@ -35,6 +35,7 @@ codeSwitching = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/
 confidence = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
 interimResults = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
 turnDetection = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+onDevice = "https://huggingface.co/facebook/seamless-m4t-v2-large"
 
 [features.translation]
 source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"

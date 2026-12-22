@@ -15,6 +15,10 @@ count = 2
 codes = ["en", "fr"]
 source = "https://huggingface.co/kyutai/tts-1.6b-en_fr"
 
+[onDevice]
+note = "iPhone and Mac through MLX."
+source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+
 [undocumented]
 price = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
 language = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"

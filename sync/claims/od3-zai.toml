@@ -1,0 +1,13 @@
+provider = "zai"
+
+[[claims]]
+models = ["glm-asr-nano-2512"]
+field = "onDevice"
+source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["glm-tts"]
+field = "onDevice"
+source = "https://huggingface.co/zai-org/GLM-TTS"
+documented = false

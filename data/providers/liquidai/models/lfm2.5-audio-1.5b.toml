@@ -15,6 +15,10 @@ count = 1
 codes = ["en"]
 source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
 
+[onDevice]
+note = "Has llama.cpp-compatible GGUFs for CPU inference."
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+
 [undocumented]
 language = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
 inputTranscript = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"

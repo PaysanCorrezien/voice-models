@@ -34,6 +34,7 @@ interimResults = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/RE
 turnDetection = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
 translation = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
 price = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
+onDevice = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
 
 [features.timestampGranularities]
 source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"

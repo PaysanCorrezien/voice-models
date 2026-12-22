@@ -24,6 +24,7 @@ pronunciation = "https://huggingface.co/tencent/AuK"
 multiSpeaker = "https://huggingface.co/tencent/AuK"
 streamInput = "https://huggingface.co/tencent/AuK"
 ssml = "https://huggingface.co/tencent/AuK"
+onDevice = "https://huggingface.co/tencent/AuK"
 
 [features.speed]
 note = "By editing a finished recording."

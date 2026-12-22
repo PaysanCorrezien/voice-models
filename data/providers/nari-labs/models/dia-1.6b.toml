@@ -26,6 +26,7 @@ pronunciation = "https://huggingface.co/nari-labs/Dia-1.6B"
 voiceDesign = "https://huggingface.co/nari-labs/Dia-1.6B"
 streamInput = "https://huggingface.co/nari-labs/Dia-1.6B"
 ssml = "https://huggingface.co/nari-labs/Dia-1.6B"
+onDevice = "https://huggingface.co/nari-labs/Dia-1.6B"
 
 [features.sampleRate]
 values = ["44100"]

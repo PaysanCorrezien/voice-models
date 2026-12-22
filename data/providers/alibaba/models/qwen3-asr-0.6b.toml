@@ -33,6 +33,7 @@ translation = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
 turnDetection = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
 keyterms = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
 languages = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+onDevice = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
 
 [features.timestampGranularities]
 source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B/raw/main/README.md"

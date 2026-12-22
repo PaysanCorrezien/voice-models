@@ -26,6 +26,7 @@ translation = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
 webrtc = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
 sip = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
 sessionResume = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+onDevice = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
 
 [features.inputTranscript]
 note = "As a separate transcription task."

@@ -15,6 +15,10 @@ count = 43
 codes = ["en", "fr", "es", "de", "it", "pt", "nl", "pl", "ru", "sv", "tr", "uk", "cs", "da", "fi", "el", "hu", "no", "ro", "sk", "bg", "zh", "ja", "ko", "ar", "he", "vi", "id", "th", "tl", "ms", "ka", "hi", "bn", "ta", "te", "mr", "gu", "kn", "ml", "pa", "or", "ur"]
 source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
 
+[onDevice]
+note = "Runs in real time on phones, laptops and in the browser."
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+
 [undocumented]
 price = "https://huggingface.co/Zyphra/ZONOS3-Mini"
 instructions = "https://huggingface.co/Zyphra/ZONOS3-Mini"

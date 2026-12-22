@@ -1,0 +1,14 @@
+provider = "zyphra"
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "onDevice"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+documented = false
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "onDevice"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+quote = "It runs in real time on phones and laptops, including directly in the browser."
+value = { note = "Runs in real time on phones, laptops and in the browser." }

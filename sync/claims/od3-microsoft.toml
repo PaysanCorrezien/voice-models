@@ -1,0 +1,26 @@
+provider = "microsoft"
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "onDevice"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/README.md"
+quote = "an edge CPU inference engine for VibeVoice-ASR"
+value = { note = "On CPU, with the compressed BitNet version." }
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "onDevice"
+source = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "onDevice"
+source = "https://huggingface.co/microsoft/VibeVoice-ASR-Streaming-7B"
+documented = false
+
+[[claims]]
+models = ["vibevoice-realtime-0.5b"]
+field = "onDevice"
+source = "https://huggingface.co/microsoft/VibeVoice-Realtime-0.5B"
+documented = false

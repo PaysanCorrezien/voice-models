@@ -11,3 +11,34 @@ synced = ["model", "price"]
 amount = 1
 unit = "million_characters"
 source = "https://openrouter.ai/resembleai/chatterbox-multilingual"
+
+[languages]
+count = 23
+codes = ["ar", "da", "de", "el", "en", "es", "fi", "fr", "he", "hi", "it", "ja", "ko", "ms", "nl", "no", "pl", "pt", "ru", "sv", "sw", "tr", "zh"]
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+
+[undocumented]
+speed = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+instructions = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+timestamps = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+stream = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+outputFormat = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+sampleRate = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+seed = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+pronunciation = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+voiceDesign = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+multiSpeaker = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+streamInput = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+ssml = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+
+[features.language]
+field = { path = "language_id" }
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+
+[features.voiceCloning]
+field = { path = "audio_prompt_path" }
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+
+[features.voice]
+field = { path = "audio_prompt_path" }
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"

@@ -35,6 +35,7 @@ pronunciation = "https://huggingface.co/sesame/csm-1b"
 voiceDesign = "https://huggingface.co/sesame/csm-1b"
 streamInput = "https://huggingface.co/sesame/csm-1b"
 ssml = "https://huggingface.co/sesame/csm-1b"
+onDevice = "https://huggingface.co/sesame/csm-1b"
 
 [features.language]
 supported = false

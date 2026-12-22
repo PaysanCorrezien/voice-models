@@ -10,6 +10,10 @@ openWeights = true
 weights = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
 synced = ["model", "released", "openWeights", "weights"]
 
+[onDevice]
+note = "Runs locally with NeMo-Speech.cpp."
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+
 [undocumented]
 prompt = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
 diarize = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"

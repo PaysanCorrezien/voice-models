@@ -1,0 +1,7 @@
+provider = "canopylabs"
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "onDevice"
+source = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+documented = false
