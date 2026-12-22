@@ -1,0 +1,26 @@
+provider = "openai"
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v2", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "price"
+source = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+documented = false
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v2", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "noVerbatim"
+source = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+documented = false
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v2", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "turnDetection"
+source = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+documented = false
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v2", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "diarize"
+source = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+quote = "They may exhibit additional capabilities, particularly if fine-tuned on certain tasks like voice activity detection, speaker classification, or speaker diarization"
+value = { supported = false, note = "Not without fine-tuning." }

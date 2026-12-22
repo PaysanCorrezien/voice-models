@@ -26,6 +26,9 @@ useMultiChannel = "https://raw.githubusercontent.com/openai/whisper/main/model-c
 numbersFormat = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
 codeSwitching = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
 interimResults = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+price = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+noVerbatim = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+turnDetection = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
 
 [features.translation]
 source = "https://raw.githubusercontent.com/openai/whisper/main/README.md"
@@ -55,3 +58,8 @@ source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcri
 [features.prompt]
 field = { path = "initial_prompt" }
 source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+
+[features.diarize]
+supported = false
+note = "Not without fine-tuning."
+source = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
