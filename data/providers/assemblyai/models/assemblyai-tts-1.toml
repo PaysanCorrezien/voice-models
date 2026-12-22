@@ -1,0 +1,42 @@
+name = "AssemblyAI TTS 1"
+type = "tts"
+status = "ga"
+modes = ["batch", "realtime"]
+description = "The first AssemblyAI voice model."
+checked = "2026-12-22"
+source = "tts"
+
+[languages]
+count = 6
+source = "tts"
+
+[price]
+amount = 15
+unit = "million_characters"
+source = "pricing"
+
+[features.voice]
+source = "tts"
+example = "aai-montgomery"
+
+[features.language]
+source = "tts"
+example = "english"
+
+[features.outputFormat]
+source = "tts"
+example = "wav"
+
+[features.sampleRate]
+source = "tts"
+
+[features.stream]
+source = "tts"
+
+[features.voiceCloning]
+source = "tts"
+note = "Cloned voices cost the same as library voices."
+
+[features.timestamps]
+always = true
+source = "tts"

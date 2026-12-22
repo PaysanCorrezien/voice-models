@@ -1,0 +1,47 @@
+name = "Gemini Transcribe 1"
+type = "stt"
+status = "ga"
+modes = ["batch"]
+description = "Google's transcription model for recorded audio."
+checked = "2026-12-22"
+source = "transcribe"
+
+[languages]
+count = 93
+source = "transcription"
+
+[price]
+amount = 0.0032
+unit = "minute"
+source = "pricing"
+estimated = true
+official = "$1.25 per 1M audio tokens in, $7.50 per 1M text tokens out"
+
+[limits]
+duration = "8 hours"
+
+[[conflicts]]
+features = ["noVerbatim", "diarize", "timestampGranularities"]
+note = "The clean transcript mode cannot return speaker labels or timestamps."
+source = "transcription"
+
+[features.language]
+source = "transcription"
+
+[features.languages]
+source = "transcription"
+
+[features.keyterms]
+source = "transcription"
+limits = { terms = 1000 }
+
+[features.diarize]
+source = "transcription"
+limits = { speakers = 8, minutes = 15 }
+
+[features.timestampGranularities]
+source = "transcription"
+values = ["word"]
+
+[features.noVerbatim]
+source = "transcription"

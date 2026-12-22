@@ -1,0 +1,33 @@
+name = "Orpheus English"
+type = "tts"
+status = "ga"
+modes = ["batch"]
+description = "Canopy Labs' expressive English voices."
+checked = "2026-12-22"
+source = "orpheus"
+
+[languages]
+count = 1
+codes = ["en"]
+source = "orpheus"
+
+[price]
+amount = 22
+unit = "million_characters"
+source = "pricing"
+
+[limits]
+characters = 200
+
+[features.voice]
+source = "orpheus"
+example = "troy"
+
+[features.outputFormat]
+source = "orpheus"
+values = ["wav"]
+example = "wav"
+
+[features.emotion]
+source = "orpheus"
+field = { syntax = "[cheerful]" }

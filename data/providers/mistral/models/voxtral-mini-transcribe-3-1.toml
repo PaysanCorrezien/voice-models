@@ -1,0 +1,52 @@
+name = "Voxtral Mini Transcribe 3.1"
+type = "stt"
+status = "preview"
+modes = ["batch"]
+description = "Mistral's lower-cost model for recorded audio."
+released = "2026-12-21"
+checked = "2026-12-22"
+source = "mini"
+
+[languages]
+count = 54
+codes = ["ar", "bn", "bg", "my", "yue", "ca", "zh", "cs", "da", "nl", "en", "et", "tl", "fi", "fr", "de", "el", "gu", "hi", "hu", "is", "id", "it", "ja", "kn", "km", "ko", "lv", "lt", "lb", "mk", "ms", "ml", "mt", "mr", "no", "or", "fa", "pl", "pt", "pa", "ro", "ru", "sr", "sk", "sl", "es", "sv", "ta", "te", "th", "tr", "uk", "vi"]
+source = "languages"
+
+[price]
+amount = 0.0035
+unit = "minute"
+source = "pricing"
+
+[limits]
+fileSize = "2 GB"
+
+[[conflicts]]
+features = ["language", "languages"]
+note = "Send one language or a list of candidates, not both."
+source = "files"
+
+[features.language]
+source = "files"
+
+[features.languages]
+source = "files"
+limits = { languages = 5 }
+note = "Hindi, Urdu, Punjabi, Marathi and Gujarati are not accepted here."
+
+[features.keyterms]
+source = "bias"
+note = "Shares context_bias with the context prompt."
+
+[features.prompt]
+source = "bias"
+note = "Sent as one more context_bias entry."
+
+[features.diarize]
+source = "speakers"
+note = "Needs segment timestamps."
+
+[features.timestampGranularities]
+source = "files"
+values = ["segment"]
+example = ["segment"]
+note = "Requesting word timestamps returns an error."

@@ -1,0 +1,34 @@
+name = "Soniox"
+website = "https://soniox.com"
+docs = "https://docs.soniox.com"
+
+[sources]
+pricing = "https://soniox.com/pricing"
+models = "https://docs.soniox.com/stt/models.mdx"
+context = "https://docs.soniox.com/stt/concepts/context.mdx"
+speakers = "https://docs.soniox.com/stt/concepts/speaker-diarization.mdx"
+timestamps = "https://docs.soniox.com/stt/concepts/timestamps.mdx"
+languages = "https://docs.soniox.com/stt/concepts/supported-languages.mdx"
+limits = "https://docs.soniox.com/stt/async/limits-and-quotas.mdx"
+tts-models = "https://docs.soniox.com/tts/models.mdx"
+voices = "https://docs.soniox.com/tts/concepts/voices.mdx"
+cloning = "https://docs.soniox.com/tts/concepts/voice-cloning.mdx"
+emotion = "https://docs.soniox.com/tts/concepts/emotion-and-tone.mdx"
+formats = "https://docs.soniox.com/tts/concepts/audio-formats.mdx"
+tts-timestamps = "https://docs.soniox.com/tts/rt/timestamps.mdx"
+tts-limits = "https://docs.soniox.com/tts/rest-api/limits-and-quotas.mdx"
+
+[fields.stt]
+language = { path = "language_hints", as = "list" }
+languages = { path = "language_hints" }
+keyterms = { path = "context.terms" }
+prompt = { path = "context.text" }
+diarize = { path = "enable_speaker_diarization" }
+
+[fields.tts]
+voice = { path = "voice" }
+language = { path = "language" }
+speed = { path = "speed" }
+outputFormat = { path = "audio_format" }
+sampleRate = { path = "sample_rate" }
+timestamps = { path = "return_timestamps" }

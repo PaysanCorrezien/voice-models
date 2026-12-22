@@ -1,0 +1,40 @@
+name = "Gemini 3.8 Flash-Lite TTS"
+type = "tts"
+status = "ga"
+modes = ["batch", "realtime"]
+description = "The lower-cost Gemini voice model."
+checked = "2026-12-22"
+source = "flash-lite"
+
+[languages]
+count = 101
+source = "flash-lite"
+
+[price]
+amount = 0.54
+unit = "hour"
+source = "pricing"
+estimated = true
+note = "Introductory price until the end of 2026."
+next = { from = "2027-01-01", amount = 1.08 }
+
+[features.voice]
+source = "speech"
+example = "Kore"
+
+[features.instructions]
+source = "speech"
+note = "Sent as a style annotation on the text."
+field = { path = "input.0.content.0.annotations.0.style", also = { "input.0.content.0.annotations.0.type" = "speech_metadata" } }
+
+[features.voiceCloning]
+source = "speech"
+
+[features.stream]
+source = "speech"
+
+[features.outputFormat]
+source = "speech"
+example = "audio/l16"
+values = ["audio/l16", "audio/mulaw", "audio/alaw"]
+note = "WAV when unset."

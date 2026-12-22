@@ -1,0 +1,43 @@
+name = "Scribe v2 Medical"
+type = "stt"
+status = "ga"
+modes = ["batch"]
+description = "Scribe v2 tuned for medical and clinical audio."
+checked = "2026-12-22"
+source = "models"
+
+[languages]
+count = 90
+atLeast = true
+source = "models"
+
+[price]
+amount = 0.2
+unit = "hour"
+source = "pricing"
+
+[limits]
+fileSize = "5 GB"
+duration = "15 hours"
+
+[features.language]
+source = "models"
+
+[features.keyterms]
+source = "models"
+addOn = { perHour = 0.05 }
+limits = { terms = 1000, charactersPerTerm = 50, wordsPerTerm = 5 }
+note = "The pricing page lists $0.05 per hour; the API reference says 20% of the base price. Above 100 terms, each request is billed for at least 20 seconds."
+
+[features.diarize]
+source = "models"
+
+[features.timestampGranularities]
+source = "models"
+values = ["word", "character"]
+
+[features.noVerbatim]
+source = "models"
+
+[features.entityDetection]
+source = "models"

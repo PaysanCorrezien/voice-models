@@ -1,0 +1,40 @@
+name = "Gemini 3.8 Flash TTS"
+type = "tts"
+status = "ga"
+modes = ["batch", "realtime"]
+description = "Google's expressive voices, with up to two speakers."
+checked = "2026-12-22"
+source = "flash"
+
+[languages]
+count = 130
+source = "flash"
+
+[price]
+amount = 0.81
+unit = "hour"
+source = "pricing"
+estimated = true
+note = "Introductory price until the end of 2026."
+next = { from = "2027-01-01", amount = 1.62 }
+
+[features.voice]
+source = "speech"
+example = "Kore"
+
+[features.instructions]
+source = "speech"
+note = "Sent as a style annotation on the text."
+field = { path = "input.0.content.0.annotations.0.style", also = { "input.0.content.0.annotations.0.type" = "speech_metadata" } }
+
+[features.voiceCloning]
+source = "speech"
+
+[features.stream]
+source = "speech"
+
+[features.outputFormat]
+source = "speech"
+example = "audio/l16"
+values = ["audio/l16", "audio/mulaw", "audio/alaw"]
+note = "WAV when unset."

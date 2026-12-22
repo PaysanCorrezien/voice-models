@@ -1,0 +1,64 @@
+name = "Universal-2"
+type = "stt"
+status = "ga"
+modes = ["batch"]
+description = "Lower-cost model with the widest language coverage at AssemblyAI."
+checked = "2026-12-22"
+source = "models"
+
+[languages]
+count = 99
+source = "models"
+
+[price]
+amount = 0.15
+unit = "hour"
+source = "pricing"
+
+[features.language]
+source = "api"
+
+[features.languages]
+source = "api"
+
+[features.keyterms]
+source = "prompting"
+addOn = { perHour = 0.05 }
+limits = { terms = 200, wordsPerTerm = 6 }
+
+[features.diarize]
+source = "speakers"
+addOn = { perHour = 0.02 }
+
+[features.numSpeakers]
+source = "speakers"
+
+[features.timestampGranularities]
+always = true
+source = "api"
+values = ["word"]
+
+[features.noVerbatim]
+source = "api"
+
+[features.entityDetection]
+source = "api"
+addOn = { perHour = 0.08 }
+
+[features.entityRedaction]
+source = "pii"
+addOn = { perHour = 0.08 }
+example = ["person_name", "phone_number"]
+
+[features.entityRedactionMode]
+source = "pii"
+values = ["hash", "entity_name"]
+example = "entity_name"
+
+[features.useMultiChannel]
+source = "api"
+note = "Every channel is billed as its own audio."
+
+[features.prompt]
+supported = false
+source = "prompting"

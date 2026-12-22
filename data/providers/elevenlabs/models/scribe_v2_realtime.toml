@@ -1,0 +1,50 @@
+name = "Scribe v2 Realtime"
+type = "stt"
+status = "ga"
+modes = ["realtime"]
+description = "The previous live Scribe model."
+checked = "2026-12-22"
+source = "models"
+
+[languages]
+count = 90
+atLeast = true
+source = "models"
+
+[price]
+amount = 0.22
+unit = "hour"
+source = "pricing"
+
+[features.language]
+source = "realtime-api"
+
+[features.keyterms]
+source = "realtime-api"
+addOn = { perHour = 0.05 }
+limits = { terms = 100, characters = 1000 }
+note = "The pricing page lists $0.05 per hour; the API reference says 20% of the base price."
+
+[features.prompt]
+source = "realtime-api"
+note = "Accepted with the first audio chunk only."
+
+[features.diarize]
+source = "realtime-api"
+
+[features.timestampGranularities]
+source = "realtime-api"
+values = ["word"]
+field = { path = "include_timestamps", whenTrue = true }
+
+[features.noVerbatim]
+source = "realtime-api"
+
+[features.entityDetection]
+source = "realtime-api"
+
+[features.entityRedaction]
+source = "realtime-api"
+
+[features.useMultiChannel]
+source = "realtime-api"

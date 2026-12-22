@@ -1,0 +1,226 @@
+[[features]]
+id = "language"
+type = "stt"
+name = "Language"
+description = "The single language spoken in the audio."
+value = "string"
+example = "fr"
+
+[[features]]
+id = "languages"
+type = "stt"
+name = "Candidate languages"
+description = "Languages that may occur in the audio."
+value = "list"
+example = ["en", "fr"]
+
+[[features]]
+id = "keyterms"
+type = "stt"
+name = "Key terms"
+description = "Names and jargon the model should recognise."
+value = "list"
+example = ["Brassica", "Kubernetes"]
+filter = { label = "Key terms" }
+
+[[features]]
+id = "prompt"
+type = "stt"
+name = "Context prompt"
+description = "Free text describing the audio."
+value = "string"
+example = "A call about a kitchen renovation."
+filter = { label = "Context prompt" }
+
+[[features]]
+id = "diarize"
+type = "stt"
+name = "Speaker labels"
+description = "Label who is speaking."
+value = "boolean"
+example = true
+filter = { label = "Speaker labels" }
+
+[[features]]
+id = "numSpeakers"
+type = "stt"
+name = "Speaker count"
+description = "How many speakers to expect."
+value = "number"
+example = 2
+
+[[features]]
+id = "diarizationThreshold"
+type = "stt"
+name = "Speaker sensitivity"
+description = "How readily the model splits speech into separate speakers."
+value = "number"
+example = 0.22
+
+[[features]]
+id = "timestampGranularities"
+type = "stt"
+name = "Timestamps"
+description = "The detail of returned timings: segment, word or character."
+value = "list"
+example = ["word"]
+filter = { label = "Word timestamps", value = "word" }
+
+[[features]]
+id = "noVerbatim"
+type = "stt"
+name = "Clean transcript"
+description = "Remove filler words and false starts."
+value = "boolean"
+example = true
+filter = { label = "Clean transcript" }
+
+[[features]]
+id = "tagAudioEvents"
+type = "stt"
+name = "Audio events"
+description = "Tag sounds such as laughter."
+value = "boolean"
+example = true
+
+[[features]]
+id = "entityDetection"
+type = "stt"
+name = "Entity detection"
+description = "Find names, numbers and other entities in the transcript."
+value = "list"
+example = ["all"]
+
+[[features]]
+id = "entityRedaction"
+type = "stt"
+name = "Redaction"
+description = "Hide sensitive entities in the transcript."
+value = "list"
+example = ["pii"]
+filter = { label = "Redaction" }
+
+[[features]]
+id = "entityRedactionMode"
+type = "stt"
+name = "Redaction style"
+description = "What replaces a redacted entity."
+value = "string"
+example = "redacted"
+
+[[features]]
+id = "useMultiChannel"
+type = "stt"
+name = "Separate channels"
+description = "Transcribe each audio channel on its own."
+value = "boolean"
+example = true
+filter = { label = "Separate channels" }
+
+[[features]]
+id = "numbersFormat"
+type = "stt"
+name = "Number format"
+description = "Write numbers as digits or as words."
+value = "string"
+example = "digits"
+
+[[features]]
+id = "voice"
+type = "tts"
+name = "Voice"
+description = "The voice that speaks."
+value = "string"
+example = "voice-id"
+
+[[features]]
+id = "language"
+type = "tts"
+name = "Language"
+description = "The language of the text."
+value = "string"
+example = "fr"
+
+[[features]]
+id = "speed"
+type = "tts"
+name = "Speed"
+description = "Speaking rate, where 1 is normal."
+value = "number"
+example = 1.1
+filter = { label = "Speed control" }
+
+[[features]]
+id = "instructions"
+type = "tts"
+name = "Style instructions"
+description = "Describe in plain words how the text should be spoken."
+value = "string"
+example = "Speak warmly and calmly."
+filter = { label = "Style instructions" }
+
+[[features]]
+id = "emotion"
+type = "tts"
+name = "Emotion"
+description = "Direct emotion or delivery with tags inside the text."
+value = "capability"
+example = "excited"
+filter = { label = "Emotion tags" }
+
+[[features]]
+id = "voiceCloning"
+type = "tts"
+name = "Voice cloning"
+description = "Create a voice from a recording."
+value = "capability"
+filter = { label = "Voice cloning" }
+
+[[features]]
+id = "timestamps"
+type = "tts"
+name = "Timestamps"
+description = "Return timings for the spoken text."
+value = "boolean"
+example = true
+filter = { label = "Timestamps" }
+
+[[features]]
+id = "stream"
+type = "tts"
+name = "Streaming"
+description = "Receive audio while it is still being generated."
+value = "capability"
+example = true
+filter = { label = "Streaming" }
+
+[[features]]
+id = "outputFormat"
+type = "tts"
+name = "Output format"
+description = "The audio format returned."
+value = "string"
+example = "mp3"
+
+[[features]]
+id = "sampleRate"
+type = "tts"
+name = "Sample rate"
+description = "Samples per second of the returned audio."
+value = "number"
+example = 24000
+
+[[features]]
+id = "seed"
+type = "tts"
+name = "Seed"
+description = "Make repeated requests more alike."
+value = "number"
+example = 42
+
+[[features]]
+id = "pronunciation"
+type = "tts"
+name = "Pronunciation"
+description = "Control how specific words are said."
+value = "capability"

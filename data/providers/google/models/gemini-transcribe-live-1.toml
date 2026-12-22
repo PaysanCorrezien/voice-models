@@ -1,0 +1,41 @@
+name = "Gemini Transcribe Live 1"
+type = "stt"
+status = "ga"
+modes = ["realtime"]
+description = "Google's live transcription model."
+checked = "2026-12-22"
+source = "live"
+
+[languages]
+count = 88
+source = "live"
+
+[price]
+amount = 0.0064
+unit = "minute"
+source = "pricing"
+estimated = true
+
+[limits]
+session = "10 minutes"
+
+[features.language]
+source = "live-guide"
+field = { path = "setup.inputAudioTranscription.languageCodes", as = "list" }
+
+[features.languages]
+source = "live-guide"
+field = { path = "setup.inputAudioTranscription.languageCodes" }
+
+[features.keyterms]
+source = "live-guide"
+limits = { terms = 1000 }
+field = { path = "setup.inputAudioTranscription.customVocabulary" }
+
+[features.diarize]
+supported = false
+source = "live"
+
+[features.timestampGranularities]
+supported = false
+source = "live"

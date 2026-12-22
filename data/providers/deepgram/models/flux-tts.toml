@@ -1,0 +1,32 @@
+name = "Flux TTS"
+type = "tts"
+modelId = "flux-<voice>-<language>"
+status = "ga"
+modes = ["batch", "realtime"]
+description = "Deepgram's newest voices. The voice name is the model."
+checked = "2026-12-22"
+source = "flux-voices"
+
+[languages]
+count = 42
+codes = ["bg", "bn", "ca", "cs", "da", "de", "el", "en", "es", "et", "fi", "fr", "gu", "hi", "hr", "hu", "id", "it", "ja", "kn", "ko", "lt", "lv", "mr", "ms", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "ta", "te", "tl", "tr", "uk", "ur", "vi", "zh"]
+source = "flux-voices"
+
+[price]
+amount = 45
+unit = "million_characters"
+source = "pricing"
+
+[features.voice]
+source = "flux-voices"
+example = "flux-sienna-en"
+
+[features.outputFormat]
+source = "tts-features"
+values = ["mp3", "opus", "flac", "aac", "linear16", "mulaw", "alaw"]
+
+[features.sampleRate]
+source = "tts-features"
+
+[features.stream]
+source = "flux-batch"

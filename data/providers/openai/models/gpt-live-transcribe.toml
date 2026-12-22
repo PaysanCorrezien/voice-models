@@ -1,0 +1,24 @@
+name = "GPT Live Transcribe"
+type = "stt"
+status = "ga"
+modes = ["realtime"]
+description = "OpenAI's live transcription model."
+checked = "2026-12-22"
+source = "live"
+
+[price]
+amount = 0.017
+unit = "minute"
+source = "pricing"
+
+[features.languages]
+source = "realtime"
+field = { path = "session.audio.input.transcription.languages" }
+
+[features.keyterms]
+source = "realtime"
+field = { path = "session.audio.input.transcription.keywords" }
+
+[features.prompt]
+source = "realtime"
+field = { path = "session.audio.input.transcription.prompt" }

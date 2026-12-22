@@ -1,0 +1,33 @@
+name = "GPT-4o mini TTS"
+type = "tts"
+status = "deprecated"
+modes = ["batch", "realtime"]
+description = "Voices that follow style instructions."
+shutdown = "2027-01-06"
+checked = "2026-12-22"
+source = "mini-tts"
+
+[price]
+amount = 0.015
+unit = "minute"
+source = "pricing"
+estimated = true
+official = "$0.60 per 1M text tokens in, $12 per 1M audio tokens out"
+note = "Assumes 1,250 audio tokens per minute of speech."
+
+[limits]
+inputTokens = 2000
+
+[features.voice]
+source = "tts"
+example = "coral"
+
+[features.stream]
+source = "tts"
+
+[features.outputFormat]
+source = "tts"
+values = ["mp3", "opus", "aac", "flac", "wav", "pcm"]
+
+[features.instructions]
+source = "tts"

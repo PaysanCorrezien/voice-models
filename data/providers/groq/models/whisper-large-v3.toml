@@ -1,0 +1,31 @@
+name = "Whisper Large v3"
+type = "stt"
+status = "ga"
+modes = ["batch"]
+description = "Open Whisper model on Groq's fast hardware."
+checked = "2026-12-22"
+source = "whisper"
+
+[languages]
+count = 99
+atLeast = true
+source = "whisper"
+
+[price]
+amount = 0.111
+unit = "hour"
+source = "pricing"
+
+[limits]
+fileSize = "25 MB free, 100 MB on the developer plan"
+
+[features.language]
+source = "stt"
+
+[features.prompt]
+source = "stt"
+limits = { tokens = 224 }
+
+[features.timestampGranularities]
+source = "stt"
+values = ["word", "segment"]

@@ -1,0 +1,37 @@
+name = "ElevenLabs"
+website = "https://elevenlabs.io"
+docs = "https://elevenlabs.io/docs"
+
+[sources]
+pricing = "https://elevenlabs.io/pricing/api"
+models = "https://elevenlabs.io/docs/overview/models.md"
+stt = "https://elevenlabs.io/docs/overview/capabilities/speech-to-text.md"
+stt-api = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+realtime-api = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+keyterms = "https://elevenlabs.io/docs/eleven-api/guides/how-to/speech-to-text/batch/keyterm-prompting.md"
+tts = "https://elevenlabs.io/docs/overview/capabilities/text-to-speech.md"
+tts-api = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+tts-timestamps = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert-with-timestamps.md"
+
+[fields.stt]
+language = { path = "language_code" }
+keyterms = { path = "keyterms" }
+diarize = { path = "diarize" }
+numSpeakers = { path = "num_speakers" }
+diarizationThreshold = { path = "diarization_threshold" }
+timestampGranularities = { path = "timestamps_granularity", as = "first" }
+noVerbatim = { path = "no_verbatim" }
+tagAudioEvents = { path = "tag_audio_events" }
+entityDetection = { path = "entity_detection" }
+entityRedaction = { path = "entity_redaction" }
+entityRedactionMode = { path = "entity_redaction_mode" }
+useMultiChannel = { path = "use_multi_channel" }
+numbersFormat = { path = "numbers_format" }
+prompt = { path = "previous_text" }
+
+[fields.tts]
+voice = { path = "voice_id" }
+language = { path = "language_code" }
+speed = { path = "voice_settings.speed" }
+seed = { path = "seed" }
+outputFormat = { path = "output_format" }

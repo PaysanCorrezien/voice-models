@@ -1,0 +1,48 @@
+name = "Nova-3 Multilingual"
+type = "stt"
+modelId = "nova-3"
+status = "ga"
+modes = ["batch"]
+description = "Nova-3 for audio that switches between languages."
+checked = "2026-12-22"
+source = "models"
+request = { language = "multi" }
+
+[languages]
+count = 53
+codes = ["af", "ar", "be", "bn", "bs", "bg", "ca", "zh", "hr", "cs", "da", "nl", "en", "et", "fi", "fr", "gl", "de", "el", "gu", "he", "hi", "hu", "id", "it", "ja", "kn", "ko", "lv", "lt", "mk", "ms", "mr", "no", "fa", "pl", "pt", "ro", "ru", "sr", "sk", "sl", "es", "sv", "tl", "ta", "te", "th", "tr", "uk", "vi", "xh", "zu"]
+source = "models"
+
+[price]
+amount = 0.0052
+unit = "minute"
+source = "pricing"
+
+[features.keyterms]
+source = "keyterm"
+addOn = { perHour = 0.078 }
+limits = { terms = 100, tokens = 500 }
+
+[features.diarize]
+source = "diarization"
+note = "Included for recorded audio."
+
+[features.timestampGranularities]
+always = true
+source = "prerecorded"
+values = ["word"]
+
+[features.entityDetection]
+source = "prerecorded"
+addOn = { perHour = 0.102 }
+note = "English only."
+
+[features.entityRedaction]
+source = "redaction"
+addOn = { perHour = 0.12 }
+
+[features.useMultiChannel]
+source = "prerecorded"
+
+[features.numbersFormat]
+source = "prerecorded"

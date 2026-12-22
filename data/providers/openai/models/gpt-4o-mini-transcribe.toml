@@ -1,0 +1,22 @@
+name = "GPT-4o mini Transcribe"
+type = "stt"
+status = "deprecated"
+modes = ["batch"]
+description = "Replaced by GPT Transcribe."
+shutdown = "2027-02-26"
+checked = "2026-12-22"
+source = "stt"
+
+[price]
+amount = 0.003
+unit = "minute"
+source = "pricing"
+
+[limits]
+fileSize = "25 MB"
+
+[features.language]
+source = "stt"
+
+[features.prompt]
+source = "stt"

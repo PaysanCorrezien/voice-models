@@ -1,0 +1,54 @@
+name = "Sonic 3.6"
+type = "tts"
+status = "ga"
+modes = ["batch", "realtime"]
+description = "Low-latency expressive voices."
+checked = "2026-12-22"
+source = "sonic"
+
+[languages]
+count = 44
+source = "sonic"
+
+[price]
+amount = 38
+unit = "million_characters"
+source = "pricing"
+official = "1 credit per character"
+note = "Scale plan. Startup works out at $45 and Pro at $65."
+
+[features.voice]
+source = "tts-api"
+
+[features.language]
+source = "tts-api"
+
+[features.speed]
+source = "ssml"
+limits = { minimum = 0.6, maximum = 1.5 }
+
+[features.emotion]
+source = "ssml"
+note = "In beta."
+field = { syntax = "<emotion value=\"angry\"/>" }
+
+[features.voiceCloning]
+source = "cloning"
+
+[features.timestamps]
+source = "tts-sse"
+note = "On the SSE and WebSocket endpoints, not the bytes endpoint."
+
+[features.stream]
+source = "tts-endpoints"
+
+[features.outputFormat]
+source = "tts-api"
+values = ["raw", "wav", "mp3"]
+
+[features.sampleRate]
+source = "tts-api"
+
+[features.pronunciation]
+source = "tts-api"
+note = "Through a pronunciation dictionary."

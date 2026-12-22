@@ -1,0 +1,23 @@
+name = "Ink Whisper"
+type = "stt"
+status = "ga"
+modes = ["batch", "realtime"]
+description = "Whisper adapted for live use; also takes recorded files."
+checked = "2026-12-22"
+source = "ink-older"
+
+[price]
+amount = 0.41
+unit = "hour"
+source = "pricing"
+estimated = true
+official = "3 credits per second"
+note = "Converted at the Scale plan's $38 per 1M credits."
+
+[features.language]
+source = "ink-older"
+
+[features.timestampGranularities]
+source = "word-timestamps"
+values = ["word"]
+note = "Always returned on the live endpoint."

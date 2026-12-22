@@ -1,0 +1,38 @@
+name = "Flux English"
+type = "stt"
+status = "ga"
+modes = ["realtime"]
+description = "Live model with built-in turn detection, for voice agents."
+checked = "2026-12-22"
+source = "models"
+
+[languages]
+count = 1
+codes = ["en"]
+source = "models"
+
+[price]
+amount = 0.0065
+unit = "minute"
+source = "pricing"
+note = "Promotional price; the list price is $0.0077 per minute."
+
+[features.keyterms]
+source = "keyterm"
+addOn = { perHour = 0.078 }
+limits = { terms = 100, tokens = 500 }
+
+[features.timestampGranularities]
+always = true
+source = "flux-features"
+values = ["word"]
+
+[features.entityRedaction]
+source = "flux-features"
+addOn = { perHour = 0.12 }
+example = ["numbers"]
+values = ["numbers", "aggressive_numbers"]
+note = "Redacts numbers only."
+
+[features.numbersFormat]
+source = "flux-features"

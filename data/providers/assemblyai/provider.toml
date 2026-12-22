@@ -1,0 +1,35 @@
+name = "AssemblyAI"
+website = "https://www.assemblyai.com"
+docs = "https://www.assemblyai.com/docs"
+
+[sources]
+pricing = "https://www.assemblyai.com/pricing"
+models = "https://www.assemblyai.com/docs/getting-started/models.md"
+prompting = "https://www.assemblyai.com/docs/pre-recorded-audio/prompting.md"
+speakers = "https://www.assemblyai.com/docs/pre-recorded-audio/label-speakers.md"
+api = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit.md"
+pii = "https://www.assemblyai.com/docs/pre-recorded-audio/redact-pii-from-transcripts.md"
+streaming-prompting = "https://www.assemblyai.com/docs/streaming/prompting-and-keyterms.md"
+streaming-speakers = "https://www.assemblyai.com/docs/streaming/label-speakers-and-separate-channels.md"
+streaming-pii = "https://www.assemblyai.com/docs/streaming/pii-redaction.md"
+tts = "https://www.assemblyai.com/docs/llms-full/text-to-speech-1.txt"
+
+[fields.stt]
+language = { path = "language_code", whenUnset = { language_detection = true } }
+languages = { path = "language_codes" }
+keyterms = { path = "keyterms_prompt" }
+prompt = { path = "prompt" }
+diarize = { path = "speaker_labels" }
+numSpeakers = { path = "speakers_expected" }
+noVerbatim = { path = "disfluencies", as = "inverted" }
+entityDetection = { path = "entity_detection", whenTrue = true }
+entityRedaction = { path = "redact_pii_policies", also = { redact_pii = true } }
+entityRedactionMode = { path = "redact_pii_sub" }
+useMultiChannel = { path = "multichannel" }
+
+[fields.tts]
+voice = { path = "voice_id" }
+language = { path = "language" }
+outputFormat = { path = "container" }
+sampleRate = { path = "sample_rate" }
+stream = { path = "stream" }

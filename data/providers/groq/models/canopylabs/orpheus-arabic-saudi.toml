@@ -1,0 +1,32 @@
+name = "Orpheus Arabic (Saudi)"
+type = "tts"
+status = "ga"
+modes = ["batch"]
+description = "Canopy Labs' Saudi Arabic voices."
+checked = "2026-12-22"
+source = "orpheus"
+
+[languages]
+count = 1
+codes = ["ar"]
+source = "orpheus"
+
+[price]
+amount = 40
+unit = "million_characters"
+source = "pricing"
+
+[limits]
+characters = 200
+
+[features.voice]
+source = "orpheus"
+
+[features.outputFormat]
+source = "orpheus"
+values = ["wav"]
+example = "wav"
+
+[features.emotion]
+supported = false
+source = "orpheus"

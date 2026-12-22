@@ -1,0 +1,25 @@
+name = "OpenAI"
+website = "https://openai.com"
+docs = "https://developers.openai.com/api/docs"
+
+[sources]
+pricing = "https://developers.openai.com/api/docs/pricing.md"
+stt = "https://developers.openai.com/api/docs/guides/speech-to-text.md"
+realtime = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
+live = "https://developers.openai.com/api/docs/models/gpt-live-transcribe.md"
+tts = "https://developers.openai.com/api/docs/guides/text-to-speech.md"
+mini-tts = "https://developers.openai.com/api/docs/models/gpt-4o-mini-tts.md"
+
+[fields.stt]
+language = { path = "language" }
+languages = { path = "languages" }
+keyterms = { path = "keywords" }
+prompt = { path = "prompt" }
+timestampGranularities = { path = "timestamp_granularities", also = { response_format = "verbose_json" } }
+diarize = { path = "response_format", whenTrue = "diarized_json" }
+
+[fields.tts]
+voice = { path = "voice" }
+speed = { path = "speed" }
+instructions = { path = "instructions" }
+outputFormat = { path = "response_format" }

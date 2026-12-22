@@ -1,0 +1,32 @@
+name = "Deepgram"
+website = "https://deepgram.com"
+docs = "https://developers.deepgram.com"
+
+[sources]
+pricing = "https://deepgram.com/pricing"
+models = "https://developers.deepgram.com/docs/models-languages-overview.md"
+keyterm = "https://developers.deepgram.com/docs/keyterm.md"
+diarization = "https://developers.deepgram.com/docs/diarization.md"
+redaction = "https://developers.deepgram.com/docs/redaction.md"
+streaming = "https://developers.deepgram.com/docs/stt-streaming-feature-overview.md"
+prerecorded = "https://developers.deepgram.com/docs/stt-pre-recorded-feature-overview.md"
+flux-features = "https://developers.deepgram.com/docs/flux/feature-overview.md"
+tts-models = "https://developers.deepgram.com/docs/tts-models.md"
+tts-features = "https://developers.deepgram.com/docs/tts-feature-overview.md"
+flux-voices = "https://developers.deepgram.com/docs/flux-tts/voices.md"
+flux-batch = "https://developers.deepgram.com/docs/flux-tts/batch.md"
+
+[fields.stt]
+language = { path = "language" }
+languages = { path = "language_hint" }
+keyterms = { path = "keyterm", as = "list" }
+diarize = { path = "diarize" }
+entityDetection = { path = "detect_entities", whenTrue = true }
+entityRedaction = { path = "redact", as = "list" }
+useMultiChannel = { path = "multichannel" }
+numbersFormat = { path = "numerals", whenTrue = true }
+
+[fields.tts]
+voice = { path = "model" }
+outputFormat = { path = "encoding" }
+sampleRate = { path = "sample_rate" }

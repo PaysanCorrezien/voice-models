@@ -1,0 +1,26 @@
+name = "Whisper Large v3 Turbo"
+type = "stt"
+status = "ga"
+modes = ["batch"]
+description = "Faster and cheaper Whisper."
+checked = "2026-12-22"
+source = "stt"
+
+[price]
+amount = 0.04
+unit = "hour"
+source = "pricing"
+
+[limits]
+fileSize = "25 MB free, 100 MB on the developer plan"
+
+[features.language]
+source = "stt"
+
+[features.prompt]
+source = "stt"
+limits = { tokens = 224 }
+
+[features.timestampGranularities]
+source = "stt"
+values = ["word", "segment"]

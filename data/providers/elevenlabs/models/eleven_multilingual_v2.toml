@@ -1,0 +1,53 @@
+name = "Eleven Multilingual v2"
+type = "tts"
+status = "ga"
+modes = ["batch", "realtime"]
+description = "Stable long-form narration."
+checked = "2026-12-22"
+source = "models"
+
+[languages]
+count = 29
+source = "models"
+
+[price]
+amount = 80
+unit = "million_characters"
+source = "pricing"
+
+[limits]
+characters = 10000
+
+[features.voice]
+source = "tts-api"
+example = "JBFqnCBsd6RMkjVDRZzb"
+note = "The voice id is part of the URL."
+
+[features.language]
+source = "tts-api"
+
+[features.speed]
+source = "tts-api"
+
+[features.voiceCloning]
+source = "tts"
+
+[features.timestamps]
+source = "tts-timestamps"
+note = "Uses the separate with-timestamps endpoint."
+field = { syntax = "POST /v1/text-to-speech/{voice_id}/with-timestamps" }
+
+[features.stream]
+source = "tts"
+
+[features.outputFormat]
+source = "tts-api"
+example = "mp3_44100_128"
+note = "The format, sample rate and bit rate are one value."
+
+[features.seed]
+source = "tts-api"
+
+[features.pronunciation]
+source = "tts-api"
+note = "Through pronunciation dictionaries."

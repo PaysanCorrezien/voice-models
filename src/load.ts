@@ -1,0 +1,82 @@
+import { Glob, TOML } from "bun";
+import path from "node:path";
+import { z } from "zod";
+import { type Catalog, type CatalogModel, Feature, Model, Provider, type Support } from "./schema.ts";
+
+export const DATA_DIR = path.join(import.meta.dir, "..", "data");
+
+async function parse<T extends z.ZodType>(file: string, schema: T): Promise<z.output<T>> {
+  try {
+    return schema.parse(TOML.parse(await Bun.file(file).text()));
+  } catch (error) {
+    const reason = error instanceof z.ZodError ? z.prettifyError(error) : String(error);
+    throw new Error(`${file}\n${reason}`);
+  }
+}
+
+export async function loadCatalog(dataDir = DATA_DIR): Promise<Catalog> {
+  const { features } = await parse(
+    path.join(dataDir, "features.toml"),
+    z.strictObject({ features: z.array(Feature) }),
+  );
+  const catalog: Catalog = { features, providers: {} };
+  const files = [...new Glob("*/provider.toml").scanSync(path.join(dataDir, "providers"))].sort();
+  for (const file of files) {
+    const id = path.dirname(file);
+    const root = path.join(dataDir, "providers", id);
+    const { fields, sources, ...provider } = await parse(path.join(root, "provider.toml"), Provider);
+    const models: Record<string, CatalogModel> = {};
+    for (const entry of [...new Glob("models/**/*.toml").scanSync(root)].sort()) {
+      const modelId = entry.slice("models/".length, -".toml".length);
+      const where = `${id}/${modelId}`;
+      const data = await parse(path.join(root, entry), Model);
+      const url = (key: string) => {
+        const found = sources[key];
+        if (!found) throw new Error(`${where}: unknown source "${key}"`);
+        return found;
+      };
+      const known = new Map(features.filter((f) => f.type === data.type).map((f) => [f.id, f]));
+      const resolved: Record<string, Support> = {};
+      for (const [featureId, support] of Object.entries(data.features)) {
+        const feature = known.get(featureId);
+        if (!feature) throw new Error(`${where}: unknown ${data.type} feature "${featureId}"`);
+        const field = support.supported && !support.always
+          ? (support.field ?? fields[data.type][featureId])
+          : support.field;
+        if (support.supported && !support.always && feature.value !== "capability" && !field) {
+          throw new Error(`${where}: "${featureId}" is supported but has no provider field`);
+        }
+        resolved[featureId] = { ...support, source: url(support.source), ...(field && { field }) };
+      }
+      for (const conflict of data.conflicts) {
+        for (const featureId of conflict.features) {
+          if (!resolved[featureId]?.supported) {
+            throw new Error(`${where}: conflict names unsupported feature "${featureId}"`);
+          }
+        }
+      }
+      if ((data.price.unit === "million_characters") && data.type === "stt") {
+        throw new Error(`${where}: transcription cannot be priced per character`);
+      }
+      if (data.languages?.codes && data.languages.codes.length > data.languages.count) {
+        throw new Error(`${where}: lists more language codes than its language count`);
+      }
+      models[modelId] = {
+        ...data,
+        id: modelId,
+        provider: id,
+        source: url(data.source),
+        price: { ...data.price, source: url(data.price.source) },
+        ...(data.languages && { languages: { ...data.languages, source: url(data.languages.source) } }),
+        conflicts: data.conflicts.map((c) => ({ ...c, source: url(c.source) })),
+        features: resolved,
+      };
+    }
+    catalog.providers[id] = { id, ...provider, models };
+  }
+  return catalog;
+}
+
+export function allModels(catalog: Catalog): CatalogModel[] {
+  return Object.values(catalog.providers).flatMap((p) => Object.values(p.models));
+}

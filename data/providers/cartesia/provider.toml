@@ -1,0 +1,32 @@
+name = "Cartesia"
+website = "https://cartesia.ai"
+docs = "https://docs.cartesia.ai"
+
+[sources]
+pricing = "https://cartesia.ai/pricing"
+ink = "https://docs.cartesia.ai/build-with-cartesia/stt/latest.md"
+ink-older = "https://docs.cartesia.ai/build-with-cartesia/stt/older-models.md"
+keyterms = "https://docs.cartesia.ai/use-the-api/stt/keyterms.md"
+languages = "https://docs.cartesia.ai/use-the-api/stt/languages.md"
+stt-endpoints = "https://docs.cartesia.ai/use-the-api/stt/compare-endpoints.md"
+word-timestamps = "https://docs.cartesia.ai/use-the-api/stt/word-timestamps.md"
+sonic = "https://docs.cartesia.ai/build-with-cartesia/tts-models/latest.md"
+cloning = "https://docs.cartesia.ai/build-with-cartesia/capability-guides/clone-voices.md"
+ssml = "https://docs.cartesia.ai/build-with-cartesia/capability-guides/ssml-tags.md"
+tts-endpoints = "https://docs.cartesia.ai/use-the-api/compare-tts-endpoints.md"
+tts-api = "https://docs.cartesia.ai/api-reference/tts/bytes.md"
+tts-sse = "https://docs.cartesia.ai/api-reference/tts/sse.md"
+
+[fields.stt]
+language = { path = "language" }
+languages = { path = "language_hint" }
+keyterms = { path = "keyterm" }
+timestampGranularities = { path = "timestamp_granularities" }
+
+[fields.tts]
+voice = { path = "voice" }
+language = { path = "language" }
+speed = { path = "generation_config.speed" }
+outputFormat = { path = "output_format.container" }
+sampleRate = { path = "output_format.sample_rate" }
+timestamps = { path = "add_timestamps" }

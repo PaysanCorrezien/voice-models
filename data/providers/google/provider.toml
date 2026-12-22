@@ -1,0 +1,26 @@
+name = "Google"
+website = "https://ai.google.dev"
+docs = "https://ai.google.dev/gemini-api/docs"
+
+[sources]
+pricing = "https://ai.google.dev/gemini-api/docs/pricing.md.txt"
+transcription = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+speech = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+transcribe = "https://ai.google.dev/gemini-api/docs/models/gemini-transcribe-1.md.txt"
+live = "https://ai.google.dev/gemini-api/docs/models/gemini-transcribe-live-1.md.txt"
+live-guide = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+flash = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-tts.md.txt"
+flash-lite = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-lite-tts.md.txt"
+
+[fields.stt]
+language = { path = "generation_config.transcription_config.language_codes", as = "list" }
+languages = { path = "generation_config.transcription_config.language_codes" }
+keyterms = { path = "generation_config.transcription_config.custom_vocabulary" }
+diarize = { path = "generation_config.transcription_config.mode.diarization_mode", whenTrue = "speaker", also = { "generation_config.transcription_config.mode.type" = "verbatim" } }
+timestampGranularities = { path = "generation_config.transcription_config.mode.timestamp_granularities", also = { "generation_config.transcription_config.mode.type" = "verbatim" } }
+noVerbatim = { path = "generation_config.transcription_config.mode.type", whenTrue = "smart" }
+
+[fields.tts]
+voice = { path = "generation_config.speech_config.0.voice" }
+outputFormat = { path = "response_format.mime_type" }
+stream = { path = "stream" }

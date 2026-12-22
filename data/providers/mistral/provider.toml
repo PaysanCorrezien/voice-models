@@ -1,0 +1,32 @@
+name = "Mistral"
+website = "https://mistral.ai"
+docs = "https://docs.mistral.ai"
+
+[sources]
+pricing = "https://docs.mistral.ai/inference/pricing"
+small = "https://docs.mistral.ai/llms/models/voxtral-small-transcribe-3-1/llms.txt"
+mini = "https://docs.mistral.ai/llms/models/voxtral-mini-transcribe-3-1/llms.txt"
+realtime = "https://docs.mistral.ai/llms/models/voxtral-mini-transcribe-realtime-3-1/llms.txt"
+tts-model = "https://docs.mistral.ai/llms/models/voxtral-mini-tts-3-1/llms.txt"
+files = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-files"
+bias = "https://docs.mistral.ai/studio/audio/speech-to-text/bias-context-and-vocabulary"
+speakers = "https://docs.mistral.ai/studio/audio/speech-to-text/diarize-speakers"
+emotion = "https://docs.mistral.ai/studio/audio/text-to-speech/emotion-tags"
+limits = "https://docs.mistral.ai/studio/audio/specs-and-limits/limits"
+languages = "https://docs.mistral.ai/studio/audio/specs-and-limits/languages"
+formats = "https://docs.mistral.ai/studio/audio/specs-and-limits/audio-formats"
+tts-api = "https://docs.mistral.ai/llms/api/endpoint/audio/speech/llms.txt"
+
+[fields.stt]
+language = { path = "language" }
+languages = { path = "languages" }
+keyterms = { path = "context_bias", as = "list" }
+prompt = { path = "context_bias", as = "list" }
+diarize = { path = "diarize", whenTrue = true, also = { timestamp_granularities = ["segment"] } }
+timestampGranularities = { path = "timestamp_granularities" }
+
+[fields.tts]
+voice = { path = "voice_id" }
+language = { path = "language" }
+outputFormat = { path = "response_format" }
+stream = { path = "stream" }

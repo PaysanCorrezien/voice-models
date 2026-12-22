@@ -1,0 +1,51 @@
+name = "Grok TTS"
+type = "tts"
+status = "ga"
+modes = ["batch", "realtime"]
+description = "xAI's voices. The endpoint takes no model id."
+checked = "2026-12-22"
+source = "tts"
+
+[languages]
+count = 20
+source = "tts"
+
+[price]
+amount = 15
+unit = "million_characters"
+source = "pricing"
+
+[limits]
+characters = 60000
+
+[features.voice]
+source = "tts"
+example = "eve"
+
+[features.language]
+source = "tts"
+
+[features.speed]
+source = "tts"
+limits = { minimum = 0.7, maximum = 1.5 }
+
+[features.emotion]
+source = "tts"
+field = { syntax = "<whisper>…</whisper>" }
+
+[features.voiceCloning]
+source = "voices"
+note = "From a clip of up to 120 seconds."
+
+[features.timestamps]
+source = "tts"
+note = "Per character."
+
+[features.stream]
+source = "tts"
+
+[features.outputFormat]
+source = "tts"
+
+[features.sampleRate]
+source = "tts"

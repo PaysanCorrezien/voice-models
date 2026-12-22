@@ -1,0 +1,29 @@
+name = "Ink 2"
+type = "stt"
+status = "ga"
+modes = ["realtime"]
+description = "Cartesia's live model for voice agents."
+checked = "2026-12-22"
+source = "ink"
+
+[languages]
+count = 5
+codes = ["en", "fr", "hi", "ja", "es"]
+source = "languages"
+
+[price]
+amount = 0.41
+unit = "hour"
+source = "pricing"
+estimated = true
+official = "3 credits per second"
+note = "Converted at the Scale plan's $38 per 1M credits."
+
+[features.keyterms]
+source = "keyterms"
+limits = { terms = 100, characters = 1200 }
+
+[features.timestampGranularities]
+supported = false
+source = "word-timestamps"
+note = "Not available yet."

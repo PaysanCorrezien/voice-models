@@ -1,0 +1,50 @@
+name = "Soniox TTS Real-time v2"
+type = "tts"
+status = "ga"
+modes = ["batch", "realtime"]
+description = "Low-latency voices."
+checked = "2026-12-22"
+source = "tts-models"
+
+[languages]
+count = 60
+atLeast = true
+source = "tts-models"
+
+[price]
+amount = 0.7
+unit = "hour"
+source = "pricing"
+estimated = true
+official = "$4 per 1M text tokens in, $21.50 per 1M audio tokens out"
+
+[features.voice]
+source = "voices"
+example = "Adrian"
+
+[features.language]
+source = "tts-models"
+
+[features.speed]
+source = "emotion"
+
+[features.emotion]
+source = "emotion"
+field = { syntax = "[excited]" }
+
+[features.voiceCloning]
+source = "cloning"
+
+[features.timestamps]
+source = "tts-timestamps"
+note = "Per character, over WebSocket only."
+
+[features.stream]
+source = "tts-models"
+
+[features.outputFormat]
+source = "formats"
+values = ["wav", "flac", "mp3", "opus", "aac", "pcm_s16le", "pcm_f32le", "pcm_mulaw", "pcm_alaw"]
+
+[features.sampleRate]
+source = "formats"

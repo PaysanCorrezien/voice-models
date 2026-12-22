@@ -1,0 +1,19 @@
+name = "Groq"
+website = "https://groq.com"
+docs = "https://console.groq.com/docs"
+
+[sources]
+pricing = "https://groq.com/pricing"
+stt = "https://console.groq.com/docs/speech-to-text.md"
+whisper = "https://console.groq.com/docs/model/whisper-large-v3.md"
+tts = "https://console.groq.com/docs/text-to-speech.md"
+orpheus = "https://console.groq.com/docs/text-to-speech/orpheus.md"
+
+[fields.stt]
+language = { path = "language" }
+prompt = { path = "prompt" }
+timestampGranularities = { path = "timestamp_granularities", also = { response_format = "verbose_json" } }
+
+[fields.tts]
+voice = { path = "voice" }
+outputFormat = { path = "response_format" }

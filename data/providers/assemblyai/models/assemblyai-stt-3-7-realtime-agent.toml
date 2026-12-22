@@ -1,0 +1,40 @@
+name = "AssemblyAI STT 3.7 Realtime Agent"
+type = "stt"
+status = "ga"
+modes = ["realtime"]
+description = "Live transcription tuned for voice agents."
+checked = "2026-12-22"
+source = "models"
+
+[languages]
+count = 32
+source = "models"
+
+[price]
+amount = 0.45
+unit = "hour"
+source = "pricing"
+
+[features.keyterms]
+source = "streaming-prompting"
+limits = { terms = 100 }
+note = "Included in the price and can be updated during a session."
+
+[features.prompt]
+source = "streaming-prompting"
+addOn = { perHour = 0.05 }
+note = "In beta."
+
+[features.diarize]
+source = "streaming-speakers"
+addOn = { perHour = 0.12 }
+
+[features.timestampGranularities]
+always = true
+source = "streaming-speakers"
+values = ["word"]
+
+[features.entityRedaction]
+source = "streaming-pii"
+addOn = { perHour = 0.12 }
+example = ["person_name", "phone_number"]

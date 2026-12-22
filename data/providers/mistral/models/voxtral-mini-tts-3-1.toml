@@ -1,0 +1,44 @@
+name = "Voxtral Mini TTS 3.1"
+type = "tts"
+status = "preview"
+modes = ["batch", "realtime"]
+description = "Mistral's voice model with 43 preset voices."
+released = "2026-12-21"
+checked = "2026-12-22"
+source = "tts-model"
+
+[languages]
+count = 39
+source = "languages"
+
+[price]
+amount = 13
+unit = "million_characters"
+source = "pricing"
+
+[features.voice]
+source = "tts-api"
+example = "voice_478"
+
+[features.language]
+source = "tts-api"
+
+[features.instructions]
+supported = false
+source = "tts-model"
+note = "Not available at launch."
+
+[features.emotion]
+source = "emotion"
+field = { syntax = "[emotion=happy]" }
+
+[features.voiceCloning]
+source = "tts-api"
+note = "From a clip of up to 30 seconds, sent as ref_audio."
+
+[features.stream]
+source = "tts-api"
+
+[features.outputFormat]
+source = "tts-api"
+values = ["mp3", "opus", "wav", "flac", "pcm"]

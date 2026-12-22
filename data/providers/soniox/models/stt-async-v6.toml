@@ -1,0 +1,48 @@
+name = "Soniox STT Async v6"
+type = "stt"
+status = "ga"
+modes = ["batch"]
+description = "Recorded audio, with every feature included in the price."
+checked = "2026-12-22"
+source = "models"
+
+[languages]
+count = 63
+codes = ["af", "sq", "ar", "az", "eu", "be", "bn", "bs", "bg", "ca", "zh", "hr", "cs", "da", "nl", "en", "et", "fi", "fr", "gl", "de", "el", "gu", "he", "hi", "hu", "is", "id", "it", "ja", "kn", "kk", "ko", "lv", "lt", "mk", "ms", "ml", "mr", "no", "fa", "pl", "pt", "pa", "ro", "ru", "sr", "sk", "sl", "es", "su", "sw", "sv", "tl", "ta", "te", "th", "tr", "uk", "ur", "uz", "vi", "cy"]
+source = "languages"
+
+[price]
+amount = 0.1
+unit = "hour"
+source = "pricing"
+estimated = true
+official = "$1.50 per 1M audio tokens in, $3.50 per 1M text tokens out"
+
+[limits]
+duration = "300 minutes"
+
+[features.language]
+source = "languages"
+note = "A hint; other languages are still recognised."
+
+[features.languages]
+source = "languages"
+
+[features.keyterms]
+source = "context"
+limits = { tokens = 8000 }
+note = "The limit covers terms and context text together."
+
+[features.prompt]
+source = "context"
+limits = { tokens = 8000 }
+
+[features.diarize]
+source = "speakers"
+limits = { speakers = 15 }
+
+[features.timestampGranularities]
+always = true
+source = "timestamps"
+values = ["word"]
+note = "Timings come per token, which can be part of a word."

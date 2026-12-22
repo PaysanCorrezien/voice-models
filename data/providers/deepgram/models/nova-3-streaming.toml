@@ -1,0 +1,51 @@
+name = "Nova-3 Streaming"
+type = "stt"
+modelId = "nova-3"
+status = "ga"
+modes = ["realtime"]
+description = "Deepgram's general-purpose model, one language at a time."
+checked = "2026-12-22"
+source = "models"
+
+[languages]
+count = 99
+codes = ["ab", "ady", "af", "ak", "sq", "am", "ar", "hy", "as", "az", "eu", "be", "bn", "brx", "bs", "bg", "ca", "ckb", "zh", "hr", "cs", "da", "dv", "nl", "mhr", "en", "et", "fi", "fr", "gl", "ka", "de", "el", "gu", "ha", "he", "hi", "hu", "is", "id", "it", "ja", "kbd", "kab", "kln", "kn", "ks", "kk", "rw", "kok", "ko", "ky", "lv", "lt", "lg", "luo", "mk", "ms", "ml", "mr", "mn", "ne", "kmr", "no", "or", "ps", "fa", "pl", "pt", "pa", "ro", "ru", "sat", "sr", "sd", "si", "sk", "sl", "nr", "es", "sw", "sv", "tl", "dav", "ta", "te", "th", "tn", "tr", "uk", "ur", "ug", "uz", "ve", "vi", "cy", "fy", "yo", "zu"]
+source = "models"
+
+[price]
+amount = 0.0048
+unit = "minute"
+source = "pricing"
+note = "Promotional price; the list price is $0.0077 per minute."
+
+[features.language]
+source = "models"
+
+[features.keyterms]
+source = "keyterm"
+addOn = { perHour = 0.078 }
+limits = { terms = 100, tokens = 500 }
+
+[features.diarize]
+source = "diarization"
+addOn = { perHour = 0.12 }
+
+[features.timestampGranularities]
+always = true
+source = "streaming"
+values = ["word"]
+
+[features.entityDetection]
+source = "streaming"
+addOn = { perHour = 0.102 }
+note = "English only."
+
+[features.entityRedaction]
+source = "redaction"
+addOn = { perHour = 0.12 }
+
+[features.useMultiChannel]
+source = "streaming"
+
+[features.numbersFormat]
+source = "streaming"

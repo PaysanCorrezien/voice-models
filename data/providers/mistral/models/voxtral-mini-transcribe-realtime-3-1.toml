@@ -1,0 +1,29 @@
+name = "Voxtral Mini Transcribe Realtime 3.1"
+type = "stt"
+status = "preview"
+modes = ["realtime"]
+description = "Live transcription."
+released = "2026-12-21"
+checked = "2026-12-22"
+source = "realtime"
+
+[languages]
+count = 46
+source = "languages"
+
+[price]
+amount = 0.008
+unit = "minute"
+source = "pricing"
+
+[features.language]
+source = "realtime"
+field = { path = "session.language" }
+
+[features.keyterms]
+source = "realtime"
+field = { path = "session.context_bias", as = "list" }
+
+[features.diarize]
+source = "realtime"
+field = { path = "session.diarize" }

@@ -1,0 +1,34 @@
+name = "Ink Preview"
+type = "stt"
+status = "preview"
+modes = ["realtime"]
+description = "Cartesia's newest multilingual live model."
+checked = "2026-12-22"
+source = "ink"
+
+[languages]
+count = 44
+codes = ["ar", "ms", "bn", "ml", "bg", "zh", "yue", "mr", "cs", "no", "da", "or", "nl", "pl", "en", "pt", "fi", "pa", "fr", "ro", "ka", "ru", "de", "sk", "el", "es", "gu", "sv", "he", "tl", "hi", "ta", "hu", "te", "id", "th", "it", "tr", "ja", "uk", "kn", "ur", "ko", "vi"]
+source = "languages"
+
+[price]
+amount = 0.41
+unit = "hour"
+source = "pricing"
+estimated = true
+official = "3 credits per second"
+note = "Converted at the Scale plan's $38 per 1M credits."
+
+[features.languages]
+source = "languages"
+limits = { languages = 6 }
+
+[features.keyterms]
+source = "keyterms"
+limits = { terms = 500, characters = 5000 }
+
+[features.timestampGranularities]
+always = true
+source = "word-timestamps"
+values = ["word"]
+note = "On the manual endpoint."

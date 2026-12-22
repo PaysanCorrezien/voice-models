@@ -1,0 +1,25 @@
+name = "xAI"
+website = "https://x.ai"
+docs = "https://docs.x.ai/developers"
+
+[sources]
+pricing = "https://docs.x.ai/developers/pricing.md"
+stt = "https://docs.x.ai/developers/model-capabilities/audio/speech-to-text.md"
+tts = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech.md"
+voices = "https://docs.x.ai/developers/model-capabilities/audio/custom-voices.md"
+
+[fields.stt]
+language = { path = "language" }
+keyterms = { path = "keyterm" }
+diarize = { path = "diarize" }
+noVerbatim = { path = "filler_words", as = "inverted" }
+entityRedaction = { path = "redact" }
+useMultiChannel = { path = "multichannel" }
+
+[fields.tts]
+voice = { path = "voice_id" }
+language = { path = "language" }
+speed = { path = "speed" }
+timestamps = { path = "with_timestamps" }
+outputFormat = { path = "output_format.codec" }
+sampleRate = { path = "output_format.sample_rate" }

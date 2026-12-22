@@ -1,0 +1,19 @@
+name = "GPT-4o Transcribe Diarize"
+type = "stt"
+status = "deprecated"
+modes = ["batch"]
+description = "OpenAI's transcription model with speaker labels."
+shutdown = "2027-02-26"
+checked = "2026-12-22"
+source = "stt"
+
+[price]
+amount = 0.006
+unit = "minute"
+source = "pricing"
+
+[limits]
+fileSize = "25 MB"
+
+[features.diarize]
+source = "stt"

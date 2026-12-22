@@ -1,0 +1,24 @@
+name = "GPT Transcribe"
+type = "stt"
+status = "ga"
+modes = ["batch"]
+description = "OpenAI's recommended model for recorded audio."
+checked = "2026-12-22"
+source = "stt"
+
+[price]
+amount = 0.0045
+unit = "minute"
+source = "pricing"
+
+[limits]
+fileSize = "25 MB"
+
+[features.languages]
+source = "stt"
+
+[features.keyterms]
+source = "stt"
+
+[features.prompt]
+source = "stt"

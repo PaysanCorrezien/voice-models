@@ -1,0 +1,32 @@
+name = "Aura-2"
+type = "tts"
+modelId = "aura-2-<voice>-<language>"
+status = "ga"
+modes = ["batch", "realtime"]
+description = "Natural voices for business and agents. The voice name is the model."
+checked = "2026-12-22"
+source = "tts-models"
+
+[languages]
+count = 7
+codes = ["en", "es", "de", "fr", "it", "ja", "nl"]
+source = "tts-models"
+
+[price]
+amount = 30
+unit = "million_characters"
+source = "pricing"
+
+[features.voice]
+source = "tts-models"
+example = "aura-2-thalia-en"
+
+[features.outputFormat]
+source = "tts-features"
+values = ["mp3", "opus", "flac", "aac", "linear16", "mulaw", "alaw"]
+
+[features.sampleRate]
+source = "tts-features"
+
+[features.stream]
+source = "tts-features"

@@ -1,0 +1,27 @@
+name = "TTS-1 HD"
+type = "tts"
+status = "deprecated"
+modes = ["batch", "realtime"]
+description = "Higher-quality first-generation voices."
+shutdown = "2027-01-06"
+checked = "2026-12-22"
+source = "tts"
+
+[price]
+amount = 30
+unit = "million_characters"
+source = "pricing"
+
+[features.voice]
+source = "tts"
+example = "coral"
+
+[features.stream]
+source = "tts"
+
+[features.outputFormat]
+source = "tts"
+values = ["mp3", "opus", "aac", "flac", "wav", "pcm"]
+
+[features.speed]
+source = "tts"

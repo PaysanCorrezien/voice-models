@@ -1,0 +1,67 @@
+import { afterEach, expect, test } from "bun:test";
+import { cp, mkdtemp, rm } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import path from "node:path";
+import { allModels, DATA_DIR, loadCatalog } from "../src/load.ts";
+import { mapRequest } from "../src/mapping.ts";
+import { comparablePrice, priceOn, totalPrice } from "../src/price.ts";
+import { exampleOptions } from "../src/site/render.tsx";
+
+const catalog = await loadCatalog();
+const model = (provider: string, id: string) => catalog.providers[provider]!.models[id]!;
+const small = "voxtral-small-transcribe-3-1";
+
+let copy: string | undefined;
+afterEach(async () => {
+  if (copy) await rm(copy, { recursive: true });
+  copy = undefined;
+});
+
+async function loadWith(edit: (text: string) => string) {
+  copy = await mkdtemp(path.join(tmpdir(), "voice-models-"));
+  await cp(DATA_DIR, copy, { recursive: true });
+  const file = path.join(copy, "providers/mistral/models", `${small}.toml`);
+  await Bun.write(file, edit(await Bun.file(file).text()));
+  return loadCatalog(copy);
+}
+
+test("rejects a feature that is not in the registry", async () => {
+  await expect(loadWith((text) => text.replace("[features.diarize]", "[features.diarise]"))).rejects.toThrow("diarise");
+});
+
+test("rejects a claim without a listed source", async () => {
+  await expect(loadWith((text) => text.replace('source = "pricing"', 'source = "blog"'))).rejects.toThrow('unknown source "blog"');
+});
+
+test("key terms and prompt share Mistral's context_bias", () => {
+  const { request } = mapRequest(model("mistral", small), { keyterms: ["Brassica"], prompt: "A botany lecture." });
+  expect(request.context_bias).toEqual(["Brassica", "A botany lecture."]);
+});
+
+test("reports a value the model does not accept", () => {
+  const { request, unsupported } = mapRequest(model("mistral", small), { timestampGranularities: ["word"] });
+  expect(unsupported).toEqual(["timestampGranularities"]);
+  expect(request).toEqual({});
+});
+
+test("always sends a model's constant parameters", () => {
+  expect(mapRequest(model("deepgram", "nova-3-multilingual"), {}).request.language).toBe("multi");
+});
+
+test("every model accepts its own example request", () => {
+  for (const entry of allModels(catalog)) {
+    expect({ id: entry.id, unsupported: mapRequest(entry, exampleOptions(catalog, entry)).unsupported }).toEqual({ id: entry.id, unsupported: [] });
+  }
+});
+
+test("compares prices in one unit and adds feature costs", () => {
+  expect(comparablePrice("stt", { amount: 0.004, unit: "minute" })).toBeCloseTo(0.24);
+  expect(comparablePrice("tts", { amount: 0.6, unit: "hour" })).toBeCloseTo(10);
+  expect(totalPrice(0.2, [{ perHour: 0.05 }, { percent: 20 }])).toBeCloseTo(0.29);
+});
+
+test("a scheduled price starts on its date", () => {
+  const { price } = model("google", "gemini-3.8-flash-tts");
+  expect(priceOn(price, "2026-12-31").amount).toBe(price.amount);
+  expect(priceOn(price, "2027-01-01").amount).toBe(price.next!.amount);
+});
