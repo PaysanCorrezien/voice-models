@@ -7,9 +7,48 @@ checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/stepaudio"
 released = "2026-04-22"
 openWeights = false
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
-amount = 0.022
+amount = 0.05
 unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/stepaudio"
+source = "https://platform.stepfun.ai/docs/en/guides/pricing/details"
+
+[languages]
+count = 6
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+
+[undocumented]
+languages = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+prompt = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+diarize = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+numSpeakers = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+diarizationThreshold = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+timestampGranularities = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+noVerbatim = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+tagAudioEvents = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+entityDetection = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+entityRedaction = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+entityRedactionMode = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+useMultiChannel = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+languageDetection = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+codeSwitching = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+confidence = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+translation = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+turnDetection = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+
+[features.language]
+field = { path = "audio.input.transcription.language" }
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+
+[features.keyterms]
+field = { path = "audio.input.transcription.hotwords", as = "list" }
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+
+[features.numbersFormat]
+field = { path = "audio.input.transcription.enable_itn" }
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+
+[features.interimResults]
+supported = false
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"

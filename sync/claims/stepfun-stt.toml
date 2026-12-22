@@ -1,0 +1,400 @@
+provider = "stepfun"
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "price"
+source = "https://platform.stepfun.ai/docs/en/guides/pricing/details"
+quote = "stepaudio-2.5-asr-stream $0.40 / hour"
+replaces = true
+value = { amount = 0.4, unit = "hour" }
+
+[[claims]]
+models = ["stepaudio-2.5-asr"]
+field = "price"
+source = "https://platform.stepfun.ai/docs/en/guides/pricing/details"
+quote = "stepaudio-2.5-asr $0.05 / hour"
+replaces = true
+value = { amount = 0.05, unit = "hour" }
+
+[[claims]]
+models = ["stepaudio-3-asr-max"]
+field = "price"
+source = "https://platform.stepfun.ai/docs/en/guides/pricing/details"
+quote = "stepaudio-3-asr-max Speech recognition $0.60 / audio hour Billed by the duration of the input audio."
+replaces = true
+value = { amount = 0.6, unit = "hour" }
+
+[[claims]]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
+field = "languageCount"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+quote = "Supported values: zh, en, ja, ko, fr, es. Japanese, Korean, French, and Spanish are in preview."
+value = { count = 6 }
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "languageCount"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+quote = "language string Recognition language; defaults to English when omitted. Supported values: zh, en, ja, ko, fr, es. Japanese, Korean, French, and Spanish are in preview."
+value = { count = 6 }
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "language"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+quote = "language string Recognition language; defaults to English when omitted. Supported values: zh, en, ja, ko, fr, es. Japanese, Korean, French, and Spanish are in preview."
+value = { field = { path = "session.audio.input.transcription.language" } }
+
+[[claims]]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
+field = "language"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+quote = "language string Target language; defaults to English when omitted. Supported values: zh, en, ja, ko, fr, es. Japanese, Korean, French, and Spanish are in preview."
+value = { field = { path = "audio.input.transcription.language" } }
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "languages"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
+field = "languages"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "keyterms"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+quote = "hotwords array Hotword list, for example [\"hotword1\", \"hotword2\"]. Improves recognition accuracy for proper nouns, names, and brands. Up to 1000 entries; a larger list returns an invalid_value error, and entries of one character or fewer are ignored. With 30 or fewer hotwords, they are injected in real time with the audio and add no latency. With more than 30, the server selects the 30 most relevant hotwords at commit time (on commit or automatic turn end) and re-recognizes the whole audio once, so the completed event is returned later. Supported only by stepaudio-2.5-asr-stream."
+value = { field = { path = "session.audio.input.transcription.hotwords", as = "list" }, limits = { hotwords = 1000 } }
+
+[[claims]]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
+field = "keyterms"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+quote = "Hotword list, for example [\"hotword1\", \"hotword2\"]."
+value = { field = { path = "audio.input.transcription.hotwords", as = "list" } }
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "prompt"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+quote = "prompt string Prompt used to provide additional context or domain-specific terminology."
+value = { field = { path = "session.audio.input.transcription.prompt" } }
+
+[[claims]]
+models = ["stepaudio-2.5-asr"]
+field = "prompt"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-asr-max"]
+field = "prompt"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "diarize"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr"]
+field = "diarize"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-asr-max"]
+field = "diarize"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "numSpeakers"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr"]
+field = "numSpeakers"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-asr-max"]
+field = "numSpeakers"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "diarizationThreshold"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr"]
+field = "diarizationThreshold"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-asr-max"]
+field = "diarizationThreshold"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "timestampGranularities"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+quote = "Per-word timing array; each element is { \"word\", \"start\", \"end\", \"final\" }. start / end are in seconds (float). final=false indicates the word is still in the stash region and its timing is a temporary estimate."
+value = { values = ["word"] }
+
+[[claims]]
+models = ["stepaudio-2.5-asr"]
+field = "timestampGranularities"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-asr-max"]
+field = "timestampGranularities"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "noVerbatim"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr"]
+field = "noVerbatim"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-asr-max"]
+field = "noVerbatim"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "tagAudioEvents"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr"]
+field = "tagAudioEvents"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-asr-max"]
+field = "tagAudioEvents"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "entityDetection"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr"]
+field = "entityDetection"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-asr-max"]
+field = "entityDetection"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "entityRedaction"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr"]
+field = "entityRedaction"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-asr-max"]
+field = "entityRedaction"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "entityRedactionMode"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr"]
+field = "entityRedactionMode"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-asr-max"]
+field = "entityRedactionMode"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "useMultiChannel"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr"]
+field = "useMultiChannel"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-asr-max"]
+field = "useMultiChannel"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "numbersFormat"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+quote = "Whether to enable ITN (inverse text normalization)."
+value = { field = { path = "session.audio.input.transcription.enable_itn" } }
+
+[[claims]]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
+field = "numbersFormat"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+quote = "Whether to enable ITN (inverse text normalization). Default true."
+value = { field = { path = "audio.input.transcription.enable_itn" } }
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "languageDetection"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+quote = "Detected language of the recognized text."
+value = { always = true }
+
+[[claims]]
+models = ["stepaudio-2.5-asr"]
+field = "languageDetection"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-asr-max"]
+field = "languageDetection"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "codeSwitching"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-asr-max"]
+field = "codeSwitching"
+source = "https://platform.stepfun.ai/docs/en/guides/models/stepaudio-3-asr"
+quote = "Cross-language, cross-scenario recognition: covers Chinese, English, dialects, mixed Chinese-English, long audio, and vertical domains, improving over the previous generation."
+value = {}
+
+[[claims]]
+models = ["stepaudio-2.5-asr"]
+field = "codeSwitching"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "confidence"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr"]
+field = "confidence"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-asr-max"]
+field = "confidence"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "translation"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr"]
+field = "translation"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-asr-max"]
+field = "translation"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
+field = "interimResults"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+quote = "HTTP + SSE based speech recognition: submit the audio once, and the server continuously pushes incremental and final transcription results over SSE."
+value = { supported = false }
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "interimResults"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+quote = "WebSocket-based bidirectional streaming speech recognition: send audio chunks in real time and continuously receive incremental and final transcription results."
+value = { always = true }
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "turnDetection"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+quote = "Voice activity detection (VAD) configuration."
+value = { field = { path = "session.audio.input.turn_detection" } }
+
+[[claims]]
+models = ["stepaudio-2.5-asr"]
+field = "turnDetection"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false
+
+[[claims]]
+models = ["stepaudio-3-asr-max"]
+field = "turnDetection"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+documented = false

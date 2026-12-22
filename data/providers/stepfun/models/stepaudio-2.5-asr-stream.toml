@@ -6,9 +6,61 @@ description = "StepFun speech to text model."
 checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/stepaudio"
 openWeights = false
-synced = ["model", "openWeights", "price"]
+synced = ["model", "openWeights"]
 
 [price]
-amount = 0.18
+amount = 0.4
 unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/stepaudio"
+source = "https://platform.stepfun.ai/docs/en/guides/pricing/details"
+
+[languages]
+count = 6
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+
+[undocumented]
+languages = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+diarize = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+numSpeakers = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+diarizationThreshold = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+noVerbatim = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+tagAudioEvents = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+entityDetection = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+entityRedaction = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+entityRedactionMode = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+useMultiChannel = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+codeSwitching = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+confidence = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+translation = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+
+[features.language]
+field = { path = "session.audio.input.transcription.language" }
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+
+[features.keyterms]
+field = { path = "session.audio.input.transcription.hotwords", as = "list" }
+limits = { hotwords = 1000 }
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+
+[features.prompt]
+field = { path = "session.audio.input.transcription.prompt" }
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+
+[features.timestampGranularities]
+values = ["word"]
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+
+[features.numbersFormat]
+field = { path = "session.audio.input.transcription.enable_itn" }
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+
+[features.languageDetection]
+always = true
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+
+[features.interimResults]
+always = true
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+
+[features.turnDetection]
+field = { path = "session.audio.input.turn_detection" }
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
