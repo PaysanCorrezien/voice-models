@@ -7,12 +7,23 @@ checked = "2026-12-22"
 source = "artificial-analysis-tts"
 released = "2026-10-28"
 openWeights = false
-synced = ["model", "released", "openWeights", "price"]
+synced = ["model", "released", "openWeights"]
 
 [price]
 amount = 10
 unit = "million_characters"
-source = "artificial-analysis-tts"
+source = "https://murf.ai/pricing?product=api"
+
+[languages]
+count = 35
+source = "https://murf.ai/api/docs/voice-agents/prompting-falcon"
+
+[undocumented]
+seed = "https://murf.ai/api/docs/api-reference/text-to-speech/stream"
+voiceDesign = "https://murf.ai/api/docs/api-reference/text-to-speech/stream"
+multiSpeaker = "https://murf.ai/api/docs/api-reference/text-to-speech/stream"
+instructions = "https://murf.ai/api/docs/api-reference/text-to-speech/stream"
+emotion = "https://murf.ai/api/docs/api-reference/text-to-speech/stream"
 
 [features.voice]
 source = "https://murf.ai/api/docs/api-reference/text-to-speech/stream.md"
@@ -50,3 +61,7 @@ source = "https://murf.ai/api/docs/voices-styles/instant-voice-cloning.md"
 [features.ssml]
 supported = false
 source = "https://murf.ai/api/docs/voice-agents/prompting-falcon.md"
+
+[features.pronunciation]
+field = { path = "pronunciationDictionary" }
+source = "https://murf.ai/api/docs/api-reference/text-to-speech/stream"

@@ -1,0 +1,475 @@
+provider = "mistral"
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "voiceCloning"
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+quote = "Pass a base64-encoded audio clip directly via ref_audio to clone a voice on the fly, without creating a saved voice."
+value = { field = { path = "ref_audio" } }
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "stream"
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+quote = "Each chunk is a speech.audio.delta event with a base64-encoded audio fragment."
+value = { field = { path = "stream" } }
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "emotion"
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech"
+quote = "no prosody or emotion tags needed"
+value = { supported = false, note = "It copies the emotion of the reference recording." }
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "outputFormat"
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+quote = "Use response_format=\"pcm\" for the lowest streaming latency"
+value = { field = { path = "response_format" }, values = ["wav", "pcm", "flac", "mp3", "opus"] }
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "language"
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "speed"
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "instructions"
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "timestamps"
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "sampleRate"
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "seed"
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "pronunciation"
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "voiceDesign"
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "multiSpeaker"
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "streamInput"
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "ssml"
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "diarize"
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+quote = "Realtime is currently not compatible with the diarize parameter."
+value = { supported = false }
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "interimResults"
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+quote = "elif isinstance (event, TranscriptionStreamTextDelta):"
+value = { always = true }
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "languages"
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "keyterms"
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "prompt"
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "numSpeakers"
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "diarizationThreshold"
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "timestampGranularities"
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "noVerbatim"
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "tagAudioEvents"
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "entityDetection"
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "entityRedaction"
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "entityRedactionMode"
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "useMultiChannel"
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "numbersFormat"
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "codeSwitching"
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "confidence"
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "turnDetection"
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "language"
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "languageDetection"
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "translation"
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "language"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+quote = "req = TranscriptionRequest(model=model, audio=audio, language=\"en\", temperature=0.0)"
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "translation"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+quote = "It excels at speech transcription, translation and audio understanding."
+value = { note = "Ask for it in a chat prompt, not in transcription mode." }
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "languages"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "keyterms"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "prompt"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "numSpeakers"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "timestampGranularities"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "noVerbatim"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "entityDetection"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "entityRedaction"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "useMultiChannel"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "numbersFormat"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "codeSwitching"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "confidence"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "turnDetection"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "diarize"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "interimResults"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "language"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+quote = "req = TranscriptionRequest(model=model, audio=audio, language=\"en\", temperature=0.0)"
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "translation"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+quote = "It excels at speech transcription, translation and audio understanding."
+value = { note = "Ask for it in a chat prompt, not in transcription mode." }
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "languages"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "keyterms"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "prompt"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "numSpeakers"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "timestampGranularities"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "noVerbatim"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "entityDetection"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "entityRedaction"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "useMultiChannel"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "numbersFormat"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "codeSwitching"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "confidence"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "turnDetection"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "diarize"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "interimResults"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "price"
+source = "https://docs.mistral.ai/models/voxtral-small-25-07"
+quote = "Input (/Min) $ 0.004"
+value = { amount = 0.24, unit = "hour" }
+replaces = true

@@ -15,5 +15,33 @@ count = 8
 codes = ["en", "fr", "de", "es", "it", "pt", "nl", "hi"]
 source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507"
 
+[undocumented]
+languages = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+keyterms = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+prompt = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+numSpeakers = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+diarizationThreshold = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+timestampGranularities = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+noVerbatim = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+tagAudioEvents = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+entityDetection = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+entityRedaction = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+entityRedactionMode = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+useMultiChannel = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+numbersFormat = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+codeSwitching = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+confidence = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+turnDetection = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+diarize = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+interimResults = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+
 [features.languageDetection]
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+
+[features.language]
+field = { path = "language" }
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+
+[features.translation]
+note = "Ask for it in a chat prompt, not in transcription mode."
 source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"

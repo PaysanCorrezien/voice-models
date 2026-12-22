@@ -1,0 +1,61 @@
+provider = "murf"
+
+[[claims]]
+models = ["falcon-2.1"]
+field = "price"
+source = "https://murf.ai/pricing?product=api"
+quote = "Falcon 2.1 TTS API: $0.01 per 1,000 characters"
+value = { amount = 10, unit = "million_characters" }
+replaces = true
+
+[[claims]]
+models = ["falcon-2"]
+field = "price"
+source = "https://murf.ai/text-to-speech"
+quote = "Murf Falcon is one of the fastest TTS models in production, priced at $0.01 per 1,000 characters (about 1 cent per minute of speech)."
+value = { amount = 10, unit = "million_characters" }
+replaces = true
+
+[[claims]]
+models = ["falcon-2.1"]
+field = "languageCount"
+source = "https://murf.ai/api/docs/voice-agents/prompting-falcon"
+quote = "Falcon offers 150+ voices across 35 languages."
+value = { count = 35 }
+
+[[claims]]
+models = ["falcon-2.1"]
+field = "pronunciation"
+source = "https://murf.ai/api/docs/api-reference/text-to-speech/stream"
+quote = "pronunciationDictionary map from strings to objects Optional"
+value = { field = { path = "pronunciationDictionary" } }
+
+[[claims]]
+models = ["falcon-2.1"]
+field = "seed"
+source = "https://murf.ai/api/docs/api-reference/text-to-speech/stream"
+documented = false
+
+[[claims]]
+models = ["falcon-2.1"]
+field = "voiceDesign"
+source = "https://murf.ai/api/docs/api-reference/text-to-speech/stream"
+documented = false
+
+[[claims]]
+models = ["falcon-2.1"]
+field = "multiSpeaker"
+source = "https://murf.ai/api/docs/api-reference/text-to-speech/stream"
+documented = false
+
+[[claims]]
+models = ["falcon-2.1"]
+field = "instructions"
+source = "https://murf.ai/api/docs/api-reference/text-to-speech/stream"
+documented = false
+
+[[claims]]
+models = ["falcon-2.1"]
+field = "emotion"
+source = "https://murf.ai/api/docs/api-reference/text-to-speech/stream"
+documented = false

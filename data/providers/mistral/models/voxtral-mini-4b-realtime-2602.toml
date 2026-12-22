@@ -14,3 +14,32 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 13
 codes = ["en", "fr", "es", "de", "ru", "zh", "ja", "it", "pt", "nl", "ar", "hi", "ko"]
 source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+
+[undocumented]
+languages = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+keyterms = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+prompt = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+numSpeakers = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+diarizationThreshold = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+timestampGranularities = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+noVerbatim = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+tagAudioEvents = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+entityDetection = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+entityRedaction = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+entityRedactionMode = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+useMultiChannel = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+numbersFormat = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+codeSwitching = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+confidence = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+turnDetection = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+language = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+languageDetection = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+translation = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+
+[features.diarize]
+supported = false
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+
+[features.interimResults]
+always = true
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"

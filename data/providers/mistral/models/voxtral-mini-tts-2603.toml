@@ -20,5 +20,36 @@ amount = 16
 unit = "million_characters"
 source = "artificial-analysis-tts"
 
+[undocumented]
+language = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+speed = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+instructions = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+timestamps = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+sampleRate = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+seed = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+pronunciation = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+voiceDesign = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+multiSpeaker = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+streamInput = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+ssml = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+
 [features.voice]
 source = "https://huggingface.co/mistralai/Voxtral-4B-TTS-2603/raw/main/README.md"
+
+[features.voiceCloning]
+field = { path = "ref_audio" }
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+
+[features.stream]
+field = { path = "stream" }
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+
+[features.emotion]
+supported = false
+note = "It copies the emotion of the reference recording."
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech"
+
+[features.outputFormat]
+field = { path = "response_format" }
+values = ["wav", "pcm", "flac", "mp3", "opus"]
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
