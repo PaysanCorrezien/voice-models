@@ -1,0 +1,8 @@
+provider = "yoob"
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "interimResults"
+source = "https://yoob.com/speech-to-text/emotion/"
+quote = "Over the transcription WebSocket every partial result carries the feeling of the sentence so far, so you can act before the caller finishes."
+value = { always = true }

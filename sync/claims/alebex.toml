@@ -1,0 +1,23 @@
+provider = "alebex"
+
+[[claims]]
+models = ["alebex-stt"]
+field = "price"
+source = "https://www.alebex.ai/pricing-models"
+quote = "Speech-to-text is priced at $0.12 per hour of audio"
+value = { amount = 0.12, unit = "hour" }
+replaces = true
+
+[[claims]]
+models = ["alebex-stt"]
+field = "interimResults"
+source = "https://www.alebex.ai/models-speech-to-text"
+quote = "One line, revised as context arrives."
+value = { always = true }
+
+[[claims]]
+models = ["alebex-stt"]
+field = "turnDetection"
+source = "https://www.alebex.ai/models-speech-to-text"
+quote = "Every transcript says whether the caller has finished."
+value = { always = true }

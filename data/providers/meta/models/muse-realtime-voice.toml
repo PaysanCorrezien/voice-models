@@ -7,3 +7,72 @@ checked = "2026-12-22"
 source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
+
+[price]
+amount = 0.02
+unit = "minute"
+source = "https://dev.meta.ai/models/muse-realtime-voice"
+
+[languages]
+count = 11
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+
+[undocumented]
+voiceCloning = "https://dev.meta.ai/docs/muse-realtime-voice"
+translation = "https://dev.meta.ai/docs/muse-realtime-voice"
+
+[features.tools]
+field = { path = "session.delegation" }
+note = "A separate backend model calls them."
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+
+[features.reasoning]
+supported = false
+note = "Reasoning runs in a separate backend model."
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+
+[features.fullDuplex]
+supported = false
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+
+[features.interruption]
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+
+[features.turnDetection]
+field = { path = "session.audio.input.turn_detection" }
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+
+[features.instructions]
+field = { path = "session.instructions" }
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+
+[features.voice]
+field = { path = "session.audio.output.voice" }
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+
+[features.language]
+field = { path = "session.audio.output.voice" }
+note = "Select a voice designed for the conversation language."
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+
+[features.inputTranscript]
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+
+[features.outputTranscript]
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+
+[features.imageInput]
+supported = false
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+
+[features.webrtc]
+supported = false
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+
+[features.sip]
+supported = false
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+
+[features.sessionResume]
+supported = false
+source = "https://dev.meta.ai/docs/muse-realtime-voice"

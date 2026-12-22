@@ -6,9 +6,60 @@ description = "Lokutor speech to text model."
 checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/lokutor"
 openWeights = false
-synced = ["model", "openWeights", "price"]
+synced = ["model", "openWeights"]
 
 [price]
 amount = 0.084
 unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/lokutor"
+source = "https://docs.lokutor.com/pricing.md"
+
+[languages]
+count = 9
+codes = ["en", "es", "ca", "gl", "eu", "pt", "fr", "it", "de"]
+source = "https://docs.lokutor.com/sdk/stt.md"
+
+[undocumented]
+languages = "https://docs.lokutor.com/sdk/stt.md"
+prompt = "https://docs.lokutor.com/sdk/stt.md"
+numSpeakers = "https://docs.lokutor.com/sdk/stt.md"
+diarizationThreshold = "https://docs.lokutor.com/sdk/stt.md"
+timestampGranularities = "https://docs.lokutor.com/sdk/stt.md"
+noVerbatim = "https://docs.lokutor.com/sdk/stt.md"
+tagAudioEvents = "https://docs.lokutor.com/sdk/stt.md"
+entityDetection = "https://docs.lokutor.com/sdk/stt.md"
+entityRedaction = "https://docs.lokutor.com/sdk/stt.md"
+entityRedactionMode = "https://docs.lokutor.com/sdk/stt.md"
+useMultiChannel = "https://docs.lokutor.com/sdk/stt.md"
+codeSwitching = "https://docs.lokutor.com/sdk/stt.md"
+confidence = "https://docs.lokutor.com/sdk/stt.md"
+translation = "https://docs.lokutor.com/sdk/stt.md"
+
+[features.language]
+field = { path = "language" }
+source = "https://docs.lokutor.com/sdk/stt.md"
+
+[features.languageDetection]
+note = "Send an empty language."
+source = "https://docs.lokutor.com/sdk/stt.md"
+
+[features.keyterms]
+field = { path = "keyterms" }
+source = "https://docs.lokutor.com/sdk/stt.md"
+
+[features.numbersFormat]
+always = true
+source = "https://docs.lokutor.com/introduction.md"
+
+[features.interimResults]
+always = true
+source = "https://docs.lokutor.com/sdk/stt.md"
+
+[features.turnDetection]
+field = { path = "endpointing" }
+values = ["silence", "semantic"]
+source = "https://docs.lokutor.com/sdk/stt.md"
+
+[features.diarize]
+supported = false
+note = "Recordings only."
+source = "https://docs.lokutor.com/api-reference/speech-to-text.md"

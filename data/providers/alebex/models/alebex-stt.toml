@@ -6,9 +6,17 @@ description = "Alebex speech to text model."
 checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/alebex-stt"
 openWeights = false
-synced = ["model", "openWeights", "price"]
+synced = ["model", "openWeights"]
 
 [price]
-amount = 0.0858
+amount = 0.12
 unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/alebex-stt"
+source = "https://www.alebex.ai/pricing-models"
+
+[features.interimResults]
+always = true
+source = "https://www.alebex.ai/models-speech-to-text"
+
+[features.turnDetection]
+always = true
+source = "https://www.alebex.ai/models-speech-to-text"

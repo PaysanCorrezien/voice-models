@@ -1,0 +1,149 @@
+provider = "lokutor"
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "price"
+source = "https://docs.lokutor.com/pricing.md"
+quote = "Transcribing an hour of audio: $0.084"
+value = { amount = 0.084, unit = "hour" }
+replaces = true
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "languageCount"
+source = "https://docs.lokutor.com/sdk/stt.md"
+quote = "Recognition covers all nine languages (English, Spanish, Catalan, Galician, Basque, Portuguese, French, Italian and German) with one model"
+value = { count = 9, codes = ["en", "es", "ca", "gl", "eu", "pt", "fr", "it", "de"] }
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "language"
+source = "https://docs.lokutor.com/sdk/stt.md"
+quote = "ISO language code: English, Spanish, Catalan"
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "languageDetection"
+source = "https://docs.lokutor.com/sdk/stt.md"
+quote = "to have the language detected"
+value = { note = "Send an empty language." }
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "keyterms"
+source = "https://docs.lokutor.com/sdk/stt.md"
+quote = "Custom vocabulary for this stream, applied to partial and final transcripts"
+value = { field = { path = "keyterms" } }
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "numbersFormat"
+source = "https://docs.lokutor.com/introduction.md"
+quote = "the text comes back written out (digits, phone numbers, e-mail addresses, punctuation)"
+value = { always = true }
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "interimResults"
+source = "https://docs.lokutor.com/sdk/stt.md"
+quote = "you get partial transcripts while the user is speaking and a final transcript once they stop"
+value = { always = true }
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "turnDetection"
+source = "https://docs.lokutor.com/sdk/stt.md"
+quote = "to end an utterance after 300 ms of silence when the speaker sounds finished, and after the usual 700 ms otherwise"
+value = { field = { path = "endpointing" }, values = ["silence", "semantic"] }
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "diarize"
+source = "https://docs.lokutor.com/api-reference/speech-to-text.md"
+quote = "transcribes a recording and, when you ask for it, says which speaker said each word"
+value = { supported = false, note = "Recordings only." }
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "languages"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "prompt"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "numSpeakers"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "diarizationThreshold"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "timestampGranularities"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "noVerbatim"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "tagAudioEvents"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "entityDetection"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "entityRedaction"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "entityRedactionMode"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "useMultiChannel"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "codeSwitching"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "confidence"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "translation"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false

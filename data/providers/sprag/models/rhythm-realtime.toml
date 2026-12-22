@@ -6,9 +6,51 @@ description = "Sprag speech to text model."
 checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/sprag"
 openWeights = false
-synced = ["model", "openWeights", "price"]
+synced = ["model", "openWeights"]
 
 [price]
-amount = 0.3
+amount = 0.09375
 unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/sprag"
+source = "https://sprag.ai/pricing"
+
+[languages]
+count = 30
+source = "https://sprag.ai/models"
+
+[undocumented]
+languages = "https://sprag.ai/docs/stt/api/realtime"
+keyterms = "https://sprag.ai/docs/stt/api/realtime"
+prompt = "https://sprag.ai/docs/stt/api/realtime"
+diarize = "https://sprag.ai/docs/stt/api/realtime"
+numSpeakers = "https://sprag.ai/docs/stt/api/realtime"
+diarizationThreshold = "https://sprag.ai/docs/stt/api/realtime"
+noVerbatim = "https://sprag.ai/docs/stt/api/realtime"
+tagAudioEvents = "https://sprag.ai/docs/stt/api/realtime"
+entityDetection = "https://sprag.ai/docs/stt/api/realtime"
+entityRedaction = "https://sprag.ai/docs/stt/api/realtime"
+entityRedactionMode = "https://sprag.ai/docs/stt/api/realtime"
+useMultiChannel = "https://sprag.ai/docs/stt/api/realtime"
+numbersFormat = "https://sprag.ai/docs/stt/api/realtime"
+codeSwitching = "https://sprag.ai/docs/stt/api/realtime"
+confidence = "https://sprag.ai/docs/stt/api/realtime"
+translation = "https://sprag.ai/docs/stt/api/realtime"
+
+[features.language]
+field = { path = "session.audio.input.transcription.language" }
+source = "https://sprag.ai/docs/stt/api/realtime"
+
+[features.languageDetection]
+note = "Automatic when the language parameter is omitted."
+source = "https://sprag.ai/docs/stt/api/realtime"
+
+[features.interimResults]
+always = true
+source = "https://sprag.ai/docs/stt/api/realtime"
+
+[features.turnDetection]
+field = { path = "session.audio.input.turn_detection" }
+source = "https://sprag.ai/docs/stt/api/realtime"
+
+[features.timestampGranularities]
+supported = false
+source = "https://sprag.ai/docs/stt/api/realtime"

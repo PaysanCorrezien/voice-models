@@ -5,9 +5,70 @@ status = "ga"
 description = "Meta speech to text model."
 checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/meta"
-synced = ["model", "price"]
+synced = ["model"]
 
 [price]
 amount = 0.18
 unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/meta"
+source = "https://dev.meta.ai/models/muse-voice-transcribe"
+
+[languages]
+count = 25
+source = "https://dev.meta.ai/docs/speech-to-text"
+
+[undocumented]
+numSpeakers = "https://dev.meta.ai/docs/speech-to-text"
+noVerbatim = "https://dev.meta.ai/docs/speech-to-text"
+prompt = "https://dev.meta.ai/docs/api-reference/voice/schemas"
+diarizationThreshold = "https://dev.meta.ai/docs/api-reference/voice/schemas"
+entityDetection = "https://dev.meta.ai/docs/api-reference/voice/schemas"
+entityRedaction = "https://dev.meta.ai/docs/api-reference/voice/schemas"
+entityRedactionMode = "https://dev.meta.ai/docs/api-reference/voice/schemas"
+useMultiChannel = "https://dev.meta.ai/docs/api-reference/voice/schemas"
+numbersFormat = "https://dev.meta.ai/docs/api-reference/voice/schemas"
+translation = "https://dev.meta.ai/docs/speech-to-text"
+
+[features.language]
+field = { path = "languageBias" }
+source = "https://dev.meta.ai/docs/speech-to-text"
+
+[features.languages]
+field = { path = "languageBias" }
+source = "https://dev.meta.ai/docs/speech-to-text"
+
+[features.keyterms]
+field = { path = "keywords" }
+source = "https://dev.meta.ai/docs/speech-to-text"
+
+[features.diarize]
+field = { path = "mode" }
+source = "https://dev.meta.ai/docs/speech-to-text"
+
+[features.timestampGranularities]
+values = ["segment"]
+note = "Turn-level timestamps."
+source = "https://dev.meta.ai/docs/speech-to-text"
+
+[features.tagAudioEvents]
+supported = false
+source = "https://dev.meta.ai/docs/speech-to-text"
+
+[features.languageDetection]
+always = true
+source = "https://dev.meta.ai/docs/speech-to-text"
+
+[features.codeSwitching]
+source = "https://dev.meta.ai/docs/speech-to-text"
+
+[features.confidence]
+supported = false
+source = "https://dev.meta.ai/docs/speech-to-text"
+
+[features.interimResults]
+field = { path = "partialMode" }
+note = "Realtime WebSocket or text/event-stream responses."
+source = "https://dev.meta.ai/docs/speech-to-text"
+
+[features.turnDetection]
+field = { path = "mode" }
+source = "https://dev.meta.ai/docs/speech-to-text"

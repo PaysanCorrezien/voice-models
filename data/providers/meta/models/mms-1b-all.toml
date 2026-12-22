@@ -8,8 +8,35 @@ source = "https://huggingface.co/facebook/mms-1b-all"
 released = "2023-05-27"
 openWeights = true
 weights = "https://huggingface.co/facebook/mms-1b-all"
-synced = ["model", "released", "openWeights", "weights", "languages"]
+synced = ["model", "released", "openWeights", "weights"]
 
 [languages]
-count = 158
-source = "https://huggingface.co/facebook/mms-1b-all"
+count = 1162
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+
+[undocumented]
+price = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+languages = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+keyterms = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+prompt = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+diarize = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+numSpeakers = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+diarizationThreshold = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+timestampGranularities = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+noVerbatim = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+tagAudioEvents = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+entityDetection = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+entityRedaction = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+entityRedactionMode = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+useMultiChannel = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+numbersFormat = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+languageDetection = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+codeSwitching = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+confidence = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+translation = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+interimResults = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+turnDetection = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+
+[features.language]
+field = { path = "processor.tokenizer.set_target_lang" }
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"

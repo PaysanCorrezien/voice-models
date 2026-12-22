@@ -12,3 +12,7 @@ synced = ["model", "openWeights", "price"]
 amount = 0.1
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/yoob"
+
+[features.interimResults]
+always = true
+source = "https://yoob.com/speech-to-text/emotion/"

@@ -1,0 +1,552 @@
+provider = "meta"
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "languageCount"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+quote = "1162 languages"
+value = { count = 1162 }
+replaces = true
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "languageCount"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+quote = "101 languages for speech input"
+value = { count = 101 }
+replaces = true
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "tools"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+quote = "The voice model doesn't call function tools itself."
+value = { field = { path = "session.delegation" }, note = "A separate backend model calls them." }
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "reasoning"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+quote = "reasoning.effort : low, medium, high, xhigh or max."
+value = { supported = false, note = "Reasoning runs in a separate backend model." }
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "numSpeakers"
+source = "https://dev.meta.ai/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "noVerbatim"
+source = "https://dev.meta.ai/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "languages"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "price"
+source = "https://dev.meta.ai/models/muse-realtime-voice"
+quote = "muse-realtime-voice-1.0 $0.02/min"
+value = { amount = 0.02, unit = "minute" }
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "languageCount"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+quote = "It's available in 11 languages: English, French, German, Spanish, Portuguese, Italian, Mandarin, Japanese, Korean, Hindi and Malay."
+value = { count = 11 }
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "fullDuplex"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+quote = "Muse Realtime Voice takes turns with the user: it listens until the user's turn ends, then replies."
+value = { supported = false }
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "interruption"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+quote = "When the user starts talking during a reply, the server sends input_audio_buffer.speech_started and stops the reply."
+value = {}
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "turnDetection"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+quote = "With native_vad, the model detects the end of each turn from the audio:"
+value = { field = { path = "session.audio.input.turn_detection" } }
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "instructions"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+quote = "session.instructions Instructions for the conversation: persona, speaking style and your own policies."
+value = { field = { path = "session.instructions" } }
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "voice"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+quote = "session.audio.output.voice The voice the model speaks in, by its ID, such as rain. See Choose a voice. Leave it unset for the default voice, jade."
+value = { field = { path = "session.audio.output.voice" } }
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "voiceCloning"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+documented = false
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "language"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+quote = "The language is the one each voice was designed for, with its accent."
+value = { field = { path = "session.audio.output.voice" }, note = "Select a voice designed for the conversation language." }
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "inputTranscript"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+quote = "Transcripts of both sides arrive as events too."
+value = {}
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "outputTranscript"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+quote = "Replies are audio, with a transcript; there's no text-only output."
+value = {}
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "imageInput"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+quote = "Send audio and text only. The model doesn't take image input."
+value = { supported = false }
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "translation"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+documented = false
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "webrtc"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+quote = "There's no WebRTC or SIP (phone) connection to Muse Realtime Voice."
+value = { supported = false }
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "sip"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+quote = "There's no WebRTC or SIP (phone) connection to Muse Realtime Voice."
+value = { supported = false }
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "sessionResume"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+quote = "A session has no resume token. To go past 60 minutes, open a new session and pass recent turns, or a summary, in session.preseeded_history."
+value = { supported = false }
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "price"
+source = "https://dev.meta.ai/models/muse-voice-transcribe"
+quote = "muse-voice-transcribe-1.0 $3.00 $0.18"
+value = { amount = 0.18, unit = "hour" }
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "language"
+source = "https://dev.meta.ai/docs/speech-to-text"
+quote = "languageBias tells the model which language or languages to expect before it hears the audio. It is a list of languages, not free-form context:"
+value = { field = { path = "languageBias" } }
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "languages"
+source = "https://dev.meta.ai/docs/speech-to-text"
+quote = "languageBias tells the model which language or languages to expect before it hears the audio. It is a list of languages, not free-form context:"
+value = { field = { path = "languageBias" } }
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "keyterms"
+source = "https://dev.meta.ai/docs/speech-to-text"
+quote = "Set keywords for product names, people, places, acronyms, and other terms the model might mishear."
+value = { field = { path = "keywords" } }
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "prompt"
+source = "https://dev.meta.ai/docs/api-reference/voice/schemas"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "diarize"
+source = "https://dev.meta.ai/docs/speech-to-text"
+quote = "DIARIZATION Automatic speaker detection and attribution."
+value = { field = { path = "mode" } }
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "diarizationThreshold"
+source = "https://dev.meta.ai/docs/api-reference/voice/schemas"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "timestampGranularities"
+source = "https://dev.meta.ai/docs/speech-to-text"
+quote = "Muse Voice Transcribe returns turn-level timestamps, not word-level timestamps."
+value = { values = ["segment"], note = "Turn-level timestamps." }
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "tagAudioEvents"
+source = "https://dev.meta.ai/docs/speech-to-text"
+quote = "Word-level timestamps, confidence scores, sound event detection, emotion detection, and transcript reformatting are not available."
+value = { supported = false }
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "entityDetection"
+source = "https://dev.meta.ai/docs/api-reference/voice/schemas"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "entityRedaction"
+source = "https://dev.meta.ai/docs/api-reference/voice/schemas"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "entityRedactionMode"
+source = "https://dev.meta.ai/docs/api-reference/voice/schemas"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "useMultiChannel"
+source = "https://dev.meta.ai/docs/api-reference/voice/schemas"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "numbersFormat"
+source = "https://dev.meta.ai/docs/api-reference/voice/schemas"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "languageDetection"
+source = "https://dev.meta.ai/docs/speech-to-text"
+quote = "Omit it and the model detects the language on its own."
+value = { always = true }
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "codeSwitching"
+source = "https://dev.meta.ai/docs/speech-to-text"
+quote = "Muse Voice Transcribe supports 25 languages with code-switching:"
+value = {}
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "confidence"
+source = "https://dev.meta.ai/docs/speech-to-text"
+quote = "Muse Voice Transcribe returns turn-level timestamps, not word-level timestamps. Word-level timestamps, confidence scores, sound event detection, emotion detection, and transcript reformatting are not available."
+value = { supported = false }
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "translation"
+source = "https://dev.meta.ai/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "interimResults"
+source = "https://dev.meta.ai/docs/speech-to-text"
+quote = "Partial transcripts Text that updates while a speaker is talking"
+value = { field = { path = "partialMode" }, note = "Realtime WebSocket or text/event-stream responses." }
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "turnDetection"
+source = "https://dev.meta.ai/docs/speech-to-text"
+quote = "Muse Voice Transcribe is Meta's speech-to-text model on Meta Model API. Transcribe live audio or an existing recording, with speech-turn detection, speaker labels, and vocabulary biasing."
+value = { field = { path = "mode" } }
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "languageCount"
+source = "https://dev.meta.ai/docs/speech-to-text"
+quote = "Muse Voice Transcribe supports 25 languages with code-switching:"
+value = { count = 25 }
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "price"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "language"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+quote = "We can now keep the same model in memory and simply switch out the language adapters by calling the convenient [load_adapter()]() function for the model and [set_target_lang()]() for the tokenizer."
+value = { field = { path = "processor.tokenizer.set_target_lang" } }
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "languages"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "keyterms"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "prompt"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "diarize"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "numSpeakers"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "timestampGranularities"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "noVerbatim"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "entityDetection"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "entityRedaction"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "useMultiChannel"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "numbersFormat"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "languageDetection"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "codeSwitching"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "confidence"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "translation"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "interimResults"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "turnDetection"
+source = "https://huggingface.co/facebook/mms-1b-all/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "price"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "language"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+quote = "text_inputs = processor(text = \"Hello, my dog is cute\", src_lang=\"eng\", return_tensors=\"pt\")"
+value = { field = { path = "src_lang" } }
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "keyterms"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "prompt"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "diarize"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "numSpeakers"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "timestampGranularities"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "noVerbatim"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "entityDetection"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "entityRedaction"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "useMultiChannel"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "numbersFormat"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "languageDetection"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "codeSwitching"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "confidence"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "interimResults"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "turnDetection"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
+documented = false

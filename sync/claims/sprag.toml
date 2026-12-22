@@ -1,0 +1,147 @@
+provider = "sprag"
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "price"
+source = "https://sprag.ai/pricing"
+quote = "Rhythm Realtime Audio in, per hour 93.75 credits $0.09375 /hr"
+value = { amount = 0.09375, unit = "hour" }
+replaces = true
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "languageCount"
+source = "https://sprag.ai/models"
+quote = "Automatic speech recognition model for multilingual speech-to-text transcription. Recognizes and identifies 30 languages, plus 22 Chinese dialects."
+value = { count = 30 }
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "language"
+source = "https://sprag.ai/docs/stt/api/realtime"
+quote = "To declare the language spoken in the audio, add its ISO-639 tag as language beside model"
+value = { field = { path = "session.audio.input.transcription.language" } }
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "languageDetection"
+source = "https://sprag.ai/docs/stt/api/realtime"
+quote = "Without language, the language is detected."
+value = { note = "Automatic when the language parameter is omitted." }
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "interimResults"
+source = "https://sprag.ai/docs/stt/api/realtime"
+quote = "Delta events can arrive while a turn is still open."
+value = { always = true }
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "turnDetection"
+source = "https://sprag.ai/docs/stt/api/realtime"
+quote = "To have the server close turns, set turn_detection to an object with type set to server_vad."
+value = { field = { path = "session.audio.input.turn_detection" } }
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "timestampGranularities"
+source = "https://sprag.ai/docs/stt/api/realtime"
+quote = "For word-level timings, use REST"
+value = { supported = false }
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "languages"
+source = "https://sprag.ai/docs/stt/api/realtime"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "keyterms"
+source = "https://sprag.ai/docs/stt/api/realtime"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "prompt"
+source = "https://sprag.ai/docs/stt/api/realtime"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "diarize"
+source = "https://sprag.ai/docs/stt/api/realtime"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "numSpeakers"
+source = "https://sprag.ai/docs/stt/api/realtime"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "diarizationThreshold"
+source = "https://sprag.ai/docs/stt/api/realtime"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "noVerbatim"
+source = "https://sprag.ai/docs/stt/api/realtime"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "tagAudioEvents"
+source = "https://sprag.ai/docs/stt/api/realtime"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "entityDetection"
+source = "https://sprag.ai/docs/stt/api/realtime"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "entityRedaction"
+source = "https://sprag.ai/docs/stt/api/realtime"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "entityRedactionMode"
+source = "https://sprag.ai/docs/stt/api/realtime"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "useMultiChannel"
+source = "https://sprag.ai/docs/stt/api/realtime"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "numbersFormat"
+source = "https://sprag.ai/docs/stt/api/realtime"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "codeSwitching"
+source = "https://sprag.ai/docs/stt/api/realtime"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "confidence"
+source = "https://sprag.ai/docs/stt/api/realtime"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "translation"
+source = "https://sprag.ai/docs/stt/api/realtime"
+documented = false
