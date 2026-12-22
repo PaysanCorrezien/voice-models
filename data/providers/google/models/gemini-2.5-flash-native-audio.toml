@@ -7,12 +7,18 @@ checked = "2026-12-22"
 source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
+released = "2025-12-12"
 
 [price]
 amount = 3
 unit = "million_tokens"
 outputAmount = 12
 source = "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash-native-audio-preview-12-2025.md.txt"
+
+[languages]
+count = 70
+atLeast = true
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
 
 [undocumented]
 sip = "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash-native-audio-preview-12-2025.md.txt"
@@ -65,3 +71,12 @@ source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
 [features.sessionResume]
 field = { path = "session_resumption" }
 source = "https://ai.google.dev/gemini-api/docs/live-api/session-management.md.txt"
+
+[features.language]
+supported = false
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.translation]
+supported = false
+note = "Use Gemini 4 Live Translate."
+source = "https://ai.google.dev/gemini-api/docs/live-api.md.txt"

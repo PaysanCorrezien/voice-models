@@ -66,3 +66,21 @@ source = "https://ai.google.dev/gemini-api/docs/models/gemini-4-live-translate.m
 [features.webrtc]
 supported = false
 source = "https://ai.google.dev/gemini-api/docs/models/gemini-4-live-translate.md.txt"
+
+[features.fullDuplex]
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"
+
+[features.interruption]
+supported = false
+note = "Translates continuously, without turns."
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"
+
+[features.turnDetection]
+supported = false
+note = "Translates continuously, without turns."
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"
+
+[features.sessionResume]
+supported = false
+note = "Not needed; a session lasts up to 60 minutes."
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"

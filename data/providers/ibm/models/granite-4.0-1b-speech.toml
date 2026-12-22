@@ -14,3 +14,35 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 6
 codes = ["en", "fr", "de", "es", "pt", "ja"]
 source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+
+[undocumented]
+price = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+language = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+languages = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+diarize = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+numSpeakers = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+diarizationThreshold = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+timestampGranularities = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+noVerbatim = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+tagAudioEvents = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+entityDetection = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+entityRedaction = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+entityRedactionMode = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+useMultiChannel = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+numbersFormat = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+languageDetection = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+codeSwitching = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+confidence = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+interimResults = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+turnDetection = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+
+[features.keyterms]
+field = { syntax = "Keywords: <kw1>, <kw2> ..." }
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+
+[features.prompt]
+field = { path = "messages[].content" }
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+
+[features.translation]
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"

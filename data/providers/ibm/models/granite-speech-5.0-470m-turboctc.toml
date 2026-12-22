@@ -14,3 +14,40 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 7
 codes = ["en", "fr", "de", "es", "pt", "it", "ja"]
 source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+
+[undocumented]
+price = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+languages = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+keyterms = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+prompt = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+diarize = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+numSpeakers = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+diarizationThreshold = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+noVerbatim = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+tagAudioEvents = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+entityDetection = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+entityRedaction = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+entityRedactionMode = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+useMultiChannel = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+numbersFormat = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+codeSwitching = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+translation = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+interimResults = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+turnDetection = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+
+[features.language]
+supported = false
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+
+[features.timestampGranularities]
+always = true
+values = ["word"]
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+
+[features.languageDetection]
+always = true
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+
+[features.confidence]
+always = true
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"

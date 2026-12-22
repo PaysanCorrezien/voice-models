@@ -65,3 +65,8 @@ source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
 [features.instructions]
 field = { path = "system_instruction" }
 source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.translation]
+supported = false
+note = "Use Gemini 4 Live Translate."
+source = "https://ai.google.dev/gemini-api/docs/live-api.md.txt"

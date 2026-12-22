@@ -1,0 +1,328 @@
+provider = "google"
+
+[[claims]]
+models = ["chirp-3-streaming", "chirp-3"]
+field = "price"
+source = "https://cloud.google.com/speech-to-text/pricing"
+quote = "Standard 0 minute to 500,000 minute $0.016 / 1 minute, per 1 month / account"
+value = { amount = 0.96, unit = "hour" }
+replaces = true
+
+[[claims]]
+models = ["gemini-2.5-flash-lite-tts"]
+field = "price"
+source = "https://cloud.google.com/text-to-speech/pricing"
+quote = "Gemini 2.5 Flash-Lite Preview TTS Not available Input tokens: $0.50 per 1 million text tokens* (sku: 242A-EA16-C1EC) Output tokens: $10.00 per 1 million audio tokens*"
+value = { amount = 0.9, unit = "hour", estimated = true, official = "$10.00 per 1M audio tokens out", note = "At 25 audio tokens per second. Text input is extra." }
+replaces = true
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "numSpeakers"
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+quote = "but not in StreamingRecognize"
+value = { supported = false, note = "No speaker labels while streaming." }
+
+[[claims]]
+models = ["chirp-3-streaming", "chirp-3"]
+field = "translation"
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "turnDetection"
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+quote = "endpointing_sensitivity can be adjusted for time-sensitive applications like"
+value = { field = { path = "streaming_features.endpointing_sensitivity" } }
+
+[[claims]]
+models = ["chirp-3"]
+field = "turnDetection"
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+documented = false
+
+[[claims]]
+models = ["neural2-voices", "standard-voices", "studio-voices", "wavenet-voices"]
+field = "speed"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+quote = "Speaking rate/speed, in the range [0.25, 2.0]."
+value = { field = { path = "audioConfig.speakingRate" } }
+
+[[claims]]
+models = ["chirp-3-hd", "neural2-voices", "standard-voices", "studio-voices", "wavenet-voices"]
+field = "sampleRate"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+quote = "The synthesis sample rate (in hertz) for this audio."
+value = { field = { path = "audioConfig.sampleRateHertz" } }
+
+[[claims]]
+models = ["chirp-3-hd", "neural2-voices", "standard-voices", "studio-voices", "wavenet-voices"]
+field = "instructions"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/SynthesisInput"
+quote = "This system instruction is supported only for controllable/promptable voice models."
+value = { supported = false }
+
+[[claims]]
+models = ["standard-voices", "studio-voices", "wavenet-voices"]
+field = "emotion"
+source = "https://docs.cloud.google.com/text-to-speech/docs/ssml"
+quote = "The following voices can speak in multiple styles"
+value = { supported = false, note = "Only two Neural2 voices have styles." }
+
+[[claims]]
+models = ["chirp-3-hd"]
+field = "emotion"
+source = "https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd"
+quote = "Cloud TTS ignores any elements that aren't on this list."
+value = { supported = false }
+
+[[claims]]
+models = ["chirp-3-hd"]
+field = "timestamps"
+source = "https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd"
+quote = "Cloud TTS ignores any elements that aren't on this list."
+value = { supported = false }
+
+[[claims]]
+models = ["neural2-voices", "standard-voices", "studio-voices", "wavenet-voices"]
+field = "voiceCloning"
+source = "https://docs.cloud.google.com/text-to-speech/docs/voice-types"
+documented = false
+
+[[claims]]
+models = ["chirp-3-hd", "neural2-voices", "standard-voices", "studio-voices", "wavenet-voices"]
+field = "voiceDesign"
+source = "https://docs.cloud.google.com/text-to-speech/docs/voice-types"
+documented = false
+
+[[claims]]
+models = ["chirp-3-hd", "neural2-voices", "standard-voices", "studio-voices", "wavenet-voices"]
+field = "multiSpeaker"
+source = "https://docs.cloud.google.com/text-to-speech/docs/voice-types"
+documented = false
+
+[[claims]]
+models = ["neural2-voices"]
+field = "languageCount"
+source = "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types"
+quote = "en-US-Neural2-F"
+value = { count = 12 }
+
+[[claims]]
+models = ["standard-voices"]
+field = "languageCount"
+source = "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types"
+quote = "en-US-Standard-A"
+value = { count = 51 }
+
+[[claims]]
+models = ["studio-voices"]
+field = "languageCount"
+source = "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types"
+quote = "es-ES-Studio-F"
+value = { count = 4 }
+
+[[claims]]
+models = ["wavenet-voices"]
+field = "languageCount"
+source = "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types"
+quote = "en-US-Wavenet-A"
+value = { count = 38 }
+
+[[claims]]
+models = ["gemini-2.5-flash-lite-tts", "gemini-2.5-flash-tts", "gemini-2.5-pro-tts", "gemini-3.1-flash-tts"]
+field = "speed"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "Enhanced pace and pronunciation control : Controlling delivery speed\nhelps to ensure more accuracy in pronunciation including specific words."
+value = { note = "Set in the prompt." }
+
+[[claims]]
+models = ["gemini-2.5-flash-lite-tts", "gemini-2.5-flash-tts", "gemini-2.5-pro-tts", "gemini-3.1-flash-tts"]
+field = "pronunciation"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "Enhanced pace and pronunciation control : Controlling delivery speed\nhelps to ensure more accuracy in pronunciation including specific words."
+value = { note = "Set in the prompt." }
+
+[[claims]]
+models = ["gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts"]
+field = "speed"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+quote = "Set `\"style\": \"speaking rapidly\"`"
+value = { field = { path = "style" } }
+
+[[claims]]
+models = ["gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts"]
+field = "pronunciation"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts"]
+field = "ssml"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts"]
+field = "voiceDesign"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+quote = "Generate a custom vocal persona from"
+value = { note = "Create the voice first, then use its ID." }
+
+[[claims]]
+models = ["gemini-2.5-flash-tts", "gemini-2.5-flash-lite-tts"]
+field = "voiceCloning"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-flash-tts", "gemini-2.5-flash-lite-tts"]
+field = "voiceDesign"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-live", "gemini-3.8-live-extended-thinking", "gemini-4-live"]
+field = "language"
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+quote = "`language_code` to a BCP-47 locale"
+value = { field = { path = "speechConfig.languageCode" } }
+
+[[claims]]
+models = ["gemini-2.5-flash-native-audio"]
+field = "language"
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+quote = "Legacy Gemini 2.5 native audio models select the\nlanguage automatically and do not support setting `language_code`."
+value = { supported = false }
+
+[[claims]]
+models = ["gemini-3.8-live", "gemini-3.8-live-extended-thinking", "gemini-4-live", "gemini-3.1-flash-live-preview", "gemini-2.5-flash-native-audio"]
+field = "languageCount"
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+quote = "support 70+ languages"
+value = { count = 70, atLeast = true }
+
+[[claims]]
+models = ["gemini-3.8-live", "gemini-3.8-live-extended-thinking", "gemini-4-live", "gemini-3.1-flash-live-preview", "gemini-2.5-flash-native-audio", "gemini-live-1", "gemini-live-duplex-1"]
+field = "translation"
+source = "https://ai.google.dev/gemini-api/docs/live-api.md.txt"
+quote = "Dedicated real-time translation"
+value = { supported = false, note = "Use Gemini 4 Live Translate." }
+
+[[claims]]
+models = ["gemini-3.1-flash-live-preview"]
+field = "released"
+source = "https://ai.google.dev/gemini-api/docs/changelog.md.txt"
+quote = "the latest audio-to-audio (A2A) model designed for real-time dialogue"
+value = "2026-03-26"
+
+[[claims]]
+models = ["gemini-4-live-translate"]
+field = "fullDuplex"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"
+quote = "Translates as the speaker talks without waiting for turns."
+value = {}
+
+[[claims]]
+models = ["gemini-4-live-translate"]
+field = "interruption"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"
+quote = "Translates as the speaker talks without waiting for turns."
+value = { supported = false, note = "Translates continuously, without turns." }
+
+[[claims]]
+models = ["gemini-4-live-translate"]
+field = "turnDetection"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"
+quote = "Translates as the speaker talks without waiting for turns."
+value = { supported = false, note = "Translates continuously, without turns." }
+
+[[claims]]
+models = ["gemini-4-live-translate"]
+field = "sessionResume"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"
+quote = "`sessionResumption` and `contextWindowCompression` are not required."
+value = { supported = false, note = "Not needed; a session lasts up to 60 minutes." }
+
+[[claims]]
+models = ["gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts"]
+field = "language"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+quote = "The TTS models detect the input language automatically."
+value = { supported = false }
+
+[[claims]]
+models = ["chirp-3-hd"]
+field = "voiceCloning"
+source = "https://docs.cloud.google.com/text-to-speech/docs/chirp3-instant-custom-voice"
+quote = "You can no longer request access to Chirp 3: Instant Custom Voice."
+value = { supported = false, note = "Instant Custom Voice is closed to new customers." }
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "interimResults"
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+quote = "interim_results = False ,"
+value = { field = { path = "streamingFeatures.interimResults" } }
+
+[[claims]]
+models = ["chirp-3"]
+field = "interimResults"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "numbersFormat"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+documented = false
+
+[[claims]]
+models = ["neural2-voices", "standard-voices", "studio-voices", "wavenet-voices"]
+field = "stream"
+source = "https://docs.cloud.google.com/text-to-speech/docs/voice-types"
+quote = "Studio Media: Narration Your browser doesn't support the audio element. GA SSML - Neural2 General purpose Your browser doesn't support the audio element. GA SSML - WaveNet General purpose Your browser doesn't support the audio element. GA SSML - Standard Cost efficient Your browser doesn't support the audio element. GA SSML -"
+value = { supported = false }
+
+[[claims]]
+models = ["gemini-2.5-flash-lite-tts", "gemini-2.5-flash-tts", "gemini-2.5-pro-tts", "gemini-3.1-flash-tts"]
+field = "ssml"
+source = "https://docs.cloud.google.com/text-to-speech/docs/ssml"
+quote = "Gemini-TTS None Doesn't support SSML input. Requests that set the input.ssml field return an INVALID_ARGUMENT error."
+value = { supported = false }
+
+[[claims]]
+models = ["neural2-voices", "standard-voices", "wavenet-voices"]
+field = "timestamps"
+source = "https://docs.cloud.google.com/text-to-speech/docs/ssml"
+quote = "The Text-to-Speech API supports the use of timepoints in your created audio data. A timepoint is a timestamp (in seconds, measured from the beginning of the generated audio)"
+value = { note = "With SSML marks." }
+
+[[claims]]
+models = ["studio-voices"]
+field = "timestamps"
+source = "https://docs.cloud.google.com/text-to-speech/docs/ssml"
+quote = "Studio Partial Supports SSML except <mark> , <emphasis> , <lang> , and the pitch attribute of <prosody> ."
+value = { supported = false }
+
+[[claims]]
+models = ["neural2-voices"]
+field = "emotion"
+source = "https://docs.cloud.google.com/text-to-speech/docs/ssml"
+quote = "The following voices can speak in multiple styles: en-US-Neural2-F en-US-Neural2-J Use the <google:style> tag to control what style to use."
+value = { field = { path = "input.ssml" } }
+
+[[claims]]
+models = ["neural2-voices", "standard-voices", "studio-voices", "wavenet-voices"]
+field = "streamInput"
+source = "https://docs.cloud.google.com/text-to-speech/docs/voice-types"
+quote = "Studio Media: Narration Your browser doesn't support the audio element. GA SSML - Neural2 General purpose Your browser doesn't support the audio element. GA SSML - WaveNet General purpose Your browser doesn't support the audio element. GA SSML - Standard Cost efficient Your browser doesn't support the audio element. GA SSML -"
+value = { supported = false }
+
+[[claims]]
+models = ["gemini-2.5-flash-native-audio"]
+field = "released"
+source = "https://ai.google.dev/gemini-api/docs/changelog.md.txt"
+quote = "Released gemini-2.5-flash-native-audio-preview-12-2025, a new native audio model for the Live API."
+value = "2025-12-12"

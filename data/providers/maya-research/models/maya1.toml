@@ -9,3 +9,36 @@ released = "2025-06-25"
 openWeights = true
 weights = "https://huggingface.co/maya-research/maya1"
 synced = ["model", "released", "openWeights", "weights"]
+
+[undocumented]
+voice = "https://huggingface.co/maya-research/maya1"
+languageCount = "https://huggingface.co/maya-research/maya1"
+language = "https://huggingface.co/maya-research/maya1"
+speed = "https://huggingface.co/maya-research/maya1"
+timestamps = "https://huggingface.co/maya-research/maya1"
+outputFormat = "https://huggingface.co/maya-research/maya1"
+seed = "https://huggingface.co/maya-research/maya1"
+pronunciation = "https://huggingface.co/maya-research/maya1"
+multiSpeaker = "https://huggingface.co/maya-research/maya1"
+streamInput = "https://huggingface.co/maya-research/maya1"
+ssml = "https://huggingface.co/maya-research/maya1"
+
+[features.emotion]
+field = { syntax = "<laugh>" }
+source = "https://huggingface.co/maya-research/maya1"
+
+[features.stream]
+source = "https://huggingface.co/maya-research/maya1"
+
+[features.instructions]
+field = { syntax = "<description=\"VOICE DESCRIPTION\"> UTTERANCE TEXT" }
+source = "https://huggingface.co/maya-research/maya1"
+
+[features.sampleRate]
+always = true
+values = ["24000"]
+source = "https://huggingface.co/maya-research/maya1"
+
+[features.voiceDesign]
+field = { syntax = "<description=\"VOICE DESCRIPTION\"> UTTERANCE TEXT" }
+source = "https://huggingface.co/maya-research/maya1"

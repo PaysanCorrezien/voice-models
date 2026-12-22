@@ -25,6 +25,8 @@ next = { from = "2027-01-01", amount = 1.62 }
 timestamps = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-tts.md.txt"
 seed = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-tts.md.txt"
 streamInput = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-tts.md.txt"
+pronunciation = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+ssml = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
 
 [features.voice]
 source = "speech"
@@ -57,4 +59,16 @@ source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-tts.md.t
 
 [features.sampleRate]
 field = { path = "response_format.sample_rate" }
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+
+[features.speed]
+field = { path = "style" }
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+
+[features.voiceDesign]
+note = "Create the voice first, then use its ID."
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+
+[features.language]
+supported = false
 source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"

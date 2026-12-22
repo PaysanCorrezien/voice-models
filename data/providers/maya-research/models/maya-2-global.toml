@@ -8,3 +8,56 @@ source = "artificial-analysis-tts"
 released = "2026-07-17"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+
+[languages]
+count = 11
+source = "https://docs.mayaresearch.ai/reference/languages"
+
+[undocumented]
+speed = "https://docs.mayaresearch.ai/api-reference/tts"
+instructions = "https://docs.mayaresearch.ai/api-reference/tts"
+voiceCloning = "https://docs.mayaresearch.ai/api-reference/tts"
+timestamps = "https://docs.mayaresearch.ai/api-reference/tts"
+seed = "https://docs.mayaresearch.ai/api-reference/tts"
+pronunciation = "https://docs.mayaresearch.ai/api-reference/tts"
+multiSpeaker = "https://docs.mayaresearch.ai/api-reference/tts"
+
+[features.voice]
+values = ["Ananya", "Arjun"]
+field = { path = "voice" }
+source = "https://docs.mayaresearch.ai/api-reference/tts"
+
+[features.language]
+values = ["hi", "bn", "gu", "kn", "ml", "mr", "or", "pa", "ta", "te", "en"]
+field = { path = "language" }
+source = "https://docs.mayaresearch.ai/api-reference/tts"
+
+[features.emotion]
+supported = false
+source = "https://docs.mayaresearch.ai/api-reference/tts"
+
+[features.stream]
+always = true
+source = "https://docs.mayaresearch.ai/api-reference/tts"
+
+[features.outputFormat]
+always = true
+values = ["audio/L16", "pcm_s16le"]
+source = "https://docs.mayaresearch.ai/api-reference/tts"
+
+[features.sampleRate]
+always = true
+values = ["24000"]
+source = "https://docs.mayaresearch.ai/api-reference/tts"
+
+[features.voiceDesign]
+supported = false
+source = "https://docs.mayaresearch.ai/reference/voices"
+
+[features.streamInput]
+supported = false
+source = "https://docs.mayaresearch.ai/reference/models"
+
+[features.ssml]
+supported = false
+source = "https://docs.mayaresearch.ai/api-reference/tts"

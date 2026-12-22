@@ -32,6 +32,7 @@ entityRedactionMode = "https://ai.google.dev/api/live.md.txt"
 useMultiChannel = "https://ai.google.dev/api/live.md.txt"
 confidence = "https://ai.google.dev/api/live.md.txt"
 translation = "https://ai.google.dev/api/live.md.txt"
+numbersFormat = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
 
 [features.languageDetection]
 source = "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md"

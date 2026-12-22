@@ -64,3 +64,15 @@ source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
 [features.language]
 field = { path = "voice.languageCode" }
 source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.speed]
+note = "Set in the prompt."
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.pronunciation]
+note = "Set in the prompt."
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.ssml]
+supported = false
+source = "https://docs.cloud.google.com/text-to-speech/docs/ssml"

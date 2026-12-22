@@ -24,6 +24,8 @@ source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
 [undocumented]
 timestamps = "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash-preview-tts.md.txt"
 seed = "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash-preview-tts.md.txt"
+voiceCloning = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+voiceDesign = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
 
 [features.instructions]
 field = { syntax = "natural-language prompt" }
@@ -56,3 +58,15 @@ source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
 
 [features.multiSpeaker]
 source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.speed]
+note = "Set in the prompt."
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.pronunciation]
+note = "Set in the prompt."
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.ssml]
+supported = false
+source = "https://docs.cloud.google.com/text-to-speech/docs/ssml"

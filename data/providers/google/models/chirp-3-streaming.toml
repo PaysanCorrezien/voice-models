@@ -6,12 +6,12 @@ description = "Google speech to text model."
 checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/google"
 openWeights = false
-synced = ["model", "openWeights", "price"]
+synced = ["model", "openWeights"]
 
 [price]
 amount = 0.96
 unit = "hour"
-source = "https://artificialanalysis.ai/speech-to-text/models/google"
+source = "https://cloud.google.com/speech-to-text/pricing"
 
 [languages]
 count = 83
@@ -26,6 +26,7 @@ entityRedaction = "https://docs.cloud.google.com/speech-to-text/docs/reference/r
 entityRedactionMode = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
 numbersFormat = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
 codeSwitching = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+translation = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
 
 [features.diarize]
 supported = false
@@ -59,4 +60,17 @@ source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
 
 [features.confidence]
 supported = false
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+
+[features.numSpeakers]
+supported = false
+note = "No speaker labels while streaming."
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+
+[features.turnDetection]
+field = { path = "streaming_features.endpointing_sensitivity" }
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+
+[features.interimResults]
+field = { path = "streamingFeatures.interimResults" }
 source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"

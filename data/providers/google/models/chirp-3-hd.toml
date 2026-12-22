@@ -20,6 +20,8 @@ source = "https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd"
 
 [undocumented]
 seed = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/text/synthesize"
+voiceDesign = "https://docs.cloud.google.com/text-to-speech/docs/voice-types"
+multiSpeaker = "https://docs.cloud.google.com/text-to-speech/docs/voice-types"
 
 [features.ssml]
 source = "https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd"
@@ -49,3 +51,24 @@ source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/te
 
 [features.streamInput]
 source = "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types"
+
+[features.sampleRate]
+field = { path = "audioConfig.sampleRateHertz" }
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+
+[features.instructions]
+supported = false
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/SynthesisInput"
+
+[features.emotion]
+supported = false
+source = "https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd"
+
+[features.timestamps]
+supported = false
+source = "https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd"
+
+[features.voiceCloning]
+supported = false
+note = "Instant Custom Voice is closed to new customers."
+source = "https://docs.cloud.google.com/text-to-speech/docs/chirp3-instant-custom-voice"

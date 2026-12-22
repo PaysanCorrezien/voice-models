@@ -16,6 +16,11 @@ unit = "minute"
 source = "https://aistudio.google.com/docs/models/gemini-3.8-live.md"
 estimated = true
 
+[languages]
+count = 70
+atLeast = true
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
 [undocumented]
 sip = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-live.md.txt"
 
@@ -67,3 +72,12 @@ source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
 [features.sessionResume]
 field = { path = "session_resumption" }
 source = "https://ai.google.dev/gemini-api/docs/live-api/session-management.md.txt"
+
+[features.language]
+field = { path = "speechConfig.languageCode" }
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[features.translation]
+supported = false
+note = "Use Gemini 4 Live Translate."
+source = "https://ai.google.dev/gemini-api/docs/live-api.md.txt"

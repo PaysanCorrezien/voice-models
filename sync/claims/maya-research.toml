@@ -1,0 +1,221 @@
+provider = "maya-research"
+
+[[claims]]
+models = ["maya1"]
+field = "voice"
+source = "https://huggingface.co/maya-research/maya1"
+documented = false
+
+[[claims]]
+models = ["maya1"]
+field = "emotion"
+source = "https://huggingface.co/maya-research/maya1"
+quote = "Inline markers let a passage request changes or nonverbal sounds near the relevant spoken content"
+value = { field = { syntax = "<laugh>" } }
+
+[[claims]]
+models = ["maya1"]
+field = "stream"
+source = "https://huggingface.co/maya-research/maya1"
+quote = "decode overlapping four-frame windows and emit waveform chunks."
+value = {}
+
+[[claims]]
+models = ["maya-2-native", "maya-2-global"]
+field = "languageCount"
+source = "https://docs.mayaresearch.ai/reference/languages"
+quote = "Eleven, and both voices speak all of them."
+value = { count = 11 }
+
+[[claims]]
+models = ["maya-2-native", "maya-2-global"]
+field = "voice"
+source = "https://docs.mayaresearch.ai/api-reference/tts"
+quote = "voice\nstring\ndefault: \"Ananya\"\nAnanya or Arjun. Case-sensitive"
+value = { values = ["Ananya", "Arjun"], field = { path = "voice" } }
+
+[[claims]]
+models = ["maya-2-native", "maya-2-global"]
+field = "language"
+source = "https://docs.mayaresearch.ai/api-reference/tts"
+quote = "language\nstring\nOne of the eleven language codes. Auto-detected when omitted — leave it out for code-mixed text."
+value = { values = ["hi", "bn", "gu", "kn", "ml", "mr", "or", "pa", "ta", "te", "en"], field = { path = "language" } }
+
+[[claims]]
+models = ["maya-2-native", "maya-2-global"]
+field = "speed"
+source = "https://docs.mayaresearch.ai/api-reference/tts"
+documented = false
+
+[[claims]]
+models = ["maya-2-native", "maya-2-global"]
+field = "instructions"
+source = "https://docs.mayaresearch.ai/api-reference/tts"
+documented = false
+
+[[claims]]
+models = ["maya-2-native", "maya-2-global"]
+field = "emotion"
+source = "https://docs.mayaresearch.ai/api-reference/tts"
+quote = "Which model answers. Maya 2 Native (default), Maya 2 Native Emotional (supports emotion tags), or Maya 2 Global."
+value = { supported = false }
+
+[[claims]]
+models = ["maya-2-native", "maya-2-global"]
+field = "voiceCloning"
+source = "https://docs.mayaresearch.ai/api-reference/tts"
+documented = false
+
+[[claims]]
+models = ["maya-2-native", "maya-2-global"]
+field = "timestamps"
+source = "https://docs.mayaresearch.ai/api-reference/tts"
+documented = false
+
+[[claims]]
+models = ["maya-2-native", "maya-2-global"]
+field = "stream"
+source = "https://docs.mayaresearch.ai/api-reference/tts"
+quote = "One request, one clip. The audio still streams back as it is generated — you just get one request/response, with no turns and no barge-in."
+value = { always = true }
+
+[[claims]]
+models = ["maya-2-native", "maya-2-global"]
+field = "outputFormat"
+source = "https://docs.mayaresearch.ai/api-reference/tts"
+quote = "content-type\naudio/L16; rate=24000; channels=1\nRaw PCM — 16-bit little-endian, mono, 24000 Hz. No file header."
+value = { always = true, values = ["audio/L16", "pcm_s16le"] }
+
+[[claims]]
+models = ["maya-2-native", "maya-2-global"]
+field = "sampleRate"
+source = "https://docs.mayaresearch.ai/api-reference/tts"
+quote = "content-type\naudio/L16; rate=24000; channels=1\nRaw PCM — 16-bit little-endian, mono, 24000 Hz. No file header."
+value = { always = true, values = ["24000"] }
+
+[[claims]]
+models = ["maya-2-native", "maya-2-global"]
+field = "seed"
+source = "https://docs.mayaresearch.ai/api-reference/tts"
+documented = false
+
+[[claims]]
+models = ["maya-2-native", "maya-2-global"]
+field = "pronunciation"
+source = "https://docs.mayaresearch.ai/api-reference/tts"
+documented = false
+
+[[claims]]
+models = ["maya-2-native", "maya-2-global"]
+field = "voiceDesign"
+source = "https://docs.mayaresearch.ai/reference/voices"
+quote = "Those are the only valid values."
+value = { supported = false }
+
+[[claims]]
+models = ["maya-2-native", "maya-2-global"]
+field = "multiSpeaker"
+source = "https://docs.mayaresearch.ai/api-reference/tts"
+documented = false
+
+[[claims]]
+models = ["maya-2-native"]
+field = "streamInput"
+source = "https://docs.mayaresearch.ai/api-reference/stream"
+quote = "One sentence of a turn. Carries context_id and continue."
+value = { note = "WebSocket only", field = { syntax = "WebSocket text frames sent one sentence at a time" } }
+
+[[claims]]
+models = ["maya-2-global"]
+field = "streamInput"
+source = "https://docs.mayaresearch.ai/reference/models"
+quote = "Not available on the WebSocket at all. Requesting it there is an error rather than a silent fallback"
+value = { supported = false }
+
+[[claims]]
+models = ["maya-2-native", "maya-2-global"]
+field = "ssml"
+source = "https://docs.mayaresearch.ai/api-reference/tts"
+quote = "No SSML, HTML or markdown — tags are read aloud literally."
+value = { supported = false }
+
+[[claims]]
+models = ["maya1"]
+field = "languageCount"
+source = "https://huggingface.co/maya-research/maya1"
+documented = false
+
+[[claims]]
+models = ["maya1"]
+field = "language"
+source = "https://huggingface.co/maya-research/maya1"
+documented = false
+
+[[claims]]
+models = ["maya1"]
+field = "speed"
+source = "https://huggingface.co/maya-research/maya1"
+documented = false
+
+[[claims]]
+models = ["maya1"]
+field = "instructions"
+source = "https://huggingface.co/maya-research/maya1"
+quote = "A voice description alongside the utterance. The description specifies the desired characteristics; the utterance supplies the spoken content."
+value = { field = { syntax = "<description=\"VOICE DESCRIPTION\"> UTTERANCE TEXT" } }
+
+[[claims]]
+models = ["maya1"]
+field = "timestamps"
+source = "https://huggingface.co/maya-research/maya1"
+documented = false
+
+[[claims]]
+models = ["maya1"]
+field = "outputFormat"
+source = "https://huggingface.co/maya-research/maya1"
+documented = false
+
+[[claims]]
+models = ["maya1"]
+field = "sampleRate"
+source = "https://huggingface.co/maya-research/maya1"
+quote = "24 kHz mono audio"
+value = { always = true, values = ["24000"] }
+
+[[claims]]
+models = ["maya1"]
+field = "seed"
+source = "https://huggingface.co/maya-research/maya1"
+documented = false
+
+[[claims]]
+models = ["maya1"]
+field = "pronunciation"
+source = "https://huggingface.co/maya-research/maya1"
+documented = false
+
+[[claims]]
+models = ["maya1"]
+field = "voiceDesign"
+source = "https://huggingface.co/maya-research/maya1"
+quote = "Maya-1 is an open-weight text-to-speech model from Maya Research that combines natural-language voice descriptions with inline expressive controls."
+value = { field = { syntax = "<description=\"VOICE DESCRIPTION\"> UTTERANCE TEXT" } }
+
+[[claims]]
+models = ["maya1"]
+field = "multiSpeaker"
+source = "https://huggingface.co/maya-research/maya1"
+documented = false
+
+[[claims]]
+models = ["maya1"]
+field = "streamInput"
+source = "https://huggingface.co/maya-research/maya1"
+documented = false
+
+[[claims]]
+models = ["maya1"]
+field = "ssml"
+source = "https://huggingface.co/maya-research/maya1"
+documented = false

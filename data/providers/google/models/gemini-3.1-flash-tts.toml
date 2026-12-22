@@ -1,7 +1,8 @@
 name = "Gemini 3.1 Flash TTS"
 type = "tts"
 modes = ["batch"]
-status = "ga"
+status = "preview"
+shutdown = "2027-02-28"
 description = "Google text to speech model."
 checked = "2026-12-22"
 source = "artificial-analysis-tts"
@@ -64,3 +65,15 @@ source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
 [features.language]
 field = { path = "voice.languageCode" }
 source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.speed]
+note = "Set in the prompt."
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.pronunciation]
+note = "Set in the prompt."
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.ssml]
+supported = false
+source = "https://docs.cloud.google.com/text-to-speech/docs/ssml"

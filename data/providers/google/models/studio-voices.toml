@@ -14,8 +14,15 @@ amount = 160
 unit = "million_characters"
 source = "https://cloud.google.com/text-to-speech/pricing"
 
+[languages]
+count = 4
+source = "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types"
+
 [undocumented]
 seed = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/text/synthesize"
+voiceCloning = "https://docs.cloud.google.com/text-to-speech/docs/voice-types"
+voiceDesign = "https://docs.cloud.google.com/text-to-speech/docs/voice-types"
+multiSpeaker = "https://docs.cloud.google.com/text-to-speech/docs/voice-types"
 
 [features.voice]
 field = { path = "voice.name" }
@@ -36,3 +43,32 @@ source = "https://docs.cloud.google.com/text-to-speech/docs/ssml"
 [features.ssml]
 field = { path = "input.ssml" }
 source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/text/synthesize"
+
+[features.speed]
+field = { path = "audioConfig.speakingRate" }
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+
+[features.sampleRate]
+field = { path = "audioConfig.sampleRateHertz" }
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+
+[features.instructions]
+supported = false
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/SynthesisInput"
+
+[features.emotion]
+supported = false
+note = "Only two Neural2 voices have styles."
+source = "https://docs.cloud.google.com/text-to-speech/docs/ssml"
+
+[features.stream]
+supported = false
+source = "https://docs.cloud.google.com/text-to-speech/docs/voice-types"
+
+[features.timestamps]
+supported = false
+source = "https://docs.cloud.google.com/text-to-speech/docs/ssml"
+
+[features.streamInput]
+supported = false
+source = "https://docs.cloud.google.com/text-to-speech/docs/voice-types"

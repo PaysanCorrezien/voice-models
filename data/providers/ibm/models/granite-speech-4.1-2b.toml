@@ -14,3 +14,34 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 6
 codes = ["en", "fr", "de", "es", "pt", "ja"]
 source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+
+[undocumented]
+price = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+language = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+languages = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+diarize = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+numSpeakers = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+diarizationThreshold = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+timestampGranularities = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+noVerbatim = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+tagAudioEvents = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+entityDetection = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+entityRedaction = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+entityRedactionMode = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+useMultiChannel = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+numbersFormat = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+languageDetection = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+codeSwitching = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+confidence = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+interimResults = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+turnDetection = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+
+[features.keyterms]
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+
+[features.prompt]
+field = { path = "messages[].content" }
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+
+[features.translation]
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"

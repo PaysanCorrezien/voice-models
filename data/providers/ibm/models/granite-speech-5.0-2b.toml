@@ -14,3 +14,44 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 6
 codes = ["en", "fr", "de", "es", "pt", "ja"]
 source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+
+[undocumented]
+price = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+languages = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+diarize = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+numSpeakers = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+diarizationThreshold = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+noVerbatim = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+tagAudioEvents = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+entityDetection = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+entityRedaction = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+entityRedactionMode = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+useMultiChannel = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+numbersFormat = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+codeSwitching = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+confidence = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+interimResults = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+turnDetection = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+
+[features.languageDetection]
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+
+[features.language]
+field = { path = "language" }
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+
+[features.keyterms]
+field = { path = "prompt" }
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+
+[features.prompt]
+field = { path = "prompt" }
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+
+[features.timestampGranularities]
+supported = false
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+
+[features.translation]
+field = { path = "target_language" }
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"

@@ -1,0 +1,526 @@
+provider = "ibm"
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "languageDetection"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+quote = "leave it out to detect the language automatically"
+value = {}
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "price"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "price"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "price"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "price"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech", "granite-speech-4.1-2b"]
+field = "language"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "language"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+quote = "curl http://127.0.0.1:8080/v1/audio/transcriptions -F model=granite-speech-5.0-2b -F language=en -F file=@audio.wav -F \"prompt=Concord, tents, Tlalnepantla\" | jq -r .text"
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "language"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+quote = "No language needs to be set:"
+value = { supported = false }
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "languages"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "languages"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "languages"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "languages"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "keyterms"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+quote = "# Add \"Keywords: <kw1>, <kw2> ...\" at the end for keyword biasing"
+value = { field = { syntax = "Keywords: <kw1>, <kw2> ..." } }
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "keyterms"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+quote = "Better keyword list biasing capability for enhanced recognition of names, acronyms and technical jargon"
+value = {}
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "keyterms"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+quote = "Keywords for biasing go in the prompt field:"
+value = { field = { path = "prompt" } }
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "keyterms"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech", "granite-speech-4.1-2b"]
+field = "prompt"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+quote = "user_prompt = \"<|audio|>transcribe the speech with proper punctuation and capitalization.\""
+value = { field = { path = "messages[].content" } }
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "prompt"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+quote = "It exposes an OpenAI-style transcription endpoint. Keywords for biasing go in the prompt field:"
+value = { field = { path = "prompt" } }
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "prompt"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "diarize"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "diarize"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "diarize"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "diarize"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "numSpeakers"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "numSpeakers"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "numSpeakers"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "numSpeakers"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "timestampGranularities"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "timestampGranularities"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "timestampGranularities"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+quote = "Decoding is greedy, and audio.cpp does not return timestamps for this model."
+value = { supported = false }
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "timestampGranularities"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+quote = "audio.cpp runs the model as the granite5asr family on Metal, CUDA, Vulkan or CPU, with no Python at runtime, and also returns word timestamps."
+value = { always = true, values = ["word"] }
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "noVerbatim"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "noVerbatim"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "noVerbatim"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "noVerbatim"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "entityDetection"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "entityDetection"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "entityDetection"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "entityDetection"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "entityRedaction"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "entityRedaction"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "entityRedaction"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "entityRedaction"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "useMultiChannel"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "useMultiChannel"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "useMultiChannel"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "useMultiChannel"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "numbersFormat"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "numbersFormat"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "numbersFormat"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "numbersFormat"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech", "granite-speech-4.1-2b"]
+field = "languageDetection"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "languageDetection"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+quote = "No language needs to be set:"
+value = { always = true }
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "codeSwitching"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "codeSwitching"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "codeSwitching"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "codeSwitching"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "confidence"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "confidence"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "confidence"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "confidence"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+quote = "Each word carries start and end sample offsets, accurate to the model's 80 ms frame rate, and a confidence score."
+value = { always = true }
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "translation"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+quote = "The model is well-suited for English, French, German, Spanish, Portuguese and Japanese speech-to-text and speech translations to and from English for the same languages, plus English-to-Italian and English-to-Mandarin."
+value = {}
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "translation"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+quote = "The model is well-suited for English, French, German, Spanish, Portuguese and Japanese speech-to-text and speech translations to and from English for the same languages, plus English-to-Italian and English-to-Mandarin."
+value = {}
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "translation"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+quote = "target_language (en, fr, de, es, pt, ja, it, zh; setting it switches from ASR to translation)"
+value = { field = { path = "target_language" } }
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "translation"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "interimResults"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "interimResults"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "interimResults"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "interimResults"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "turnDetection"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "turnDetection"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "turnDetection"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "turnDetection"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
