@@ -7,6 +7,7 @@ checked = "2026-12-22"
 source = "live"
 openWeights = false
 synced = ["openWeights"]
+released = "2026-07-28"
 
 [price]
 amount = 0.017
@@ -21,6 +22,9 @@ entityRedactionMode = "https://developers.openai.com/api/docs/guides/realtime-tr
 useMultiChannel = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
 numbersFormat = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
 codeSwitching = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
+numSpeakers = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
+diarizationThreshold = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
+noVerbatim = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
 
 [features.languages]
 source = "realtime"

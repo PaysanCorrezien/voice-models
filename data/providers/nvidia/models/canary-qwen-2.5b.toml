@@ -33,6 +33,7 @@ interimResults = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README
 turnDetection = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
 timestampGranularities = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
 translation = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
+price = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
 
 [features.languageDetection]
 supported = false

@@ -27,6 +27,7 @@ turnDetection = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b
 timestampGranularities = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
 translation = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
 languageCount = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+price = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
 
 [features.languageDetection]
 supported = false

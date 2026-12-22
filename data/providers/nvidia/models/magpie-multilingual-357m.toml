@@ -24,6 +24,7 @@ voiceDesign = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/ma
 multiSpeaker = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
 streamInput = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
 ssml = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+price = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
 
 [features.voice]
 field = { path = "speaker_index" }

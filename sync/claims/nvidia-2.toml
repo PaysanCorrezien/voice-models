@@ -1,0 +1,61 @@
+provider = "nvidia"
+
+[[claims]]
+models = ["canary-1b-flash"]
+field = "price"
+source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "price"
+source = "https://huggingface.co/nvidia/canary-1b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "price"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
+field = "price"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "price"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "price"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "price"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "price"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "price"
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["personaplex"]
+field = "price"
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+documented = false

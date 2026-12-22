@@ -7,6 +7,7 @@ checked = "2026-12-22"
 source = "https://artificialanalysis.ai/speech-to-text/models/openai-gpt-realtime-whisper"
 openWeights = false
 synced = ["model", "openWeights"]
+released = "2026-05-07"
 
 [price]
 amount = 0.017

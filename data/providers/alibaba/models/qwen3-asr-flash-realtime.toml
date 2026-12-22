@@ -13,9 +13,24 @@ amount = 0.324
 unit = "hour"
 source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
 
+[languages]
+count = 26
+source = "https://www.alibabacloud.com/help/en/model-studio/asr-model.md"
+
 [undocumented]
 diarizationThreshold = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speech-recognition.md"
 codeSwitching = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speech-recognition.md"
+languages = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+confidence = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-server-events.md"
+diarize = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-server-events.md"
+numSpeakers = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-server-events.md"
+noVerbatim = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-server-events.md"
+entityRedaction = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-server-events.md"
+entityRedactionMode = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-server-events.md"
+tagAudioEvents = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+entityDetection = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+numbersFormat = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+translation = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
 
 [features.timestampGranularities]
 supported = false
@@ -24,3 +39,27 @@ source = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speec
 [features.turnDetection]
 field = { path = "session.turn_detection" }
 source = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speech-recognition.md"
+
+[features.language]
+field = { path = "input_audio_transcription.language" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+
+[features.prompt]
+field = { path = "input_audio_transcription.corpus.text" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+
+[features.keyterms]
+field = { path = "input_audio_transcription.corpus.text" }
+note = "Terms go in the context text."
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+
+[features.interimResults]
+always = true
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-server-events.md"
+
+[features.useMultiChannel]
+supported = false
+source = "https://www.alibabacloud.com/help/en/model-studio/real-time-speech-recognition-user-guide.md"
+
+[features.languageDetection]
+source = "https://www.alibabacloud.com/help/en/model-studio/real-time-speech-recognition-user-guide.md"

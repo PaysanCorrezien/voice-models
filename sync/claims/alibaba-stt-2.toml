@@ -1,0 +1,277 @@
+provider = "alibaba"
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "languages"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+quote = "The language of the audio to recognize."
+value = { field = { path = "payload.parameters.language_hints" } }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "language"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+quote = "The language of the audio to recognize."
+value = { field = { path = "payload.parameters.language_hints" }, note = "Pass one code." }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "numbersFormat"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-asr-flash-message.md"
+quote = "text normalization"
+value = { always = true }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "confidence"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-server-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "languages"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+quote = "Specify language codes to improve recognition accuracy. Only the first four codes take effect."
+value = { field = { path = "parameters.language_hints" } }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "language"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+quote = "Specify language codes to improve recognition accuracy. Only the first four codes take effect."
+value = { field = { path = "parameters.language_hints" }, note = "Pass one code." }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "confidence"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "turnDetection"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "interimResults"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+quote = "Submit an audio file as a public URL or a Base64 data URI"
+value = { supported = false, note = "Can stream the transcript of a finished recording." }
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "language"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+quote = "Language of the audio. See the supported languages table below."
+value = { field = { path = "input_audio_transcription.language" } }
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "prompt"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+quote = "Context text for contextual biasing"
+value = { field = { path = "input_audio_transcription.corpus.text" } }
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "keyterms"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+quote = "background text, entity vocabularies, or reference material that improves recognition accuracy"
+value = { field = { path = "input_audio_transcription.corpus.text" }, note = "Terms go in the context text." }
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "interimResults"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-server-events.md"
+quote = "To get the complete sentence preview, concatenate"
+value = { always = true }
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "languages"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "confidence"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-server-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "diarize"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-server-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "numSpeakers"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-server-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "noVerbatim"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-server-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "entityRedaction"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-server-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "entityRedactionMode"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-server-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "languageCount"
+source = "https://www.alibabacloud.com/help/en/model-studio/asr-model.md"
+quote = "qwen-audio-3.1-asr-flash-message: Chinese (Mandarin, Cantonese, Wu, Hokkien, Hakka, Gan, Xiang, Jin; plus regional accents including Central Plains, Southwestern, Ji-Lu, Jianghuai, Lan-Yin, Jiao-Liao, Northeastern, Beijing, and Hong Kong/Taiwan—covering Henan, Shaanxi, Hubei, Sichuan, Chongqing, Yunnan, Guizhou, Guangdong, Guangxi, Hebei, Tianjin, Shandong, Anhui, Nanjing, Jiangsu, Hangzhou, Gansu, and Ningxia accents), English, Japanese, Korean, Vietnamese, Thai, Indonesian, Malay, Filipino, Hindi, Arabic, French, German, Spanish, Portuguese, Russian, Italian, Dutch, Swedish, Danish, Finnish, Norwegian, Greek, Polish, Czech, Hungarian, Romanian, Bulgarian, Croatian, Slovak"
+value = { count = 30 }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "languageCount"
+source = "https://www.alibabacloud.com/help/en/model-studio/asr-model.md"
+quote = "qwen-audio-3.1-asr-flash: Chinese (Mandarin, Cantonese, Wu, Hokkien, Hakka, Gan, Xiang, Jin; plus regional accents including Central Plains, Southwestern, Ji-Lu, Jianghuai, Lan-Yin, Jiao-Liao, Northeastern, Beijing, and Hong Kong/Taiwan—covering Henan, Shaanxi, Hubei, Sichuan, Chongqing, Yunnan, Guizhou, Guangdong, Guangxi, Hebei, Tianjin, Shandong, Anhui, Nanjing, Jiangsu, Hangzhou, Gansu, and Ningxia accents), English, Japanese, Korean, Vietnamese, Thai, Indonesian, Malay, Filipino, Hindi, Arabic, French, German, Spanish, Portuguese, Russian, Italian, Dutch, Swedish, Danish, Finnish, Norwegian, Greek, Polish, Czech, Hungarian, Romanian, Bulgarian, Croatian, Slovak, Turkish, Persian, Marathi, Malayalam, Nepali, Kyrgyz, Azerbaijani, Georgian, Armenian, Slovenian, Albanian, Estonian, Latvian, Lithuanian, Catalan, Basque, Galician, Odia, Divehi, Assamese, Northern Kurdish, Tigre, Western Frisian, Bashkir, Belarusian, Tatar, Interlingua, Meadow Mari, Toki Pona"
+value = { count = 59 }
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "languageCount"
+source = "https://www.alibabacloud.com/help/en/model-studio/asr-model.md"
+quote = "qwen3-asr-flash-realtime, qwen3-asr-flash-filetrans, qwen3-asr-flash: Chinese (Mandarin, Sichuanese, Hokkien, Wu, Cantonese), English, Japanese, German, Korean, Russian, French, Portuguese, Arabic, Italian, Spanish, Hindi, Indonesian, Thai, Turkish, Ukrainian, Vietnamese, Czech, Danish, Filipino, Finnish, Icelandic, Malay, Norwegian, Polish, Swedish."
+value = { count = 26 }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "prompt"
+source = "https://www.alibabacloud.com/help/en/model-studio/improve-asr-accuracy.md"
+quote = "This example uses `qwen-audio-3.1-asr-flash-streaming`, which can also be replaced with `qwen-audio-3.1-asr-flash-message`. Pass context through `input.context` when starting the task."
+value = { field = { path = "input.context" } }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "prompt"
+source = "https://www.alibabacloud.com/help/en/model-studio/improve-asr-accuracy.md"
+quote = "This example uses `qwen-audio-3.1-asr-flash`. Place context messages in order in `input.messages`, followed by the current audio message containing `input_audio`."
+value = { field = { path = "input.messages" } }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "diarize"
+source = "https://www.alibabacloud.com/help/en/model-studio/asr-model.md"
+quote = "qwen-audio-3.1-asr-flash and qwen-audio-3.1-asr-flash-filetrans support this feature."
+value = { supported = false }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "timestampGranularities"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speech-recognition.md"
+quote = "Use utterance-level and word-level timestamps from final results rather than an interim end time that is not yet confirmed. Timestamps are in milliseconds."
+value = { values = ["segment", "word"], always = true }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "timestampGranularities"
+source = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+quote = "After the task succeeds, download the result file. Read `transcripts[].text` for each channel’s full transcript, or `transcripts[].sentences` and its `words` for subtitles and audio navigation."
+value = { values = ["segment", "word"], always = true }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message", "qwen-audio-3.1-asr-flash"]
+field = "entityRedaction"
+source = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+quote = "Use sensitive-word filtering to mask or remove specified words in transcripts. Qwen-Audio-ASR-Filetrans, Fun-ASR, and Paraformer support `special_word_filter` to configure replacement lists, removal lists, and the built-in word list."
+value = { supported = false }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "useMultiChannel"
+source = "https://www.alibabacloud.com/help/en/model-studio/real-time-speech-recognition-user-guide.md"
+quote = "Real-time audio must be mono."
+value = { supported = false }
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "useMultiChannel"
+source = "https://www.alibabacloud.com/help/en/model-studio/real-time-speech-recognition-user-guide.md"
+quote = "Real-time audio must be mono."
+value = { supported = false }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message", "qwen-audio-3.1-asr-flash", "qwen3-asr-flash-realtime"]
+field = "tagAudioEvents"
+source = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message", "qwen-audio-3.1-asr-flash", "qwen3-asr-flash-realtime"]
+field = "entityDetection"
+source = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash", "qwen3-asr-flash-realtime"]
+field = "numbersFormat"
+source = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message", "qwen-audio-3.1-asr-flash", "qwen3-asr-flash-realtime"]
+field = "translation"
+source = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message", "qwen-audio-3.1-asr-flash"]
+field = "diarizationThreshold"
+source = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message", "qwen-audio-3.1-asr-flash"]
+field = "codeSwitching"
+source = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "languageDetection"
+source = "https://www.alibabacloud.com/help/en/model-studio/real-time-speech-recognition-user-guide.md"
+quote = "Automatically detect the language and recognize multiple languages and Chinese dialects. For the supported range, see [Speech recognition overview](/help/en/model-studio/asr-model#asr_all02)."
+value = {}
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "languageDetection"
+source = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+quote = "Automatically detect languages and recognize multiple languages and Chinese dialects. For coverage, see [Speech recognition overview](/help/en/model-studio/asr-model#asr_all02)."
+value = {}
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "languageDetection"
+source = "https://www.alibabacloud.com/help/en/model-studio/real-time-speech-recognition-user-guide.md"
+quote = "Automatically detect the language and recognize multiple languages and Chinese dialects. For the supported range, see [Speech recognition overview](/help/en/model-studio/asr-model#asr_all02)."
+value = {}
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "numSpeakers"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speech-recognition.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "numSpeakers"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-api-reference"
+documented = false

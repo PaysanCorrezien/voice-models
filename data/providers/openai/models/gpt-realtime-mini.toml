@@ -8,6 +8,7 @@ checked = "2026-12-22"
 source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
+released = "2025-10-06"
 
 [price]
 amount = 10
@@ -62,3 +63,7 @@ source = "https://developers.openai.com/api/docs/guides/realtime-conversations"
 [features.voice]
 field = { path = "audio.output.voice" }
 source = "https://developers.openai.com/api/docs/guides/realtime-webrtc.md"
+
+[features.voiceCloning]
+note = "Approved customers only."
+source = "https://developers.openai.com/api/docs/guides/custom-voices.md"

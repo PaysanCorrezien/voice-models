@@ -1,0 +1,392 @@
+provider = "openmoss"
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "languageCount"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+quote = "transcription and diarization across 50+ languages"
+value = { count = 50, atLeast = true }
+replaces = true
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "released"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+quote = "2026-07-09: Released MOSS-Transcribe-Diarize 0.9B."
+value = "2026-07-09"
+replaces = true
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "price"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-preview-2b"]
+field = "price"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts"]
+field = "price"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts"]
+field = "voice"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts"]
+field = "outputFormat"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts"]
+field = "sampleRate"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "language"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "languages"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "numSpeakers"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "noVerbatim"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "entityDetection"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "entityRedaction"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "useMultiChannel"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "numbersFormat"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "languageDetection"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "codeSwitching"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "confidence"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "translation"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "interimResults"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "turnDetection"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "keyterms"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+quote = "To add hotwords, append a short hint to the default prompt:"
+value = {}
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "prompt"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+quote = "Supports custom transcription instructions, hotwords, and acoustic event annotations."
+value = {}
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "diarize"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+quote = "It jointly performs speech transcription and speaker diarization, producing time-aligned text with consistent speaker labels."
+value = { always = true }
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "timestampGranularities"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+quote = "start_time and end_time are timestamps in seconds."
+value = { always = true, values = ["segment"] }
+
+[[claims]]
+models = ["moss-transcribe-diarize"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+quote = "It can also emit acoustic event annotations, giving downstream systems a richer view of what happened, who spoke, and when."
+value = {}
+
+[[claims]]
+models = ["moss-transcribe-preview-2b"]
+field = "language"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-preview-2b"]
+field = "languages"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-preview-2b"]
+field = "numSpeakers"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-preview-2b"]
+field = "diarizationThreshold"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-preview-2b"]
+field = "noVerbatim"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-preview-2b"]
+field = "entityDetection"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-preview-2b"]
+field = "entityRedaction"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-preview-2b"]
+field = "entityRedactionMode"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-preview-2b"]
+field = "useMultiChannel"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-preview-2b"]
+field = "numbersFormat"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-preview-2b"]
+field = "languageDetection"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-preview-2b"]
+field = "codeSwitching"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-preview-2b"]
+field = "confidence"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-preview-2b"]
+field = "translation"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-preview-2b"]
+field = "interimResults"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-preview-2b"]
+field = "turnDetection"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-preview-2b"]
+field = "keyterms"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-preview-2b"]
+field = "prompt"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-preview-2b"]
+field = "diarize"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-preview-2b"]
+field = "timestampGranularities"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-transcribe-preview-2b"]
+field = "tagAudioEvents"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts"]
+field = "language"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts"]
+field = "instructions"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts"]
+field = "emotion"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts"]
+field = "timestamps"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts"]
+field = "seed"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts"]
+field = "stream"
+source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS/main/README.md"
+quote = "provide OpenAI-compatible serving with streaming and voice cloning support."
+value = { note = "Streaming is available through the SGLang-Omni or vLLM-Omni serving backend." }
+
+[[claims]]
+models = ["moss-tts"]
+field = "voiceDesign"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts"]
+field = "multiSpeaker"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts"]
+field = "streamInput"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts"]
+field = "ssml"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moss-tts"]
+field = "voiceCloning"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+quote = "reference audio for voice cloning."
+value = { field = { path = "reference" } }
+
+[[claims]]
+models = ["moss-tts"]
+field = "speed"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+quote = "control pacing, rhythm, pauses, and speaking rate at token resolution for precise alignment and expressive delivery."
+value = { field = { path = "tokens" }, note = "The tokens field controls expected audio duration, rather than a speed multiplier." }
+
+[[claims]]
+models = ["moss-tts"]
+field = "pronunciation"
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+quote = "Can mix raw text with Pinyin or IPA for pronunciation control."
+value = { field = { syntax = "Put Pinyin or IPA pronunciation forms in the text." } }

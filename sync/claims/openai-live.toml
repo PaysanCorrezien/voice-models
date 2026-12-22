@@ -1,0 +1,201 @@
+provider = "openai"
+
+[[claims]]
+models = ["gpt-live-1.2"]
+field = "released"
+source = "https://developers.openai.com/api/docs/changelog.md"
+quote = "accepts live video input during a voice conversation"
+value = "2026-12-18"
+
+[[claims]]
+models = ["gpt-live-1.1"]
+field = "released"
+source = "https://developers.openai.com/api/docs/changelog.md"
+quote = "improves pronunciation, accent consistency, and transcription in multilingual voice conversations"
+value = "2026-11-19"
+
+[[claims]]
+models = ["gpt-live-1"]
+field = "released"
+source = "https://developers.openai.com/api/docs/changelog.md"
+quote = "is now generally available in the API. Build full-duplex voice conversations"
+value = "2026-09-10"
+
+[[claims]]
+models = ["gpt-transcribe", "gpt-live-transcribe"]
+field = "released"
+source = "https://developers.openai.com/api/docs/changelog.md"
+quote = "for accurate file transcription and final transcripts of committed Realtime turns"
+value = "2026-07-28"
+
+[[claims]]
+models = ["gpt-realtime-2.1", "gpt-realtime-2.1-mini"]
+field = "released"
+source = "https://developers.openai.com/api/docs/changelog.md"
+quote = "an updated realtime reasoning model with improved alphanumeric recognition"
+value = "2026-07-06"
+
+[[claims]]
+models = ["gpt-realtime-2", "gpt-realtime-whisper"]
+field = "released"
+source = "https://developers.openai.com/api/docs/changelog.md"
+quote = "a new realtime voice model with configurable reasoning for speech-to-speech agents"
+value = "2026-05-07"
+
+[[claims]]
+models = ["gpt-realtime-1.5"]
+field = "released"
+source = "https://developers.openai.com/api/docs/changelog.md"
+quote = "to the Realtime API"
+value = "2026-02-23"
+
+[[claims]]
+models = ["gpt-realtime-mini"]
+field = "released"
+source = "https://developers.openai.com/api/docs/changelog.md"
+quote = "for more cost-efficient speech to speech performance"
+value = "2025-10-06"
+
+[[claims]]
+models = ["gpt-realtime"]
+field = "released"
+source = "https://developers.openai.com/api/docs/changelog.md"
+quote = "The OpenAI Realtime API is now generally available"
+value = "2025-08-28"
+
+[[claims]]
+models = ["gpt-4o-mini-tts", "gpt-4o-transcribe", "gpt-4o-mini-transcribe"]
+field = "released"
+source = "https://developers.openai.com/api/docs/changelog.md"
+quote = "models to the Audio API"
+value = "2025-03-20"
+
+[[claims]]
+models = ["gpt-live-1"]
+field = "reasoning"
+source = "https://developers.openai.com/api/docs/changelog.md"
+quote = "while a backend model or agent handles reasoning and tools"
+value = { supported = false, note = "Reasoning runs in a separate backend model." }
+
+[[claims]]
+models = ["gpt-live-1.1", "gpt-live-1.2"]
+field = "reasoning"
+source = "https://developers.openai.com/api/reference/resources/live/methods/create"
+quote = "How much reasoning effort the delegated Responses model should use."
+value = { supported = false, note = "Reasoning runs in a separate backend model." }
+
+[[claims]]
+models = ["gpt-live-1", "gpt-live-1.2", "gpt-realtime-2.1-mini", "gpt-realtime-2", "gpt-realtime-1.5", "gpt-realtime", "gpt-realtime-mini"]
+field = "voiceCloning"
+source = "https://developers.openai.com/api/docs/guides/custom-voices.md"
+quote = "Provide a consent recording and a short reference sample. These voices can be used with GPT-Live, the"
+value = { note = "Approved customers only." }
+
+[[claims]]
+models = ["gpt-transcribe"]
+field = "interimResults"
+source = "https://developers.openai.com/api/docs/changelog.md"
+quote = "for accurate file transcription and final transcripts of committed Realtime turns"
+value = { supported = false, note = "Can stream the transcript of a finished recording." }
+
+[[claims]]
+models = ["gpt-live-transcribe"]
+field = "numSpeakers"
+source = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-transcribe"]
+field = "diarizationThreshold"
+source = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-transcribe"]
+field = "noVerbatim"
+source = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-1.1", "gpt-live-1.2"]
+field = "interruption"
+source = "https://developers.openai.com/api/docs/guides/live"
+quote = "Backend work can continue when the caller interrupts the assistant; your application decides whether to finish or cancel it."
+value = { note = "The Live conversation can be interrupted while backend work continues." }
+
+[[claims]]
+models = ["gpt-live-1.1", "gpt-live-1.2", "gpt-live-1"]
+field = "turnDetection"
+source = "https://developers.openai.com/api/docs/guides/live-conversations"
+quote = "Set session.speech_eagerness at startup to control how readily GPT-Live starts a reply during a pause."
+value = { field = { path = "speech_eagerness" } }
+
+[[claims]]
+models = ["gpt-live-1.1", "gpt-live-1.2", "gpt-live-1"]
+field = "instructions"
+source = "https://developers.openai.com/api/docs/guides/live-conversations"
+quote = "Set instructions for conversation behavior, up to 16,384 tokens."
+value = { field = { path = "instructions" } }
+
+[[claims]]
+models = ["gpt-live-1.1", "gpt-live-1.2", "gpt-live-1"]
+field = "voice"
+source = "https://developers.openai.com/api/docs/guides/live-conversations"
+quote = "Set audio.output.voice to a supported voice or authorized custom voice. The default is marin."
+value = { field = { path = "audio.output.voice" } }
+
+[[claims]]
+models = ["gpt-live-1.1"]
+field = "voiceCloning"
+source = "https://developers.openai.com/api/docs/guides/custom-voices"
+quote = "gpt-live-1.1 supports custom voices with English accents."
+value = { field = { path = "audio.output.voice" }, note = "Create the custom voice from a recording; access is restricted to eligible customers." }
+
+[[claims]]
+models = ["gpt-live-1.1", "gpt-live-1.2", "gpt-live-1"]
+field = "language"
+source = "https://developers.openai.com/api/docs/guides/live-prompting"
+quote = "Speak [language] unless the user asks to switch."
+value = { field = { path = "instructions" }, note = "Language is specified in the conversation instructions." }
+
+[[claims]]
+models = ["gpt-live-1.1", "gpt-live-1.2", "gpt-live-1"]
+field = "inputTranscript"
+source = "https://developers.openai.com/api/docs/guides/live-conversations"
+quote = "Listen for session.input_transcript.delta for user speech and session.output_transcript.delta for assistant speech."
+value = {}
+
+[[claims]]
+models = ["gpt-live-1.1", "gpt-live-1.2", "gpt-live-1"]
+field = "outputTranscript"
+source = "https://developers.openai.com/api/docs/guides/live-conversations"
+quote = "Listen for session.input_transcript.delta for user speech and session.output_transcript.delta for assistant speech."
+value = {}
+
+[[claims]]
+models = ["gpt-live-1.1"]
+field = "imageInput"
+source = "https://developers.openai.com/api/docs/models/gpt-live-1.1.md"
+quote = "Input modalities: audio, text"
+value = { supported = false }
+
+[[claims]]
+models = ["gpt-live-1.1", "gpt-live-1.2", "gpt-live-1"]
+field = "translation"
+source = "https://developers.openai.com/api/docs/guides/live-prompting"
+quote = "Translate user speech into [language]."
+value = { field = { path = "instructions" }, note = "Prompt-based translation in a Live conversation." }
+
+[[claims]]
+models = ["gpt-live-1.1", "gpt-live-1.2", "gpt-live-1"]
+field = "sessionResume"
+source = "https://developers.openai.com/api/docs/guides/live-conversations"
+quote = "If the earlier session has a completed stored recording, your application can fork it on a new connection and continue from the saved conversation."
+value = { field = { path = "store" }, note = "Enable storage on the source session and fork the completed recording to continue on a new connection." }
+
+[[claims]]
+models = ["gpt-live-1"]
+field = "sip"
+source = "https://developers.openai.com/api/docs/guides/realtime-sip.md"
+quote = "Connect incoming and outgoing phone calls to GPT-Live through a SIP trunk."
+value = {}

@@ -33,6 +33,7 @@ codeSwitching = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/REA
 interimResults = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
 turnDetection = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
 translation = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
+price = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"
 
 [features.timestampGranularities]
 source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2/raw/main/README.md"

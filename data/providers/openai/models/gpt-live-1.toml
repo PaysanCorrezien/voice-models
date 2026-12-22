@@ -8,6 +8,7 @@ source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
 shutdown = "2027-06-01"
+released = "2026-09-10"
 
 [price]
 amount = 0.05
@@ -32,3 +33,48 @@ source = "https://developers.openai.com/api/docs/models/gpt-live-1.md"
 
 [features.webrtc]
 source = "https://developers.openai.com/api/docs/models/gpt-live-1.md"
+
+[features.reasoning]
+supported = false
+note = "Reasoning runs in a separate backend model."
+source = "https://developers.openai.com/api/docs/changelog.md"
+
+[features.voiceCloning]
+note = "Approved customers only."
+source = "https://developers.openai.com/api/docs/guides/custom-voices.md"
+
+[features.turnDetection]
+field = { path = "speech_eagerness" }
+source = "https://developers.openai.com/api/docs/guides/live-conversations"
+
+[features.instructions]
+field = { path = "instructions" }
+source = "https://developers.openai.com/api/docs/guides/live-conversations"
+
+[features.voice]
+field = { path = "audio.output.voice" }
+source = "https://developers.openai.com/api/docs/guides/live-conversations"
+
+[features.language]
+field = { path = "instructions" }
+note = "Language is specified in the conversation instructions."
+source = "https://developers.openai.com/api/docs/guides/live-prompting"
+
+[features.inputTranscript]
+source = "https://developers.openai.com/api/docs/guides/live-conversations"
+
+[features.outputTranscript]
+source = "https://developers.openai.com/api/docs/guides/live-conversations"
+
+[features.translation]
+field = { path = "instructions" }
+note = "Prompt-based translation in a Live conversation."
+source = "https://developers.openai.com/api/docs/guides/live-prompting"
+
+[features.sessionResume]
+field = { path = "store" }
+note = "Enable storage on the source session and fork the completed recording to continue on a new connection."
+source = "https://developers.openai.com/api/docs/guides/live-conversations"
+
+[features.sip]
+source = "https://developers.openai.com/api/docs/guides/realtime-sip.md"

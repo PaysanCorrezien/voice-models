@@ -15,6 +15,19 @@ unit = "million_tokens"
 note = "Singapore International table; input and output token prices, respectively."
 source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
 
+[languages]
+count = 30
+source = "https://www.alibabacloud.com/help/en/model-studio/asr-model.md"
+
+[undocumented]
+confidence = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-server-events.md"
+tagAudioEvents = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+entityDetection = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+translation = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+diarizationThreshold = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+codeSwitching = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+numSpeakers = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speech-recognition.md"
+
 [features.interimResults]
 source = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speech-recognition"
 note = "Off by default."
@@ -28,4 +41,41 @@ source = "https://www.alibabacloud.com/help/en/model-studio/improve-asr-accuracy
 
 [features.turnDetection]
 field = { path = "max_sentence_silence" }
+source = "https://www.alibabacloud.com/help/en/model-studio/real-time-speech-recognition-user-guide.md"
+
+[features.languages]
+field = { path = "payload.parameters.language_hints" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+
+[features.language]
+field = { path = "payload.parameters.language_hints" }
+note = "Pass one code."
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+
+[features.numbersFormat]
+always = true
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-asr-flash-message.md"
+
+[features.prompt]
+field = { path = "input.context" }
+source = "https://www.alibabacloud.com/help/en/model-studio/improve-asr-accuracy.md"
+
+[features.diarize]
+supported = false
+source = "https://www.alibabacloud.com/help/en/model-studio/asr-model.md"
+
+[features.timestampGranularities]
+values = ["segment", "word"]
+always = true
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speech-recognition.md"
+
+[features.entityRedaction]
+supported = false
+source = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+
+[features.useMultiChannel]
+supported = false
+source = "https://www.alibabacloud.com/help/en/model-studio/real-time-speech-recognition-user-guide.md"
+
+[features.languageDetection]
 source = "https://www.alibabacloud.com/help/en/model-studio/real-time-speech-recognition-user-guide.md"

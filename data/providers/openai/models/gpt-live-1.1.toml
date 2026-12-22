@@ -5,6 +5,7 @@ type = "s2s"
 name = "GPT-Live-1.1"
 description = "OpenAI full-duplex voice model."
 source = "https://developers.openai.com/api/docs/models/gpt-live-1.1.md"
+released = "2026-11-19"
 
 [price]
 amount = 0.05
@@ -24,3 +25,54 @@ source = "https://developers.openai.com/api/docs/models/gpt-live-1.1.md"
 
 [features.sip]
 source = "https://developers.openai.com/api/docs/guides/realtime-sip.md"
+
+[features.reasoning]
+supported = false
+note = "Reasoning runs in a separate backend model."
+source = "https://developers.openai.com/api/reference/resources/live/methods/create"
+
+[features.interruption]
+note = "The Live conversation can be interrupted while backend work continues."
+source = "https://developers.openai.com/api/docs/guides/live"
+
+[features.turnDetection]
+field = { path = "speech_eagerness" }
+source = "https://developers.openai.com/api/docs/guides/live-conversations"
+
+[features.instructions]
+field = { path = "instructions" }
+source = "https://developers.openai.com/api/docs/guides/live-conversations"
+
+[features.voice]
+field = { path = "audio.output.voice" }
+source = "https://developers.openai.com/api/docs/guides/live-conversations"
+
+[features.voiceCloning]
+field = { path = "audio.output.voice" }
+note = "Create the custom voice from a recording; access is restricted to eligible customers."
+source = "https://developers.openai.com/api/docs/guides/custom-voices"
+
+[features.language]
+field = { path = "instructions" }
+note = "Language is specified in the conversation instructions."
+source = "https://developers.openai.com/api/docs/guides/live-prompting"
+
+[features.inputTranscript]
+source = "https://developers.openai.com/api/docs/guides/live-conversations"
+
+[features.outputTranscript]
+source = "https://developers.openai.com/api/docs/guides/live-conversations"
+
+[features.imageInput]
+supported = false
+source = "https://developers.openai.com/api/docs/models/gpt-live-1.1.md"
+
+[features.translation]
+field = { path = "instructions" }
+note = "Prompt-based translation in a Live conversation."
+source = "https://developers.openai.com/api/docs/guides/live-prompting"
+
+[features.sessionResume]
+field = { path = "store" }
+note = "Enable storage on the source session and fork the completed recording to continue on a new connection."
+source = "https://developers.openai.com/api/docs/guides/live-conversations"

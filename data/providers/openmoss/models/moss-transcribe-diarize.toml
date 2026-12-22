@@ -5,12 +5,49 @@ status = "ga"
 description = "Open weights speech to text model from MOSS AI."
 checked = "2026-12-22"
 source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
-released = "2026-05-19"
+released = "2026-07-09"
 openWeights = true
 weights = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
-synced = ["model", "released", "openWeights", "weights", "languages"]
+synced = ["model", "openWeights", "weights"]
 
 [languages]
-count = 2
-codes = ["en", "zh"]
-source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
+count = 50
+atLeast = true
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+
+[undocumented]
+price = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+language = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+languages = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+numSpeakers = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+diarizationThreshold = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+noVerbatim = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+entityDetection = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+entityRedaction = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+entityRedactionMode = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+useMultiChannel = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+numbersFormat = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+languageDetection = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+codeSwitching = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+confidence = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+translation = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+interimResults = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+turnDetection = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+
+[features.keyterms]
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+
+[features.prompt]
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+
+[features.diarize]
+always = true
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+
+[features.timestampGranularities]
+always = true
+values = ["segment"]
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+
+[features.tagAudioEvents]
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"

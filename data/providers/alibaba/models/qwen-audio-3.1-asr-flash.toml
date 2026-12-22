@@ -14,6 +14,21 @@ unit = "million_tokens"
 note = "Singapore International table; input and output token prices, respectively."
 source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
 
+[languages]
+count = 59
+source = "https://www.alibabacloud.com/help/en/model-studio/asr-model.md"
+
+[undocumented]
+confidence = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+turnDetection = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+tagAudioEvents = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+entityDetection = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+numbersFormat = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+translation = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+diarizationThreshold = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+codeSwitching = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+numSpeakers = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-api-reference"
+
 [features.noVerbatim]
 source = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
 
@@ -23,3 +38,33 @@ source = "https://www.alibabacloud.com/help/en/model-studio/asr-model.md"
 [features.keyterms]
 field = { path = "parameters.vocabulary" }
 source = "https://www.alibabacloud.com/help/en/model-studio/improve-asr-accuracy.md"
+
+[features.languages]
+field = { path = "parameters.language_hints" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+
+[features.language]
+field = { path = "parameters.language_hints" }
+note = "Pass one code."
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+
+[features.interimResults]
+supported = false
+note = "Can stream the transcript of a finished recording."
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+
+[features.prompt]
+field = { path = "input.messages" }
+source = "https://www.alibabacloud.com/help/en/model-studio/improve-asr-accuracy.md"
+
+[features.timestampGranularities]
+values = ["segment", "word"]
+always = true
+source = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+
+[features.entityRedaction]
+supported = false
+source = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+
+[features.languageDetection]
+source = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"

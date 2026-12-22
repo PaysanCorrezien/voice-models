@@ -25,6 +25,7 @@ translation = "https://huggingface.co/nvidia/personaplex-7b-v1"
 webrtc = "https://huggingface.co/nvidia/personaplex-7b-v1"
 sip = "https://huggingface.co/nvidia/personaplex-7b-v1"
 sessionResume = "https://huggingface.co/nvidia/personaplex-7b-v1"
+price = "https://huggingface.co/nvidia/personaplex-7b-v1"
 
 [features.fullDuplex]
 source = "https://huggingface.co/nvidia/personaplex-7b-v1"

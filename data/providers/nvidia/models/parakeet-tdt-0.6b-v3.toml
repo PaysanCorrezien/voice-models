@@ -8,7 +8,7 @@ source = "https://openrouter.ai/nvidia/parakeet-tdt-0.6b-v3"
 released = "2025-08-14"
 openWeights = true
 weights = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
-synced = ["model", "openWeights", "weights", "languages", "price"]
+synced = ["model", "openWeights", "weights", "languages"]
 
 [languages]
 count = 25
@@ -37,6 +37,7 @@ codeSwitching = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/REA
 interimResults = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
 turnDetection = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
 translation = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
+price = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
 
 [features.timestampGranularities]
 source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3/raw/main/README.md"
