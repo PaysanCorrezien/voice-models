@@ -1,0 +1,26 @@
+provider = "alibaba"
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "fullDuplex"
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-realtime-websocket-access.md"
+quote = "the server cancels the current response"
+value = { supported = false, note = "Turn-based with barge-in." }
+
+[[claims]]
+models = ["qwen3.5-omni-flash-realtime", "qwen3.5-omni-plus-realtime"]
+field = "fullDuplex"
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "translation"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3.5-omni-flash-realtime", "qwen3.5-omni-plus-realtime", "qwen3.8-omni-flash-realtime"]
+field = "translation"
+source = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+documented = false

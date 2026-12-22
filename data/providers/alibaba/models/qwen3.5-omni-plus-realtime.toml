@@ -25,6 +25,8 @@ sip = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
 sessionResume = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
 reasoning = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
 language = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+fullDuplex = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
+translation = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
 
 [features.voice]
 source = "https://www.alibabacloud.com/help/en/model-studio/realtime"
