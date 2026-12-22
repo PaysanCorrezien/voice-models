@@ -32,6 +32,11 @@ source = "live-guide"
 limits = { terms = 1000 }
 field = { path = "setup.inputAudioTranscription.customVocabulary" }
 
+[features.noVerbatim]
+source = "live-guide"
+note = "Also obeys spoken editing commands. Each result replaces the whole transcript so far."
+field = { path = "setup.inputAudioTranscription.mode", whenTrue = "SMART" }
+
 [features.diarize]
 supported = false
 source = "live"
