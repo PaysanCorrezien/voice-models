@@ -9,3 +9,45 @@ released = "2023-10-31"
 openWeights = true
 weights = "https://huggingface.co/coqui/XTTS-v2"
 synced = ["model", "released", "openWeights", "weights"]
+
+[languages]
+count = 17
+source = "https://huggingface.co/coqui/XTTS-v2"
+
+[undocumented]
+multiSpeaker = "https://raw.githubusercontent.com/coqui-ai/TTS/dev/docs/source/models/xtts.md"
+price = "https://huggingface.co/coqui/XTTS-v2"
+speed = "https://huggingface.co/coqui/XTTS-v2"
+instructions = "https://huggingface.co/coqui/XTTS-v2"
+timestamps = "https://huggingface.co/coqui/XTTS-v2"
+outputFormat = "https://huggingface.co/coqui/XTTS-v2"
+seed = "https://huggingface.co/coqui/XTTS-v2"
+pronunciation = "https://huggingface.co/coqui/XTTS-v2"
+voiceDesign = "https://huggingface.co/coqui/XTTS-v2"
+streamInput = "https://huggingface.co/coqui/XTTS-v2"
+ssml = "https://huggingface.co/coqui/XTTS-v2"
+
+[features.stream]
+source = "https://raw.githubusercontent.com/coqui-ai/TTS/dev/docs/source/models/xtts.md"
+
+[features.emotion]
+note = "Copied from the reference clip."
+source = "https://huggingface.co/coqui/XTTS-v2/raw/main/README.md"
+
+[features.voice]
+field = { path = "speaker" }
+note = "Built-in speakers, or a reference clip in speaker_wav."
+source = "https://raw.githubusercontent.com/coqui-ai/TTS/dev/docs/source/models/xtts.md"
+
+[features.sampleRate]
+values = ["24000"]
+always = true
+source = "https://raw.githubusercontent.com/coqui-ai/TTS/dev/docs/source/models/xtts.md"
+
+[features.language]
+field = { path = "language" }
+source = "https://huggingface.co/coqui/XTTS-v2"
+
+[features.voiceCloning]
+field = { path = "speaker_wav" }
+source = "https://huggingface.co/coqui/XTTS-v2"

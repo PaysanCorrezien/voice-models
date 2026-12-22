@@ -1,0 +1,112 @@
+provider = "neuphonic"
+
+[[claims]]
+models = ["neutts-air"]
+field = "sampleRate"
+source = "https://huggingface.co/neuphonic/neutts-air"
+quote = "sf.write( \"test.wav\" , wav, 24000 )"
+value = { values = ["24000"], always = true }
+
+[[claims]]
+models = ["neutts-air"]
+field = "price"
+source = "https://huggingface.co/neuphonic/neutts-air"
+documented = false
+
+[[claims]]
+models = ["neutts-air"]
+field = "languageCount"
+source = "https://huggingface.co/neuphonic/neutts-air"
+documented = false
+
+[[claims]]
+models = ["neutts-air"]
+field = "voice"
+source = "https://huggingface.co/neuphonic/neutts-air"
+quote = "A reference audio sample ( .wav file)"
+value = { field = { path = "ref_codes" } }
+
+[[claims]]
+models = ["neutts-air"]
+field = "language"
+source = "https://huggingface.co/neuphonic/neutts-air"
+documented = false
+
+[[claims]]
+models = ["neutts-air"]
+field = "speed"
+source = "https://huggingface.co/neuphonic/neutts-air"
+documented = false
+
+[[claims]]
+models = ["neutts-air"]
+field = "instructions"
+source = "https://huggingface.co/neuphonic/neutts-air"
+documented = false
+
+[[claims]]
+models = ["neutts-air"]
+field = "emotion"
+source = "https://huggingface.co/neuphonic/neutts-air"
+documented = false
+
+[[claims]]
+models = ["neutts-air"]
+field = "voiceCloning"
+source = "https://huggingface.co/neuphonic/neutts-air"
+quote = "instant voice cloning"
+value = { field = { path = "ref_codes" } }
+
+[[claims]]
+models = ["neutts-air"]
+field = "timestamps"
+source = "https://huggingface.co/neuphonic/neutts-air"
+documented = false
+
+[[claims]]
+models = ["neutts-air"]
+field = "stream"
+source = "https://huggingface.co/neuphonic/neutts-air"
+documented = false
+
+[[claims]]
+models = ["neutts-air"]
+field = "outputFormat"
+source = "https://huggingface.co/neuphonic/neutts-air"
+documented = false
+
+[[claims]]
+models = ["neutts-air"]
+field = "seed"
+source = "https://huggingface.co/neuphonic/neutts-air"
+documented = false
+
+[[claims]]
+models = ["neutts-air"]
+field = "pronunciation"
+source = "https://huggingface.co/neuphonic/neutts-air"
+documented = false
+
+[[claims]]
+models = ["neutts-air"]
+field = "voiceDesign"
+source = "https://huggingface.co/neuphonic/neutts-air"
+documented = false
+
+[[claims]]
+models = ["neutts-air"]
+field = "multiSpeaker"
+source = "https://huggingface.co/neuphonic/neutts-air"
+documented = false
+
+[[claims]]
+models = ["neutts-air"]
+field = "streamInput"
+source = "https://huggingface.co/neuphonic/neutts-air"
+documented = false
+
+[[claims]]
+models = ["neutts-air"]
+field = "ssml"
+source = "https://huggingface.co/neuphonic/neutts-air"
+documented = false

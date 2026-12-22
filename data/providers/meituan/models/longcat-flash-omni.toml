@@ -9,3 +9,25 @@ released = "2025-10-23"
 openWeights = true
 weights = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
 synced = ["model", "released", "openWeights", "weights"]
+
+[undocumented]
+tools = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni/raw/main/README.md"
+reasoning = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni/raw/main/README.md"
+instructions = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni/raw/main/README.md"
+price = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+languageCount = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+fullDuplex = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+interruption = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+turnDetection = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+voice = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+voiceCloning = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+language = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+inputTranscript = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+outputTranscript = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+translation = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+webrtc = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+sip = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+sessionResume = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+
+[features.imageInput]
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni/raw/main/README.md"

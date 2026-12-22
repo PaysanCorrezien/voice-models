@@ -9,3 +9,41 @@ released = "2024-10-07"
 openWeights = true
 weights = "https://huggingface.co/SWivid/F5-TTS"
 synced = ["model", "released", "openWeights", "weights"]
+
+[undocumented]
+price = "https://huggingface.co/SWivid/F5-TTS"
+languageCount = "https://huggingface.co/SWivid/F5-TTS"
+language = "https://huggingface.co/SWivid/F5-TTS"
+instructions = "https://huggingface.co/SWivid/F5-TTS"
+emotion = "https://huggingface.co/SWivid/F5-TTS"
+timestamps = "https://huggingface.co/SWivid/F5-TTS"
+outputFormat = "https://huggingface.co/SWivid/F5-TTS"
+sampleRate = "https://huggingface.co/SWivid/F5-TTS"
+pronunciation = "https://huggingface.co/SWivid/F5-TTS"
+voiceDesign = "https://huggingface.co/SWivid/F5-TTS"
+streamInput = "https://huggingface.co/SWivid/F5-TTS"
+ssml = "https://huggingface.co/SWivid/F5-TTS"
+
+[features.speed]
+field = { path = "speed" }
+source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/src/f5_tts/infer/infer_cli.py"
+
+[features.stream]
+note = "Through the bundled socket server."
+source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/src/f5_tts/infer/README.md"
+
+[features.seed]
+field = { path = "seed" }
+source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/src/f5_tts/infer/README.md"
+
+[features.multiSpeaker]
+field = { syntax = "[town] before the text that voice reads" }
+source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/src/f5_tts/infer/README.md"
+
+[features.voice]
+field = { path = "ref_audio" }
+source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/README.md"
+
+[features.voiceCloning]
+field = { path = "ref_audio" }
+source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/README.md"

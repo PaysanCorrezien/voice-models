@@ -1,0 +1,112 @@
+provider = "cofe-ai"
+
+[[claims]]
+models = ["flm-audio"]
+field = "voice"
+source = "https://huggingface.co/CofeAI/FLM-Audio/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["flm-audio"]
+field = "price"
+source = "https://github.com/cofe-ai/flm-audio"
+documented = false
+
+[[claims]]
+models = ["flm-audio"]
+field = "languageCount"
+source = "https://github.com/cofe-ai/flm-audio"
+quote = "Language(s): Chinese; English;"
+value = { count = 2 }
+
+[[claims]]
+models = ["flm-audio"]
+field = "fullDuplex"
+source = "https://github.com/cofe-ai/flm-audio"
+quote = "It simultaneously listens, speaks, and composes internal monologue, delivering low‑latency, duplex conversational responses in both English and Chinese."
+value = { always = true }
+
+[[claims]]
+models = ["flm-audio"]
+field = "interruption"
+source = "https://github.com/cofe-ai/flm-audio"
+quote = "FLM‑Audio is robust to noise and user interruptions, prioritizing responsiveness and naturalness."
+value = { always = true }
+
+[[claims]]
+models = ["flm-audio"]
+field = "turnDetection"
+source = "https://github.com/cofe-ai/flm-audio"
+documented = false
+
+[[claims]]
+models = ["flm-audio"]
+field = "tools"
+source = "https://github.com/cofe-ai/flm-audio"
+documented = false
+
+[[claims]]
+models = ["flm-audio"]
+field = "instructions"
+source = "https://github.com/cofe-ai/flm-audio"
+documented = false
+
+[[claims]]
+models = ["flm-audio"]
+field = "voiceCloning"
+source = "https://github.com/cofe-ai/flm-audio"
+documented = false
+
+[[claims]]
+models = ["flm-audio"]
+field = "language"
+source = "https://github.com/cofe-ai/flm-audio"
+documented = false
+
+[[claims]]
+models = ["flm-audio"]
+field = "inputTranscript"
+source = "https://github.com/cofe-ai/flm-audio"
+documented = false
+
+[[claims]]
+models = ["flm-audio"]
+field = "outputTranscript"
+source = "https://github.com/cofe-ai/flm-audio"
+documented = false
+
+[[claims]]
+models = ["flm-audio"]
+field = "imageInput"
+source = "https://github.com/cofe-ai/flm-audio"
+documented = false
+
+[[claims]]
+models = ["flm-audio"]
+field = "reasoning"
+source = "https://github.com/cofe-ai/flm-audio"
+documented = false
+
+[[claims]]
+models = ["flm-audio"]
+field = "translation"
+source = "https://github.com/cofe-ai/flm-audio"
+documented = false
+
+[[claims]]
+models = ["flm-audio"]
+field = "webrtc"
+source = "https://github.com/cofe-ai/flm-audio"
+documented = false
+
+[[claims]]
+models = ["flm-audio"]
+field = "sip"
+source = "https://github.com/cofe-ai/flm-audio"
+documented = false
+
+[[claims]]
+models = ["flm-audio"]
+field = "sessionResume"
+source = "https://github.com/cofe-ai/flm-audio"
+documented = false

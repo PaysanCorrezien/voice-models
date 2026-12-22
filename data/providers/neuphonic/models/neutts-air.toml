@@ -9,3 +9,33 @@ released = "2025-09-15"
 openWeights = true
 weights = "https://huggingface.co/neuphonic/neutts-air"
 synced = ["model", "released", "openWeights", "weights"]
+
+[undocumented]
+price = "https://huggingface.co/neuphonic/neutts-air"
+languageCount = "https://huggingface.co/neuphonic/neutts-air"
+language = "https://huggingface.co/neuphonic/neutts-air"
+speed = "https://huggingface.co/neuphonic/neutts-air"
+instructions = "https://huggingface.co/neuphonic/neutts-air"
+emotion = "https://huggingface.co/neuphonic/neutts-air"
+timestamps = "https://huggingface.co/neuphonic/neutts-air"
+stream = "https://huggingface.co/neuphonic/neutts-air"
+outputFormat = "https://huggingface.co/neuphonic/neutts-air"
+seed = "https://huggingface.co/neuphonic/neutts-air"
+pronunciation = "https://huggingface.co/neuphonic/neutts-air"
+voiceDesign = "https://huggingface.co/neuphonic/neutts-air"
+multiSpeaker = "https://huggingface.co/neuphonic/neutts-air"
+streamInput = "https://huggingface.co/neuphonic/neutts-air"
+ssml = "https://huggingface.co/neuphonic/neutts-air"
+
+[features.sampleRate]
+values = ["24000"]
+always = true
+source = "https://huggingface.co/neuphonic/neutts-air"
+
+[features.voice]
+field = { path = "ref_codes" }
+source = "https://huggingface.co/neuphonic/neutts-air"
+
+[features.voiceCloning]
+field = { path = "ref_codes" }
+source = "https://huggingface.co/neuphonic/neutts-air"

@@ -1,0 +1,110 @@
+provider = "meituan"
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "tools"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "reasoning"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "instructions"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "imageInput"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni/raw/main/README.md"
+quote = "real-time audio–visual interaction"
+value = {}
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "price"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+documented = false
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "languageCount"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+documented = false
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "fullDuplex"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+documented = false
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "interruption"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+documented = false
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "turnDetection"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+documented = false
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "voice"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+documented = false
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "voiceCloning"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+documented = false
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "language"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+documented = false
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "inputTranscript"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+documented = false
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "outputTranscript"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+documented = false
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "translation"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+documented = false
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "webrtc"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+documented = false
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "sip"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+documented = false
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "sessionResume"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+documented = false

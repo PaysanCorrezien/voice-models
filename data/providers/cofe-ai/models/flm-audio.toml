@@ -7,3 +7,32 @@ checked = "2026-12-22"
 source = "artificial-analysis-s2s"
 openWeights = true
 synced = ["model", "openWeights"]
+
+[languages]
+count = 2
+source = "https://github.com/cofe-ai/flm-audio"
+
+[undocumented]
+voice = "https://huggingface.co/CofeAI/FLM-Audio/raw/main/README.md"
+price = "https://github.com/cofe-ai/flm-audio"
+turnDetection = "https://github.com/cofe-ai/flm-audio"
+tools = "https://github.com/cofe-ai/flm-audio"
+instructions = "https://github.com/cofe-ai/flm-audio"
+voiceCloning = "https://github.com/cofe-ai/flm-audio"
+language = "https://github.com/cofe-ai/flm-audio"
+inputTranscript = "https://github.com/cofe-ai/flm-audio"
+outputTranscript = "https://github.com/cofe-ai/flm-audio"
+imageInput = "https://github.com/cofe-ai/flm-audio"
+reasoning = "https://github.com/cofe-ai/flm-audio"
+translation = "https://github.com/cofe-ai/flm-audio"
+webrtc = "https://github.com/cofe-ai/flm-audio"
+sip = "https://github.com/cofe-ai/flm-audio"
+sessionResume = "https://github.com/cofe-ai/flm-audio"
+
+[features.fullDuplex]
+always = true
+source = "https://github.com/cofe-ai/flm-audio"
+
+[features.interruption]
+always = true
+source = "https://github.com/cofe-ai/flm-audio"

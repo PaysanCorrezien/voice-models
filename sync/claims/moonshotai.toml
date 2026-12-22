@@ -1,0 +1,113 @@
+provider = "moonshotai"
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "price"
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+documented = false
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "fullDuplex"
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+documented = false
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "interruption"
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+documented = false
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "turnDetection"
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+documented = false
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "tools"
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+documented = false
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "instructions"
+source = "https://raw.githubusercontent.com/MoonshotAI/Kimi-Audio/master/README.md"
+quote = "# You can provide context or instructions as text"
+value = { field = { path = "messages[].content" }, note = "Supply the instruction in a text message." }
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "voice"
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+documented = false
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "voiceCloning"
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+documented = false
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "language"
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+documented = false
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "inputTranscript"
+source = "https://raw.githubusercontent.com/MoonshotAI/Kimi-Audio/master/README.md"
+quote = "This example demonstrates basic usage for generating text from audio (ASR) and generating both text and speech in a conversational turn."
+value = { field = { path = "output_type" }, note = "As a separate transcription task." }
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "outputTranscript"
+source = "https://raw.githubusercontent.com/MoonshotAI/Kimi-Audio/master/README.md"
+quote = "wav_output, text_output = model.generate(messages_conversation, **sampling_params, output_type=\"both\")"
+value = { field = { path = "output_type" }, note = "Use output_type=both for transcript alongside generated speech." }
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "imageInput"
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+documented = false
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "reasoning"
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+documented = false
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "translation"
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+documented = false
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "webrtc"
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+documented = false
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "sip"
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+documented = false
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "sessionResume"
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+documented = false
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "released"
+source = "https://raw.githubusercontent.com/MoonshotAI/Kimi-Audio/master/README.md"
+quote = "April 25, 2025: 👋 We release the inference code and model weights of [Kimi-Audio-7B-Instruct]"
+value = "2025-04-25"

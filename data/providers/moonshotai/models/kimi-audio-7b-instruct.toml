@@ -8,9 +8,40 @@ source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
 released = "2025-04-25"
 openWeights = true
 weights = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
-synced = ["model", "released", "openWeights", "weights", "languages"]
+synced = ["model", "openWeights", "weights", "languages"]
 
 [languages]
 count = 2
 codes = ["en", "zh"]
 source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+
+[undocumented]
+price = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+fullDuplex = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+interruption = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+turnDetection = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+tools = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+voice = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+voiceCloning = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+language = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+imageInput = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+reasoning = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+translation = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+webrtc = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+sip = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+sessionResume = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+
+[features.instructions]
+field = { path = "messages[].content" }
+note = "Supply the instruction in a text message."
+source = "https://raw.githubusercontent.com/MoonshotAI/Kimi-Audio/master/README.md"
+
+[features.inputTranscript]
+field = { path = "output_type" }
+note = "As a separate transcription task."
+source = "https://raw.githubusercontent.com/MoonshotAI/Kimi-Audio/master/README.md"
+
+[features.outputTranscript]
+field = { path = "output_type" }
+note = "Use output_type=both for transcript alongside generated speech."
+source = "https://raw.githubusercontent.com/MoonshotAI/Kimi-Audio/master/README.md"

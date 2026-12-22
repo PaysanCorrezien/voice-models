@@ -1,0 +1,115 @@
+provider = "swivid"
+
+[[claims]]
+models = ["f5-tts"]
+field = "speed"
+source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/src/f5_tts/infer/infer_cli.py"
+quote = "The speed of the generated audio"
+value = { field = { path = "speed" } }
+
+[[claims]]
+models = ["f5-tts"]
+field = "stream"
+source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/src/f5_tts/infer/README.md"
+quote = "Real-time voice output with chunk stream"
+value = { note = "Through the bundled socket server." }
+
+[[claims]]
+models = ["f5-tts"]
+field = "seed"
+source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/src/f5_tts/infer/README.md"
+quote = "seed=None"
+value = { field = { path = "seed" } }
+
+[[claims]]
+models = ["f5-tts"]
+field = "multiSpeaker"
+source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/src/f5_tts/infer/README.md"
+quote = "whenever you want to change voice"
+value = { field = { syntax = "[town] before the text that voice reads" } }
+
+[[claims]]
+models = ["f5-tts"]
+field = "price"
+source = "https://huggingface.co/SWivid/F5-TTS"
+documented = false
+
+[[claims]]
+models = ["f5-tts"]
+field = "languageCount"
+source = "https://huggingface.co/SWivid/F5-TTS"
+documented = false
+
+[[claims]]
+models = ["f5-tts"]
+field = "voice"
+source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/README.md"
+quote = "--ref_audio \"provide_prompt_wav_path_here.wav\""
+value = { field = { path = "ref_audio" } }
+
+[[claims]]
+models = ["f5-tts"]
+field = "language"
+source = "https://huggingface.co/SWivid/F5-TTS"
+documented = false
+
+[[claims]]
+models = ["f5-tts"]
+field = "instructions"
+source = "https://huggingface.co/SWivid/F5-TTS"
+documented = false
+
+[[claims]]
+models = ["f5-tts"]
+field = "emotion"
+source = "https://huggingface.co/SWivid/F5-TTS"
+documented = false
+
+[[claims]]
+models = ["f5-tts"]
+field = "voiceCloning"
+source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/README.md"
+quote = "--ref_audio \"provide_prompt_wav_path_here.wav\""
+value = { field = { path = "ref_audio" } }
+
+[[claims]]
+models = ["f5-tts"]
+field = "timestamps"
+source = "https://huggingface.co/SWivid/F5-TTS"
+documented = false
+
+[[claims]]
+models = ["f5-tts"]
+field = "outputFormat"
+source = "https://huggingface.co/SWivid/F5-TTS"
+documented = false
+
+[[claims]]
+models = ["f5-tts"]
+field = "sampleRate"
+source = "https://huggingface.co/SWivid/F5-TTS"
+documented = false
+
+[[claims]]
+models = ["f5-tts"]
+field = "pronunciation"
+source = "https://huggingface.co/SWivid/F5-TTS"
+documented = false
+
+[[claims]]
+models = ["f5-tts"]
+field = "voiceDesign"
+source = "https://huggingface.co/SWivid/F5-TTS"
+documented = false
+
+[[claims]]
+models = ["f5-tts"]
+field = "streamInput"
+source = "https://huggingface.co/SWivid/F5-TTS"
+documented = false
+
+[[claims]]
+models = ["f5-tts"]
+field = "ssml"
+source = "https://huggingface.co/SWivid/F5-TTS"
+documented = false
