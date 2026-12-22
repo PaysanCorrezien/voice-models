@@ -17,6 +17,20 @@ source = "https://artificialanalysis.ai/speech-to-text/models/azure"
 count = 65
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 
+[undocumented]
+numSpeakers = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+diarizationThreshold = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+tagAudioEvents = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+entityDetection = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+useMultiChannel = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+numbersFormat = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+prompt = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+translation = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+interimResults = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+turnDetection = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+entityRedaction = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+entityRedactionMode = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+
 [features.diarize]
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 field = { path = "definition.diarization.enabled" }
@@ -41,4 +55,8 @@ values = ["word"]
 
 [features.noVerbatim]
 field = { path = "enhancedMode.modelOptions.transcribeStyle", whenTrue = "clean" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+
+[features.languages]
+supported = false
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"

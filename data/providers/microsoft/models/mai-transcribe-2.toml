@@ -18,6 +18,17 @@ source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
 count = 60
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 
+[undocumented]
+numSpeakers = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+diarizationThreshold = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+tagAudioEvents = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+entityDetection = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+numbersFormat = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+interimResults = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+turnDetection = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+entityRedaction = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+entityRedactionMode = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+
 [features.diarize]
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 field = { path = "definition.diarization.enabled" }
@@ -55,3 +66,7 @@ source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm
 [features.prompt]
 supported = false
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+
+[features.languages]
+supported = false
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"

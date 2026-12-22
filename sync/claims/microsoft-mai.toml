@@ -1,0 +1,80 @@
+provider = "microsoft"
+
+[[claims]]
+models = ["mai-transcribe-2", "mai-transcribe-2.5"]
+field = "languages"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+quote = "Only one language can be provided here."
+value = { supported = false }
+
+[[claims]]
+models = ["mai-transcribe-2", "mai-transcribe-2.5"]
+field = "numSpeakers"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-2", "mai-transcribe-2.5"]
+field = "diarizationThreshold"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-2", "mai-transcribe-2.5"]
+field = "tagAudioEvents"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-2", "mai-transcribe-2.5"]
+field = "entityDetection"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-2.5"]
+field = "useMultiChannel"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-2", "mai-transcribe-2.5"]
+field = "numbersFormat"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-2.5"]
+field = "prompt"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-2.5"]
+field = "translation"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-2", "mai-transcribe-2.5"]
+field = "interimResults"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-2", "mai-transcribe-2.5"]
+field = "turnDetection"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-2", "mai-transcribe-2.5"]
+field = "entityRedaction"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-2", "mai-transcribe-2.5"]
+field = "entityRedactionMode"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
