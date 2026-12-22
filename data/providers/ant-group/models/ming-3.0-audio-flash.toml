@@ -14,3 +14,41 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 2
 codes = ["en", "zh"]
 source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+
+[undocumented]
+language = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+price = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+fullDuplex = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+interruption = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+turnDetection = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+imageInput = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+translation = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+webrtc = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+sip = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+sessionResume = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+
+[features.inputTranscript]
+note = "As a separate transcription task."
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+
+[features.voice]
+field = { path = "audio.voice" }
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+
+[features.tools]
+note = "Function schemas are passed through the chat template; this is a local open-weights model."
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+
+[features.instructions]
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+
+[features.voiceCloning]
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+
+[features.outputTranscript]
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+
+[features.reasoning]
+field = { path = "enable_thinking" }
+note = "The model card chat template exposes enable_thinking to turn detailed thinking on or off."
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"

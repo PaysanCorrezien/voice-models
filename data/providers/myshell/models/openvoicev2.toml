@@ -8,9 +8,33 @@ source = "https://huggingface.co/myshell-ai/OpenVoiceV2"
 released = "2024-04-23"
 openWeights = true
 weights = "https://huggingface.co/myshell-ai/OpenVoiceV2"
-synced = ["model", "released", "openWeights", "weights", "languages"]
+synced = ["model", "released", "openWeights", "weights"]
 
 [languages]
-count = 2
-codes = ["en", "zh"]
+count = 6
+codes = ["en", "es", "fr", "zh", "ja", "ko"]
+source = "https://huggingface.co/myshell-ai/OpenVoiceV2"
+
+[undocumented]
+voice = "https://huggingface.co/myshell-ai/OpenVoiceV2"
+language = "https://huggingface.co/myshell-ai/OpenVoiceV2"
+price = "https://huggingface.co/myshell-ai/OpenVoiceV2"
+speed = "https://huggingface.co/myshell-ai/OpenVoiceV2"
+instructions = "https://huggingface.co/myshell-ai/OpenVoiceV2"
+timestamps = "https://huggingface.co/myshell-ai/OpenVoiceV2"
+stream = "https://huggingface.co/myshell-ai/OpenVoiceV2"
+outputFormat = "https://huggingface.co/myshell-ai/OpenVoiceV2"
+sampleRate = "https://huggingface.co/myshell-ai/OpenVoiceV2"
+seed = "https://huggingface.co/myshell-ai/OpenVoiceV2"
+pronunciation = "https://huggingface.co/myshell-ai/OpenVoiceV2"
+voiceDesign = "https://huggingface.co/myshell-ai/OpenVoiceV2"
+multiSpeaker = "https://huggingface.co/myshell-ai/OpenVoiceV2"
+streamInput = "https://huggingface.co/myshell-ai/OpenVoiceV2"
+ssml = "https://huggingface.co/myshell-ai/OpenVoiceV2"
+
+[features.emotion]
+note = "Set as a voice style."
+source = "https://huggingface.co/myshell-ai/OpenVoiceV2"
+
+[features.voiceCloning]
 source = "https://huggingface.co/myshell-ai/OpenVoiceV2"

@@ -1,0 +1,110 @@
+provider = "ant-group"
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "language"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "inputTranscript"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+quote = "The server exposes OpenAI-compatible /v1/audio/transcriptions"
+value = { note = "As a separate transcription task." }
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "voice"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+quote = "The client sends this selection as Chat Completions audio.voice"
+value = { field = { path = "audio.voice" } }
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "price"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "fullDuplex"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "interruption"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "turnDetection"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "tools"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+quote = "You may call one or more functions to assist with the user query."
+value = { note = "Function schemas are passed through the chat template; this is a local open-weights model." }
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "instructions"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+quote = "It accepts audio together with text instructions and supports speech recognition, spoken question answering, audio understanding, audio reasoning, and optional synthesized-speech responses."
+value = {}
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "voiceCloning"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+quote = "See the SGLang-Omni cookbook for client examples, including voice cloning with ref_audio and ref_text ."
+value = {}
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "outputTranscript"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+quote = "Text, or text with optional synthesized speech"
+value = {}
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "imageInput"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "reasoning"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+quote = "Supports: audio/text content, enable_thinking, preserved thinking, tool calling"
+value = { field = { path = "enable_thinking" }, note = "The model card chat template exposes enable_thinking to turn detailed thinking on or off." }
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "translation"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "webrtc"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "sip"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "sessionResume"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+documented = false

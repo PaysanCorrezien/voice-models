@@ -14,3 +14,27 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 1
 codes = ["en"]
 source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+
+[undocumented]
+language = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+inputTranscript = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+tools = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+price = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+fullDuplex = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+interruption = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+turnDetection = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+voice = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+voiceCloning = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+imageInput = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+reasoning = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+translation = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+webrtc = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+sip = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+sessionResume = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+
+[features.instructions]
+note = "Conversation behavior is set with a system prompt."
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+
+[features.outputTranscript]
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"

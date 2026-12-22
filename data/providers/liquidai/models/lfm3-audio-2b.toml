@@ -14,3 +14,45 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 18
 codes = ["en", "ar", "da", "de", "el", "fi", "fr", "he", "it", "ja", "ko", "nl", "pl", "pt", "es", "sv", "tr", "zh"]
 source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+
+[undocumented]
+price = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+fullDuplex = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+interruption = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+turnDetection = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+voiceCloning = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+imageInput = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+webrtc = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+sip = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+sessionResume = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+
+[features.inputTranscript]
+note = "As a separate transcription task."
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+
+[features.language]
+note = "Set in the system prompt. Voice chat is English only."
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+
+[features.reasoning]
+note = "Only for text replies."
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+
+[features.tools]
+field = { path = "tools" }
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+
+[features.instructions]
+note = "Conversation behavior is set with a system prompt."
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+
+[features.voice]
+note = "Choose female or male voice in the system prompt."
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+
+[features.outputTranscript]
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+
+[features.translation]
+note = "The examples translate to text, and the same model supports speech synthesis."
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"

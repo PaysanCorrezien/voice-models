@@ -32,6 +32,7 @@ confidence = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
 translation = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
 turnDetection = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
 keyterms = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+languages = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
 
 [features.timestampGranularities]
 source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B/raw/main/README.md"

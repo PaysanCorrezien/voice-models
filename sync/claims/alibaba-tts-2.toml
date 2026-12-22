@@ -1,0 +1,222 @@
+provider = "alibaba"
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "emotion"
+source = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-tts-user-guide.md"
+quote = "Applies to qwen-audio-3.1-tts-plus, qwen-audio-3.1-tts-flash, qwen-audio-3.0-tts-plus, and qwen-audio-3.0-tts-flash."
+value = { supported = false }
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-next"]
+field = "voiceCloning"
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+quote = "Reference audio clips. Omit for text-only generation. The current model accepts up to 3 clips"
+value = { field = { path = "input.references" } }
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-next"]
+field = "voiceDesign"
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+quote = "\"text_prompt\": \"A woman clearly says: Hello, welcome.\""
+value = { field = { path = "input.text_prompt" } }
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "languages"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "languages"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-next"]
+field = "languageCount"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-tts-next.md"
+quote = "Languages Chinese and English"
+value = { count = 2 }
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "languageCount"
+source = "https://www.alibabacloud.com/help/en/model-studio/tts-model.md"
+quote = "Chinese (Mandarin, Beijing, Shanghainese, Sichuan, Nanjing, Shaanxi, Hokkien, Tianjin, Cantonese — varies by voice), English, German, Italian, Portuguese, Spanish, Japanese, Korean, French, and Russian"
+value = { count = 10 }
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash"]
+field = "multiSpeaker"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-plus"]
+field = "multiSpeaker"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-flash"]
+field = "multiSpeaker"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-plus"]
+field = "multiSpeaker"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "multiSpeaker"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus", "qwen-audio-3.1-tts-flash", "qwen-audio-3.1-tts-plus"]
+field = "streamInput"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-websocket-api.md"
+quote = "The client sends one or more continue-task events containing the text to be synthesized to the server in order."
+value = { field = { path = "payload.input.text" }, note = "WebSocket only; the realtime guide lists all four Qwen-Audio-TTS models as supported." }
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-next"]
+field = "streamInput"
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "streamInput"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-next"]
+field = "voice"
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+quote = "Submit reference audio through a URL or Base64 data, not through a system or cloned voice ID."
+value = { supported = false }
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-next"]
+field = "language"
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-next"]
+field = "speed"
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+quote = "input.rate float No 1.0 Speech rate. Range: [0.5, 2.0]."
+value = { field = { path = "input.rate" } }
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "speed"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-next"]
+field = "instructions"
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+quote = "input.text_prompt string Yes — Audio description or text to synthesize."
+value = { field = { path = "input.text_prompt" } }
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "instructions"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-next"]
+field = "emotion"
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "voiceCloning"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-next"]
+field = "timestamps"
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "timestamps"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-next"]
+field = "sampleRate"
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+quote = "input.sample_rate integer No 48000 Output sample rate in Hz: 8000, 16000, 24000, 44100, or 48000."
+value = { field = { path = "input.sample_rate" } }
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "sampleRate"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-next"]
+field = "seed"
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+quote = "input.seed integer No 42 Request-level random seed."
+value = { field = { path = "input.seed" } }
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "seed"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-next"]
+field = "pronunciation"
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "pronunciation"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "voiceDesign"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-next"]
+field = "ssml"
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "ssml"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "outputFormat"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+documented = false

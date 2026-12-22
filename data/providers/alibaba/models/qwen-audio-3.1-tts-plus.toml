@@ -14,6 +14,9 @@ amount = 30
 unit = "million_characters"
 source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
 
+[undocumented]
+multiSpeaker = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+
 [features.emotion]
 source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts"
 
@@ -66,3 +69,8 @@ source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-
 [features.ssml]
 field = { path = "input.enable_ssml", whenTrue = true }
 source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+
+[features.streamInput]
+field = { path = "payload.input.text" }
+note = "WebSocket only; the realtime guide lists all four Qwen-Audio-TTS models as supported."
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-websocket-api.md"

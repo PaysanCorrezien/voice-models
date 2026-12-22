@@ -1,0 +1,215 @@
+provider = "liquidai"
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "language"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+documented = false
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "inputTranscript"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+documented = false
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "tools"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+documented = false
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "inputTranscript"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+quote = "To use the model for transcription, use the system prompt Perform ASR in <language>."
+value = { note = "As a separate transcription task." }
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "language"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+quote = "Perform TTS in <language> using a <gender> voice."
+value = { note = "Set in the system prompt. Voice chat is English only." }
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "reasoning"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+quote = "Prefill <think> to let the model reason before answering"
+value = { note = "Only for text replies." }
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "price"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+documented = false
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "price"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+documented = false
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "fullDuplex"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+documented = false
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "fullDuplex"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+documented = false
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "interruption"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+documented = false
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "interruption"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+documented = false
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "turnDetection"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+documented = false
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "turnDetection"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+documented = false
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "tools"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+quote = "Pass function schemas through tools=... to apply_chat_template()."
+value = { field = { path = "tools" } }
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "instructions"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+quote = "The system prompt should be set to Respond with interleaved text and audio."
+value = { note = "Conversation behavior is set with a system prompt." }
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "instructions"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+quote = "The recommended system prompt is Respond with interleaved text and audio."
+value = { note = "Conversation behavior is set with a system prompt." }
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "voice"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+documented = false
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "voice"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+quote = "Perform TTS in <language> using a <gender> voice."
+value = { note = "Choose female or male voice in the system prompt." }
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "voiceCloning"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+documented = false
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "voiceCloning"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+documented = false
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "outputTranscript"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+quote = "For multi-turn chat with text and audio output, we use interleaved generation."
+value = {}
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "outputTranscript"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+quote = "In this mode, the model will respond to the user in both speech and text."
+value = {}
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "imageInput"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+documented = false
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "imageInput"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+documented = false
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "reasoning"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+documented = false
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "translation"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+documented = false
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "translation"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+quote = "Multilingual speech: transcribe, synthesize, and translate speech across 18 languages."
+value = { note = "The examples translate to text, and the same model supports speech synthesis." }
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "webrtc"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+documented = false
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "webrtc"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+documented = false
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "sip"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+documented = false
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "sip"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+documented = false
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "sessionResume"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+documented = false
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "sessionResume"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+documented = false

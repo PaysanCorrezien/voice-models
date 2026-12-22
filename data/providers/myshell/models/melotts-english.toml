@@ -8,9 +8,37 @@ source = "https://huggingface.co/myshell-ai/MeloTTS-English"
 released = "2024-02-29"
 openWeights = true
 weights = "https://huggingface.co/myshell-ai/MeloTTS-English"
-synced = ["model", "released", "openWeights", "weights", "languages"]
+synced = ["model", "released", "openWeights", "weights"]
 
 [languages]
 count = 1
-codes = ["ko"]
+codes = ["en"]
+source = "https://huggingface.co/myshell-ai/MeloTTS-English"
+
+[undocumented]
+price = "https://huggingface.co/myshell-ai/MeloTTS-English"
+instructions = "https://huggingface.co/myshell-ai/MeloTTS-English"
+emotion = "https://huggingface.co/myshell-ai/MeloTTS-English"
+voiceCloning = "https://huggingface.co/myshell-ai/MeloTTS-English"
+timestamps = "https://huggingface.co/myshell-ai/MeloTTS-English"
+stream = "https://huggingface.co/myshell-ai/MeloTTS-English"
+outputFormat = "https://huggingface.co/myshell-ai/MeloTTS-English"
+sampleRate = "https://huggingface.co/myshell-ai/MeloTTS-English"
+seed = "https://huggingface.co/myshell-ai/MeloTTS-English"
+pronunciation = "https://huggingface.co/myshell-ai/MeloTTS-English"
+voiceDesign = "https://huggingface.co/myshell-ai/MeloTTS-English"
+multiSpeaker = "https://huggingface.co/myshell-ai/MeloTTS-English"
+streamInput = "https://huggingface.co/myshell-ai/MeloTTS-English"
+ssml = "https://huggingface.co/myshell-ai/MeloTTS-English"
+
+[features.voice]
+field = { path = "speaker_ids" }
+source = "https://huggingface.co/myshell-ai/MeloTTS-English"
+
+[features.language]
+field = { path = "language" }
+source = "https://huggingface.co/myshell-ai/MeloTTS-English"
+
+[features.speed]
+field = { path = "speed" }
 source = "https://huggingface.co/myshell-ai/MeloTTS-English"

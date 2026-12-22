@@ -14,6 +14,18 @@ unit = "million_tokens"
 note = "Singapore table; input and output token prices, respectively."
 source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
 
+[languages]
+count = 2
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-tts-next.md"
+
+[undocumented]
+streamInput = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+language = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+emotion = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+timestamps = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+pronunciation = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+ssml = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+
 [features.multiSpeaker]
 source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-tts-next.md"
 
@@ -24,3 +36,31 @@ source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-tts-n
 [features.outputFormat]
 values = ["wav", "mp3", "pcm"]
 source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-tts-next.md"
+
+[features.voiceCloning]
+field = { path = "input.references" }
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+
+[features.voiceDesign]
+field = { path = "input.text_prompt" }
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+
+[features.voice]
+supported = false
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+
+[features.speed]
+field = { path = "input.rate" }
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+
+[features.instructions]
+field = { path = "input.text_prompt" }
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+
+[features.sampleRate]
+field = { path = "input.sample_rate" }
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+
+[features.seed]
+field = { path = "input.seed" }
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"

@@ -14,6 +14,24 @@ amount = 10
 unit = "million_characters"
 source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
 
+[languages]
+count = 10
+source = "https://www.alibabacloud.com/help/en/model-studio/tts-model.md"
+
+[undocumented]
+multiSpeaker = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+streamInput = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+speed = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+instructions = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+voiceCloning = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+timestamps = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+sampleRate = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+seed = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+pronunciation = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+voiceDesign = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+ssml = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+outputFormat = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+
 [features.voice]
 field = { path = "input.voice" }
 source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
@@ -24,3 +42,7 @@ source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
 
 [features.stream]
 source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+
+[features.emotion]
+supported = false
+source = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-tts-user-guide.md"
