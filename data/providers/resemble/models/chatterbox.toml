@@ -1,7 +1,7 @@
 name = "chatterbox"
 type = "tts"
 modes = ["batch"]
-status = "ga"
+status = "deprecated"
 description = "Open weights text to speech model from Resemble AI."
 checked = "2026-12-22"
 source = "https://huggingface.co/ResembleAI/chatterbox"
@@ -15,6 +15,22 @@ count = 23
 codes = ["ar", "da", "de", "el", "en", "es", "fi", "fr", "he", "hi", "it", "ja", "ko", "ms", "nl", "no", "pl", "pt", "ru", "sv", "sw", "tr", "zh"]
 source = "https://huggingface.co/ResembleAI/chatterbox"
 
+[undocumented]
+price = "https://docs.resemble.ai"
+language = "https://huggingface.co/ResembleAI/chatterbox"
+speed = "https://huggingface.co/ResembleAI/chatterbox"
+instructions = "https://huggingface.co/ResembleAI/chatterbox"
+timestamps = "https://huggingface.co/ResembleAI/chatterbox"
+stream = "https://huggingface.co/ResembleAI/chatterbox"
+outputFormat = "https://huggingface.co/ResembleAI/chatterbox"
+sampleRate = "https://huggingface.co/ResembleAI/chatterbox"
+seed = "https://huggingface.co/ResembleAI/chatterbox"
+pronunciation = "https://huggingface.co/ResembleAI/chatterbox"
+voiceDesign = "https://huggingface.co/ResembleAI/chatterbox"
+multiSpeaker = "https://huggingface.co/ResembleAI/chatterbox"
+streamInput = "https://huggingface.co/ResembleAI/chatterbox"
+ssml = "https://huggingface.co/ResembleAI/chatterbox"
+
 [features.voiceCloning]
 source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
 field = { path = "audio_prompt_path" }
@@ -22,3 +38,7 @@ field = { path = "audio_prompt_path" }
 [features.emotion]
 source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
 field = { path = "exaggeration" }
+
+[features.voice]
+field = { path = "audio_prompt_path" }
+source = "https://huggingface.co/ResembleAI/chatterbox"

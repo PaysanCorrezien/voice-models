@@ -1,7 +1,7 @@
 name = "chatterbox-turbo"
 type = "tts"
 modes = ["batch"]
-status = "ga"
+status = "deprecated"
 description = "Open weights text to speech model from Resemble AI."
 checked = "2026-12-22"
 source = "https://huggingface.co/ResembleAI/chatterbox-turbo"
@@ -15,6 +15,22 @@ count = 1
 codes = ["en"]
 source = "https://huggingface.co/ResembleAI/chatterbox-turbo"
 
+[undocumented]
+price = "https://docs.resemble.ai"
+language = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+speed = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+instructions = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+timestamps = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+stream = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+outputFormat = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+sampleRate = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+seed = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+pronunciation = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+voiceDesign = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+multiSpeaker = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+streamInput = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+ssml = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+
 [features.voiceCloning]
 source = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
 field = { path = "audio_prompt_path" }
@@ -22,3 +38,7 @@ field = { path = "audio_prompt_path" }
 [features.emotion]
 source = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
 field = { syntax = "[chuckle]" }
+
+[features.voice]
+field = { path = "audio_prompt_path" }
+source = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"

@@ -14,3 +14,55 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 25
 codes = ["en", "de", "fr", "es", "it", "pt", "ru", "uk", "hr", "sl", "lv", "lt", "et", "fi", "sv", "da", "nl", "pl", "cs", "sk", "hu", "ro", "bg", "el", "mt"]
 source = "https://huggingface.co/moondream/parakeet-ultra"
+
+[undocumented]
+price = "https://docs.moondream.ai/pricing"
+turnDetection = "https://docs.moondream.ai/transcription"
+diarize = "https://docs.moondream.ai/transcription"
+numSpeakers = "https://docs.moondream.ai/transcription"
+diarizationThreshold = "https://docs.moondream.ai/transcription"
+noVerbatim = "https://docs.moondream.ai/transcription"
+tagAudioEvents = "https://docs.moondream.ai/transcription"
+entityDetection = "https://docs.moondream.ai/transcription"
+entityRedaction = "https://docs.moondream.ai/transcription"
+entityRedactionMode = "https://docs.moondream.ai/transcription"
+numbersFormat = "https://docs.moondream.ai/transcription"
+codeSwitching = "https://docs.moondream.ai/transcription"
+
+[features.languages]
+supported = false
+source = "https://docs.moondream.ai/transcription"
+
+[features.languageDetection]
+always = true
+note = "The detected language is not returned."
+source = "https://docs.moondream.ai/transcription"
+
+[features.interimResults]
+field = { path = "stream" }
+note = "Transcript snapshots, for files and live audio."
+source = "https://docs.moondream.ai/transcription"
+
+[features.language]
+supported = false
+source = "https://docs.moondream.ai/transcription"
+
+[features.keyterms]
+supported = false
+source = "https://docs.moondream.ai/transcription"
+
+[features.prompt]
+supported = false
+source = "https://docs.moondream.ai/transcription"
+
+[features.timestampGranularities]
+values = ["segment", "word"]
+source = "https://huggingface.co/moondream/parakeet-redux"
+
+[features.useMultiChannel]
+supported = false
+source = "https://docs.moondream.ai/transcription"
+
+[features.translation]
+supported = false
+source = "https://docs.moondream.ai/transcription"

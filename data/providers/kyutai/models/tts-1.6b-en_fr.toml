@@ -15,6 +15,20 @@ count = 2
 codes = ["en", "fr"]
 source = "https://huggingface.co/kyutai/tts-1.6b-en_fr"
 
+[undocumented]
+price = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+language = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+speed = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+instructions = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+emotion = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+timestamps = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+outputFormat = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+sampleRate = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+seed = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+pronunciation = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+voiceDesign = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+ssml = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+
 [features.voice]
 source = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
 
@@ -22,4 +36,11 @@ source = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
 source = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
 
 [features.streamInput]
+source = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+
+[features.multiSpeaker]
+source = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+
+[features.voiceCloning]
+supported = false
 source = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"

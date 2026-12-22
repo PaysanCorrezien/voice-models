@@ -1,0 +1,182 @@
+provider = "kyutai"
+
+[[claims]]
+models = ["moshi"]
+field = "translation"
+source = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"
+documented = false
+
+[[claims]]
+models = ["tts-1.6b-en_fr"]
+field = "multiSpeaker"
+source = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+quote = "This model is able to perform streaming text-to-speech generation, including dialogs."
+value = {}
+
+[[claims]]
+models = ["moshi"]
+field = "price"
+source = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"
+documented = false
+
+[[claims]]
+models = ["moshi"]
+field = "interruption"
+source = "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md"
+quote = "Moshi is a speech-text foundation model and **full-duplex** spoken dialogue framework."
+value = {}
+
+[[claims]]
+models = ["moshi"]
+field = "turnDetection"
+source = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"
+documented = false
+
+[[claims]]
+models = ["moshi"]
+field = "tools"
+source = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"
+quote = "the model has limited abilities for complex tasks and cannot access tools"
+value = { supported = false }
+
+[[claims]]
+models = ["moshi"]
+field = "instructions"
+source = "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moshi"]
+field = "voice"
+source = "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md"
+quote = "We release three models: - Moshi fine-tuned on a male synthetic voice (Moshiko), - Moshi fine-tuned on a female synthetic voice (Moshika), - Mimi, our speech codec."
+value = { note = "Choose the Moshiko or Moshika checkpoint." }
+
+[[claims]]
+models = ["moshi"]
+field = "voiceCloning"
+source = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"
+quote = "it is trained to produce only one voice to avoid impersonation."
+value = { supported = false }
+
+[[claims]]
+models = ["moshi"]
+field = "language"
+source = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"
+documented = false
+
+[[claims]]
+models = ["moshi"]
+field = "inputTranscript"
+source = "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moshi"]
+field = "imageInput"
+source = "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moshi"]
+field = "reasoning"
+source = "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moshi"]
+field = "webrtc"
+source = "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md"
+quote = "Prior to running the Gradio demo, please install `gradio-webrtc>=0.0.18`."
+value = { note = "WebRTC is documented for the Gradio demo client." }
+
+[[claims]]
+models = ["moshi"]
+field = "sip"
+source = "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moshi"]
+field = "sessionResume"
+source = "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md"
+documented = false
+
+[[claims]]
+models = ["tts-1.6b-en_fr"]
+field = "price"
+source = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["tts-1.6b-en_fr"]
+field = "language"
+source = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["tts-1.6b-en_fr"]
+field = "speed"
+source = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["tts-1.6b-en_fr"]
+field = "instructions"
+source = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["tts-1.6b-en_fr"]
+field = "emotion"
+source = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["tts-1.6b-en_fr"]
+field = "voiceCloning"
+source = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+quote = "Instead, we prefered to restrict the voice cloning ability to the use of pre-computed voice embeddings."
+value = { supported = false }
+
+[[claims]]
+models = ["tts-1.6b-en_fr"]
+field = "timestamps"
+source = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["tts-1.6b-en_fr"]
+field = "outputFormat"
+source = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["tts-1.6b-en_fr"]
+field = "sampleRate"
+source = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["tts-1.6b-en_fr"]
+field = "seed"
+source = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["tts-1.6b-en_fr"]
+field = "pronunciation"
+source = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["tts-1.6b-en_fr"]
+field = "voiceDesign"
+source = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["tts-1.6b-en_fr"]
+field = "ssml"
+source = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+documented = false

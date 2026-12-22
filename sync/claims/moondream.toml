@@ -1,0 +1,136 @@
+provider = "moondream"
+
+[[claims]]
+models = ["parakeet-redux", "parakeet-ultra"]
+field = "price"
+source = "https://docs.moondream.ai/pricing"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux", "parakeet-ultra"]
+field = "languages"
+source = "https://docs.moondream.ai/transcription"
+quote = "Parakeet detects language implicitly and returns language: null ; it does not accept language forcing"
+value = { supported = false }
+
+[[claims]]
+models = ["parakeet-redux", "parakeet-ultra"]
+field = "languageDetection"
+source = "https://docs.moondream.ai/transcription"
+quote = "Parakeet detects language implicitly and returns language: null ; it does not accept language forcing"
+value = { always = true, note = "The detected language is not returned." }
+
+[[claims]]
+models = ["parakeet-redux", "parakeet-ultra"]
+field = "interimResults"
+source = "https://docs.moondream.ai/transcription"
+quote = "Set stream=True for progress while Photon processes a long file"
+value = { field = { path = "stream" }, note = "Transcript snapshots, for files and live audio." }
+
+[[claims]]
+models = ["parakeet-redux", "parakeet-ultra"]
+field = "turnDetection"
+source = "https://docs.moondream.ai/transcription"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux", "parakeet-ultra"]
+field = "language"
+source = "https://docs.moondream.ai/transcription"
+quote = "Parakeet detects language implicitly and returns language: null ; it does not accept language forcing, prompts, translation, temperature, or top-p."
+value = { supported = false }
+
+[[claims]]
+models = ["parakeet-redux", "parakeet-ultra"]
+field = "keyterms"
+source = "https://docs.moondream.ai/transcription"
+quote = "Parakeet detects language implicitly and returns language: null ; it does not accept language forcing, prompts, translation, temperature, or top-p."
+value = { supported = false }
+
+[[claims]]
+models = ["parakeet-redux", "parakeet-ultra"]
+field = "prompt"
+source = "https://docs.moondream.ai/transcription"
+quote = "Parakeet detects language implicitly and returns language: null ; it does not accept language forcing, prompts, translation, temperature, or top-p."
+value = { supported = false }
+
+[[claims]]
+models = ["parakeet-redux", "parakeet-ultra"]
+field = "diarize"
+source = "https://docs.moondream.ai/transcription"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux", "parakeet-ultra"]
+field = "numSpeakers"
+source = "https://docs.moondream.ai/transcription"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux", "parakeet-ultra"]
+field = "diarizationThreshold"
+source = "https://docs.moondream.ai/transcription"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux", "parakeet-ultra"]
+field = "timestampGranularities"
+source = "https://huggingface.co/moondream/parakeet-redux"
+quote = "# timestamps=\"segment\": one entry per sentence, with its start and end in seconds"
+value = { values = ["segment", "word"] }
+
+[[claims]]
+models = ["parakeet-redux", "parakeet-ultra"]
+field = "noVerbatim"
+source = "https://docs.moondream.ai/transcription"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux", "parakeet-ultra"]
+field = "tagAudioEvents"
+source = "https://docs.moondream.ai/transcription"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux", "parakeet-ultra"]
+field = "entityDetection"
+source = "https://docs.moondream.ai/transcription"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux", "parakeet-ultra"]
+field = "entityRedaction"
+source = "https://docs.moondream.ai/transcription"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux", "parakeet-ultra"]
+field = "entityRedactionMode"
+source = "https://docs.moondream.ai/transcription"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux", "parakeet-ultra"]
+field = "useMultiChannel"
+source = "https://docs.moondream.ai/transcription"
+quote = "Multichannel files are downmixed to mono from their container metadata."
+value = { supported = false }
+
+[[claims]]
+models = ["parakeet-redux", "parakeet-ultra"]
+field = "numbersFormat"
+source = "https://docs.moondream.ai/transcription"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux", "parakeet-ultra"]
+field = "codeSwitching"
+source = "https://docs.moondream.ai/transcription"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux", "parakeet-ultra"]
+field = "translation"
+source = "https://docs.moondream.ai/transcription"
+quote = "Qwen3-ASR and Parakeet reject translation requests."
+value = { supported = false }

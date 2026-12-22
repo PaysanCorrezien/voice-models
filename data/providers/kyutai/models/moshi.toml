@@ -15,6 +15,18 @@ count = 1
 codes = ["en"]
 source = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"
 
+[undocumented]
+translation = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"
+price = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"
+turnDetection = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"
+instructions = "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md"
+language = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"
+inputTranscript = "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md"
+imageInput = "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md"
+reasoning = "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md"
+sip = "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md"
+sessionResume = "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md"
+
 [features.fullDuplex]
 source = "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md"
 always = true
@@ -22,3 +34,22 @@ always = true
 [features.outputTranscript]
 source = "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md"
 always = true
+
+[features.interruption]
+source = "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md"
+
+[features.tools]
+supported = false
+source = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"
+
+[features.voice]
+note = "Choose the Moshiko or Moshika checkpoint."
+source = "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md"
+
+[features.voiceCloning]
+supported = false
+source = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"
+
+[features.webrtc]
+note = "WebRTC is documented for the Gradio demo client."
+source = "https://raw.githubusercontent.com/kyutai-labs/moshi/main/README.md"

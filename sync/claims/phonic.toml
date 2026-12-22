@@ -1,0 +1,94 @@
+provider = "phonic"
+
+[[claims]]
+models = ["phonic-1.1", "phonic-1"]
+field = "inputTranscript"
+source = "https://docs.phonic.ai/asyncapi.yaml"
+quote = "A user turn may arrive as several"
+value = {}
+
+[[claims]]
+models = ["phonic-1.1", "phonic-1"]
+field = "outputTranscript"
+source = "https://docs.phonic.ai/asyncapi.yaml"
+quote = "Contains base64-encoded audio data from AI response along with corresponding text."
+value = {}
+
+[[claims]]
+models = ["phonic-1.1", "phonic-1"]
+field = "sessionResume"
+source = "https://docs.phonic.ai/docs/build/with-web-sockets/via-web-sockets"
+quote = "The server resumes the existing conversation and sends a conversation_reconnected message"
+value = { field = { path = "reconnect_conv_id" }, note = "Within about 30 seconds of a dropped connection." }
+
+[[claims]]
+models = ["phonic-1.1", "phonic-1"]
+field = "webrtc"
+source = "https://docs.phonic.ai/asyncapi.yaml"
+documented = false
+
+[[claims]]
+models = ["phonic-1.1", "phonic-1"]
+field = "languageCount"
+source = "https://docs.phonic.co/docs/build/agents/supported_languages"
+quote = "Phonic agents recognize and speak the 51 languages below."
+value = { count = 51 }
+
+[[claims]]
+models = ["phonic-1.1"]
+field = "released"
+source = "https://docs.phonic.co/changelog"
+quote = "Introducing Phonic-1.1, our latest speech-to-speech model for agentic tasks, with more natural turn-taking, stronger intelligence and more natural speech than Phonic-1."
+value = "2026-11-23"
+
+[[claims]]
+models = ["phonic-1"]
+field = "released"
+source = "https://docs.phonic.co/changelog"
+quote = "Introducing Phonic-1. Phonic-1 is our most advanced speech-to-speech model for agentic tasks."
+value = "2026-10-29"
+
+[[claims]]
+models = ["phonic-1.1", "phonic-1"]
+field = "fullDuplex"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+documented = false
+
+[[claims]]
+models = ["phonic-1.1", "phonic-1"]
+field = "interruption"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+quote = "min_words_to_interrupt (integer, required, default: 1) — Minimum number of words required to interrupt the assistant."
+value = { field = { path = "min_words_to_interrupt" } }
+
+[[claims]]
+models = ["phonic-1.1", "phonic-1"]
+field = "turnDetection"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+quote = "turn_taking (enum, required) — How long the agent waits after the user stops speaking before taking its turn."
+value = { field = { path = "turn_taking" }, values = ["eager", "standard", "relaxed", "measured", "patient", "very_patient"] }
+
+[[claims]]
+models = ["phonic-1.1", "phonic-1"]
+field = "voiceCloning"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+documented = false
+
+[[claims]]
+models = ["phonic-1.1", "phonic-1"]
+field = "reasoning"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+quote = "intelligence_level (enum, required, default: standard) — The intelligence level of the agent. high uses a more capable model for more complex reasoning, while standard is optimized for lower latency."
+value = { field = { path = "intelligence_level" }, values = ["standard", "high"] }
+
+[[claims]]
+models = ["phonic-1.1", "phonic-1"]
+field = "translation"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+documented = false
+
+[[claims]]
+models = ["phonic-1.1", "phonic-1"]
+field = "imageInput"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+documented = false

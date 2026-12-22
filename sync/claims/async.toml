@@ -1,0 +1,89 @@
+provider = "async"
+
+[[claims]]
+models = ["async-flash-v1.0", "async-flash-v1.5"]
+field = "price"
+source = "https://docs.async.com/billing-pricing-2243956m0"
+quote = "Text-to-Speech (Standard) async_flash_v1.5 , async_flash_v1.0 $0.50 per hour of generated audio"
+value = { amount = 0.5, unit = "hour" }
+replaces = true
+
+[[claims]]
+models = ["async-pro-v1.0"]
+field = "price"
+source = "https://docs.async.com/billing-pricing-2243956m0"
+quote = "Text-to-Speech (Pro) async_pro_v1.0 $1.00 per hour of generated audio"
+value = { amount = 1.0, unit = "hour" }
+replaces = true
+
+[[claims]]
+models = ["async-flash-v1.0", "async-flash-v1.5", "async-pro-v1.0"]
+field = "ssml"
+source = "https://docs.async.com/models-2161359m0"
+quote = "All TTS models support custom phonemes, digit pronunciation, and silent pauses"
+value = { note = "Break tags only." }
+
+[[claims]]
+models = ["async-flash-v1.0"]
+field = "languageCount"
+source = "https://docs.async.com/models-2161359m0"
+quote = "async_flash_v1.0 Standard 15 languages Broad language support (Armenian, Russian, etc.)"
+value = { count = 15 }
+
+[[claims]]
+models = ["async-flash-v1.5"]
+field = "languageCount"
+source = "https://docs.async.com/models-2161359m0"
+quote = "async_flash_v1.5 Standard 6 languages Real-time streaming, voice agents, low-latency apps"
+value = { count = 6 }
+
+[[claims]]
+models = ["async-pro-v1.0"]
+field = "languageCount"
+source = "https://docs.async.com/models-2161359m0"
+quote = "async_pro_v1.0 Pro English Highest quality, content production, audiobooks"
+value = { count = 1 }
+
+[[claims]]
+models = ["async-flash-v1.0"]
+field = "speed"
+source = "https://docs.async.com/models-2161359m0"
+quote = "speed_control (0.7 – 2.0) — Adjusts the speaking speed"
+value = { field = { path = "speed_control" }, limits = { min = 0.7, max = 2.0 } }
+
+[[claims]]
+models = ["async-flash-v1.5", "async-pro-v1.0"]
+field = "speed"
+source = "https://docs.async.com/models-2161359m0"
+quote = "The speed_control and stability parameters are only supported by async_flash_v1.0 . They have no effect on the other models."
+value = { supported = false }
+
+[[claims]]
+models = ["async-flash-v1.0", "async-flash-v1.5", "async-pro-v1.0"]
+field = "instructions"
+source = "https://docs.async.com/text-to-speech-18760785e0"
+documented = false
+
+[[claims]]
+models = ["async-flash-v1.0", "async-flash-v1.5", "async-pro-v1.0"]
+field = "emotion"
+source = "https://docs.async.com/text-to-speech-18760785e0"
+documented = false
+
+[[claims]]
+models = ["async-flash-v1.0", "async-flash-v1.5", "async-pro-v1.0"]
+field = "seed"
+source = "https://docs.async.com/text-to-speech-18760785e0"
+documented = false
+
+[[claims]]
+models = ["async-flash-v1.0", "async-flash-v1.5", "async-pro-v1.0"]
+field = "voiceDesign"
+source = "https://docs.async.com/text-to-speech-18760785e0"
+documented = false
+
+[[claims]]
+models = ["async-flash-v1.0", "async-flash-v1.5", "async-pro-v1.0"]
+field = "multiSpeaker"
+source = "https://docs.async.com/text-to-speech-18760785e0"
+documented = false
