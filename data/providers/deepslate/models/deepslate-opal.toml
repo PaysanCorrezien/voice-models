@@ -43,6 +43,14 @@ source = "https://docs.deepslate.eu/api-reference/realtime"
 count = 27
 source = "https://deepslate.eu/"
 
+[price]
+amount = 0.1069
+unit = "minute"
+estimated = true
+official = "€0.10 per minute"
+note = "Regular price, not the limited-time offer of €0.02. Converted at the ECB rate of 22 December 2026, $1.069 per euro."
+source = "https://deepslate.eu/"
+
 [undocumented]
 fullDuplex = "https://docs.deepslate.eu/api-reference/realtime.md"
 translation = "https://docs.deepslate.eu/api-reference/realtime.md"

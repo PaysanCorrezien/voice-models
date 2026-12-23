@@ -1,55 +1,55 @@
 provider = "minimax"
 
 [[claims]]
-models = ["speech-02-hd", "speech-02-turbo", "speech-2.6-hd", "speech-2.6-turbo", "speech-2.8-hd", "speech-2.8-turbo"]
+models = ["speech-2.6-hd", "speech-2.6-turbo", "speech-2.8-hd", "speech-2.8-turbo"]
 field = "other.watermark"
 source = "https://platform.minimax.io/docs/api-reference/speech-t2a-async-create"
 quote = "Controls whether to append an AIGC audio rhythm watermark"
 value = { name = "Watermark", description = "Mark the audio as made by AI.", field = { path = "aigc_watermark" } }
 
 [[claims]]
-models = ["speech-02-hd", "speech-02-turbo", "speech-2.6-hd", "speech-2.6-turbo", "speech-2.8-hd", "speech-2.8-turbo"]
+models = ["speech-2.6-hd", "speech-2.6-turbo", "speech-2.8-hd", "speech-2.8-turbo"]
 field = "other.soundEffects"
 source = "https://platform.minimax.io/docs/api-reference/speech-t2a-async-create"
 quote = "\"sound_effects\": \"spacious_echo\""
 value = { name = "Sound effect", description = "Add an effect such as an echo to the voice.", field = { path = "voice_modify.sound_effects" } }
 
 [[claims]]
-models = ["speech-02-hd", "speech-02-turbo", "speech-2.6-hd", "speech-2.6-turbo", "speech-2.8-hd", "speech-2.8-turbo"]
+models = ["speech-2.6-hd", "speech-2.6-turbo", "speech-2.8-hd", "speech-2.8-turbo"]
 field = "other.voiceChange"
 source = "https://platform.minimax.io/docs/api-reference/speech-t2a-async-create"
 quote = "\"intensity\": 0, \"timbre\": 0"
 value = { name = "Tone of the voice", description = "Make the voice brighter, softer or stronger.", field = { path = "voice_modify.timbre" } }
 
 [[claims]]
-models = ["speech-02-hd", "speech-02-turbo", "speech-2.6-hd", "speech-2.6-turbo", "speech-2.8-hd", "speech-2.8-turbo"]
+models = ["speech-2.6-hd", "speech-2.6-turbo", "speech-2.8-hd", "speech-2.8-turbo"]
 field = "volume"
 source = "https://platform.minimax.io/docs/api-reference/speech-t2a-websocket"
 quote = "Speech volume. Higher values increase loudness."
 value = { field = { path = "voice_setting.vol" }, limits = { max = 10 } }
 
 [[claims]]
-models = ["speech-02-hd", "speech-02-turbo", "speech-2.6-hd", "speech-2.6-turbo", "speech-2.8-hd", "speech-2.8-turbo"]
+models = ["speech-2.6-hd", "speech-2.6-turbo", "speech-2.8-hd", "speech-2.8-turbo"]
 field = "pitch"
 source = "https://platform.minimax.io/docs/api-reference/speech-t2a-websocket"
 quote = "Speech pitch adjustment."
 value = { field = { path = "voice_setting.pitch" }, limits = { max = 12 } }
 
 [[claims]]
-models = ["speech-02-hd", "speech-02-turbo", "speech-2.6-hd", "speech-2.6-turbo", "speech-2.8-hd", "speech-2.8-turbo"]
+models = ["speech-2.6-hd", "speech-2.6-turbo", "speech-2.8-hd", "speech-2.8-turbo"]
 field = "pauses"
 source = "https://platform.minimax.io/docs/api-reference/speech-t2a-websocket"
 quote = "Custom pauses between text segments can be specified."
 value = { field = { syntax = "<#0.5#>" }, limits = { min = 0.01, max = 99.99 } }
 
 [[claims]]
-models = ["speech-02-hd", "speech-02-turbo", "speech-2.6-hd", "speech-2.6-turbo", "speech-2.8-hd", "speech-2.8-turbo"]
+models = ["speech-2.6-hd", "speech-2.6-turbo", "speech-2.8-hd", "speech-2.8-turbo"]
 field = "temperature"
 source = "https://platform.minimax.io/docs/api-reference/speech-t2a-websocket"
 documented = false
 
 [[claims]]
-models = ["speech-02-hd", "speech-02-turbo", "speech-2.6-hd", "speech-2.6-turbo", "speech-2.8-hd", "speech-2.8-turbo"]
+models = ["speech-2.6-hd", "speech-2.6-turbo", "speech-2.8-hd", "speech-2.8-turbo"]
 field = "continuity"
 source = "https://platform.minimax.io/docs/api-reference/speech-t2a-websocket"
 documented = false
@@ -60,10 +60,3 @@ field = "normalization"
 source = "https://platform.minimax.io/docs/api-reference/speech-t2a-http"
 quote = "Text normalization."
 value = { field = { path = "text_normalization_mode" }, note = "quality is available only for non-streaming requests on these four models; otherwise it falls back to basic." }
-
-[[claims]]
-models = ["speech-02-hd", "speech-02-turbo"]
-field = "normalization"
-source = "https://platform.minimax.io/docs/api-reference/speech-t2a-async-create"
-quote = "Enable text normalization for English. Improves performance in digit-reading scenarios at the cost of slightly higher latency."
-value = { field = { path = "voice_setting.english_normalization" } }

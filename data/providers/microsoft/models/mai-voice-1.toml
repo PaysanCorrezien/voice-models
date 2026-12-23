@@ -13,6 +13,12 @@ synced = ["model", "released", "openWeights"]
 codes = ["en"]
 source = "https://web.archive.org/web/20260604062021/https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
 
+[price]
+amount = 22
+unit = "million_characters"
+note = "Azure lists one price for MAI-Voice."
+source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
+
 [undocumented]
 volume = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
 pitch = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"

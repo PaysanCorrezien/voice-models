@@ -285,6 +285,8 @@ rhasspy = "piper"
 "Smallest Pulse realtime" = "Pulse Realtime"
 
 [names.minimax]
+"Speech-02-HD" = false
+"Speech-02-Turbo" = false
 "T2A-01-HD" = false
 "T2A-01-Turbo" = false
 
