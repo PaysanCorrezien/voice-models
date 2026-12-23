@@ -11,8 +11,7 @@ weights = "https://huggingface.co/kyutai/pocket-tts"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 6
-codes = ["en", "fr", "de", "pt", "it", "es"]
+codes = ["de", "en", "es", "fr", "it", "pt"]
 source = "https://huggingface.co/kyutai/pocket-tts"
 
 [onDevice]

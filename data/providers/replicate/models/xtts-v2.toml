@@ -15,7 +15,7 @@ unit = "million_characters"
 source = "artificial-analysis-tts"
 
 [languages]
-count = 13
+codes = ["ar", "cs", "de", "en", "es", "fr", "hi", "it", "nl", "pl", "pt", "ru", "zh"]
 source = "https://replicate.com/lucataco/xtts-v2"
 
 [other.cleanVoice]

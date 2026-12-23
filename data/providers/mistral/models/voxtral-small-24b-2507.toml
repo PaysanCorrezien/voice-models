@@ -11,8 +11,7 @@ weights = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 8
-codes = ["en", "fr", "de", "es", "it", "pt", "nl", "hi"]
+codes = ["de", "en", "es", "fr", "hi", "it", "nl", "pt"]
 source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507"
 
 [price]

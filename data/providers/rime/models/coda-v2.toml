@@ -15,7 +15,7 @@ unit = "minute"
 source = "https://www.rime.ai/pricing"
 
 [languages]
-count = 10
+codes = ["ar", "de", "en", "es", "fr", "hi", "it", "ja", "nl", "pt"]
 source = "https://www.rime.ai/pricing"
 
 [other.segmentation]

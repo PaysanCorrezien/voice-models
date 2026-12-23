@@ -1,0 +1,9 @@
+provider = "murf"
+
+[[claims]]
+models = ["falcon-2.1"]
+field = "languageCount"
+source = "https://murf.ai/api/docs/voices-styles/voice-library"
+quote = "Czech - Czech Republic), de-DE (German - Germany), es-MX (Spanish - Mexico), fr-FR (French"
+replaces = true
+value = { codes = ["ar", "as", "bg", "bn", "cs", "de", "el", "en", "es", "fil", "fr", "gu", "hi", "hr", "id", "it", "ja", "kn", "ko", "ml", "mr", "ms", "nl", "or", "pa", "pl", "pt", "ro", "sk", "sv", "ta", "te", "th", "tr", "vi", "zh"] }

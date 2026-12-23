@@ -10,8 +10,8 @@ openWeights = false
 synced = ["released", "openWeights"]
 
 [languages]
-count = 44
-source = "sonic"
+codes = ["ar", "bg", "bn", "cs", "da", "de", "el", "en", "es", "fi", "fil", "fr", "gu", "he", "hi", "hr", "hu", "id", "it", "ja", "ka", "kn", "ko", "ml", "mr", "ms", "nl", "no", "or", "pa", "pl", "pt", "ro", "ru", "sk", "sv", "ta", "te", "th", "tr", "uk", "ur", "vi", "zh"]
+source = "https://docs.cartesia.ai/build-with-cartesia/tts-models/latest.md"
 
 [price]
 amount = 65

@@ -1,0 +1,41 @@
+provider = "stepfun"
+
+[[claims]]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
+field = "languageCount"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+quote = "zh , en , ja , ko , fr , es . Japanese, Korean, French, and Spanish are in preview. hotwor"
+replaces = true
+value = { codes = ["en", "es", "fr", "ja", "ko", "zh"] }
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "languageCount"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+quote = "zh , en , ja , ko , fr , es . Japanese, Korean, French, and Spanish are in preview. hotwor"
+replaces = true
+value = { codes = ["en", "es", "fr", "ja", "ko", "zh"] }
+
+[[claims]]
+models = ["stepaudio-3-realtime"]
+field = "languageCount"
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+quote = "Chinese and English only; other languages are not available on this endpoint. Voices Set t"
+replaces = true
+value = { codes = ["en", "zh"] }
+
+[[claims]]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
+field = "languageCount"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+quote = "zh , en , ja , ko , fr , es . Japanese, Korean, French, and Spanish are in preview. respon"
+replaces = true
+value = { codes = ["en", "es", "fr", "ja", "ko", "zh"] }
+
+[[claims]]
+models = ["stepaudio-3-asr"]
+field = "languageCount"
+source = "https://platform.stepfun.ai/docs/en/guides/models/audio"
+quote = "Chinese and English, with Japanese, Korean, French, and Spanish in preview. Realtime: Chin"
+replaces = true
+value = { codes = ["en", "es", "fr", "ja", "ko", "zh"] }

@@ -15,7 +15,7 @@ unit = "minute"
 source = "https://platform.stepfun.ai/docs/en/pricing/details"
 
 [languages]
-count = 2
+codes = ["en", "zh"]
 source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
 
 [undocumented]

@@ -14,8 +14,7 @@ unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/zoom-scribe"
 
 [languages]
-count = 10
-codes = ["en", "ar", "zh", "fr", "de", "it", "ja", "ko", "pt", "es"]
+codes = ["ar", "de", "en", "es", "fr", "it", "ja", "ko", "pt", "zh"]
 source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
 
 [other.textPolishing]

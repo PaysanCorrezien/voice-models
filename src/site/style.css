@@ -554,16 +554,6 @@ tbody td:first-child {
   border-right: 1px solid var(--color-border);
 }
 
-tbody th.row-heading {
-  position: static;
-  max-width: none;
-  border-right: 0;
-}
-
-tr:has(> .row-heading) + tr > td {
-  border-top: 1px solid var(--color-border);
-}
-
 thead th:first-child {
   z-index: 11;
   background-color: var(--color-alpha-background);
@@ -1346,6 +1336,17 @@ th.feature-column .sort-button {
   border-radius: 6px;
   background: var(--color-background);
   box-shadow: 0 8px 24px rgb(0 0 0 / 0.18);
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+.feature-menu-panel strong {
+  grid-column: 1 / -1;
+  font-weight: 600;
+}
+
+.feature-menu-panel strong:not(:first-child) {
+  margin-top: 0.5rem;
 }
 
 .feature-menu-panel label {
@@ -1405,6 +1406,21 @@ table.compact {
   min-width: 100%;
 }
 
+.feature-list th[scope="row"] {
+  width: 20rem;
+  min-width: 20rem;
+  max-width: 20rem;
+  white-space: normal;
+}
+
+.feature-list td > code {
+  display: block;
+  width: max-content;
+  max-width: 20rem;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
 .feature-list .details {
   min-width: 18rem;
   max-width: 32rem;
@@ -1443,7 +1459,7 @@ table.compact {
 }
 
 .request-example > div,
-.language-codes {
+.language-list {
   padding: 1.25rem 0.75rem;
 }
 
@@ -1452,7 +1468,7 @@ table.compact {
 }
 
 .request-example h3,
-.language-codes h3 {
+.language-list h3 {
   margin-bottom: 0.75rem;
   font-size: 0.875rem;
   line-height: 1;
@@ -1475,8 +1491,33 @@ table.compact {
   font-size: 0.875rem;
 }
 
-.language-codes p {
-  max-width: 60rem;
+.language-list ul {
+  columns: 13rem;
+  list-style: none;
+}
+
+.language-list li {
+  break-inside: avoid;
+}
+
+.language-list code {
+  color: var(--color-text-tertiary);
+}
+
+.group-heading th[scope="colgroup"] {
+  position: static;
+  max-width: none;
+  padding-top: 1.25rem;
+  border-right: 0;
+  font-weight: 600;
+}
+
+.group-heading th > span {
+  position: sticky;
+  left: 0.75rem;
+}
+
+.filter-note {
   color: var(--color-text-secondary);
 }
 
@@ -1502,6 +1543,7 @@ table.compact {
   }
 
   .feature-list th[scope="row"] {
+    width: 12.5rem;
     min-width: 12.5rem;
     max-width: 12.5rem;
   }

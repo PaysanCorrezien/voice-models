@@ -14,7 +14,7 @@ unit = "hour"
 source = "https://smallest.ai/pricing"
 
 [languages]
-count = 22
+codes = ["bn", "de", "en", "es", "fr", "gu", "hi", "it", "ja", "kn", "ko", "ml", "mr", "nl", "or", "pt", "ru", "ta", "te", "yue", "zh"]
 source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
 
 [other.manualFinalization]

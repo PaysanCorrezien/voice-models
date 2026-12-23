@@ -15,6 +15,34 @@ unit = "minute"
 source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
 estimated = true
 
+[other.watermark]
+name = "Audio watermark"
+description = "Mark generated audio with SynthID."
+always = true
+source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
+
+[other.contextCompression]
+name = "Context compaction"
+description = "Summarize older audio and video frames during long sessions."
+always = true
+source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
+
+[other.videoInput]
+name = "Video input"
+description = "Send video frames as JPEG or a WebRTC video track."
+field = { path = "video" }
+source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
+
+[other.search]
+name = "Google Search"
+description = "Ground answers in current Google Search results."
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-live-duplex-1.md.txt"
+
+[languages]
+codes = ["en"]
+atLeast = true
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-live-duplex-1.md.txt"
+
 [undocumented]
 sip = "https://ai.google.dev/gemini-api/docs/models/gemini-live-duplex-1.md.txt"
 keyterms = "https://ai.google.dev/api/live.md.txt"
@@ -75,26 +103,3 @@ source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
 supported = false
 note = "Use Gemini 4 Live Translate."
 source = "https://ai.google.dev/gemini-api/docs/live-api.md.txt"
-
-[other.watermark]
-name = "Audio watermark"
-description = "Mark generated audio with SynthID."
-always = true
-source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
-
-[other.contextCompression]
-name = "Context compaction"
-description = "Summarize older audio and video frames during long sessions."
-always = true
-source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
-
-[other.videoInput]
-name = "Video input"
-description = "Send video frames as JPEG or a WebRTC video track."
-field = { path = "video" }
-source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
-
-[other.search]
-name = "Google Search"
-description = "Ground answers in current Google Search results."
-source = "https://ai.google.dev/gemini-api/docs/models/gemini-live-duplex-1.md.txt"

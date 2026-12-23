@@ -11,8 +11,7 @@ weights = "https://huggingface.co/nineninesix/gepard-1.0"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 4
-codes = ["en", "es", "pt", "nl"]
+codes = ["en", "es", "nl", "pt"]
 source = "https://huggingface.co/nineninesix/gepard-1.0"
 
 [other.guidance]

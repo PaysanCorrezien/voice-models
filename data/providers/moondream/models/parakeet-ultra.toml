@@ -11,8 +11,7 @@ weights = "https://huggingface.co/moondream/parakeet-ultra"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 25
-codes = ["en", "de", "fr", "es", "it", "pt", "ru", "uk", "hr", "sl", "lv", "lt", "et", "fi", "sv", "da", "nl", "pl", "cs", "sk", "hu", "ro", "bg", "el", "mt"]
+codes = ["bg", "cs", "da", "de", "el", "en", "es", "et", "fi", "fr", "hr", "hu", "it", "lt", "lv", "mt", "nl", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "uk"]
 source = "https://huggingface.co/moondream/parakeet-ultra"
 
 [onDevice]

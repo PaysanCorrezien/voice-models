@@ -11,7 +11,6 @@ weights = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
 synced = ["model", "released", "openWeights", "weights", "languages", "price"]
 
 [languages]
-count = 14
 codes = ["ar", "de", "el", "en", "es", "fr", "it", "ja", "ko", "nl", "pl", "pt", "vi", "zh"]
 source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
 

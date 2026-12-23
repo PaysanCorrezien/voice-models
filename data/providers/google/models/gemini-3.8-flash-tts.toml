@@ -10,8 +10,8 @@ openWeights = false
 synced = ["released", "openWeights"]
 
 [languages]
-count = 130
-source = "flash"
+codes = ["ace", "af", "ak", "am", "ar", "as", "awa", "az", "ba", "ban", "be", "bem", "bg", "bho", "bn", "bs", "bug", "ca", "ceb", "crh", "cs", "da", "de", "dyu", "dz", "el", "en", "es", "et", "eu", "fa", "ff", "fi", "fil", "fr", "gl", "gn", "gu", "ha", "he", "hi", "hne", "hr", "ht", "hu", "hy", "id", "ig", "ilo", "is", "it", "ja", "jv", "ka", "kab", "kam", "kg", "ki", "kk", "km", "kn", "ko", "ks", "ku", "ky", "lb", "lg", "ln", "lo", "lt", "lv", "mag", "mai", "mk", "ml", "mn", "mni", "mr", "ms", "mt", "my", "ne", "nl", "no", "nso", "ny", "oc", "or", "pa", "pag", "pl", "ps", "pt", "ro", "ru", "rw", "sat", "sd", "si", "sk", "sl", "so", "sq", "sr", "ss", "st", "sv", "sw", "ta", "te", "tg", "th", "ti", "tr", "ug", "uz", "vi", "yue", "zh"]
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-tts.md.txt"
 
 [price]
 amount = 1.62

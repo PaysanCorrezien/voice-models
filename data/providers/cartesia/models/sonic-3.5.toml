@@ -17,7 +17,7 @@ source = "https://cartesia.ai/pricing"
 note = "Pro plan at $65 per 1M credits."
 
 [languages]
-count = 42
+codes = ["ar", "bg", "bn", "cs", "da", "de", "el", "en", "es", "fi", "fil", "fr", "gu", "he", "hi", "hr", "hu", "id", "it", "ja", "ka", "kn", "ko", "ml", "mr", "ms", "nl", "no", "pa", "pl", "pt", "ro", "ru", "sk", "sv", "ta", "te", "th", "tr", "uk", "vi", "zh"]
 source = "https://docs.cartesia.ai/build-with-cartesia/tts-models/sonic-3-5"
 
 [other.accent]

@@ -14,6 +14,10 @@ synced = ["model", "released", "openWeights", "weights"]
 note = "Runs locally with NeMo-Speech.cpp."
 source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
 
+[languages]
+codes = ["en"]
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+
 [undocumented]
 prompt = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
 diarize = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
@@ -30,7 +34,6 @@ codeSwitching = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b
 turnDetection = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
 timestampGranularities = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
 translation = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
-languageCount = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
 price = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
 keytermWeights = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
 keytermPronunciations = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"

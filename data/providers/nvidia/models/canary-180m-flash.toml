@@ -11,8 +11,7 @@ weights = "https://huggingface.co/nvidia/canary-180m-flash"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 4
-codes = ["en", "de", "es", "fr"]
+codes = ["de", "en", "es", "fr"]
 source = "https://huggingface.co/nvidia/canary-180m-flash"
 
 [undocumented]

@@ -11,8 +11,7 @@ weights = "https://huggingface.co/FermionResearch/Phonon-2.5"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 25
-codes = ["en", "es", "fr", "de", "it", "pt", "nl", "pl", "ru", "uk", "ro", "cs", "sk", "bg", "hr", "sv", "da", "fi", "et", "lv", "lt", "hu", "sl", "mt", "el"]
+codes = ["bg", "cs", "da", "de", "el", "en", "es", "et", "fi", "fr", "hr", "hu", "it", "lt", "lv", "mt", "nl", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "uk"]
 source = "https://huggingface.co/FermionResearch/Phonon-2.5"
 
 [onDevice]

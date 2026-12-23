@@ -1,0 +1,73 @@
+provider = "microsoft"
+
+[[claims]]
+models = ["mai-transcribe-2.5"]
+field = "languageCount"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+quote = "Afrikaans ✅ ✅ ar Arabic ✅ ✅ as Assamese ✅ ✅ az Azerbaijani ✅ ✅ bg Bulgarian ✅ ✅ bn Bengali"
+replaces = true
+value = { codes = ["af", "ar", "as", "az", "bg", "bn", "bs", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "fa", "fi", "fil", "fr", "gl", "gu", "he", "hi", "hr", "hu", "hy", "id", "is", "it", "ja", "jv", "kk", "kn", "ko", "lt", "lv", "mk", "ml", "mr", "ms", "my", "ne", "nl", "no", "or", "pa", "pl", "pt", "ro", "ru", "sk", "sl", "sr", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "vi", "yue", "zh"] }
+
+[[claims]]
+models = ["mai-transcribe-2"]
+field = "languageCount"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+quote = "Afrikaans ✅ ✅ ar Arabic ✅ ✅ as Assamese ✅ ✅ az Azerbaijani ✅ ✅ bg Bulgarian ✅ ✅ bn Bengali"
+replaces = true
+value = { codes = ["af", "ar", "as", "az", "bg", "bn", "bs", "ca", "cs", "da", "de", "el", "en", "es", "et", "fa", "fi", "fil", "fr", "gl", "gu", "he", "hi", "hu", "hy", "id", "is", "it", "ja", "kk", "kn", "ko", "lt", "lv", "mk", "ml", "mr", "ms", "ne", "nl", "no", "or", "pa", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "vi", "yue", "zh"] }
+
+[[claims]]
+models = ["mai-voice-2"]
+field = "languageCount"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support"
+quote = "de-DE-Klaus:MAI-Voice-2 1 (Male) Styles angry , confused , d"
+replaces = true
+value = { codes = ["de", "en", "es", "fr", "hi", "hu", "it", "ko", "nl", "pt", "ro", "ru", "th", "tr", "zh"] }
+
+[[claims]]
+models = ["mai-voice-2-flash"]
+field = "languageCount"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support"
+quote = "de-DE-Klaus:MAI-Voice-2-Flash 1 (Male) Styles angry , confus"
+replaces = true
+value = { codes = ["de", "en", "es", "fr", "hi", "hu", "id", "it", "ja", "ko", "nl", "pt", "ro", "ru", "th", "tr", "vi", "zh"] }
+
+[[claims]]
+models = ["mai-voice-2.1", "mai-voice-2.1-flash"]
+field = "languageCount"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support"
+quote = "de-DE-Klaus:MAI-Voice-2 1 (Male) Styles angry , confused , d"
+replaces = true
+value = { codes = ["cs", "da", "de", "en", "es", "fi", "fr", "hi", "hu", "id", "it", "ko", "nl", "no", "pl", "pt", "ro", "ru", "sv", "th", "tr", "vi", "zh"] }
+
+[[claims]]
+models = ["azure-dragon-hd-omni"]
+field = "languageCount"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support"
+quote = "zh-CN Yes Yes English (United States) en-US Yes Yes Japanese (Japan) ja-JP No Yes Portugue"
+replaces = true
+value = { codes = ["en", "zh"] }
+
+[[claims]]
+models = ["azure-neural"]
+field = "languageCount"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support"
+quote = "German en English es Spanish fr French it Italian ja Japanese ko Korean pt Portuguese zh C"
+replaces = true
+value = { codes = ["af", "am", "ar", "as", "az", "bg", "bn", "bs", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fr", "ga", "gl", "gu", "he", "hi", "hr", "hu", "hy", "id", "is", "it", "iu", "ja", "jv", "ka", "kk", "km", "kn", "ko", "lo", "lt", "lv", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "or", "pa", "pl", "ps", "pt", "ro", "ru", "si", "sk", "sl", "so", "sq", "sr", "su", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "uz", "vi", "wuu", "yue", "zh", "zu"] }
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "languageCount"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support"
+quote = "Afrikaans (South Africa) ✅ ✅ am-ET Amharic (Ethiopia) ✅ ✅ ar-AE Arabic (United Arab Emirat"
+replaces = true
+value = { codes = ["af", "am", "ar", "as", "ast", "az", "be", "bg", "bho", "bn", "bs", "ca", "ceb", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "ff", "fi", "fil", "fj", "fr", "ga", "gl", "gu", "ha", "he", "hi", "hr", "ht", "hu", "hy", "id", "ig", "is", "it", "ja", "jv", "ka", "kam", "kea", "kk", "km", "kn", "ko", "ku", "lb", "lg", "ln", "lo", "lt", "luo", "lv", "mg", "mi", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "nso", "ny", "oc", "om", "or", "pa", "pl", "ps", "pt", "ro", "ru", "sd", "si", "sk", "sl", "sn", "so", "sq", "sr", "su", "sv", "sw", "ta", "te", "tg", "th", "tk", "tn", "tpi", "tr", "uk", "umb", "ur", "uz", "vi", "wo", "wuu", "xh", "yo", "yue", "zh", "zu"] }
+
+[[claims]]
+models = ["azure-speech-realtime", "azure-speech"]
+field = "languageCount"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support"
+quote = "as English and German. Don't include multiple locales of the same language in your candida"
+replaces = true
+value = { codes = ["af", "am", "ar", "as", "az", "bg", "bho", "bn", "bs", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fr", "ga", "gl", "gu", "he", "hi", "hr", "hu", "hy", "id", "is", "it", "ja", "jv", "ka", "kk", "km", "kn", "ko", "lo", "lt", "lv", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "or", "pa", "pl", "ps", "pt", "ro", "ru", "si", "sk", "sl", "so", "sq", "sr", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "uz", "vi", "wuu", "yue", "zh", "zu"] }

@@ -1,0 +1,17 @@
+provider = "inworld"
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "languageCount"
+source = "https://docs.inworld.ai/stt/languages"
+quote = "ar Cantonese yue Chinese zh Czech cs Danish da Dutch nl English en Filipino fil Finnish fi"
+replaces = true
+value = { codes = ["ar", "cs", "da", "de", "el", "en", "es", "fa", "fi", "fil", "fr", "hi", "hu", "id", "it", "ja", "ko", "mk", "ms", "nl", "pl", "pt", "ro", "ru", "sv", "th", "tr", "vi", "yue", "zh"] }
+
+[[claims]]
+models = ["inworld-tts-2", "inworld-tts-2-flash"]
+field = "languageCount"
+source = "https://docs.inworld.ai/tts/capabilities/multilingual"
+quote = "nl-NL English en en-US French fr fr-FR German de de-DE Hebrew he he-IL Hindi hi hi-IN Ital"
+replaces = true
+value = { codes = ["aal", "abn", "abr", "abs", "af", "afo", "ahl", "ahs", "ak", "ala", "alo", "am", "amu", "anc", "ank", "anp", "anw", "aom", "ar", "as", "ast", "av", "awo", "az", "ba", "bar", "bbu", "bcs", "bcy", "bda", "bde", "bdm", "be", "bew", "bg", "bhb", "bhh", "bho", "bhp", "bjj", "bjk", "bjt", "bky", "bmq", "bn", "bns", "bo", "bou", "bqg", "bra", "brh", "brx", "bs", "bsj", "btm", "bug", "buo", "bux", "bwr", "bxf", "byc", "bys", "byx", "bzw", "ca", "ccg", "ceb", "cen", "cfa", "cgg", "chm", "chq", "ckl", "ckr", "cky", "cs", "cte", "ctl", "cv", "cy", "da", "dbd", "dcc", "de", "deg", "dgh", "dje", "doi", "dzg", "ebu", "ego", "eiv", "ekr", "el", "elm", "en", "eo", "es", "et", "ets", "etu", "eu", "ext", "fa", "ff", "fi", "fia", "fil", "fip", "fkk", "fr", "fy", "ga", "gbm", "gbr", "gby", "gcc", "gdf", "ges", "gjk", "gl", "glw", "gn", "gol", "gsl", "gu", "gur", "guz", "gwe", "gyz", "hah", "hao", "haw", "hbb", "he", "hi", "hia", "hkk", "hla", "hne", "hr", "ht", "hu", "hue", "hul", "hwo", "hy", "hz", "ia", "id", "idu", "ie", "ijc", "ijn", "ikw", "ilo", "io", "is", "ish", "iso", "it", "its", "itw", "itz", "ja", "jal", "jbo", "jmx", "jns", "jrb", "juk", "juo", "jv", "ka", "kai", "kaj", "kbl", "kbt", "kcq", "keu", "kfe", "kfk", "kfp", "kj", "kjc", "kjk", "kk", "kln", "km", "kmy", "kn", "kna", "ko", "kok", "kol", "koo", "kpe", "kpo", "kqo", "ks", "ksd", "kto", "ku", "kuh", "kw", "kwm", "kxp", "ky", "kyx", "la", "lag", "lah", "lb", "lcm", "ldb", "lez", "lij", "lir", "lla", "lnu", "lo", "loa", "lt", "lus", "luy", "lv", "mab", "maf", "mai", "man", "mde", "mek", "mer", "meu", "mfm", "mfn", "mfo", "mfv", "mg", "mgi", "mig", "miu", "mk", "mkf", "ml", "mn", "mne", "mni", "mqy", "mr", "mrr", "mrt", "ms", "msw", "mt", "mtu", "mtx", "mwl", "mwr", "mxs", "mxy", "my", "mzl", "nal", "nap", "nbh", "ncf", "nco", "ndi", "nds", "ne", "ng", "ngi", "nhg", "nhn", "nhq", "nja", "nl", "no", "noe", "oc", "odk", "odu", "ogo", "om", "or", "pa", "pbs", "pex", "pip", "piy", "pl", "pmq", "pms", "pmy", "poc", "poe", "pow", "ps", "pt", "qu", "qum", "quv", "raj", "ro", "rob", "rof", "roo", "rth", "ru", "sa", "sah", "sat", "sau", "say", "sc", "scn", "sd", "si", "sip", "siw", "sjr", "sk", "sl", "snc", "snk", "sol", "sps", "sq", "sr", "ste", "su", "sua", "sv", "sw", "ta", "tan", "tbf", "tcf", "tcy", "tdn", "te", "tg", "tgc", "th", "the", "thq", "thr", "tio", "tkt", "tlp", "tmh", "tpl", "tpz", "tqp", "tr", "trp", "trq", "tt", "ttj", "ttr", "ttu", "tul", "tuq", "tuv", "tvo", "twu", "txs", "uk", "uki", "ur", "uz", "vai", "ver", "vi", "vmc", "vmj", "vmm", "vmp", "vmz", "vo", "war", "wci", "weo", "wja", "wji", "wof", "wuu", "xmf", "xti", "xtu", "yay", "yer", "yes", "yi", "yue", "zap", "zga", "zh", "zoh", "zor"] }

@@ -20,9 +20,12 @@ description = "Bring the speech to a steady loudness."
 field = { syntax = "--target_rms" }
 source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/src/f5_tts/infer/infer_cli.py"
 
+[languages]
+codes = ["en", "zh"]
+source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/src/f5_tts/infer/SHARED.md"
+
 [undocumented]
 price = "https://huggingface.co/SWivid/F5-TTS"
-languageCount = "https://huggingface.co/SWivid/F5-TTS"
 language = "https://huggingface.co/SWivid/F5-TTS"
 instructions = "https://huggingface.co/SWivid/F5-TTS"
 emotion = "https://huggingface.co/SWivid/F5-TTS"

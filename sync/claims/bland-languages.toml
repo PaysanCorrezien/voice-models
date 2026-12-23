@@ -1,0 +1,9 @@
+provider = "bland"
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "languageCount"
+source = "https://docs.bland.ai/changelog/01_20_2026"
+quote = "English, Spanish, German, French, Czech, Dutch, Bulgarian, Chinese, Danish, Estonian, Finn"
+replaces = true
+value = { codes = ["bg", "cs", "cy", "da", "de", "el", "en", "es", "et", "fi", "fr", "hu", "id", "it", "ja", "ko", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sr", "sv", "zh"] }

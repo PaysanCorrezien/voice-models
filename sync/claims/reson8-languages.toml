@@ -1,0 +1,17 @@
+provider = "reson8"
+
+[[claims]]
+models = ["resonant-1-realtime", "resonant-1"]
+field = "languageCount"
+source = "https://docs.reson8.dev/speech-to-text/models/"
+quote = "Dutch, English, French, Frisian, German, Italian, Polish, Portuguese, Spanish, and Swedish"
+replaces = true
+value = { codes = ["de", "en", "es", "fr", "fy", "it", "nl", "pl", "pt", "sv"] }
+
+[[claims]]
+models = ["rumble-2-realtime", "rumble-2"]
+field = "languageCount"
+source = "https://docs.reson8.dev/speech-to-text/models/"
+quote = "Afrikaans, Albanian, Arabic, Azerbaijani, Basque, Belarusian, Bengali, Bosnian, Bulgarian,"
+replaces = true
+value = { codes = ["af", "ar", "az", "be", "bg", "bn", "bs", "ca", "ceb", "cs", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fr", "fy", "gl", "hi", "hr", "hu", "id", "is", "it", "ja", "jv", "ko", "lt", "lv", "mk", "mr", "ms", "mt", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sq", "sr", "sv", "ta", "th", "tr", "uk", "vi", "yue", "zh"] }

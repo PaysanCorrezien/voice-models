@@ -16,7 +16,7 @@ unit = "million_characters"
 source = "artificial-analysis-tts"
 
 [languages]
-count = 5
+codes = ["de", "en", "fr", "ja", "zh"]
 source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
 
 [undocumented]

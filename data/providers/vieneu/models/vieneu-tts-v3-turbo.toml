@@ -11,8 +11,7 @@ weights = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 2
-codes = ["vi", "en"]
+codes = ["en", "vi"]
 source = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo"
 
 [onDevice]

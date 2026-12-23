@@ -1,0 +1,9 @@
+provider = "minimax"
+
+[[claims]]
+models = ["speech-2.6-hd", "speech-2.6-turbo", "speech-2.8-hd", "speech-2.8-turbo"]
+field = "languageCount"
+source = "https://platform.minimax.io/docs/guides/speech-t2a-async"
+quote = "Chinese 15. Turkish 28. Malay 2. Cantonese 16. Dutch 29. Persian 3. English 17. Ukrainian"
+replaces = true
+value = { codes = ["af", "ar", "bg", "ca", "cs", "da", "de", "el", "en", "es", "fa", "fi", "fil", "fr", "he", "hi", "hr", "hu", "id", "it", "ja", "ko", "ms", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "ta", "th", "tr", "uk", "vi", "yue", "zh"] }

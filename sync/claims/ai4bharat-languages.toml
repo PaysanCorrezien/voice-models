@@ -1,0 +1,9 @@
+provider = "ai4bharat"
+
+[[claims]]
+models = ["indic-conformer-600m-multilingual"]
+field = "languageCount"
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+quote = "as ) Bengali( bn ) Bodo( brx ) Dogri( doi ) Gujarati( gu ) Hindi( hi ) Kannada( kn ) Konka"
+replaces = true
+value = { codes = ["as", "bn", "brx", "doi", "gu", "hi", "kn", "kok", "ks", "mai", "ml", "mni", "mr", "ne", "or", "pa", "sa", "sat", "sd", "ta", "te", "ur"] }

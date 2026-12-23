@@ -14,8 +14,11 @@ amount = 20
 unit = "million_characters"
 source = "artificial-analysis-tts"
 
+[languages]
+codes = ["ar", "en"]
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+
 [undocumented]
-languageCount = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
 voice = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
 language = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
 speed = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"

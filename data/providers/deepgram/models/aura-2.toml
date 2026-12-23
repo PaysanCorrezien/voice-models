@@ -8,8 +8,7 @@ checked = "2026-12-23"
 source = "tts-models"
 
 [languages]
-count = 7
-codes = ["en", "es", "de", "fr", "it", "ja", "nl"]
+codes = ["de", "en", "es", "fr", "it", "ja", "nl"]
 source = "tts-models"
 
 [price]

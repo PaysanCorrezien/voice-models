@@ -1,0 +1,9 @@
+provider = "gradium"
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt", "gradium-tts"]
+field = "languageCount"
+source = "https://docs.gradium.ai/guides/languages"
+quote = "en French fr German de Spanish es Portuguese pt Arabic ar Dutch nl Finnish fi Hindi hi Ita"
+replaces = true
+value = { codes = ["ar", "de", "en", "es", "fi", "fr", "hi", "it", "ja", "ko", "nl", "no", "pl", "pt", "sv"] }

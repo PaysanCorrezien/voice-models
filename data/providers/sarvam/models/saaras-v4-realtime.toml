@@ -17,7 +17,7 @@ note = "Pay as you go, before tax. Converted at the ECB rate of 22 December 2026
 source = "https://docs.sarvam.ai/api/getting-started/pricing.md"
 
 [languages]
-count = 23
+codes = ["as", "bn", "brx", "doi", "en", "gu", "hi", "kn", "kok", "ks", "mai", "ml", "mni", "mr", "ne", "or", "pa", "sa", "sat", "sd", "ta", "te", "ur"]
 source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
 
 [other.speechSensitivity]

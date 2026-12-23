@@ -1,133 +1,34 @@
 [[features]]
 id = "language"
 type = "stt"
+group = "Languages"
 name = "Language"
-description = "The single language spoken in the audio."
+description = "The one language spoken in the audio."
 value = "string"
 example = "fr"
 
 [[features]]
 id = "languages"
 type = "stt"
+group = "Languages"
 name = "Candidate languages"
-description = "Languages that may occur in the audio."
+description = "Several languages that may occur in the audio, as a hint."
 value = "list"
 example = ["en", "fr"]
 
 [[features]]
-id = "keyterms"
+id = "strictLanguages"
 type = "stt"
-name = "Key terms"
-description = "Names and jargon the model should recognise."
-value = "list"
-example = ["Brassica", "Kubernetes"]
-filter = { label = "Key terms" }
-
-[[features]]
-id = "prompt"
-type = "stt"
-name = "Context prompt"
-description = "Free text describing the audio."
-value = "string"
-example = "A call about a kitchen renovation."
-filter = { label = "Context prompt" }
-
-[[features]]
-id = "diarize"
-type = "stt"
-name = "Speaker labels"
-description = "Label who is speaking."
+group = "Languages"
+name = "Only the given languages"
+description = "Limit recognition to the languages in the request."
 value = "boolean"
 example = true
-filter = { label = "Speaker labels" }
-
-[[features]]
-id = "numSpeakers"
-type = "stt"
-name = "Speaker count"
-description = "How many speakers to expect."
-value = "number"
-example = 2
-
-[[features]]
-id = "diarizationThreshold"
-type = "stt"
-name = "Speaker sensitivity"
-description = "How readily the model splits speech into separate speakers."
-value = "number"
-example = 0.22
-
-[[features]]
-id = "timestampGranularities"
-type = "stt"
-name = "Timestamps"
-description = "The detail of returned timings: segment, word or character."
-value = "list"
-example = ["word"]
-filter = { label = "Word timestamps", value = "word" }
-
-[[features]]
-id = "noVerbatim"
-type = "stt"
-name = "Clean transcript"
-description = "Remove filler words and false starts."
-value = "boolean"
-example = true
-filter = { label = "Clean transcript" }
-
-[[features]]
-id = "tagAudioEvents"
-type = "stt"
-name = "Audio events"
-description = "Tag sounds such as laughter."
-value = "boolean"
-example = true
-
-[[features]]
-id = "entityDetection"
-type = "stt"
-name = "Entity detection"
-description = "Find names, numbers and other entities in the transcript."
-value = "list"
-example = ["all"]
-
-[[features]]
-id = "entityRedaction"
-type = "stt"
-name = "Redaction"
-description = "Hide sensitive entities in the transcript."
-value = "list"
-example = ["pii"]
-filter = { label = "Redaction" }
-
-[[features]]
-id = "entityRedactionMode"
-type = "stt"
-name = "Redaction style"
-description = "What replaces a redacted entity."
-value = "string"
-example = "redacted"
-
-[[features]]
-id = "useMultiChannel"
-type = "stt"
-name = "Separate channels"
-description = "Transcribe each audio channel on its own."
-value = "boolean"
-example = true
-filter = { label = "Separate channels" }
-
-[[features]]
-id = "numbersFormat"
-type = "stt"
-name = "Number format"
-description = "Write numbers as digits or as words."
-value = "string"
-example = "digits"
 
 [[features]]
 id = "languageDetection"
 type = "stt"
+group = "Languages"
 name = "Language detection"
 description = "Find out by itself which language is spoken."
 value = "boolean"
@@ -137,6 +38,7 @@ filter = { label = "Language detection" }
 [[features]]
 id = "codeSwitching"
 type = "stt"
+group = "Languages"
 name = "Mixed languages"
 description = "Follow several languages in one recording."
 value = "boolean"
@@ -144,84 +46,85 @@ example = true
 filter = { label = "Mixed languages" }
 
 [[features]]
-id = "confidence"
-type = "stt"
-name = "Confidence scores"
-description = "Return how sure the model is of each word or segment."
-value = "boolean"
-example = true
-filter = { label = "Confidence scores" }
-
-[[features]]
 id = "translation"
 type = "stt"
+group = "Languages"
 name = "Translation"
 description = "Return the transcript in another language."
 value = "capability"
 filter = { label = "Translation" }
 
 [[features]]
-id = "interimResults"
+id = "keyterms"
 type = "stt"
-name = "Partial results"
-description = "Send words while the speaker is still talking."
-value = "boolean"
-example = true
-filter = { label = "Partial results" }
-
-[[features]]
-id = "turnDetection"
-type = "stt"
-name = "Turn detection"
-description = "Detect when the speaker has finished."
-value = "capability"
-filter = { label = "Turn detection" }
+group = "Vocabulary and context"
+name = "Key terms"
+description = "A list of words the model should listen for, such as names, brands and jargon. Use it when you know the exact words."
+value = "list"
+example = ["Brassica", "Kubernetes"]
+filter = { label = "Key terms" }
 
 [[features]]
 id = "keytermWeights"
 type = "stt"
+group = "Vocabulary and context"
 name = "Key term weights"
-description = "Set how strongly key terms are favoured."
+description = "Give each key term its own strength, so that important words are favoured more."
 value = "capability"
 filter = { label = "Key term weights" }
 
 [[features]]
 id = "keytermPronunciations"
 type = "stt"
+group = "Vocabulary and context"
 name = "Key term pronunciations"
-description = "Say how a key term sounds, for words that are spelled differently."
+description = "Say how a key term sounds when its spelling is misleading, for example “sequel” for SQL."
 value = "capability"
 
 [[features]]
 id = "savedVocabulary"
 type = "stt"
+group = "Vocabulary and context"
 name = "Saved vocabulary"
-description = "Refer to a vocabulary stored with the provider."
+description = "Store a word list with the provider once, then send only its ID."
 value = "string"
 example = "vocabulary-id"
 filter = { label = "Saved vocabulary" }
 
 [[features]]
+id = "prompt"
+type = "stt"
+group = "Vocabulary and context"
+name = "Context prompt"
+description = "A sentence or short text about the recording. Use it to describe the situation rather than list words."
+value = "string"
+example = "A call about a kitchen renovation."
+filter = { label = "Context prompt" }
+
+[[features]]
 id = "contextFacts"
 type = "stt"
-name = "Key facts"
-description = "Short facts about the audio, such as the topic, the business or the people."
+group = "Vocabulary and context"
+name = "Context facts"
+description = "Labelled facts about the recording, such as the domain, the topic or the doctor’s name. Like the context prompt, but sent as name and value pairs."
 value = "pairs"
 example = { "domain" = "physiotherapy" }
-filter = { label = "Key facts" }
+filter = { label = "Context facts" }
 
 [[features]]
 id = "history"
 type = "stt"
+group = "Vocabulary and context"
 name = "Earlier conversation"
-description = "Give the model what was said before."
+description = "What was said before this audio, such as earlier turns or the agent’s last question."
 value = "capability"
 
 [[features]]
 id = "spellingRules"
 type = "stt"
+group = "Vocabulary and context"
 name = "Spelling replacements"
-description = "Replace a written word or phrase with another in the transcript."
+description = "Find and replace in the finished transcript. It doesn’t change what the model hears, unlike key terms."
 value = "pairs"
 example = { "cooper netties" = "Kubernetes" }
 filter = { label = "Spelling replacements" }
@@ -229,22 +132,92 @@ filter = { label = "Spelling replacements" }
 [[features]]
 id = "translationTerms"
 type = "stt"
+group = "Vocabulary and context"
 name = "Translation terms"
-description = "Say how specific words should be translated."
+description = "Fixed translations for specific words, used only when the transcript is translated."
 value = "pairs"
 example = { "dry needling" = "punción seca" }
 
 [[features]]
-id = "strictLanguages"
+id = "diarize"
 type = "stt"
-name = "Only the given languages"
-description = "Limit recognition to the languages in the request."
+group = "Speakers"
+name = "Speaker labels"
+description = "Label who is speaking."
 value = "boolean"
 example = true
+filter = { label = "Speaker labels" }
+
+[[features]]
+id = "numSpeakers"
+type = "stt"
+group = "Speakers"
+name = "Speaker count"
+description = "How many speakers to expect."
+value = "number"
+example = 2
+
+[[features]]
+id = "diarizationThreshold"
+type = "stt"
+group = "Speakers"
+name = "Speaker sensitivity"
+description = "How readily the model splits speech into separate speakers."
+value = "number"
+example = 0.22
+
+[[features]]
+id = "knownSpeakers"
+type = "stt"
+group = "Speakers"
+name = "Known speakers"
+description = "Name speakers from voice samples or a stored profile."
+value = "capability"
+filter = { label = "Known speakers" }
+
+[[features]]
+id = "useMultiChannel"
+type = "stt"
+group = "Speakers"
+name = "Separate channels"
+description = "Transcribe each audio channel on its own."
+value = "boolean"
+example = true
+filter = { label = "Separate channels" }
+
+[[features]]
+id = "timestampGranularities"
+type = "stt"
+group = "Transcript"
+name = "Timestamps"
+description = "The detail of returned timings: segment, word or character."
+value = "list"
+example = ["word"]
+filter = { label = "Word timestamps", value = "word" }
+
+[[features]]
+id = "confidence"
+type = "stt"
+group = "Transcript"
+name = "Confidence scores"
+description = "Return how sure the model is of each word or segment."
+value = "boolean"
+example = true
+filter = { label = "Confidence scores" }
+
+[[features]]
+id = "alternatives"
+type = "stt"
+group = "Transcript"
+name = "Alternative transcripts"
+description = "Return more than one possible transcript."
+value = "number"
+example = 2
 
 [[features]]
 id = "punctuation"
 type = "stt"
+group = "Transcript"
 name = "Punctuation"
 description = "Add punctuation and capital letters."
 value = "boolean"
@@ -254,14 +227,35 @@ filter = { label = "Punctuation" }
 [[features]]
 id = "formatting"
 type = "stt"
+group = "Transcript"
 name = "Readable formatting"
 description = "Write dates, amounts, addresses and similar text the way people read them."
 value = "boolean"
 example = true
 
 [[features]]
+id = "numbersFormat"
+type = "stt"
+group = "Transcript"
+name = "Number format"
+description = "Write numbers as digits or as words."
+value = "string"
+example = "digits"
+
+[[features]]
+id = "noVerbatim"
+type = "stt"
+group = "Transcript"
+name = "Clean transcript"
+description = "Remove filler words and false starts."
+value = "boolean"
+example = true
+filter = { label = "Clean transcript" }
+
+[[features]]
 id = "profanityFilter"
 type = "stt"
+group = "Transcript"
 name = "Profanity filter"
 description = "Mask or remove swear words."
 value = "boolean"
@@ -269,16 +263,55 @@ example = true
 filter = { label = "Profanity filter" }
 
 [[features]]
+id = "tagAudioEvents"
+type = "stt"
+group = "Transcript"
+name = "Audio events"
+description = "Tag sounds such as laughter."
+value = "boolean"
+example = true
+
+[[features]]
 id = "captions"
 type = "stt"
+group = "Transcript"
 name = "Subtitles"
 description = "Return subtitles, such as SRT or VTT."
 value = "capability"
 filter = { label = "Subtitles" }
 
 [[features]]
+id = "entityDetection"
+type = "stt"
+group = "Analysis"
+name = "Entity detection"
+description = "Find names, numbers and other entities in the transcript."
+value = "list"
+example = ["all"]
+
+[[features]]
+id = "entityRedaction"
+type = "stt"
+group = "Analysis"
+name = "Redaction"
+description = "Hide sensitive entities in the transcript."
+value = "list"
+example = ["pii"]
+filter = { label = "Redaction" }
+
+[[features]]
+id = "entityRedactionMode"
+type = "stt"
+group = "Analysis"
+name = "Redaction style"
+description = "What replaces a redacted entity."
+value = "string"
+example = "redacted"
+
+[[features]]
 id = "summary"
 type = "stt"
+group = "Analysis"
 name = "Summary"
 description = "Summarise the recording."
 value = "capability"
@@ -287,6 +320,7 @@ filter = { label = "Summary" }
 [[features]]
 id = "sentiment"
 type = "stt"
+group = "Analysis"
 name = "Sentiment"
 description = "Label the feeling of what is said."
 value = "capability"
@@ -295,14 +329,35 @@ filter = { label = "Sentiment" }
 [[features]]
 id = "topics"
 type = "stt"
+group = "Analysis"
 name = "Topics"
 description = "Find the subjects talked about."
 value = "capability"
 filter = { label = "Topics" }
 
 [[features]]
+id = "interimResults"
+type = "stt"
+group = "Live audio and sound"
+name = "Partial results"
+description = "Send words while the speaker is still talking."
+value = "boolean"
+example = true
+filter = { label = "Partial results" }
+
+[[features]]
+id = "turnDetection"
+type = "stt"
+group = "Live audio and sound"
+name = "Turn detection"
+description = "Detect when the speaker has finished."
+value = "capability"
+filter = { label = "Turn detection" }
+
+[[features]]
 id = "endpointDelay"
 type = "stt"
+group = "Live audio and sound"
 name = "End-of-speech delay"
 description = "Set how much silence ends a sentence or turn."
 value = "number"
@@ -311,46 +366,52 @@ example = 500
 [[features]]
 id = "noiseReduction"
 type = "stt"
+group = "Live audio and sound"
 name = "Noise reduction"
 description = "Clean background noise before transcribing."
 value = "capability"
 filter = { label = "Noise reduction" }
 
 [[features]]
-id = "alternatives"
-type = "stt"
-name = "Alternative transcripts"
-description = "Return more than one possible transcript."
-value = "number"
-example = 2
-
-[[features]]
-id = "knownSpeakers"
-type = "stt"
-name = "Known speakers"
-description = "Name speakers from voice samples or a stored profile."
-value = "capability"
-filter = { label = "Known speakers" }
-
-[[features]]
 id = "voice"
 type = "tts"
+group = "Voice"
 name = "Voice"
 description = "The voice that speaks."
 value = "string"
 example = "voice-id"
 
 [[features]]
-id = "language"
+id = "voiceCloning"
 type = "tts"
-name = "Language"
-description = "The language of the text."
-value = "string"
-example = "fr"
+group = "Voice"
+name = "Voice cloning"
+description = "Create a voice from a recording."
+value = "capability"
+filter = { label = "Voice cloning" }
+
+[[features]]
+id = "voiceDesign"
+type = "tts"
+group = "Voice"
+name = "Voice design"
+description = "Create a new voice from a written description."
+value = "capability"
+filter = { label = "Voice design" }
+
+[[features]]
+id = "multiSpeaker"
+type = "tts"
+group = "Voice"
+name = "Several speakers"
+description = "Speak a dialogue with more than one voice in one request."
+value = "capability"
+filter = { label = "Several speakers" }
 
 [[features]]
 id = "speed"
 type = "tts"
+group = "Delivery"
 name = "Speed"
 description = "Speaking rate, where 1 is normal."
 value = "number"
@@ -360,6 +421,7 @@ filter = { label = "Speed control" }
 [[features]]
 id = "instructions"
 type = "tts"
+group = "Delivery"
 name = "Style instructions"
 description = "Describe in plain words how the text should be spoken."
 value = "string"
@@ -369,6 +431,7 @@ filter = { label = "Style instructions" }
 [[features]]
 id = "emotion"
 type = "tts"
+group = "Delivery"
 name = "Emotion"
 description = "Direct emotion or delivery with tags inside the text."
 value = "capability"
@@ -376,98 +439,9 @@ example = "excited"
 filter = { label = "Emotion tags" }
 
 [[features]]
-id = "voiceCloning"
-type = "tts"
-name = "Voice cloning"
-description = "Create a voice from a recording."
-value = "capability"
-filter = { label = "Voice cloning" }
-
-[[features]]
-id = "timestamps"
-type = "tts"
-name = "Timestamps"
-description = "Return timings for the spoken text."
-value = "boolean"
-example = true
-filter = { label = "Timestamps" }
-
-[[features]]
-id = "stream"
-type = "tts"
-name = "Streaming"
-description = "Receive audio while it is still being generated."
-value = "capability"
-example = true
-filter = { label = "Streamed audio" }
-
-[[features]]
-id = "outputFormat"
-type = "tts"
-name = "Output format"
-description = "The audio format returned."
-value = "string"
-example = "mp3"
-
-[[features]]
-id = "sampleRate"
-type = "tts"
-name = "Sample rate"
-description = "Samples per second of the returned audio."
-value = "number"
-example = 24000
-
-[[features]]
-id = "seed"
-type = "tts"
-name = "Seed"
-description = "Make repeated requests more alike."
-value = "number"
-example = 42
-
-[[features]]
-id = "pronunciation"
-type = "tts"
-name = "Pronunciation"
-description = "Control how specific words are said."
-value = "capability"
-filter = { label = "Pronunciation" }
-
-[[features]]
-id = "voiceDesign"
-type = "tts"
-name = "Voice design"
-description = "Create a new voice from a written description."
-value = "capability"
-filter = { label = "Voice design" }
-
-[[features]]
-id = "multiSpeaker"
-type = "tts"
-name = "Several speakers"
-description = "Speak a dialogue with more than one voice in one request."
-value = "capability"
-filter = { label = "Several speakers" }
-
-[[features]]
-id = "streamInput"
-type = "tts"
-name = "Text streaming"
-description = "Send text piece by piece on one connection."
-value = "capability"
-filter = { label = "Text streaming" }
-
-[[features]]
-id = "ssml"
-type = "tts"
-name = "SSML"
-description = "Accept SSML markup in the text."
-value = "capability"
-filter = { label = "SSML" }
-
-[[features]]
 id = "volume"
 type = "tts"
+group = "Delivery"
 name = "Volume"
 description = "Set how loud the voice is."
 value = "number"
@@ -477,6 +451,7 @@ filter = { label = "Volume" }
 [[features]]
 id = "pitch"
 type = "tts"
+group = "Delivery"
 name = "Pitch"
 description = "Set how high or low the voice is."
 value = "number"
@@ -486,37 +461,161 @@ filter = { label = "Pitch" }
 [[features]]
 id = "pauses"
 type = "tts"
+group = "Delivery"
 name = "Pauses"
 description = "Add a pause of a chosen length."
 value = "capability"
 filter = { label = "Pauses" }
 
 [[features]]
-id = "normalization"
-type = "tts"
-name = "Text normalization"
-description = "Choose how numbers, dates and symbols are read aloud."
-value = "capability"
-
-[[features]]
 id = "temperature"
 type = "tts"
+group = "Delivery"
 name = "Temperature"
 description = "Set how much the delivery varies between requests."
 value = "number"
 example = 0.7
 
 [[features]]
+id = "seed"
+type = "tts"
+group = "Delivery"
+name = "Seed"
+description = "Make repeated requests more alike."
+value = "number"
+example = 42
+
+[[features]]
+id = "language"
+type = "tts"
+group = "Text"
+name = "Language"
+description = "The language of the text."
+value = "string"
+example = "fr"
+
+[[features]]
+id = "pronunciation"
+type = "tts"
+group = "Text"
+name = "Pronunciation"
+description = "Control how specific words are said."
+value = "capability"
+filter = { label = "Pronunciation" }
+
+[[features]]
+id = "normalization"
+type = "tts"
+group = "Text"
+name = "Text normalization"
+description = "Choose how numbers, dates and symbols are read aloud."
+value = "capability"
+
+[[features]]
+id = "ssml"
+type = "tts"
+group = "Text"
+name = "SSML"
+description = "Accept SSML markup in the text."
+value = "capability"
+filter = { label = "SSML" }
+
+[[features]]
 id = "continuity"
 type = "tts"
+group = "Text"
 name = "Surrounding text"
 description = "Give the text or audio before and after, so that separate parts sound joined."
 value = "capability"
 filter = { label = "Surrounding text" }
 
 [[features]]
+id = "stream"
+type = "tts"
+group = "Output"
+name = "Streaming"
+description = "Receive audio while it is still being generated."
+value = "capability"
+example = true
+filter = { label = "Streamed audio" }
+
+[[features]]
+id = "streamInput"
+type = "tts"
+group = "Output"
+name = "Text streaming"
+description = "Send text piece by piece on one connection."
+value = "capability"
+filter = { label = "Text streaming" }
+
+[[features]]
+id = "timestamps"
+type = "tts"
+group = "Output"
+name = "Timestamps"
+description = "Return timings for the spoken text."
+value = "boolean"
+example = true
+filter = { label = "Timestamps" }
+
+[[features]]
+id = "outputFormat"
+type = "tts"
+group = "Output"
+name = "Output format"
+description = "The audio format returned."
+value = "string"
+example = "mp3"
+
+[[features]]
+id = "sampleRate"
+type = "tts"
+group = "Output"
+name = "Sample rate"
+description = "Samples per second of the returned audio."
+value = "number"
+example = 24000
+
+[[features]]
+id = "instructions"
+type = "s2s"
+group = "Conversation"
+name = "Instructions"
+description = "Set the model's role and behaviour in plain words."
+value = "string"
+example = "Answer briefly and politely."
+
+[[features]]
+id = "tools"
+type = "s2s"
+group = "Conversation"
+name = "Tool calls"
+description = "Call functions during the conversation."
+value = "capability"
+filter = { label = "Tool calls" }
+
+[[features]]
+id = "reasoning"
+type = "s2s"
+group = "Conversation"
+name = "Reasoning level"
+description = "Choose how long the model thinks before it answers."
+value = "capability"
+filter = { label = "Reasoning level" }
+
+[[features]]
+id = "temperature"
+type = "s2s"
+group = "Conversation"
+name = "Temperature"
+description = "Set how much replies vary."
+value = "number"
+example = 0.7
+
+[[features]]
 id = "fullDuplex"
 type = "s2s"
+group = "Conversation"
 name = "Full duplex"
 description = "Listen and speak at the same time in one model."
 value = "capability"
@@ -525,6 +624,7 @@ filter = { label = "Full duplex" }
 [[features]]
 id = "interruption"
 type = "s2s"
+group = "Conversation"
 name = "Interruption"
 description = "The user can cut in while the model speaks."
 value = "capability"
@@ -533,30 +633,61 @@ filter = { label = "Interruption" }
 [[features]]
 id = "turnDetection"
 type = "s2s"
+group = "Conversation"
 name = "Turn detection"
 description = "Detect when the user has finished speaking."
 value = "capability"
 filter = { label = "Turn detection" }
 
 [[features]]
-id = "tools"
+id = "sessionResume"
 type = "s2s"
-name = "Tool calls"
-description = "Call functions during the conversation."
+group = "Conversation"
+name = "Session resume"
+description = "Continue a conversation after the connection drops."
 value = "capability"
-filter = { label = "Tool calls" }
 
 [[features]]
-id = "instructions"
+id = "keyterms"
 type = "s2s"
-name = "Instructions"
-description = "Set the model's role and behaviour in plain words."
-value = "string"
-example = "Answer briefly and politely."
+group = "Listening"
+name = "Key terms"
+description = "A list of words the model should listen for, such as names, brands and jargon."
+value = "list"
+example = ["Brassica", "Kubernetes"]
+filter = { label = "Key terms" }
+
+[[features]]
+id = "noiseReduction"
+type = "s2s"
+group = "Listening"
+name = "Noise reduction"
+description = "Clean background noise from the user's audio."
+value = "capability"
+filter = { label = "Noise reduction" }
+
+[[features]]
+id = "inputTranscript"
+type = "s2s"
+group = "Listening"
+name = "User transcript"
+description = "Return the text of what the user said."
+value = "capability"
+filter = { label = "User transcript" }
+
+[[features]]
+id = "imageInput"
+type = "s2s"
+group = "Listening"
+name = "Image input"
+description = "See images or video during the conversation."
+value = "capability"
+filter = { label = "Image input" }
 
 [[features]]
 id = "voice"
 type = "s2s"
+group = "Speaking"
 name = "Voice"
 description = "The voice that speaks."
 value = "string"
@@ -565,61 +696,59 @@ example = "voice-id"
 [[features]]
 id = "voiceCloning"
 type = "s2s"
+group = "Speaking"
 name = "Voice cloning"
 description = "Speak with a voice made from a recording."
 value = "capability"
 filter = { label = "Voice cloning" }
 
 [[features]]
+id = "speed"
+type = "s2s"
+group = "Speaking"
+name = "Speed"
+description = "Speaking rate, where 1 is normal."
+value = "number"
+example = 1.1
+
+[[features]]
 id = "language"
 type = "s2s"
+group = "Speaking"
 name = "Language"
 description = "The language of the conversation."
 value = "string"
 example = "fr"
 
 [[features]]
-id = "inputTranscript"
-type = "s2s"
-name = "User transcript"
-description = "Return the text of what the user said."
-value = "capability"
-filter = { label = "User transcript" }
-
-[[features]]
-id = "outputTranscript"
-type = "s2s"
-name = "Reply transcript"
-description = "Return the text of what the model said."
-value = "capability"
-
-[[features]]
-id = "imageInput"
-type = "s2s"
-name = "Image input"
-description = "See images or video during the conversation."
-value = "capability"
-filter = { label = "Image input" }
-
-[[features]]
-id = "reasoning"
-type = "s2s"
-name = "Reasoning level"
-description = "Choose how long the model thinks before it answers."
-value = "capability"
-filter = { label = "Reasoning level" }
-
-[[features]]
 id = "translation"
 type = "s2s"
+group = "Speaking"
 name = "Live translation"
 description = "Speak a translation of what the user says."
 value = "capability"
 filter = { label = "Live translation" }
 
 [[features]]
+id = "outputTranscript"
+type = "s2s"
+group = "Speaking"
+name = "Reply transcript"
+description = "Return the text of what the model said."
+value = "capability"
+
+[[features]]
+id = "textOutput"
+type = "s2s"
+group = "Speaking"
+name = "Text replies"
+description = "Reply with text instead of speech."
+value = "capability"
+
+[[features]]
 id = "webrtc"
 type = "s2s"
+group = "Connection"
 name = "WebRTC"
 description = "Connect a browser or app over WebRTC."
 value = "capability"
@@ -628,54 +757,8 @@ filter = { label = "WebRTC" }
 [[features]]
 id = "sip"
 type = "s2s"
+group = "Connection"
 name = "Phone calls"
 description = "Connect phone calls over SIP."
 value = "capability"
 filter = { label = "Phone calls" }
-
-[[features]]
-id = "sessionResume"
-type = "s2s"
-name = "Session resume"
-description = "Continue a conversation after the connection drops."
-value = "capability"
-
-[[features]]
-id = "keyterms"
-type = "s2s"
-name = "Key terms"
-description = "Names and jargon the model should recognise."
-value = "list"
-example = ["Brassica", "Kubernetes"]
-filter = { label = "Key terms" }
-
-[[features]]
-id = "noiseReduction"
-type = "s2s"
-name = "Noise reduction"
-description = "Clean background noise from the user's audio."
-value = "capability"
-filter = { label = "Noise reduction" }
-
-[[features]]
-id = "speed"
-type = "s2s"
-name = "Speed"
-description = "Speaking rate, where 1 is normal."
-value = "number"
-example = 1.1
-
-[[features]]
-id = "temperature"
-type = "s2s"
-name = "Temperature"
-description = "Set how much replies vary."
-value = "number"
-example = 0.7
-
-[[features]]
-id = "textOutput"
-type = "s2s"
-name = "Text replies"
-description = "Reply with text instead of speech."
-value = "capability"

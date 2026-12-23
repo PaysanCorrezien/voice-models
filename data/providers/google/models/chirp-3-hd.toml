@@ -15,7 +15,7 @@ unit = "million_characters"
 source = "https://cloud.google.com/text-to-speech/pricing"
 
 [languages]
-count = 53
+codes = ["ar", "bg", "bn", "cs", "da", "de", "el", "en", "es", "et", "fi", "fr", "gu", "he", "hi", "hr", "hu", "id", "it", "ja", "kn", "ko", "lt", "lv", "ml", "mr", "nl", "no", "pa", "pl", "pt", "ro", "ru", "sk", "sl", "sr", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "vi", "yue", "zh"]
 source = "https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd"
 
 [undocumented]

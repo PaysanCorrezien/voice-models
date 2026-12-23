@@ -22,7 +22,8 @@ export async function loadCatalog(dataDir = DATA_DIR): Promise<Catalog> {
     z.strictObject({ features: z.array(Feature) }),
   );
   const shared = await parse(path.join(dataDir, "sources.toml"), z.record(z.string(), z.url()));
-  const catalog: Catalog = { features, providers: {} };
+  const languages = await parse(path.join(dataDir, "languages.toml"), z.record(z.string(), z.string()));
+  const catalog: Catalog = { features, languages, providers: {} };
   const files = [...new Glob("*/provider.toml").scanSync(path.join(dataDir, "providers"))].sort();
   for (const file of files) {
     const id = path.dirname(file);
@@ -70,8 +71,10 @@ export async function loadCatalog(dataDir = DATA_DIR): Promise<Catalog> {
       if (data.price?.unit === "million_characters" && data.type !== "tts") {
         throw new Error(`${where}: only text to speech can be priced per character`);
       }
-      if (data.languages?.codes && data.languages.codes.length > data.languages.count) {
-        throw new Error(`${where}: lists more language codes than its language count`);
+      const spoken: CatalogModel["languages"] = data.languages && ("codes" in data.languages ? { count: data.languages.codes.length, ...data.languages } : data.languages);
+      for (const [index, code] of (spoken?.codes ?? []).entries()) {
+        if (!languages[code]) throw new Error(`${where}: language "${code}" is not in data/languages.toml`);
+        if (spoken!.codes!.indexOf(code) !== index) throw new Error(`${where}: language "${code}" is listed twice`);
       }
       models[modelId] = {
         ...data,
@@ -79,7 +82,7 @@ export async function loadCatalog(dataDir = DATA_DIR): Promise<Catalog> {
         provider: id,
         source: url(data.source),
         ...(data.price && { price: { ...(data.price.unit === "million_tokens" && tokensPerMinute && { tokensPerMinute }), ...data.price, source: url(data.price.source) } }),
-        ...(data.languages && { languages: { ...data.languages, source: url(data.languages.source) } }),
+        languages: spoken && { ...spoken, source: url(spoken.source) },
         ...(data.onDevice && { onDevice: { ...data.onDevice, source: url(data.onDevice.source) } }),
         undocumented: Object.fromEntries(Object.entries(data.undocumented).map(([field, source]) => [field, url(source)])),
         conflicts: data.conflicts.map((c) => ({ ...c, source: url(c.source) })),

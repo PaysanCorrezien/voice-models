@@ -13,9 +13,8 @@ note = "Real-time self-serve rate"
 source = "https://www.speechmatics.com/pricing"
 
 [languages]
-count = 55
-atLeast = true
-source = "https://www.speechmatics.com/pricing"
+codes = ["ar", "ba", "be", "bg", "bn", "ca", "cs", "cy", "da", "de", "el", "en", "eo", "es", "et", "eu", "fa", "fi", "fil", "fr", "ga", "gl", "he", "hi", "hr", "hu", "ia", "id", "it", "ja", "ko", "lt", "lv", "mn", "mr", "ms", "mt", "nl", "no", "pl", "pt", "ro", "ru", "sl", "sv", "sw", "ta", "th", "tr", "ug", "uk", "ur", "vi", "yue", "zh"]
+source = "https://docs.speechmatics.com/speech-to-text/languages"
 
 [other.volumeFilter]
 name = "Quiet sound filter"

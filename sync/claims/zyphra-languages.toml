@@ -1,0 +1,9 @@
+provider = "zyphra"
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "languageCount"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+quote = "English, Japanese, Chinese, French, and German Audio quality and emotion control: Zonos of"
+replaces = true
+value = { codes = ["de", "en", "fr", "ja", "zh"] }

@@ -15,7 +15,7 @@ source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
 note = "Singapore region, audio tokens only."
 
 [languages]
-count = 36
+codes = ["ar", "cs", "da", "de", "en", "es", "fa", "fi", "fil", "fr", "he", "hi", "id", "is", "it", "ja", "ko", "ms", "nl", "no", "pl", "pt", "ru", "sv", "th", "tr", "ur", "vi", "yue", "zh"]
 source = "https://www.alibabacloud.com/help/en/model-studio/omni-voice-list.md"
 
 [other.webSearch]

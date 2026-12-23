@@ -33,10 +33,12 @@ function applyFilters(form: HTMLFormElement) {
   const provider = choices.get("provider");
   const words = String(choices.get("q")).toLowerCase().split(/\s+/).filter(Boolean);
   for (const cell of section.querySelectorAll<HTMLElement>("[data-extra]")) cell.hidden = !needed.includes(cell.dataset.extra!);
+  const language = String(choices.get("language") ?? "");
   let shown = 0;
+  let unlisted = 0;
   for (const row of section.querySelectorAll<HTMLTableRowElement>("tbody tr")) {
     const costs: Record<string, AddOn | null> = JSON.parse(row.dataset.costs!);
-    row.hidden = !(
+    const others = (
       needed.every((id) => id in costs) &&
       (!mode || row.dataset.modes!.split(" ").includes(mode)) &&
       (!provider || row.dataset.provider === provider) &&
@@ -45,6 +47,9 @@ function applyFilters(form: HTMLFormElement) {
       words.every((word) => row.cells[0]!.textContent.toLowerCase().includes(word) || row.dataset.provider!.includes(word)) &&
       (choices.has("deprecated") || row.dataset.status !== "deprecated")
     );
+    const spoken = row.dataset.languages?.split(" ");
+    row.hidden = !others || (!!language && !spoken?.includes(language));
+    if (others && !spoken) unlisted++;
     if (!row.hidden) shown++;
     if (row.dataset.base === undefined) continue;
     const total = totalPrice(Number(row.dataset.base), needed.flatMap((id) => costs[id] ?? []));
@@ -53,6 +58,9 @@ function applyFilters(form: HTMLFormElement) {
     cell.dataset.sort = String(total);
   }
   section.querySelector("[data-count]")!.textContent = String(shown);
+  const note = section.querySelector<HTMLElement>("[data-unlisted]")!;
+  note.hidden = !language || unlisted === 0;
+  note.textContent = `${unlisted} more ${unlisted === 1 ? "model has" : "models have"} no published language list`;
   section.toggleAttribute("data-empty", shown === 0);
   const sorted = section.querySelector<HTMLTableCellElement>("th[aria-sort]");
   if (sorted) sortBy(sorted, sorted.getAttribute("aria-sort")!);

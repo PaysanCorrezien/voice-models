@@ -11,8 +11,7 @@ weights = "https://huggingface.co/ai4bharat/indic-parler-tts"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 18
-codes = ["en", "as", "bn", "gu", "hi", "kn", "ks", "or", "ml", "mr", "ne", "pa", "sa", "sd", "ta", "te", "ur", "om"]
+codes = ["as", "bn", "en", "gu", "hi", "kn", "ks", "ml", "mr", "ne", "om", "or", "pa", "sa", "sd", "ta", "te", "ur"]
 source = "https://huggingface.co/ai4bharat/indic-parler-tts"
 
 [undocumented]

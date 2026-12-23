@@ -1,0 +1,9 @@
+provider = "silma"
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "languageCount"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+quote = "en - ar pipeline_tag: text-to-speech tags: - text-to-speech - speech - speech-generation -"
+replaces = true
+value = { codes = ["ar", "en"] }

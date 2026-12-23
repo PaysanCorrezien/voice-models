@@ -11,7 +11,6 @@ weights = "https://huggingface.co/fishaudio/realtime1-mini-thinker"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 2
 codes = ["en", "zh"]
 source = "https://huggingface.co/fishaudio/realtime1-mini-thinker"
 

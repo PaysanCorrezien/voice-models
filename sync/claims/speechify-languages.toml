@@ -1,0 +1,25 @@
+provider = "speechify"
+
+[[claims]]
+models = ["simba-3.0"]
+field = "languageCount"
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/models"
+quote = "English, German, Spanish, French, Italian and Portuguese, routed by the request `language`"
+replaces = true
+value = { codes = ["de", "en", "es", "fr", "it", "pt"] }
+
+[[claims]]
+models = ["simba-3.2"]
+field = "languageCount"
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/models"
+quote = "en\" , \"de-DE\" , \"es-ES\" , \"es-MX\" , \"fr-FR\" , \"it-IT\" , \"pt-BR\" ], \"endpoints\" : [ \"/v1/au"
+replaces = true
+value = { codes = ["en"] }
+
+[[claims]]
+models = ["simba-3.5"]
+field = "languageCount"
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/models"
+quote = "en\" , \"ar\" , \"be\" , \"bn\" , \"bs\" , \"ca\" , \"cs\" , \"da\" , \"de\" , \"el\" , \"es\" , \"fa\" , \"fi\" ,"
+replaces = true
+value = { codes = ["ar", "be", "bn", "bs", "ca", "cs", "da", "de", "el", "en", "es", "fa", "fi", "fil", "fr", "gu", "he", "hi", "hr", "hu", "id", "it", "ja", "ka", "kk", "ko", "la", "mr", "ms", "my", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sr", "sv", "ta", "te", "th", "tr", "uk", "ur", "vi", "zh"] }

@@ -9,9 +9,12 @@ released = "2026-07-17"
 openWeights = false
 synced = ["model", "released", "openWeights"]
 
+[languages]
+codes = ["bn", "en", "gu", "hi", "kn", "ml", "mr", "or", "pa", "ta", "te"]
+source = "https://docs.mayaresearch.ai/reference/languages"
+
 [undocumented]
 price = "https://docs.mayaresearch.ai/reference/models"
-languageCount = "https://docs.mayaresearch.ai/reference/models"
 voice = "https://docs.mayaresearch.ai/reference/models"
 language = "https://docs.mayaresearch.ai/reference/models"
 speed = "https://docs.mayaresearch.ai/reference/models"

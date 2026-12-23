@@ -11,7 +11,6 @@ weights = "https://huggingface.co/kyutai/stt-2.6b-en"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 1
 codes = ["en"]
 source = "https://huggingface.co/kyutai/stt-2.6b-en"
 

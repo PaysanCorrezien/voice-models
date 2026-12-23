@@ -1,0 +1,9 @@
+provider = "cofe-ai"
+
+[[claims]]
+models = ["flm-audio"]
+field = "languageCount"
+source = "https://github.com/cofe-ai/flm-audio"
+quote = "Chinese; English; Technical Report Motivation & Survey: Toward Embodied AGI: A Review of E"
+replaces = true
+value = { codes = ["en", "zh"] }

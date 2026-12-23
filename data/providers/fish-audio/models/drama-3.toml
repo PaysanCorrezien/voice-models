@@ -8,10 +8,10 @@ source = "artificial-analysis-tts"
 released = "2026-10-01"
 openWeights = true
 weights = "https://huggingface.co/fishaudio/drama-3"
-synced = ["model", "released", "openWeights", "weights", "languages"]
+synced = ["model", "released", "openWeights", "weights"]
 
 [languages]
-count = 83
+codes = ["af", "am", "ar", "as", "az", "be", "bg", "bn", "bo", "br", "bs", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fo", "fr", "gl", "gu", "he", "hi", "hr", "ht", "hu", "hy", "id", "is", "it", "ja", "jv", "ka", "kk", "km", "kn", "ko", "la", "lt", "lv", "mi", "ml", "mn", "mr", "ms", "my", "ne", "nl", "no", "pa", "pl", "ps", "pt", "ro", "ru", "sa", "sd", "si", "sk", "sl", "sn", "sq", "sr", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "vi", "yi", "yo", "zh"]
 source = "https://huggingface.co/fishaudio/drama-3"
 
 [price]

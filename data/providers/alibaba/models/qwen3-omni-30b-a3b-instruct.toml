@@ -11,7 +11,7 @@ weights = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
 synced = ["model", "released", "weights", "price"]
 
 [languages]
-count = 10
+codes = ["de", "en", "es", "fr", "it", "ja", "ko", "pt", "ru", "zh"]
 source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
 
 [price]

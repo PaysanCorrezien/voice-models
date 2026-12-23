@@ -16,8 +16,14 @@ official = "$15 per 1M characters; $12 on Pro, $10 on Scale"
 source = "https://docs.speechify.ai/build/changelog"
 
 [languages]
-count = 48
+codes = ["ar", "be", "bn", "bs", "ca", "cs", "da", "de", "el", "en", "es", "fa", "fi", "fil", "fr", "gu", "he", "hi", "hr", "hu", "id", "it", "ja", "ka", "kk", "ko", "la", "mr", "ms", "my", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sr", "sv", "ta", "te", "th", "tr", "uk", "ur", "vi", "zh"]
 source = "https://docs.speechify.ai/build/api-reference/v1/audio/models"
+
+[other.loudnessNormalization]
+name = "Loudness normalization"
+description = "Normalize the generated audio loudness to a standard level."
+field = { path = "loudness_normalization" }
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
 
 [undocumented]
 seed = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
@@ -88,10 +94,4 @@ source = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
 
 [features.normalization]
 field = { path = "text_normalization" }
-source = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
-
-[other.loudnessNormalization]
-name = "Loudness normalization"
-description = "Normalize the generated audio loudness to a standard level."
-field = { path = "loudness_normalization" }
 source = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"

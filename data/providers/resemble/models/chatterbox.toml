@@ -11,7 +11,6 @@ weights = "https://huggingface.co/ResembleAI/chatterbox"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 23
 codes = ["ar", "da", "de", "el", "en", "es", "fi", "fr", "he", "hi", "it", "ja", "ko", "ms", "nl", "no", "pl", "pt", "ru", "sv", "sw", "tr", "zh"]
 source = "https://huggingface.co/ResembleAI/chatterbox"
 

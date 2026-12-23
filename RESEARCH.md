@@ -49,8 +49,8 @@ value = { amount = 0.24, unit = "hour" }
 models = ["model-a"]
 field = "languageCount"
 source = "https://docs.example.com/speech/languages"
-quote = "supports 38 languages"
-value = { count = 38 }
+quote = "English, French, Spanish"
+value = { codes = ["en", "es", "fr"] }      # { count = 38 } only if the docs name no list
 
 [[claims]]
 models = ["model-a"]
@@ -79,6 +79,8 @@ A request field is a `path`. Add these to it when the provider wants another sha
 - `json = true` sends the value as a JSON string
 
 For any other shape, use `field = { syntax = "..." }` with a short example.
+
+Language codes come from `data/languages.toml`: one code per language, without regions or scripts. Add a line there for a new language. Set `atLeast = true` when the docs say the list is not complete.
 
 `data/features.toml` defines each feature. `src/schema.ts` lists the keys `value` accepts (`Support` and `Price`). `data/providers/mistral` is a complete example.
 

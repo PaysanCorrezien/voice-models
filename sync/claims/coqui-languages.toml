@@ -1,0 +1,9 @@
+provider = "coqui"
+
+[[claims]]
+models = ["xtts-v2"]
+field = "languageCount"
+source = "https://huggingface.co/coqui/XTTS-v2"
+quote = "en), Spanish (es), French (fr), German (de), Italian (it), Portuguese (pt), Polish (pl), T"
+replaces = true
+value = { codes = ["ar", "cs", "de", "en", "es", "fr", "hi", "hu", "it", "ja", "ko", "nl", "pl", "pt", "ru", "tr", "zh"] }

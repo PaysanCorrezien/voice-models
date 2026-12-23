@@ -11,7 +11,6 @@ openWeights = true
 weights = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
 
 [languages]
-count = 1
 codes = ["en"]
 source = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
 

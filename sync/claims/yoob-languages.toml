@@ -1,0 +1,9 @@
+provider = "yoob"
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "languageCount"
+source = "https://app.yoob.com/public/docs/speech-to-text"
+quote = "ar Yes Files Armenian hy Yes No Azerbaijani az Yes No Bengali bn Yes No Bosnian bs Yes No"
+replaces = true
+value = { codes = ["ar", "az", "bg", "bn", "bs", "ca", "cs", "da", "de", "el", "en", "es", "et", "fa", "fi", "fil", "fr", "gl", "gu", "he", "hi", "hr", "hu", "hy", "id", "it", "ja", "jv", "kn", "ko", "lt", "lv", "mk", "ms", "mt", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sr", "sv", "th", "tr", "uk", "ur", "vi", "yue", "zh"] }

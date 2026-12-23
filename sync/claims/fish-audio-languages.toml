@@ -1,0 +1,41 @@
+provider = "fish-audio"
+
+[[claims]]
+models = ["s2-pro"]
+field = "languageCount"
+source = "https://huggingface.co/fishaudio/s2-pro"
+quote = "Japanese (ja), English (en), Chinese (zh) Tier 2: Korean (ko), Spanish (es), Portuguese (p"
+replaces = true
+value = { codes = ["af", "am", "ar", "as", "az", "be", "bg", "bn", "bo", "br", "bs", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fo", "fr", "gl", "gu", "he", "hi", "hr", "ht", "hu", "hy", "id", "is", "it", "ja", "jv", "ka", "kk", "km", "kn", "ko", "la", "lt", "lv", "mi", "ml", "mn", "mr", "ms", "my", "ne", "nl", "no", "pa", "pl", "ps", "pt", "ro", "ru", "sa", "sd", "si", "sk", "sl", "sn", "sq", "sr", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "vi", "yi", "yo", "zh"] }
+
+[[claims]]
+models = ["s2.1-pro"]
+field = "languageCount"
+source = "https://docs.fish.audio/developer-guide/models-pricing/models/legacy"
+quote = "ja ), English ( en ), Chinese ( zh ) Tier 2 : Korean ( ko ), Spanish ( es ), Portuguese ("
+replaces = true
+value = { codes = ["af", "am", "ar", "as", "az", "be", "bg", "bn", "bo", "br", "bs", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fo", "fr", "gl", "gu", "he", "hi", "hr", "ht", "hu", "hy", "id", "is", "it", "ja", "jv", "ka", "kk", "km", "kn", "ko", "la", "lt", "lv", "mi", "ml", "mn", "mr", "ms", "my", "ne", "nl", "no", "pa", "pl", "ps", "pt", "ro", "ru", "sa", "sd", "si", "sk", "sl", "sn", "sq", "sr", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "vi", "yi", "yo", "zh"] }
+
+[[claims]]
+models = ["s1"]
+field = "languageCount"
+source = "https://docs.fish.audio/developer-guide/models-pricing/models/legacy"
+quote = "English, Chinese, Japanese, German, French, Spanish, Korean, Arabic, Russian, Dutch, Itali"
+replaces = true
+value = { codes = ["ar", "de", "en", "es", "fr", "it", "ja", "ko", "nl", "pl", "pt", "ru", "zh"] }
+
+[[claims]]
+models = ["s3-pro"]
+field = "languageCount"
+source = "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro"
+quote = "English, Japanese, German, Korean, Spanish, Russian, Arabic, French, Portuguese, Hindi, Ch"
+replaces = true
+value = { codes = ["am", "ar", "as", "az", "bg", "bn", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fr", "gl", "gu", "he", "hi", "hu", "hy", "id", "it", "ja", "jv", "km", "kn", "ko", "la", "lt", "lv", "mi", "mk", "ml", "mr", "ms", "my", "ne", "nl", "no", "or", "pa", "pl", "pt", "ro", "ru", "si", "sk", "sl", "sq", "sr", "sv", "ta", "te", "th", "tr", "ug", "uk", "ur", "uz", "vi", "yue", "zh"] }
+
+[[claims]]
+models = ["drama-3"]
+field = "languageCount"
+source = "https://huggingface.co/fishaudio/drama-3"
+quote = "Chinese\",\"type\":\"language\"},{\"id\":\"en\",\"label\":\"English\",\"type\":\"language\"},{\"id\":\"ja\",\"la"
+replaces = true
+value = { codes = ["af", "am", "ar", "as", "az", "be", "bg", "bn", "bo", "br", "bs", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fo", "fr", "gl", "gu", "he", "hi", "hr", "ht", "hu", "hy", "id", "is", "it", "ja", "jv", "ka", "kk", "km", "kn", "ko", "la", "lt", "lv", "mi", "ml", "mn", "mr", "ms", "my", "ne", "nl", "no", "pa", "pl", "ps", "pt", "ro", "ru", "sa", "sd", "si", "sk", "sl", "sn", "sq", "sr", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "vi", "yi", "yo", "zh"] }

@@ -15,7 +15,7 @@ unit = "million_characters"
 source = "https://telnyx.com/pricing/text-to-speech"
 
 [languages]
-count = 5
+codes = ["en", "es", "fr", "it", "pt"]
 source = "https://developers.telnyx.com/docs/voice/tts/providers/telnyx/kokoro"
 
 [onDevice]

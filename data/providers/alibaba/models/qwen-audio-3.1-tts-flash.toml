@@ -28,6 +28,10 @@ description = "Mark the audio as made by AI."
 field = { path = "enable_aigc_tag" }
 source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
 
+[languages]
+codes = ["af", "ar", "az", "be", "bg", "bs", "ca", "ceb", "crs", "cs", "da", "de", "el", "en", "es", "et", "fa", "fi", "fil", "fr", "he", "hi", "hr", "hu", "hy", "id", "is", "it", "ja", "ka", "kk", "km", "ko", "la", "lb", "lo", "lt", "lv", "ml", "mn", "ms", "mt", "my", "ne", "nl", "no", "pl", "pt", "ro", "ru", "si", "sk", "sl", "sq", "sr", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "vi", "yue", "zh"]
+source = "https://www.alibabacloud.com/help/en/model-studio/tts-model.md"
+
 [undocumented]
 multiSpeaker = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
 pauses = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"

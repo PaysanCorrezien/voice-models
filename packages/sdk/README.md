@@ -14,16 +14,17 @@ const client = VoiceModels.make({ baseUrl: "http://localhost:4400" });
 const providers = await client.providers();              // /api.json
 const speechToText = await client.providers({ type: "stt" }); // /stt.json
 const features = await client.features();                // /features.json
+const languages = await client.languages();              // /languages.json
 ```
 
-Each call makes one `GET` request and caches nothing. Both methods accept `signal` and `headers`, and `make` accepts a custom `fetch`.
+Each call makes one `GET` request and caches nothing. All methods accept `signal` and `headers`, and `make` accepts a custom `fetch`.
 
 A failed call throws `VoiceModelsError`. Its `reason` is `Transport`, `UnexpectedStatus` or `MalformedResponse`, and `cause` holds the details.
 
 ## Work offline
 
 ```ts
-import { providers, features } from "@voice-models/sdk/snapshot";
+import { providers, features, languages } from "@voice-models/sdk/snapshot";
 ```
 
 The snapshot is the whole catalogue as it was when the package was built. Importing the client does not load it.

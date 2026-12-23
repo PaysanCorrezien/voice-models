@@ -11,7 +11,7 @@ weights = "https://huggingface.co/facebook/seamless-m4t-v2-large"
 synced = ["model", "released", "openWeights", "weights"]
 
 [languages]
-count = 101
+codes = ["af", "am", "ar", "as", "ast", "az", "be", "bg", "bn", "bs", "ca", "ceb", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "ff", "fi", "fil", "fr", "ga", "gl", "gu", "he", "hi", "hr", "hu", "hy", "id", "ig", "is", "it", "ja", "jv", "ka", "kam", "kea", "kk", "km", "kn", "ko", "ku", "ky", "lb", "lg", "lo", "lt", "luo", "lv", "mai", "mk", "ml", "mn", "mni", "mr", "ms", "mt", "my", "ne", "nl", "no", "ny", "oc", "om", "or", "pa", "pl", "ps", "pt", "ro", "ru", "sd", "sk", "sl", "sn", "so", "sr", "sv", "sw", "ta", "te", "tg", "th", "tr", "uk", "ur", "uz", "vi", "xh", "yo", "yue", "zh", "zu"]
 source = "https://huggingface.co/facebook/seamless-m4t-v2-large/raw/main/README.md"
 
 [undocumented]

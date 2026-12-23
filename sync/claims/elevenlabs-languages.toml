@@ -1,0 +1,57 @@
+provider = "elevenlabs"
+
+[[claims]]
+models = ["eleven_v4", "eleven_v4_turbo"]
+field = "languageCount"
+source = "https://elevenlabs.io/docs/overview/models.md"
+quote = "ace), Afrikaans (af), Amharic (am), Antillean Creole (gcf), Arabic (ar), Armenian (hy), As"
+replaces = true
+value = { codes = ["ace", "af", "am", "ar", "as", "ast", "az", "ba", "ban", "be", "bg", "bik", "bn", "bo", "bs", "ca", "ceb", "cs", "cy", "da", "de", "doi", "ee", "el", "en", "es", "et", "eu", "fa", "fan", "ff", "fi", "fil", "fr", "ga", "gcf", "gl", "gu", "ha", "he", "hi", "hr", "hu", "hy", "id", "ilo", "is", "it", "ja", "jam", "jv", "ka", "kab", "kam", "kk", "km", "kn", "ko", "kok", "ks", "ku", "ky", "lb", "lg", "lo", "lt", "lv", "mg", "mi", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "oc", "or", "pa", "pap", "pl", "ps", "pt", "ro", "ru", "rw", "sd", "si", "sk", "sl", "sn", "so", "sr", "su", "sv", "sw", "ta", "te", "tg", "th", "ti", "tn", "tr", "tt", "ug", "uk", "ur", "uz", "vi", "wo", "yo", "yue", "zh", "zu"], atLeast = true }
+
+[[claims]]
+models = ["eleven_v3", "eleven_v3_conversational"]
+field = "languageCount"
+source = "https://elevenlabs.io/docs/overview/models.md"
+quote = "af), Arabic (ar), Armenian (hy), Assamese (as), Asturian (ast), Azerbaijani (az), Belarusi"
+replaces = true
+value = { codes = ["af", "ar", "as", "ast", "az", "be", "bg", "bn", "bs", "ca", "ceb", "cs", "cy", "da", "de", "el", "en", "es", "et", "fa", "fi", "fil", "fr", "ga", "gl", "gu", "ha", "he", "hi", "hr", "hu", "hy", "id", "is", "it", "ja", "jv", "ka", "kk", "kn", "ko", "ky", "lb", "ln", "lt", "lv", "mi", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "ny", "oc", "or", "pa", "pl", "ps", "pt", "ro", "ru", "sd", "sk", "sl", "so", "sr", "sv", "sw", "ta", "te", "tg", "th", "tr", "uk", "ur", "uz", "vi", "yo", "yue", "zh"], atLeast = true }
+
+[[claims]]
+models = ["scribe_v3", "scribe_v2", "scribe_v2_medical"]
+field = "languageCount"
+source = "https://elevenlabs.io/docs/overview/capabilities/speech-to-text"
+quote = "afr), Amharic (amh), Arabic (ara), Armenian (hye), Assamese (asm), Asturian (ast), Azerbai"
+replaces = true
+value = { codes = ["af", "am", "ar", "as", "ast", "az", "be", "bg", "bn", "bs", "ca", "ceb", "cs", "cy", "da", "de", "el", "en", "es", "et", "fa", "ff", "fi", "fil", "fr", "ga", "gl", "gu", "ha", "he", "hi", "hr", "hu", "hy", "id", "ig", "is", "it", "ja", "jv", "ka", "kea", "kk", "km", "kn", "ko", "ku", "ky", "lb", "lg", "ln", "lo", "lt", "luo", "lv", "mi", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "nso", "ny", "oc", "or", "pa", "pl", "ps", "pt", "ro", "ru", "sd", "si", "sk", "sl", "sn", "so", "sr", "sv", "sw", "ta", "te", "tg", "th", "tr", "uk", "umb", "ur", "uz", "vi", "wo", "xh", "yue", "zh", "zu"], atLeast = true }
+
+[[claims]]
+models = ["eleven_flash_v2_5"]
+field = "languageCount"
+source = "https://elevenlabs.io/docs/overview/models.md"
+quote = "en`, `ja`, `zh`, `de`, `hi`, `fr`, `ko`, `pt`, `it`, `es`, `id`, `nl`, `tr`, `fil`, `pl`,"
+replaces = true
+value = { codes = ["ar", "bg", "cs", "da", "de", "el", "en", "es", "fi", "fil", "fr", "hi", "hr", "hu", "id", "it", "ja", "ko", "ms", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sv", "ta", "tr", "uk", "vi", "zh"] }
+
+[[claims]]
+models = ["eleven_multilingual_v2"]
+field = "languageCount"
+source = "https://elevenlabs.io/docs/overview/models.md"
+quote = "en`, `ja`, `zh`, `de`, `hi`, `fr`, `ko`, `pt`, `it`, `es`, `id`, `nl`, `tr`, `fil`, `pl`,"
+replaces = true
+value = { codes = ["ar", "bg", "cs", "da", "de", "el", "en", "es", "fi", "fil", "fr", "hi", "hr", "id", "it", "ja", "ko", "ms", "nl", "pl", "pt", "ro", "ru", "sk", "sv", "ta", "tr", "uk", "zh"] }
+
+[[claims]]
+models = ["eleven-flash-v2"]
+field = "languageCount"
+source = "https://elevenlabs.io/docs/overview/models.md"
+quote = "en`, `ja`, `zh`, `de`, `hi`, `fr`, `ko`, `pt`, `it`, `es`, `id`, `nl`, `tr`, `fil`, `pl`,"
+replaces = true
+value = { codes = ["en"] }
+
+[[claims]]
+models = ["eleven-realtime-v1-mini", "eleven-realtime-v1-max"]
+field = "languageCount"
+source = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+quote = "ace), Afrikaans (af), Amharic (am), Antillean Creole (gcf), Arabic (ar), Armenian (hy), As"
+replaces = true
+value = { codes = ["ace", "af", "am", "ar", "as", "ast", "az", "ba", "ban", "be", "bg", "bik", "bn", "bo", "bs", "ca", "ceb", "cs", "cy", "da", "de", "doi", "ee", "el", "en", "es", "et", "eu", "fa", "fan", "ff", "fi", "fil", "fr", "ga", "gcf", "gl", "gu", "ha", "he", "hi", "hr", "hu", "hy", "id", "ilo", "is", "it", "ja", "jam", "jv", "ka", "kab", "kam", "kk", "km", "kn", "ko", "kok", "ks", "ku", "ky", "lb", "lg", "lo", "lt", "lv", "mg", "mi", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "oc", "or", "pa", "pap", "pl", "ps", "pt", "ro", "ru", "rw", "sd", "si", "sk", "sl", "sn", "so", "sr", "su", "sv", "sw", "ta", "te", "tg", "th", "ti", "tn", "tr", "tt", "ug", "uk", "ur", "uz", "vi", "wo", "yo", "yue", "zh", "zu"], atLeast = true }

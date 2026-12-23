@@ -15,8 +15,8 @@ note = "Sync API. Prompting adds $0.05 per hour."
 source = "https://www.assemblyai.com/pricing"
 
 [languages]
-count = 32
-source = "https://www.assemblyai.com/docs/sync-stt/getting-started/transcribe-a-short-audio-file"
+codes = ["af", "ar", "ca", "da", "de", "en", "es", "et", "fa", "fi", "fr", "gl", "he", "hi", "it", "ja", "ko", "mr", "nl", "no", "pt", "ro", "ru", "sv", "tr", "ur", "vi", "xh", "yue", "zh", "zu"]
+source = "https://www.assemblyai.com/docs/faq/language-support-for-real-time-transcription"
 
 [other.keyPhrases]
 name = "Key phrases"

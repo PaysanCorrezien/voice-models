@@ -15,7 +15,7 @@ unit = "million_characters"
 source = "https://deepinfra.com/Qwen/Qwen3-TTS"
 
 [languages]
-count = 10
+codes = ["de", "en", "es", "fr", "it", "ja", "ko", "pt", "ru", "zh"]
 source = "https://deepinfra.com/Qwen/Qwen3-TTS"
 
 [undocumented]

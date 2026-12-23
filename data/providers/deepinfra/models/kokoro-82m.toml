@@ -18,6 +18,10 @@ source = "https://deepinfra.com/hexgrad/Kokoro-82M"
 note = "In the browser with kokoro.js."
 source = "https://raw.githubusercontent.com/hexgrad/kokoro/main/kokoro.js/README.md"
 
+[languages]
+codes = ["en", "es", "fr", "hi", "it", "ja", "pt", "zh"]
+source = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+
 [undocumented]
 instructions = "https://deepinfra.com/hexgrad/Kokoro-82M"
 emotion = "https://deepinfra.com/hexgrad/Kokoro-82M"

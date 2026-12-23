@@ -18,6 +18,10 @@ source = "artificial-analysis-tts"
 note = "In the browser with kokoro.js."
 source = "https://raw.githubusercontent.com/hexgrad/kokoro/main/kokoro.js/README.md"
 
+[languages]
+codes = ["en", "es", "fr", "hi", "it", "ja", "pt", "zh"]
+source = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+
 [undocumented]
 language = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
 instructions = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
@@ -33,7 +37,6 @@ voiceDesign = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
 multiSpeaker = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
 streamInput = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
 ssml = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
-languageCount = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
 volume = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
 pitch = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
 pauses = "https://replicate.com/jaaari/kokoro-82m/llms.txt"

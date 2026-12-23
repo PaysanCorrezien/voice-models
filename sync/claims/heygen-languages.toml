@@ -1,0 +1,9 @@
+provider = "heygen"
+
+[[claims]]
+models = ["heygen-voice-1", "heygen-voice-1-turbo"]
+field = "languageCount"
+source = "https://developers.heygen.com/docs/reference/generate-model-speech"
+quote = "ar , be , bg , ca , cs , da , de , el , en , es , fa , fi , fr , he , hi , hr , hu , id ,"
+replaces = true
+value = { codes = ["ar", "be", "bg", "ca", "cs", "da", "de", "el", "en", "es", "fa", "fi", "fil", "fr", "he", "hi", "hr", "hu", "id", "it", "ja", "ko", "mk", "ms", "nl", "pl", "pt", "ro", "ru", "sk", "sl", "sr", "sv", "ta", "th", "tr", "uk", "vi", "zh"] }

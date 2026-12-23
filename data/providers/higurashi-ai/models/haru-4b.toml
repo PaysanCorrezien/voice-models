@@ -11,8 +11,7 @@ weights = "https://huggingface.co/higurashi-ai/Haru-4B"
 synced = ["model", "openWeights", "weights", "languages"]
 
 [languages]
-count = 9
-codes = ["en", "es", "pt", "de", "fr", "zh", "ja", "ru", "ko"]
+codes = ["de", "en", "es", "fr", "ja", "ko", "pt", "ru", "zh"]
 source = "https://huggingface.co/higurashi-ai/Haru-4B"
 
 [onDevice]

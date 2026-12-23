@@ -1,0 +1,9 @@
+provider = "boson-ai"
+
+[[claims]]
+models = ["higgs-audio-v3-tts"]
+field = "languageCount"
+source = "https://huggingface.co/bosonai/higgs-tts-3-4b"
+quote = "org\"}},\"canWrite\":false}\"> Safetensors Model size 5B params Tensor type BF16 · Chat templa"
+replaces = true
+value = { codes = ["af", "ar", "as", "ast", "az", "ba", "be", "bg", "bn", "bs", "ca", "ceb", "chm", "cs", "cy", "da", "de", "el", "en", "eo", "es", "et", "eu", "fa", "fi", "fil", "fr", "ga", "gl", "gu", "ha", "he", "hi", "hr", "ht", "hu", "hy", "id", "is", "it", "jv", "ka", "kab", "kam", "kea", "kk", "kn", "ko", "ku", "ky", "la", "lb", "lg", "ln", "lt", "luo", "lv", "mi", "mk", "ml", "mn", "mr", "ms", "mt", "ne", "nl", "no", "nso", "ny", "oc", "om", "pa", "pl", "ps", "pt", "ro", "ru", "rw", "sd", "sk", "sl", "sn", "so", "sq", "sr", "sv", "sw", "ta", "te", "tg", "tr", "ug", "uk", "umb", "ur", "uz", "vi", "xh", "zh", "zu"] }

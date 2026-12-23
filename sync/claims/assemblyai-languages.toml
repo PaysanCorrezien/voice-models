@@ -1,0 +1,41 @@
+provider = "assemblyai"
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "assemblyai-stt-3-7"]
+field = "languageCount"
+source = "https://www.assemblyai.com/docs/getting-started/models.md"
+quote = "af`) > * Arabic (`ar`) > * Cantonese (`yue`) > * Catalan (`ca`) > * Danish (`da`) > * Dutc"
+replaces = true
+value = { codes = ["af", "ar", "ca", "da", "de", "en", "es", "et", "fa", "fi", "fr", "gl", "he", "hi", "it", "ja", "ko", "mr", "nl", "no", "pt", "ro", "ru", "sv", "tr", "ur", "vi", "xh", "yue", "zh", "zu"] }
+
+[[claims]]
+models = ["universal-2"]
+field = "languageCount"
+source = "https://www.assemblyai.com/docs/getting-started/models.md"
+quote = "English (`en_us`) > * Spanish (`es`) > * French (`fr`) > * German (`de`) > * Italian (`it`"
+replaces = true
+value = { codes = ["af", "am", "ar", "as", "az", "ba", "be", "bg", "bn", "bo", "br", "bs", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fo", "fr", "gl", "gsw", "gu", "ha", "haw", "he", "hi", "hr", "ht", "hu", "hy", "id", "is", "it", "ja", "jv", "ka", "kk", "km", "kn", "ko", "la", "lb", "ln", "lo", "lt", "lv", "mg", "mi", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "oc", "pa", "pl", "ps", "pt", "ro", "ru", "sa", "sd", "si", "sk", "sl", "sn", "so", "sq", "sr", "su", "sv", "sw", "ta", "te", "tg", "th", "tk", "tr", "tt", "uk", "ur", "uz", "vi", "yi", "yo", "zh"] }
+
+[[claims]]
+models = ["universal-3.6-pro-realtime", "universal-3-6-pro"]
+field = "languageCount"
+source = "https://www.assemblyai.com/docs/faq/language-support-for-real-time-transcription"
+quote = "Afrikaans, Arabic, Cantonese, Catalan, Danish, Dutch, English, Estonian, Finnish, French,"
+replaces = true
+value = { codes = ["af", "ar", "ca", "da", "de", "en", "es", "et", "fa", "fi", "fr", "gl", "he", "hi", "it", "ja", "ko", "mr", "nl", "no", "pt", "ro", "ru", "sv", "tr", "ur", "vi", "xh", "yue", "zh", "zu"] }
+
+[[claims]]
+models = ["assemblyai-tts-1"]
+field = "languageCount"
+source = "https://www.assemblyai.com/docs/llms-full/text-to-speech-1.txt"
+quote = "English, Spanish, German, French, Italian or Portuguese on that model. It does not speak t"
+replaces = true
+value = { codes = ["de", "en", "es", "fr", "it", "pt"] }
+
+[[claims]]
+models = ["assemblyai-tts-1-1"]
+field = "languageCount"
+source = "https://www.assemblyai.com/docs/llms-full/text-to-speech-1.txt"
+quote = "English, Spanish, German, French, Italian and Portuguese, plus Afrikaans, Arabic, Cantones"
+replaces = true
+value = { codes = ["af", "ar", "ca", "da", "de", "en", "es", "fi", "fr", "he", "hi", "it", "ja", "ko", "nl", "no", "pt", "ro", "ru", "sv", "tr", "ur", "vi", "yue", "zh"] }

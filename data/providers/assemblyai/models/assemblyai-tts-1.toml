@@ -10,8 +10,8 @@ openWeights = false
 synced = ["released", "openWeights"]
 
 [languages]
-count = 6
-source = "tts"
+codes = ["de", "en", "es", "fr", "it", "pt"]
+source = "https://www.assemblyai.com/docs/llms-full/text-to-speech-1.txt"
 
 [price]
 amount = 15

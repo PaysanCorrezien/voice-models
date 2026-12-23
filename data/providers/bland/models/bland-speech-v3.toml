@@ -16,9 +16,8 @@ source = "https://docs.bland.ai/api-v2/post/tts"
 official = "$0.04 per 1,000 characters"
 
 [languages]
-count = 17
-atLeast = true
-source = "https://docs.bland.ai/tts/voices"
+codes = ["bg", "cs", "cy", "da", "de", "el", "en", "es", "et", "fi", "fr", "hu", "id", "it", "ja", "ko", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sr", "sv", "zh"]
+source = "https://docs.bland.ai/changelog/01_20_2026"
 
 [other.expressiveness]
 name = "Emotion strength"

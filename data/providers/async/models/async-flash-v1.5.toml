@@ -15,7 +15,7 @@ unit = "hour"
 source = "https://docs.async.com/billing-pricing-2243956m0"
 
 [languages]
-count = 6
+codes = ["de", "en", "es", "fr", "it", "pt"]
 source = "https://docs.async.com/models-2161359m0"
 
 [undocumented]

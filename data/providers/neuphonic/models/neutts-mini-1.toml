@@ -11,8 +11,7 @@ weights = "https://huggingface.co/neuphonic/neutts-mini-1"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 9
-codes = ["en", "fr", "de", "es", "pt", "it", "ko", "zh", "ja"]
+codes = ["de", "en", "es", "fr", "it", "ja", "ko", "pt", "zh"]
 source = "https://huggingface.co/neuphonic/neutts-mini-1"
 
 [onDevice]

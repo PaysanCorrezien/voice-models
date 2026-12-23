@@ -1,0 +1,9 @@
+provider = "kittenml"
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "languageCount"
+source = "https://raw.githubusercontent.com/KittenML/KittenTTS/main/README.md"
+quote = "English, Arabic, Chinese, French, German, Hindi, Italian, Portuguese, Russian, Spanish, Ja"
+replaces = true
+value = { codes = ["ar", "da", "de", "el", "en", "es", "fi", "fr", "he", "hi", "it", "ja", "ko", "nl", "pt", "ru", "sv", "sw", "tr", "zh"] }

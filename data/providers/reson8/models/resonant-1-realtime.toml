@@ -14,7 +14,7 @@ unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/reson8"
 
 [languages]
-count = 10
+codes = ["de", "en", "es", "fr", "fy", "it", "nl", "pl", "pt", "sv"]
 source = "https://docs.reson8.dev/speech-to-text/models/"
 
 [other.termStrength]

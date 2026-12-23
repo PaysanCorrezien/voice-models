@@ -9,8 +9,7 @@ openWeights = false
 synced = ["openWeights"]
 
 [languages]
-count = 5
-codes = ["en", "fr", "hi", "ja", "es"]
+codes = ["en", "es", "fr", "hi", "ja"]
 source = "languages"
 
 [price]

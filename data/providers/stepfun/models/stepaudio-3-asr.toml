@@ -13,6 +13,10 @@ amount = 0.4
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/stepfun"
 
+[languages]
+codes = ["en", "es", "fr", "ja", "ko", "zh"]
+source = "https://platform.stepfun.ai/docs/en/guides/models/audio"
+
 [undocumented]
 keytermWeights = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 keytermPronunciations = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"

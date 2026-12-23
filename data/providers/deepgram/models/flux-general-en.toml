@@ -9,7 +9,6 @@ openWeights = false
 synced = ["openWeights"]
 
 [languages]
-count = 1
 codes = ["en"]
 source = "models"
 

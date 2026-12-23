@@ -19,7 +19,7 @@ note = "At 25 audio tokens per second. Text input is extra."
 source = "https://ai.google.dev/gemini-api/docs/pricing.md.txt"
 
 [languages]
-count = 87
+codes = ["af", "am", "ar", "az", "be", "bg", "bn", "ca", "ceb", "cs", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fr", "gl", "gu", "he", "hi", "hr", "ht", "hu", "hy", "id", "is", "it", "ja", "jv", "ka", "kn", "ko", "kok", "la", "lb", "lo", "lt", "lv", "mai", "mg", "mk", "ml", "mn", "mr", "ms", "my", "ne", "nl", "no", "or", "pa", "pl", "ps", "pt", "ro", "ru", "sd", "si", "sk", "sl", "sq", "sr", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "vi", "zh"]
 source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
 
 [undocumented]

@@ -1,0 +1,81 @@
+provider = "alibaba"
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "languageCount"
+source = "https://www.alibabacloud.com/help/en/model-studio/asr-model.md"
+quote = "English, Japanese, Korean, Vietnamese, Thai, Indonesian, Malay, Filipino, Hindi, Arabic, F"
+replaces = true
+value = { codes = ["ar", "bg", "cs", "da", "de", "el", "en", "es", "fi", "fil", "fr", "hi", "hr", "hu", "id", "it", "ja", "ko", "ms", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sv", "th", "vi", "yue", "zh"] }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "languageCount"
+source = "https://www.alibabacloud.com/help/en/model-studio/asr-model.md"
+quote = "English, Japanese, Korean, Vietnamese, Thai, Indonesian, Malay, Filipino, Hindi, Arabic, F"
+replaces = true
+value = { codes = ["ar", "as", "az", "ba", "be", "bg", "ca", "chm", "cs", "da", "de", "dv", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fr", "fy", "gl", "hi", "hr", "hu", "hy", "ia", "id", "it", "ja", "ka", "ko", "ku", "ky", "lt", "lv", "ml", "mr", "ms", "ne", "nl", "no", "or", "pl", "pt", "ro", "ru", "sk", "sl", "sq", "sv", "th", "tig", "tok", "tr", "tt", "vi", "yue", "zh"] }
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "languageCount"
+source = "https://www.alibabacloud.com/help/en/model-studio/asr-model.md"
+quote = "Mandarin, Sichuanese, Hokkien, Wu, Cantonese), English, Japanese, German, Korean, Russian,"
+replaces = true
+value = { codes = ["ar", "cs", "da", "de", "en", "es", "fi", "fil", "fr", "hi", "id", "is", "it", "ja", "ko", "ms", "no", "pl", "pt", "ru", "sv", "th", "tr", "uk", "vi", "yue", "zh"] }
+
+[[claims]]
+models = ["qwen3-asr-0.6b", "qwen3-asr-1.7b"]
+field = "languageCount"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+quote = "en, zh, yue, ar, de, es, fr, it, ja, ko, pt, ru }. Fleurs † includes 8 additional language"
+replaces = true
+value = { codes = ["ar", "cs", "da", "de", "el", "en", "es", "fa", "fi", "fil", "fr", "hi", "hu", "id", "it", "ja", "ko", "mk", "ms", "nl", "pl", "pt", "ro", "ru", "sv", "th", "tr", "vi", "yue", "zh"] }
+
+[[claims]]
+models = ["qwen3-omni-30b-a3b-instruct"]
+field = "languageCount"
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+quote = "English, Chinese, Korean, Japanese, German, Russian, Italian, French, Spanish, Portuguese,"
+replaces = true
+value = { codes = ["de", "en", "es", "fr", "it", "ja", "ko", "pt", "ru", "zh"] }
+
+[[claims]]
+models = ["qwen3-tts-1.7b"]
+field = "languageCount"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
+quote = "Chinese, English, Japanese, Korean, German, French, Russian, Portuguese, Spanish, Italian"
+replaces = true
+value = { codes = ["de", "en", "es", "fr", "it", "ja", "ko", "pt", "ru", "zh"] }
+
+[[claims]]
+models = ["qwen3.5-omni-flash-realtime", "qwen3.5-omni-plus-realtime", "qwen3.8-omni-flash-realtime"]
+field = "languageCount"
+source = "https://www.alibabacloud.com/help/en/model-studio/omni-voice-list.md"
+quote = "Chinese languages**: English, French, German, Russian, Italian, Spanish, Portuguese, Japan"
+replaces = true
+value = { codes = ["ar", "cs", "da", "de", "en", "es", "fa", "fi", "fil", "fr", "he", "hi", "id", "is", "it", "ja", "ko", "ms", "nl", "no", "pl", "pt", "ru", "sv", "th", "tr", "ur", "vi", "yue", "zh"] }
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-next"]
+field = "languageCount"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-tts-next.md"
+quote = "Chinese and English</td><td style={{ verticalAlign: \"top\" }}>Output modes</td><td style={{"
+replaces = true
+value = { codes = ["en", "zh"] }
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-plus"]
+field = "languageCount"
+source = "https://www.alibabacloud.com/help/en/model-studio/tts-model.md"
+quote = "Mandarin, Cantonese, Chongqing, Northeastern, Gansu, Guizhou, Zhejiang, Hebei, Henan, Hube"
+replaces = true
+value = { codes = ["ar", "de", "en", "es", "fil", "fr", "id", "it", "ja", "ko", "ms", "pt", "ru", "th", "vi", "yue", "zh"] }
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-flash"]
+field = "languageCount"
+source = "https://www.alibabacloud.com/help/en/model-studio/tts-model.md"
+quote = "Mandarin, Cantonese, Chongqing, Northeastern, Gansu, Guizhou, Zhejiang, Hebei, Henan, Hube"
+replaces = true
+value = { codes = ["af", "ar", "az", "be", "bg", "bs", "ca", "ceb", "crs", "cs", "da", "de", "el", "en", "es", "et", "fa", "fi", "fil", "fr", "he", "hi", "hr", "hu", "hy", "id", "is", "it", "ja", "ka", "kk", "km", "ko", "la", "lb", "lo", "lt", "lv", "ml", "mn", "ms", "mt", "my", "ne", "nl", "no", "pl", "pt", "ro", "ru", "si", "sk", "sl", "sq", "sr", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "vi", "yue", "zh"] }

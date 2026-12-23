@@ -11,7 +11,6 @@ weights = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
 synced = ["model", "openWeights", "weights", "languages"]
 
 [languages]
-count = 1
 codes = ["en"]
 source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
 

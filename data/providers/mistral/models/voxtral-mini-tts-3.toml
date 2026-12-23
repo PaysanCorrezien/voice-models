@@ -15,9 +15,21 @@ unit = "million_characters"
 source = "https://docs.mistral.ai/inference/pricing"
 
 [languages]
-count = 35
-atLeast = true
-source = "https://docs.mistral.ai/models/voxtral-mini-tts-3-0"
+codes = ["ar", "bg", "ca", "cs", "da", "de", "el", "en", "es", "fi", "fil", "fr", "hi", "hr", "hu", "id", "is", "it", "ja", "ko", "lb", "lv", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "ta", "th", "tr", "uk", "ur", "vi", "yue", "zh"]
+source = "https://docs.mistral.ai/studio/audio/specs-and-limits/languages"
+
+[other.watermark]
+name = "Audio watermark"
+description = "Mark generated audio as AI-generated."
+field = { path = "watermarking" }
+source = "https://docs.mistral.ai/studio/audio/text-to-speech/generate-speech"
+
+[other.expressiveness]
+name = "Expressiveness"
+description = "Set how strongly speech follows the requested voice, text, and emotion."
+field = { path = "expressiveness" }
+limits = { min = 1, max = 4 }
+source = "https://docs.mistral.ai/studio/audio/text-to-speech/generate-speech"
 
 [undocumented]
 timestamps = "https://docs.mistral.ai/api/endpoint/audio/speech"
@@ -77,16 +89,3 @@ source = "https://docs.mistral.ai/studio/audio/text-to-speech/speak-in-realtime"
 [features.pauses]
 field = { syntax = "[pause]" }
 source = "https://docs.mistral.ai/studio/audio/text-to-speech"
-
-[other.watermark]
-name = "Audio watermark"
-description = "Mark generated audio as AI-generated."
-field = { path = "watermarking" }
-source = "https://docs.mistral.ai/studio/audio/text-to-speech/generate-speech"
-
-[other.expressiveness]
-name = "Expressiveness"
-description = "Set how strongly speech follows the requested voice, text, and emotion."
-field = { path = "expressiveness" }
-limits = { min = 1, max = 4 }
-source = "https://docs.mistral.ai/studio/audio/text-to-speech/generate-speech"

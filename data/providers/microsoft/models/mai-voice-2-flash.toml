@@ -13,8 +13,8 @@ unit = "million_characters"
 source = "https://openrouter.ai/microsoft/mai-voice-2-flash"
 
 [languages]
-count = 15
-source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes"
+codes = ["de", "en", "es", "fr", "hi", "hu", "id", "it", "ja", "ko", "nl", "pt", "ro", "ru", "th", "tr", "vi", "zh"]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support"
 
 [undocumented]
 volume = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"

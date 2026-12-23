@@ -16,76 +16,8 @@ source = "https://phonic.co/pricing"
 note = "Starter plan."
 
 [languages]
-count = 51
+codes = ["ar", "az", "bg", "bn", "cs", "da", "de", "el", "en", "es", "fa", "fi", "fil", "fr", "gu", "he", "hi", "hu", "id", "it", "ja", "ka", "km", "kn", "ko", "lt", "lv", "ml", "mr", "ms", "ne", "nl", "no", "pa", "pl", "pt", "ro", "ru", "si", "sk", "sq", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "vi", "yue", "zh"]
 source = "https://docs.phonic.co/docs/build/agents/supported_languages"
-
-[undocumented]
-webrtc = "https://docs.phonic.ai/asyncapi.yaml"
-fullDuplex = "https://docs.phonic.ai/api-reference/agents/upsert.md"
-voiceCloning = "https://docs.phonic.ai/api-reference/agents/upsert.md"
-translation = "https://docs.phonic.ai/api-reference/agents/upsert.md"
-imageInput = "https://docs.phonic.ai/api-reference/agents/upsert.md"
-noiseReduction = "https://docs.phonic.ai/api-reference/agents/upsert.md"
-temperature = "https://docs.phonic.ai/api-reference/agents/upsert.md"
-
-[features.voice]
-source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
-field = { path = "voice_id" }
-
-[features.language]
-source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
-field = { path = "default_language" }
-
-[features.instructions]
-source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
-field = { path = "system_prompt" }
-
-[features.tools]
-source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
-field = { path = "tools" }
-
-[features.sip]
-source = "https://docs.phonic.ai/api-reference/conversations/sip-outbound-call.md"
-
-[features.inputTranscript]
-source = "https://docs.phonic.ai/asyncapi.yaml"
-
-[features.outputTranscript]
-source = "https://docs.phonic.ai/asyncapi.yaml"
-
-[features.sessionResume]
-field = { path = "reconnect_conv_id" }
-note = "Within about 30 seconds of a dropped connection."
-source = "https://docs.phonic.ai/docs/build/with-web-sockets/via-web-sockets"
-
-[features.interruption]
-field = { path = "min_words_to_interrupt" }
-source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
-
-[features.turnDetection]
-field = { path = "turn_taking" }
-values = ["eager", "standard", "relaxed", "measured", "patient", "very_patient"]
-source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
-
-[features.reasoning]
-field = { path = "intelligence_level" }
-values = ["standard", "high"]
-source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
-
-[features.keyterms]
-field = { path = "boosted_keywords" }
-source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
-
-[features.speed]
-field = { path = "audio_speed" }
-note = "Must be a multiple of 0.1."
-source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
-
-[features.textOutput]
-field = { path = "output_modality" }
-values = ["speech", "text"]
-note = "Text output must be enabled for the organization and input_modality must also be text."
-source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
 
 [other.backgroundNoise]
 name = "Background ambience"
@@ -180,4 +112,72 @@ source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
 name = "Silence hangup"
 description = "End the conversation after this many seconds of silence."
 field = { path = "no_input_end_conversation_sec" }
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[undocumented]
+webrtc = "https://docs.phonic.ai/asyncapi.yaml"
+fullDuplex = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+voiceCloning = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+translation = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+imageInput = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+noiseReduction = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+temperature = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[features.voice]
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+field = { path = "voice_id" }
+
+[features.language]
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+field = { path = "default_language" }
+
+[features.instructions]
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+field = { path = "system_prompt" }
+
+[features.tools]
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+field = { path = "tools" }
+
+[features.sip]
+source = "https://docs.phonic.ai/api-reference/conversations/sip-outbound-call.md"
+
+[features.inputTranscript]
+source = "https://docs.phonic.ai/asyncapi.yaml"
+
+[features.outputTranscript]
+source = "https://docs.phonic.ai/asyncapi.yaml"
+
+[features.sessionResume]
+field = { path = "reconnect_conv_id" }
+note = "Within about 30 seconds of a dropped connection."
+source = "https://docs.phonic.ai/docs/build/with-web-sockets/via-web-sockets"
+
+[features.interruption]
+field = { path = "min_words_to_interrupt" }
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[features.turnDetection]
+field = { path = "turn_taking" }
+values = ["eager", "standard", "relaxed", "measured", "patient", "very_patient"]
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[features.reasoning]
+field = { path = "intelligence_level" }
+values = ["standard", "high"]
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[features.keyterms]
+field = { path = "boosted_keywords" }
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[features.speed]
+field = { path = "audio_speed" }
+note = "Must be a multiple of 0.1."
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[features.textOutput]
+field = { path = "output_modality" }
+values = ["speech", "text"]
+note = "Text output must be enabled for the organization and input_modality must also be text."
 source = "https://docs.phonic.ai/api-reference/agents/upsert.md"

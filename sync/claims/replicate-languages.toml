@@ -1,0 +1,33 @@
+provider = "replicate"
+
+[[claims]]
+models = ["whisper-large-v3", "incredibly-fast-whisper", "whisperx"]
+field = "languageCount"
+source = "https://huggingface.co/openai/whisper-large-v3"
+quote = "en\",\"zh\",\"de\",\"es\",\"ru\",\"ko\",\"fr\",\"ja\",\"pt\",\"tr\",\"pl\",\"ca\",\"nl\",\"ar\",\"sv\",\"it\",\"id\",\"hi\",\""
+replaces = true
+value = { codes = ["af", "am", "ar", "as", "az", "ba", "be", "bg", "bn", "bo", "br", "bs", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fo", "fr", "gl", "gu", "ha", "haw", "he", "hi", "hr", "ht", "hu", "hy", "id", "is", "it", "ja", "jv", "ka", "kk", "km", "kn", "ko", "la", "lb", "ln", "lo", "lt", "lv", "mg", "mi", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "oc", "pa", "pl", "ps", "pt", "ro", "ru", "sa", "sd", "si", "sk", "sl", "sn", "so", "sq", "sr", "su", "sv", "sw", "ta", "te", "tg", "th", "tk", "tr", "tt", "uk", "ur", "uz", "vi", "yi", "yo", "zh"] }
+
+[[claims]]
+models = ["xtts-v2"]
+field = "languageCount"
+source = "https://replicate.com/lucataco/xtts-v2"
+quote = "en 🇺🇸 French: fr 🇫🇷 German: de 🇩🇪 Spanish: es 🇪🇸 Italian: it 🇮🇹 Portuguese: pt 🇵🇹 Czech: c"
+replaces = true
+value = { codes = ["ar", "cs", "de", "en", "es", "fr", "hi", "it", "nl", "pl", "pt", "ru", "zh"] }
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "languageCount"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+quote = "English speech audio Transformer FastConformer Conformer NeMo Qwen hf-asr-leaderboard Eval"
+replaces = true
+value = { codes = ["en"] }
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "languageCount"
+source = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+quote = "English, British English, French, Hindi > > **Model SHA256 Hash:** `496dba118d1a58f5f3db2e"
+replaces = true
+value = { codes = ["en", "es", "fr", "hi", "it", "ja", "pt", "zh"] }

@@ -11,8 +11,7 @@ weights = "https://huggingface.co/openbmb/VoxCPM2"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 30
-codes = ["zh", "en", "ar", "my", "da", "nl", "fi", "fr", "de", "el", "he", "hi", "id", "it", "ja", "km", "ko", "lo", "ms", "no", "pl", "pt", "ru", "es", "sw", "sv", "tl", "th", "tr", "vi"]
+codes = ["ar", "da", "de", "el", "en", "es", "fi", "fil", "fr", "he", "hi", "id", "it", "ja", "km", "ko", "lo", "ms", "my", "nl", "no", "pl", "pt", "ru", "sv", "sw", "th", "tr", "vi", "zh"]
 source = "https://huggingface.co/openbmb/VoxCPM2"
 
 [other.guidance]

@@ -15,7 +15,7 @@ unit = "million_characters"
 source = "https://aws.amazon.com/polly/pricing/"
 
 [languages]
-count = 24
+codes = ["de", "en", "es", "fi", "fr", "hi", "it", "ko", "nl", "pl", "pt"]
 source = "https://docs.aws.amazon.com/polly/latest/dg/generative-voices.html"
 
 [undocumented]

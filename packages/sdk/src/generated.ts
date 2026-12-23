@@ -10,6 +10,7 @@ export interface Feature {
   id: string;
   name: string;
   type: ModelType;
+  group: string;
   description: string;
   value: "boolean" | "string" | "number" | "list" | "pairs" | "capability";
   example?: string | number | boolean | string[] | Record<string, string>;
@@ -36,6 +37,13 @@ export type FieldMapping = {
   syntax: string;
 };
 
+export interface Languages {
+  count: number;
+  atLeast: boolean;
+  codes?: string[];
+  source: string;
+}
+
 export type Mode = "batch" | "realtime";
 
 export interface ModelFields {
@@ -56,12 +64,7 @@ export interface ModelFields {
   checked: string;
   source: string;
   synced?: string[];
-  languages?: {
-    count: number;
-    atLeast: boolean;
-    codes?: string[];
-    source: string;
-  };
+  languages?: Languages;
   price?: Price;
   limits: Record<string, number | string>;
   formats?: string[];
@@ -128,7 +131,7 @@ export interface Support {
   field?: FieldMapping;
 }
 
-export type SttFeature = "language" | "languages" | "keyterms" | "prompt" | "diarize" | "numSpeakers" | "diarizationThreshold" | "timestampGranularities" | "noVerbatim" | "tagAudioEvents" | "entityDetection" | "entityRedaction" | "entityRedactionMode" | "useMultiChannel" | "numbersFormat" | "languageDetection" | "codeSwitching" | "confidence" | "translation" | "interimResults" | "turnDetection" | "keytermWeights" | "keytermPronunciations" | "savedVocabulary" | "contextFacts" | "history" | "spellingRules" | "translationTerms" | "strictLanguages" | "punctuation" | "formatting" | "profanityFilter" | "captions" | "summary" | "sentiment" | "topics" | "endpointDelay" | "noiseReduction" | "alternatives" | "knownSpeakers";
+export type SttFeature = "language" | "languages" | "strictLanguages" | "languageDetection" | "codeSwitching" | "translation" | "keyterms" | "keytermWeights" | "keytermPronunciations" | "savedVocabulary" | "prompt" | "contextFacts" | "history" | "spellingRules" | "translationTerms" | "diarize" | "numSpeakers" | "diarizationThreshold" | "knownSpeakers" | "useMultiChannel" | "timestampGranularities" | "confidence" | "alternatives" | "punctuation" | "formatting" | "numbersFormat" | "noVerbatim" | "profanityFilter" | "tagAudioEvents" | "captions" | "entityDetection" | "entityRedaction" | "entityRedactionMode" | "summary" | "sentiment" | "topics" | "interimResults" | "turnDetection" | "endpointDelay" | "noiseReduction";
 
 export interface SttModel extends ModelFields {
   type: "stt";
@@ -136,89 +139,89 @@ export interface SttModel extends ModelFields {
 }
 
 export interface SttOptions {
-  /** The single language spoken in the audio. */
+  /** The one language spoken in the audio. */
   readonly language?: string;
-  /** Languages that may occur in the audio. */
+  /** Several languages that may occur in the audio, as a hint. */
   readonly languages?: readonly string[];
-  /** Names and jargon the model should recognise. */
+  /** Limit recognition to the languages in the request. */
+  readonly strictLanguages?: boolean;
+  /** Find out by itself which language is spoken. */
+  readonly languageDetection?: boolean;
+  /** Follow several languages in one recording. */
+  readonly codeSwitching?: boolean;
+  /** Return the transcript in another language. */
+  readonly translation?: unknown;
+  /** A list of words the model should listen for, such as names, brands and jargon. Use it when you know the exact words. */
   readonly keyterms?: readonly string[];
-  /** Free text describing the audio. */
+  /** Give each key term its own strength, so that important words are favoured more. */
+  readonly keytermWeights?: unknown;
+  /** Say how a key term sounds when its spelling is misleading, for example “sequel” for SQL. */
+  readonly keytermPronunciations?: unknown;
+  /** Store a word list with the provider once, then send only its ID. */
+  readonly savedVocabulary?: string;
+  /** A sentence or short text about the recording. Use it to describe the situation rather than list words. */
   readonly prompt?: string;
+  /** Labelled facts about the recording, such as the domain, the topic or the doctor’s name. Like the context prompt, but sent as name and value pairs. */
+  readonly contextFacts?: Readonly<Record<string, string>>;
+  /** What was said before this audio, such as earlier turns or the agent’s last question. */
+  readonly history?: unknown;
+  /** Find and replace in the finished transcript. It doesn’t change what the model hears, unlike key terms. */
+  readonly spellingRules?: Readonly<Record<string, string>>;
+  /** Fixed translations for specific words, used only when the transcript is translated. */
+  readonly translationTerms?: Readonly<Record<string, string>>;
   /** Label who is speaking. */
   readonly diarize?: boolean;
   /** How many speakers to expect. */
   readonly numSpeakers?: number;
   /** How readily the model splits speech into separate speakers. */
   readonly diarizationThreshold?: number;
+  /** Name speakers from voice samples or a stored profile. */
+  readonly knownSpeakers?: unknown;
+  /** Transcribe each audio channel on its own. */
+  readonly useMultiChannel?: boolean;
   /** The detail of returned timings: segment, word or character. */
   readonly timestampGranularities?: readonly string[];
+  /** Return how sure the model is of each word or segment. */
+  readonly confidence?: boolean;
+  /** Return more than one possible transcript. */
+  readonly alternatives?: number;
+  /** Add punctuation and capital letters. */
+  readonly punctuation?: boolean;
+  /** Write dates, amounts, addresses and similar text the way people read them. */
+  readonly formatting?: boolean;
+  /** Write numbers as digits or as words. */
+  readonly numbersFormat?: string;
   /** Remove filler words and false starts. */
   readonly noVerbatim?: boolean;
+  /** Mask or remove swear words. */
+  readonly profanityFilter?: boolean;
   /** Tag sounds such as laughter. */
   readonly tagAudioEvents?: boolean;
+  /** Return subtitles, such as SRT or VTT. */
+  readonly captions?: unknown;
   /** Find names, numbers and other entities in the transcript. */
   readonly entityDetection?: readonly string[];
   /** Hide sensitive entities in the transcript. */
   readonly entityRedaction?: readonly string[];
   /** What replaces a redacted entity. */
   readonly entityRedactionMode?: string;
-  /** Transcribe each audio channel on its own. */
-  readonly useMultiChannel?: boolean;
-  /** Write numbers as digits or as words. */
-  readonly numbersFormat?: string;
-  /** Find out by itself which language is spoken. */
-  readonly languageDetection?: boolean;
-  /** Follow several languages in one recording. */
-  readonly codeSwitching?: boolean;
-  /** Return how sure the model is of each word or segment. */
-  readonly confidence?: boolean;
-  /** Return the transcript in another language. */
-  readonly translation?: unknown;
-  /** Send words while the speaker is still talking. */
-  readonly interimResults?: boolean;
-  /** Detect when the speaker has finished. */
-  readonly turnDetection?: unknown;
-  /** Set how strongly key terms are favoured. */
-  readonly keytermWeights?: unknown;
-  /** Say how a key term sounds, for words that are spelled differently. */
-  readonly keytermPronunciations?: unknown;
-  /** Refer to a vocabulary stored with the provider. */
-  readonly savedVocabulary?: string;
-  /** Short facts about the audio, such as the topic, the business or the people. */
-  readonly contextFacts?: Readonly<Record<string, string>>;
-  /** Give the model what was said before. */
-  readonly history?: unknown;
-  /** Replace a written word or phrase with another in the transcript. */
-  readonly spellingRules?: Readonly<Record<string, string>>;
-  /** Say how specific words should be translated. */
-  readonly translationTerms?: Readonly<Record<string, string>>;
-  /** Limit recognition to the languages in the request. */
-  readonly strictLanguages?: boolean;
-  /** Add punctuation and capital letters. */
-  readonly punctuation?: boolean;
-  /** Write dates, amounts, addresses and similar text the way people read them. */
-  readonly formatting?: boolean;
-  /** Mask or remove swear words. */
-  readonly profanityFilter?: boolean;
-  /** Return subtitles, such as SRT or VTT. */
-  readonly captions?: unknown;
   /** Summarise the recording. */
   readonly summary?: unknown;
   /** Label the feeling of what is said. */
   readonly sentiment?: unknown;
   /** Find the subjects talked about. */
   readonly topics?: unknown;
+  /** Send words while the speaker is still talking. */
+  readonly interimResults?: boolean;
+  /** Detect when the speaker has finished. */
+  readonly turnDetection?: unknown;
   /** Set how much silence ends a sentence or turn. */
   readonly endpointDelay?: number;
   /** Clean background noise before transcribing. */
   readonly noiseReduction?: unknown;
-  /** Return more than one possible transcript. */
-  readonly alternatives?: number;
-  /** Name speakers from voice samples or a stored profile. */
-  readonly knownSpeakers?: unknown;
 }
 
-export type TtsFeature = "voice" | "language" | "speed" | "instructions" | "emotion" | "voiceCloning" | "timestamps" | "stream" | "outputFormat" | "sampleRate" | "seed" | "pronunciation" | "voiceDesign" | "multiSpeaker" | "streamInput" | "ssml" | "volume" | "pitch" | "pauses" | "normalization" | "temperature" | "continuity";
+export type TtsFeature = "voice" | "voiceCloning" | "voiceDesign" | "multiSpeaker" | "speed" | "instructions" | "emotion" | "volume" | "pitch" | "pauses" | "temperature" | "seed" | "language" | "pronunciation" | "normalization" | "ssml" | "continuity" | "stream" | "streamInput" | "timestamps" | "outputFormat" | "sampleRate";
 
 export interface TtsModel extends ModelFields {
   type: "tts";
@@ -228,51 +231,51 @@ export interface TtsModel extends ModelFields {
 export interface TtsOptions {
   /** The voice that speaks. */
   readonly voice?: string;
-  /** The language of the text. */
-  readonly language?: string;
+  /** Create a voice from a recording. */
+  readonly voiceCloning?: unknown;
+  /** Create a new voice from a written description. */
+  readonly voiceDesign?: unknown;
+  /** Speak a dialogue with more than one voice in one request. */
+  readonly multiSpeaker?: unknown;
   /** Speaking rate, where 1 is normal. */
   readonly speed?: number;
   /** Describe in plain words how the text should be spoken. */
   readonly instructions?: string;
   /** Direct emotion or delivery with tags inside the text. */
   readonly emotion?: unknown;
-  /** Create a voice from a recording. */
-  readonly voiceCloning?: unknown;
-  /** Return timings for the spoken text. */
-  readonly timestamps?: boolean;
-  /** Receive audio while it is still being generated. */
-  readonly stream?: unknown;
-  /** The audio format returned. */
-  readonly outputFormat?: string;
-  /** Samples per second of the returned audio. */
-  readonly sampleRate?: number;
-  /** Make repeated requests more alike. */
-  readonly seed?: number;
-  /** Control how specific words are said. */
-  readonly pronunciation?: unknown;
-  /** Create a new voice from a written description. */
-  readonly voiceDesign?: unknown;
-  /** Speak a dialogue with more than one voice in one request. */
-  readonly multiSpeaker?: unknown;
-  /** Send text piece by piece on one connection. */
-  readonly streamInput?: unknown;
-  /** Accept SSML markup in the text. */
-  readonly ssml?: unknown;
   /** Set how loud the voice is. */
   readonly volume?: number;
   /** Set how high or low the voice is. */
   readonly pitch?: number;
   /** Add a pause of a chosen length. */
   readonly pauses?: unknown;
-  /** Choose how numbers, dates and symbols are read aloud. */
-  readonly normalization?: unknown;
   /** Set how much the delivery varies between requests. */
   readonly temperature?: number;
+  /** Make repeated requests more alike. */
+  readonly seed?: number;
+  /** The language of the text. */
+  readonly language?: string;
+  /** Control how specific words are said. */
+  readonly pronunciation?: unknown;
+  /** Choose how numbers, dates and symbols are read aloud. */
+  readonly normalization?: unknown;
+  /** Accept SSML markup in the text. */
+  readonly ssml?: unknown;
   /** Give the text or audio before and after, so that separate parts sound joined. */
   readonly continuity?: unknown;
+  /** Receive audio while it is still being generated. */
+  readonly stream?: unknown;
+  /** Send text piece by piece on one connection. */
+  readonly streamInput?: unknown;
+  /** Return timings for the spoken text. */
+  readonly timestamps?: boolean;
+  /** The audio format returned. */
+  readonly outputFormat?: string;
+  /** Samples per second of the returned audio. */
+  readonly sampleRate?: number;
 }
 
-export type S2sFeature = "fullDuplex" | "interruption" | "turnDetection" | "tools" | "instructions" | "voice" | "voiceCloning" | "language" | "inputTranscript" | "outputTranscript" | "imageInput" | "reasoning" | "translation" | "webrtc" | "sip" | "sessionResume" | "keyterms" | "noiseReduction" | "speed" | "temperature" | "textOutput";
+export type S2sFeature = "instructions" | "tools" | "reasoning" | "temperature" | "fullDuplex" | "interruption" | "turnDetection" | "sessionResume" | "keyterms" | "noiseReduction" | "inputTranscript" | "imageInput" | "voice" | "voiceCloning" | "speed" | "language" | "translation" | "outputTranscript" | "textOutput" | "webrtc" | "sip";
 
 export interface S2sModel extends ModelFields {
   type: "s2s";
@@ -280,48 +283,48 @@ export interface S2sModel extends ModelFields {
 }
 
 export interface S2sOptions {
+  /** Set the model's role and behaviour in plain words. */
+  readonly instructions?: string;
+  /** Call functions during the conversation. */
+  readonly tools?: unknown;
+  /** Choose how long the model thinks before it answers. */
+  readonly reasoning?: unknown;
+  /** Set how much replies vary. */
+  readonly temperature?: number;
   /** Listen and speak at the same time in one model. */
   readonly fullDuplex?: unknown;
   /** The user can cut in while the model speaks. */
   readonly interruption?: unknown;
   /** Detect when the user has finished speaking. */
   readonly turnDetection?: unknown;
-  /** Call functions during the conversation. */
-  readonly tools?: unknown;
-  /** Set the model's role and behaviour in plain words. */
-  readonly instructions?: string;
+  /** Continue a conversation after the connection drops. */
+  readonly sessionResume?: unknown;
+  /** A list of words the model should listen for, such as names, brands and jargon. */
+  readonly keyterms?: readonly string[];
+  /** Clean background noise from the user's audio. */
+  readonly noiseReduction?: unknown;
+  /** Return the text of what the user said. */
+  readonly inputTranscript?: unknown;
+  /** See images or video during the conversation. */
+  readonly imageInput?: unknown;
   /** The voice that speaks. */
   readonly voice?: string;
   /** Speak with a voice made from a recording. */
   readonly voiceCloning?: unknown;
+  /** Speaking rate, where 1 is normal. */
+  readonly speed?: number;
   /** The language of the conversation. */
   readonly language?: string;
-  /** Return the text of what the user said. */
-  readonly inputTranscript?: unknown;
-  /** Return the text of what the model said. */
-  readonly outputTranscript?: unknown;
-  /** See images or video during the conversation. */
-  readonly imageInput?: unknown;
-  /** Choose how long the model thinks before it answers. */
-  readonly reasoning?: unknown;
   /** Speak a translation of what the user says. */
   readonly translation?: unknown;
+  /** Return the text of what the model said. */
+  readonly outputTranscript?: unknown;
+  /** Reply with text instead of speech. */
+  readonly textOutput?: unknown;
   /** Connect a browser or app over WebRTC. */
   readonly webrtc?: unknown;
   /** Connect phone calls over SIP. */
   readonly sip?: unknown;
-  /** Continue a conversation after the connection drops. */
-  readonly sessionResume?: unknown;
-  /** Names and jargon the model should recognise. */
-  readonly keyterms?: readonly string[];
-  /** Clean background noise from the user's audio. */
-  readonly noiseReduction?: unknown;
-  /** Speaking rate, where 1 is normal. */
-  readonly speed?: number;
-  /** Set how much replies vary. */
-  readonly temperature?: number;
-  /** Reply with text instead of speech. */
-  readonly textOutput?: unknown;
 }
 
 export interface ModelByType {

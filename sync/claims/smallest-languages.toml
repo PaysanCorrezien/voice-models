@@ -1,0 +1,33 @@
+provider = "smallest"
+
+[[claims]]
+models = ["lightning-v3.1-pro", "lightning-v3.1"]
+field = "languageCount"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+quote = "en`, `hi`, `mr`, `kn`, `ta`, `bn`, `gu`, `te`, `ml`, `pa`, `or`, `es`, `de`, `fr`, `it`, `"
+replaces = true
+value = { codes = ["ar", "bn", "de", "el", "en", "es", "fi", "fr", "gu", "hi", "id", "it", "ja", "kn", "ko", "ml", "mr", "ms", "nl", "no", "or", "pa", "pl", "pt", "ru", "sv", "ta", "te", "tr", "vi", "zh"] }
+
+[[claims]]
+models = ["pulse"]
+field = "languageCount"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "en , hi , de , es , ru , it , fr , nl , pt , bg , cs , da , et , fi , hu , lv , lt , mt ,"
+replaces = true
+value = { codes = ["bg", "bn", "cs", "da", "de", "en", "es", "et", "fi", "fr", "gu", "hi", "hu", "it", "ja", "kn", "ko", "lt", "lv", "ml", "mr", "mt", "nl", "or", "pl", "pt", "ro", "ru", "sk", "sv", "ta", "te", "uk", "zh"] }
+
+[[claims]]
+models = ["pulse-pro"]
+field = "languageCount"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "en\"],\"defaultLocale\":[0,\"en\"],\"nodeSlug\":[0,\"api-reference/models/speech-to-text/transcrib"
+replaces = true
+value = { codes = ["en"] }
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "languageCount"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+quote = "en , hi , hi-dev , de , es , ru , it , fr , nl , pt , zh , yue , ja , ko , gu , mr , or ,"
+replaces = true
+value = { codes = ["bn", "de", "en", "es", "fr", "gu", "hi", "it", "ja", "kn", "ko", "ml", "mr", "nl", "or", "pt", "ru", "ta", "te", "yue", "zh"] }

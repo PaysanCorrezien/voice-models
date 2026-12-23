@@ -16,7 +16,7 @@ note = "Billed per UTF-8 byte: a plain English letter is one byte, a Chinese or 
 source = "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro"
 
 [languages]
-count = 68
+codes = ["am", "ar", "as", "az", "bg", "bn", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fr", "gl", "gu", "he", "hi", "hu", "hy", "id", "it", "ja", "jv", "km", "kn", "ko", "la", "lt", "lv", "mi", "mk", "ml", "mr", "ms", "my", "ne", "nl", "no", "or", "pa", "pl", "pt", "ro", "ru", "si", "sk", "sl", "sq", "sr", "sv", "ta", "te", "th", "tr", "ug", "uk", "ur", "uz", "vi", "yue", "zh"]
 source = "https://docs.fish.audio/developer-guide/models-pricing/models/s3-pro"
 
 [other.loudness]

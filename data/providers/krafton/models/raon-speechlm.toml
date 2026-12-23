@@ -9,9 +9,12 @@ released = "2026-04-08"
 openWeights = false
 synced = ["model", "released", "openWeights"]
 
+[languages]
+codes = ["en"]
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+
 [undocumented]
 price = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
-languageCount = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
 voice = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
 language = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
 speed = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"

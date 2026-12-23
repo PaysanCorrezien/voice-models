@@ -14,8 +14,7 @@ unit = "hour"
 source = "https://docs.x.ai/developers/pricing.md"
 
 [languages]
-count = 20
-atLeast = true
+codes = ["ar", "bn", "de", "en", "es", "fr", "hi", "id", "it", "ja", "ko", "pt", "ru", "tr", "vi", "zh"]
 source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
 
 [other.idleTimeout]

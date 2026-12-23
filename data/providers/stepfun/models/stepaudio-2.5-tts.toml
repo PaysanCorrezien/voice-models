@@ -15,7 +15,7 @@ unit = "million_characters"
 source = "https://platform.stepfun.ai/docs/en/guides/pricing/details"
 
 [languages]
-count = 6
+codes = ["en", "es", "fr", "ja", "ko", "zh"]
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
 
 [other.markdown]

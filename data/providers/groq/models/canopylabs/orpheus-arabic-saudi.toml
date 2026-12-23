@@ -7,7 +7,6 @@ checked = "2026-12-23"
 source = "orpheus"
 
 [languages]
-count = 1
 codes = ["ar"]
 source = "orpheus"
 

@@ -11,8 +11,7 @@ weights = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 20
-codes = ["zh", "en", "de", "es", "fr", "ja", "it", "he", "ko", "ru", "fa", "ar", "pl", "pt", "cs", "da", "sv", "hu", "el", "tr"]
+codes = ["ar", "cs", "da", "de", "el", "en", "es", "fa", "fr", "he", "hu", "it", "ja", "ko", "pl", "pt", "ru", "sv", "tr", "zh"]
 source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS"
 
 [onDevice]

@@ -17,9 +17,19 @@ source = "https://aistudio.google.com/docs/models/gemini-live-1.md"
 estimated = true
 
 [languages]
-count = 70
-atLeast = true
-source = "https://ai.google.dev/gemini-api/docs/models/gemini-live-1.md.txt"
+codes = ["af", "ak", "am", "ar", "as", "az", "be", "bg", "bn", "bs", "ca", "ceb", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fo", "fr", "fy", "ga", "gl", "gu", "ha", "he", "hi", "hr", "hu", "hy", "id", "is", "it", "ja", "ka", "kk", "km", "kn", "ko", "ku", "ky", "lo", "lt", "lv", "mi", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "om", "or", "pa", "pl", "ps", "pt", "qu", "rm", "ro", "ru", "rw", "sd", "si", "sk", "sl", "so", "sq", "sr", "st", "sv", "sw", "ta", "te", "tg", "th", "tk", "tn", "tr", "uk", "ur", "uz", "vi", "wo", "yo", "zh", "zu"]
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+
+[other.thinkingLevel]
+name = "Thinking level"
+description = "Set the amount of background reasoning during a live session."
+field = { path = "thinking_level" }
+source = "https://aistudio.google.com/docs/models/gemini-live-1.md"
+
+[other.search]
+name = "Google Search"
+description = "Ground answers in current Google Search results."
+source = "https://aistudio.google.com/docs/models/gemini-live-1.md"
 
 [undocumented]
 sip = "https://ai.google.dev/gemini-api/docs/models/gemini-live-1.md.txt"
@@ -89,14 +99,3 @@ source = "https://ai.google.dev/gemini-api/docs/live-api.md.txt"
 field = { syntax = "input_audio_transcription.custom_vocabulary" }
 note = "Up to 1,000 terms; about 100 works best."
 source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
-
-[other.thinkingLevel]
-name = "Thinking level"
-description = "Set the amount of background reasoning during a live session."
-field = { path = "thinking_level" }
-source = "https://aistudio.google.com/docs/models/gemini-live-1.md"
-
-[other.search]
-name = "Google Search"
-description = "Ground answers in current Google Search results."
-source = "https://aistudio.google.com/docs/models/gemini-live-1.md"

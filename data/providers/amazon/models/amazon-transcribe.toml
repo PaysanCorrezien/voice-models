@@ -17,7 +17,7 @@ note = "US East, first 250,000 minutes a month."
 source = "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/transcribe/current/us-east-1/index.json"
 
 [languages]
-count = 112
+codes = ["ab", "af", "am", "ar", "ast", "az", "ba", "be", "bg", "bn", "bs", "ca", "chm", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fr", "gl", "gu", "ha", "he", "hi", "hr", "ht", "hu", "hy", "id", "is", "it", "ja", "jv", "ka", "kab", "kk", "km", "kn", "ko", "ku", "ky", "lg", "lt", "lv", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "or", "pa", "pl", "ps", "pt", "ro", "ru", "rw", "si", "sk", "sl", "so", "sq", "sr", "su", "sv", "sw", "ta", "te", "th", "tr", "tt", "ug", "uk", "uz", "vi", "wo", "zh", "zu"]
 source = "https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html"
 
 [other.toxicity]

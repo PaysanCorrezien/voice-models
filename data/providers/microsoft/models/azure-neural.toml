@@ -15,9 +15,8 @@ unit = "million_characters"
 source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
 
 [languages]
-count = 140
-atLeast = true
-source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-speech-synthesis"
+codes = ["af", "am", "ar", "as", "az", "bg", "bn", "bs", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fr", "ga", "gl", "gu", "he", "hi", "hr", "hu", "hy", "id", "is", "it", "iu", "ja", "jv", "ka", "kk", "km", "kn", "ko", "lo", "lt", "lv", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "or", "pa", "pl", "ps", "pt", "ro", "ru", "si", "sk", "sl", "so", "sq", "sr", "su", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "uz", "vi", "wuu", "yue", "zh", "zu"]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support"
 
 [undocumented]
 instructions = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech"

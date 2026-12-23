@@ -16,6 +16,7 @@ const UNIT = { stt: "hour", tts: "1M characters", s2s: "hour" } as const;
 const PRICE_UNIT = { minute: "minute", hour: "hour", million_characters: "1M characters", million_tokens: "1M tokens" } as const;
 const MODE_NAME = { batch: "Batch", realtime: "Streaming" } as const;
 const DEFAULT_COLUMNS = 7;
+const COMMON_LANGUAGE = 10;
 const NAV: [Section, string, string][] = [
   ...TYPES.map((type): [Section, string, string] => [type, typeHref[type], TYPE_NAME[type]]),
   ["features", "/features/", "Features"],
@@ -139,19 +140,21 @@ function SearchDialog() {
 }
 
 function HelpDialog() {
-  const endpoints = ["/api.json", ...TYPES.map((type) => `/${type}.json`), "/features.json"];
+  const endpoints = ["/api.json", ...TYPES.map((type) => `/${type}.json`), "/features.json", "/languages.json"];
   return (
     <dialog id="modal" aria-label="How to use">
       <DialogHeader title="How to use" />
       <div class="body">
         <p>Pick the features you need above a table. Models without them disappear, and each price becomes the total with those features switched on.</p>
+        <h2>Languages</h2>
+        <p>Choosing a language keeps the models whose maker names it. Dialects and scripts count as one language, so our number can be lower than the maker’s. Models without a published list are left out, and the table says how many.</p>
         <h2>Prices</h2>
         <p>Speech to text is compared per hour of audio, and text to speech per million characters. ≈ marks a converted price. Voices billed by audio length are converted at {CHARACTERS_PER_MINUTE.toLocaleString("en")} characters per minute.</p>
         <p>Speech to speech is compared per hour of conversation, with each side speaking half the time. Real cost can be higher, because many providers bill earlier turns again.</p>
         <h2>Marks</h2>
         <p>✓ means the provider documents the feature. ✕ means the provider documents that it is missing. – means the provider’s docs don’t mention it, and links to the page we read. An empty cell is not researched yet.</p>
         <h2>API</h2>
-        <p>The whole catalogue, one type of model, or the shared feature names, as JSON:</p>
+        <p>The whole catalogue, one type of model, or the shared feature and language names, as JSON:</p>
         {endpoints.map((url) => <div class="code-block"><code>curl <a href={url} data-absolute>{url}</a></code></div>)}
         <h2>Feature names</h2>
         <p>Each feature has one name here. A model’s <code>field</code> says where that value goes in its provider’s request.</p>
@@ -238,6 +241,13 @@ function officialPrice(price: Price): string {
   return `${amount} per ${PRICE_UNIT[price.unit]}`;
 }
 const modeText = (model: CatalogModel) => (model.type === "s2s" ? "Live conversation" : model.modes.map((mode) => MODE_NAME[mode]).join(", "));
+function byGroup<T extends { group: string }>(items: T[], heading: (group: string) => Child, row: (item: T) => Child) {
+  return [...new Set(items.map((item) => item.group))].map((group) => (
+    <>{heading(group)}{items.filter((item) => item.group === group).map(row)}</>
+  ));
+}
+const languageNames = (catalog: Catalog, codes: Iterable<string>) =>
+  [...codes].map((code) => [code, catalog.languages[code]!] as const).sort((a, b) => a[1].localeCompare(b[1], "en"));
 const languageCount = (model: CatalogModel) =>
   model.languages && `${model.languages.count}${model.languages.atLeast ? "+" : ""}`;
 
@@ -248,11 +258,14 @@ function ModelTable(props: { catalog: Catalog; models: CatalogModel[]; type: Mod
   const visible = new Set([...columns].sort((a, b) => documented(b) - documented(a)).slice(0, DEFAULT_COLUMNS));
   const providers = [...new Set(props.models.map((model) => model.provider))].map((id) => catalog.providers[id]!)
     .sort((a, b) => a.name.localeCompare(b.name));
+  const speakers = new Map<string, number>();
+  for (const code of props.models.flatMap((model) => model.languages?.codes ?? [])) speakers.set(code, (speakers.get(code) ?? 0) + 1);
+  const spoken = languageNames(catalog, speakers.keys());
   const options = [
-    ...columns.map((feature) => ({ id: `with-${feature.id}`, name: "with", value: feature.id, label: feature.filter!.label, title: feature.description })),
-    { id: "open", name: "open", value: "1", label: "Open weights", title: "The model weights can be downloaded." },
-    { id: "device", name: "device", value: "1", label: "Runs on device", title: "The maker says it runs on a phone, laptop or other local hardware." },
-    { id: "deprecated", name: "deprecated", value: "1", label: "Include deprecated", title: "Also list models the provider is retiring." },
+    ...columns.map((feature) => ({ group: feature.group, id: `with-${feature.id}`, name: "with", value: feature.id, label: feature.filter!.label, title: feature.description })),
+    { group: "Model", id: "open", name: "open", value: "1", label: "Open weights", title: "The model weights can be downloaded." },
+    { group: "Model", id: "device", name: "device", value: "1", label: "Runs on device", title: "The maker says it runs on a phone, laptop or other local hardware." },
+    { group: "Model", id: "deprecated", name: "deprecated", value: "1", label: "Include deprecated", title: "Also list models the provider is retiring." },
   ];
   const rows = props.models
     .map((model) => {
@@ -273,6 +286,14 @@ function ModelTable(props: { catalog: Catalog; models: CatalogModel[]; type: Mod
             <option value="">All providers</option>
             {providers.map((provider) => <option value={provider.id}>{provider.name}</option>)}
           </select>
+          <select name="language" aria-label="Language">
+            <option value="">All languages</option>
+            {[true, false].map((common) => (
+              <optgroup label={common ? "Common" : "Less common"}>
+                {spoken.filter(([code]) => speakers.get(code)! >= COMMON_LANGUAGE === common).map(([code, name]) => <option value={code}>{name}</option>)}
+              </optgroup>
+            ))}
+          </select>
           {type !== "s2s" && (
             <fieldset class="segmented">
               <legend class="sr-only">Mode</legend>
@@ -284,11 +305,12 @@ function ModelTable(props: { catalog: Catalog; models: CatalogModel[]; type: Mod
           <details class="feature-menu">
             <summary>Features</summary>
             <div class="feature-menu-panel">
-              {options.map((option) => (
+              {byGroup(options, (group) => <strong>{group}</strong>, (option) => (
                 <label title={option.title}><input type="checkbox" id={option.id} name={option.name} value={option.value} />{option.label}</label>
               ))}
             </div>
           </details>
+          <p class="filter-note" data-unlisted hidden />
           {options.map((option) => <label class="active-filter" for={option.id} hidden>{option.label}<span aria-hidden="true">×</span></label>)}
         </form>
       )}
@@ -312,7 +334,7 @@ function ModelTable(props: { catalog: Catalog; models: CatalogModel[]; type: Mod
                 return meetsFilter(feature, support) ? [[feature.id, support?.addOn ?? null]] : [];
               }));
               return (
-                <tr data-modes={model.modes.join(" ")} data-status={model.status} data-provider={model.provider} data-open={model.openWeights ? "1" : undefined} data-device={model.onDevice ? "1" : undefined} data-base={base} data-estimated={estimated ? "1" : undefined} data-costs={JSON.stringify(costs)} hidden={props.filters && model.status === "deprecated"}>
+                <tr data-modes={model.modes.join(" ")} data-status={model.status} data-provider={model.provider} data-languages={props.filters ? model.languages?.codes?.join(" ") : undefined} data-open={model.openWeights ? "1" : undefined} data-device={model.onDevice ? "1" : undefined} data-base={base} data-estimated={estimated ? "1" : undefined} data-costs={JSON.stringify(costs)} hidden={props.filters && model.status === "deprecated"}>
                   <td data-sort={model.name}>
                     <a class="primary-link" href={modelHref(model)}>{model.name}</a> <StatusBadge model={model} />
                   </td>
@@ -352,6 +374,10 @@ function constant(field: FieldMapping): string {
 const fieldText = (field: FieldMapping) => ("path" in field ? field.path + constant(field) : field.syntax);
 const fieldName = (field: FieldMapping) => ("path" in field ? field.path.split(".").at(-1)! + constant(field) : field.syntax);
 
+function GroupHeading(props: { columns: number; children: Child }) {
+  return <tr class="group-heading"><th scope="colgroup" colspan={props.columns}><span>{props.children}</span></th></tr>;
+}
+
 export function FeaturesPage(props: { catalog: Catalog }) {
   const providers = Object.values(props.catalog.providers);
   return (
@@ -370,9 +396,9 @@ export function FeaturesPage(props: { catalog: Catalog }) {
               <table>
                 <thead><tr><th scope="col">Feature</th>{columns.map((provider) => <th scope="col">{provider.name}</th>)}</tr></thead>
                 <tbody>
-                  {features.map((feature) => (
+                  {byGroup(features, (group) => <GroupHeading columns={columns.length + 1}>{group}</GroupHeading>, (feature) => (
                     <tr id={`${type}-${feature.id}`}>
-                      <th scope="row"><code class="mono">{feature.id}</code><p class="subtle">{feature.description}</p></th>
+                      <th scope="row">{feature.name} <code class="mono subtle">{feature.id}</code><p class="subtle">{feature.description}</p></th>
                       {columns.map((provider) => {
                         const supports = Object.values(provider.models)
                           .filter((model) => model.type === type && model.features[feature.id])
@@ -442,28 +468,41 @@ const words = (key: string) => key.replace(/([A-Z])/g, " $1").toLowerCase();
 const limitText = (limits: Record<string, number | string>) =>
   Object.entries(limits).map(([key, value]) => `${words(key)}: ${typeof value === "number" ? value.toLocaleString("en") : value}`).join(", ");
 
+function exampleValue(feature: Feature, support: Support) {
+  const [first] = support.values ?? [];
+  const example = support.example ?? feature.example;
+  const accepted = !support.values || [example].flat().every((item) => support.values!.includes(String(item)));
+  return accepted ? example : feature.value === "list" ? [first] : first;
+}
+
+function fieldExample(feature: Feature, support?: Support): string | undefined {
+  if (!support?.field) return;
+  const value = exampleValue(feature, support);
+  if (!("path" in support.field) || value === undefined) return fieldText(support.field);
+  const { request } = mapRequest({ type: feature.type, features: { [feature.id]: support } }, { [feature.id]: value });
+  const sent = support.field.path.split(".").reduce<any>((node, key) => node?.[key], request);
+  return `${support.field.path} = ${JSON.stringify(sent)}`;
+}
+
 export function exampleOptions(catalog: Catalog, model: CatalogModel): RequestOptions[ModelType] {
   const blocked = new Set(model.conflicts.flatMap((conflict) => conflict.features.slice(1)));
   return Object.fromEntries(catalog.features.flatMap((feature) => {
     const support = model.features[feature.id];
     if (feature.type !== model.type || !support?.supported || support.always || blocked.has(feature.id)) return [];
     if (!support.field || (feature.id === "languages" && model.features.language?.supported)) return [];
-    const [first] = support.values ?? [];
-    const example = support.example ?? feature.example;
-    const accepted = !support.values || [example].flat().every((item) => support.values!.includes(String(item)));
-    const value = accepted ? example : feature.value === "list" ? [first] : first;
+    const value = exampleValue(feature, support);
     return value === undefined ? [] : [[feature.id, value]];
   }));
 }
 
-function FeatureRow(props: { support?: Omit<Support, "supported">; status?: Child; about?: string; children: Child }) {
+function FeatureRow(props: { support?: Omit<Support, "supported">; status?: Child; about?: string; field?: string; children: Child }) {
   const { support } = props;
   const details = support && [props.about, support.note, support.values && `Accepts ${support.values.join(", ")}.`, support.limits && `Limits: ${limitText(support.limits)}.`].filter(Boolean).join(" ");
   return (
     <tr>
       <th scope="row">{props.children}</th>
       <td>{props.status ?? <span class="mark yes">{support?.always ? "✓ Always on" : "✓ Yes"}{support?.evidence === "tested" && ", tested"}</span>}</td>
-      <td>{support?.field && <code class="mono">{fieldText(support.field)}</code>}</td>
+      <td>{props.field && <code class="mono">{props.field}</code>}</td>
       <td>{support?.addOn && `${addOnText(support.addOn)}${"perHour" in support.addOn ? " / hour" : ""}`}</td>
       <td class="details">{details}</td>
       <td>{support && <Source url={support.source} />}</td>
@@ -484,7 +523,7 @@ export function ModelPage(props: { catalog: Catalog; model: CatalogModel }) {
     [`Price per ${UNIT[model.type]}`, formatPrice(comparablePrice(model.type, price), !!price && isEstimate(model.type, price))],
     ["Provider’s price", price ? <>{officialPrice(price)} <Source url={price.source} /></> : <Missing model={model} field="price" long />],
     ["Mode", modeText(model)],
-    ["Languages", languageCount(model) ?? <Missing model={model} field="languageCount" long />],
+    ["Languages", model.languages ? <>{model.languages.codes ? <a href="#languages">See all {languageCount(model)}</a> : `${languageCount(model)}, not listed by name`} <Source url={model.languages.source} /></> : <Missing model={model} field="languageCount" long />],
     ["Released", model.released ?? <Missing model={model} field="released" long />],
     ["Weights", model.weights ? <a href={model.weights} target="_blank" rel="noopener noreferrer">Open</a> : model.openWeights === undefined ? "Not researched yet" : model.openWeights ? "Open" : "Closed"],
     ...(model.openWeights || model.onDevice
@@ -512,18 +551,19 @@ export function ModelPage(props: { catalog: Catalog; model: CatalogModel }) {
         <div class="section-heading"><h3>Features</h3><span>{Object.values(model.features).filter((s) => s.supported).length + others.length}</span></div>
         <div class="table-wrap">
           <table class="compact feature-list">
-            <thead><tr><th scope="col">Feature</th><th scope="col">Support</th><th scope="col">Provider field</th><th scope="col">Extra cost</th><th scope="col">Details</th><th scope="col">Source</th></tr></thead>
+            <thead><tr><th scope="col">Feature</th><th scope="col">Support</th><th scope="col">In the request</th><th scope="col">Extra cost</th><th scope="col">Details</th><th scope="col">Source</th></tr></thead>
             <tbody>
-              {features.map((feature) => {
+              {byGroup(features, (group) => <GroupHeading columns={6}>{group}</GroupHeading>, (feature) => {
                 const support = model.features[feature.id];
                 return (
-                  <FeatureRow support={support} status={!support ? <Missing model={model} field={feature.id} long /> : !support.supported ? <span class="mark no">✕ No</span> : undefined}>
+                  <FeatureRow support={support} field={fieldExample(feature, support)} status={!support ? <Missing model={model} field={feature.id} long /> : !support.supported ? <span class="mark no">✕ No</span> : undefined}>
                     <a class="primary-link" href={`/features/#${feature.type}-${feature.id}`}>{feature.name}</a> <code class="mono subtle">{feature.id}</code>
+                    <p class="subtle">{feature.description}</p>
                   </FeatureRow>
                 );
               })}
-              {others.length > 0 && <tr><th scope="colgroup" colspan={6} class="subtle row-heading">Only described in {provider.name}’s own terms</th></tr>}
-              {others.map((other) => <FeatureRow support={other} about={other.description}>{other.name}</FeatureRow>)}
+              {others.length > 0 && <GroupHeading columns={6}>Only at {provider.name}</GroupHeading>}
+              {others.map((other) => <FeatureRow support={other} field={other.field && fieldText(other.field)} about={other.description}>{other.name}</FeatureRow>)}
             </tbody>
           </table>
         </div>
@@ -539,7 +579,10 @@ export function ModelPage(props: { catalog: Catalog; model: CatalogModel }) {
         </section>
       )}
       {model.languages?.codes && (
-        <section class="language-codes"><h3>Languages</h3><p class="mono">{[...model.languages.codes].sort().join(" ")}</p></section>
+        <section id="languages" class="language-list">
+          <h3>Languages</h3>
+          <ul>{languageNames(catalog, model.languages.codes).map(([code, name]) => <li><a href={`${typeHref[model.type]}?language=${code}`}>{name}</a> <code class="mono">{code}</code></li>)}</ul>
+        </section>
       )}
     </Layout>
   );

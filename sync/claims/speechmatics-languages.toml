@@ -1,0 +1,9 @@
+provider = "speechmatics"
+
+[[claims]]
+models = ["enhanced", "enhanced-realtime", "standard", "standard-realtime", "linden-1", "melia", "melia-realtime", "oak-1", "oak-1-realtime"]
+field = "languageCount"
+source = "https://docs.speechmatics.com/speech-to-text/languages"
+quote = "Arabic and English. Bashkir ba Basque eu Belarusian be Bengali bn Bulgarian bg Cantonese y"
+replaces = true
+value = { codes = ["ar", "ba", "be", "bg", "bn", "ca", "cs", "cy", "da", "de", "el", "en", "eo", "es", "et", "eu", "fa", "fi", "fil", "fr", "ga", "gl", "he", "hi", "hr", "hu", "ia", "id", "it", "ja", "ko", "lt", "lv", "mn", "mr", "ms", "mt", "nl", "no", "pl", "pt", "ro", "ru", "sl", "sv", "sw", "ta", "th", "tr", "ug", "uk", "ur", "vi", "yue", "zh"] }

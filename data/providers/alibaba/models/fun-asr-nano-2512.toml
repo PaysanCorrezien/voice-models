@@ -11,8 +11,7 @@ weights = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 4
-codes = ["zh", "en", "ja", "yue"]
+codes = ["en", "ja", "yue", "zh"]
 source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
 
 [onDevice]

@@ -11,8 +11,7 @@ weights = "https://huggingface.co/IndexTeam/IndexTTS-2.5"
 synced = ["model", "openWeights", "weights", "languages"]
 
 [languages]
-count = 5
-codes = ["zh", "en", "ja", "es", "ar"]
+codes = ["ar", "en", "es", "ja", "zh"]
 source = "https://huggingface.co/IndexTeam/IndexTTS-2.5"
 
 [undocumented]

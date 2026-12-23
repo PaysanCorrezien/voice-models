@@ -11,7 +11,7 @@ weights = "https://huggingface.co/coqui/XTTS-v2"
 synced = ["model", "released", "openWeights", "weights"]
 
 [languages]
-count = 17
+codes = ["ar", "cs", "de", "en", "es", "fr", "hi", "hu", "it", "ja", "ko", "nl", "pl", "pt", "ru", "tr", "zh"]
 source = "https://huggingface.co/coqui/XTTS-v2"
 
 [other.topP]

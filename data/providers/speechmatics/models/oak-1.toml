@@ -18,6 +18,10 @@ description = "Choose the regional spelling, such as British or American English
 field = { path = "transcription_config.output_locale" }
 source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
 
+[languages]
+codes = ["ar", "ba", "be", "bg", "bn", "ca", "cs", "cy", "da", "de", "el", "en", "eo", "es", "et", "eu", "fa", "fi", "fil", "fr", "ga", "gl", "he", "hi", "hr", "hu", "ia", "id", "it", "ja", "ko", "lt", "lv", "mn", "mr", "ms", "mt", "nl", "no", "pl", "pt", "ro", "ru", "sl", "sv", "sw", "ta", "th", "tr", "ug", "uk", "ur", "vi", "yue", "zh"]
+source = "https://docs.speechmatics.com/speech-to-text/languages"
+
 [undocumented]
 numSpeakers = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
 prompt = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"

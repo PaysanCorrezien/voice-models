@@ -11,8 +11,7 @@ weights = "https://huggingface.co/Supertone/supertonic-3"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 31
-codes = ["en", "ko", "ja", "ar", "bg", "cs", "da", "de", "el", "es", "et", "fi", "fr", "hi", "hr", "hu", "id", "it", "lt", "lv", "nl", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "tr", "uk", "vi"]
+codes = ["ar", "bg", "cs", "da", "de", "el", "en", "es", "et", "fi", "fr", "hi", "hr", "hu", "id", "it", "ja", "ko", "lt", "lv", "nl", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "tr", "uk", "vi"]
 source = "https://huggingface.co/Supertone/supertonic-3"
 
 [onDevice]

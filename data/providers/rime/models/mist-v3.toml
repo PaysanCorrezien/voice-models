@@ -8,8 +8,7 @@ source = "https://docs.rime.ai/docs/models"
 openWeights = false
 
 [languages]
-count = 4
-codes = ["en", "fr", "de", "es"]
+codes = ["de", "en", "es", "fr"]
 source = "https://docs.rime.ai/docs/models.md"
 
 [price]

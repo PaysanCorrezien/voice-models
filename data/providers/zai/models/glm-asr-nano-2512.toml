@@ -11,7 +11,6 @@ weights = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 2
 codes = ["en", "zh"]
 source = "https://huggingface.co/zai-org/GLM-ASR-Nano-2512"
 

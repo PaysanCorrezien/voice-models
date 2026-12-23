@@ -15,7 +15,7 @@ unit = "million_characters"
 source = "https://aws.amazon.com/polly/pricing/"
 
 [languages]
-count = 2
+codes = ["en", "es"]
 source = "https://docs.aws.amazon.com/polly/latest/dg/long-form-voices.html"
 
 [other.dynamicRange]

@@ -14,6 +14,23 @@ amount = 4
 unit = "million_characters"
 source = "artificial-analysis-tts"
 
+[other.pitchVariance]
+name = "Pitch variation"
+description = "Set how much the pitch varies between takes."
+field = { path = "pitch_variance" }
+source = "https://developers.heygen.com/docs/reference/generate-model-speech"
+
+[other.expressivenessBoost]
+name = "Expressiveness"
+description = "Set the amount of emphasis, pitch movement, and rhythm."
+field = { path = "expressiveness_boost" }
+limits = { max = 1 }
+source = "https://developers.heygen.com/docs/voices/heygen-voice-expressiveness-boost"
+
+[languages]
+codes = ["ar", "be", "bg", "ca", "cs", "da", "de", "el", "en", "es", "fa", "fi", "fil", "fr", "he", "hi", "hr", "hu", "id", "it", "ja", "ko", "mk", "ms", "nl", "pl", "pt", "ro", "ru", "sk", "sl", "sr", "sv", "ta", "th", "tr", "uk", "vi", "zh"]
+source = "https://developers.heygen.com/docs/reference/generate-model-speech"
+
 [undocumented]
 temperature = "https://developers.heygen.com/docs/reference/generate-model-speech"
 
@@ -86,16 +103,3 @@ source = "https://developers.heygen.com/docs/voices/heygen-voice-speech"
 field = { path = "previous_request_ids", as = "list" }
 note = "The API also accepts next_request_ids, with up to three IDs in either field."
 source = "https://developers.heygen.com/docs/reference/generate-model-speech"
-
-[other.pitchVariance]
-name = "Pitch variation"
-description = "Set how much the pitch varies between takes."
-field = { path = "pitch_variance" }
-source = "https://developers.heygen.com/docs/reference/generate-model-speech"
-
-[other.expressivenessBoost]
-name = "Expressiveness"
-description = "Set the amount of emphasis, pitch movement, and rhythm."
-field = { path = "expressiveness_boost" }
-limits = { max = 1 }
-source = "https://developers.heygen.com/docs/voices/heygen-voice-expressiveness-boost"

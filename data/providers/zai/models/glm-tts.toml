@@ -11,8 +11,7 @@ weights = "https://huggingface.co/zai-org/GLM-TTS"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 2
-codes = ["zh", "en"]
+codes = ["en", "zh"]
 source = "https://huggingface.co/zai-org/GLM-TTS"
 
 [undocumented]

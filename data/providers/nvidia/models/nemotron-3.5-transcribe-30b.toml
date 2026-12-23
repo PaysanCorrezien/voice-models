@@ -11,8 +11,7 @@ weights = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
 synced = ["model", "openWeights", "weights", "languages"]
 
 [languages]
-count = 40
-codes = ["cs", "nl", "en", "fr", "de", "hi", "it", "ko", "pl", "pt", "ru", "sk", "es", "bg", "hr", "da", "et", "fi", "hu", "ja", "lv", "lt", "ro", "sl", "sv", "th", "tr", "uk", "ar", "bn", "zh", "el", "he", "id", "mt", "mr", "tl", "ta", "te", "vi"]
+codes = ["ar", "bg", "bn", "cs", "da", "de", "el", "en", "es", "et", "fi", "fil", "fr", "he", "hi", "hr", "hu", "id", "it", "ja", "ko", "lt", "lv", "mr", "mt", "nl", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "ta", "te", "th", "tr", "uk", "vi", "zh"]
 source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
 
 [undocumented]

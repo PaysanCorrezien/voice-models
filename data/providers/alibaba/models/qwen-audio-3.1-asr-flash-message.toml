@@ -16,7 +16,7 @@ note = "Singapore International table; input and output token prices, respective
 source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
 
 [languages]
-count = 30
+codes = ["ar", "bg", "cs", "da", "de", "el", "en", "es", "fi", "fil", "fr", "hi", "hr", "hu", "id", "it", "ja", "ko", "ms", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sv", "th", "vi", "yue", "zh"]
 source = "https://www.alibabacloud.com/help/en/model-studio/asr-model.md"
 
 [other.speechSensitivity]

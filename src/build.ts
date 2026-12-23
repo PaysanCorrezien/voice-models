@@ -28,6 +28,7 @@ export async function build() {
     "api.json": catalog.providers,
     ...Object.fromEntries(TYPES.map((type) => [`${type}.json`, onlyType(catalog, type)])),
     "features.json": catalog.features,
+    "languages.json": catalog.languages,
     "search.json": searchEntries(catalog),
   };
   const client = await Bun.build({ entrypoints: [path.join(SITE_DIR, "client.ts")], target: "browser", minify: true });

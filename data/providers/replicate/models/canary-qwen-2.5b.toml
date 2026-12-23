@@ -20,6 +20,10 @@ description = "Ask the model to work on the finished transcript."
 field = { path = "llm_prompt" }
 source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 
+[languages]
+codes = ["en"]
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+
 [undocumented]
 language = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 languages = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
@@ -39,7 +43,6 @@ translation = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 interimResults = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 turnDetection = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 confidence = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
-languageCount = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 diarize = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 onDevice = "https://huggingface.co/nvidia/canary-qwen-2.5b"
 keytermWeights = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"

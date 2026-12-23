@@ -18,6 +18,10 @@ source = "https://artificialanalysis.ai/speech-to-text/models/whisper"
 note = "Computers with an NVIDIA GPU or Apple silicon."
 source = "https://raw.githubusercontent.com/Vaibhavs10/insanely-fast-whisper/main/README.md"
 
+[languages]
+codes = ["af", "am", "ar", "as", "az", "ba", "be", "bg", "bn", "bo", "br", "bs", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fo", "fr", "gl", "gu", "ha", "haw", "he", "hi", "hr", "ht", "hu", "hy", "id", "is", "it", "ja", "jv", "ka", "kk", "km", "kn", "ko", "la", "lb", "ln", "lo", "lt", "lv", "mg", "mi", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "oc", "pa", "pl", "ps", "pt", "ro", "ru", "sa", "sd", "si", "sk", "sl", "sn", "so", "sq", "sr", "su", "sv", "sw", "ta", "te", "tg", "th", "tk", "tr", "tt", "uk", "ur", "uz", "vi", "yi", "yo", "zh"]
+source = "https://huggingface.co/openai/whisper-large-v3"
+
 [undocumented]
 languages = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
 keyterms = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
@@ -35,7 +39,6 @@ codeSwitching = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.t
 confidence = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
 interimResults = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
 turnDetection = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
-languageCount = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 keytermWeights = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
 keytermPronunciations = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
 savedVocabulary = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"

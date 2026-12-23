@@ -11,8 +11,7 @@ weights = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 13
-codes = ["en", "fr", "es", "de", "ru", "zh", "ja", "it", "pt", "nl", "ar", "hi", "ko"]
+codes = ["ar", "de", "en", "es", "fr", "hi", "it", "ja", "ko", "nl", "pt", "ru", "zh"]
 source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
 
 [onDevice]

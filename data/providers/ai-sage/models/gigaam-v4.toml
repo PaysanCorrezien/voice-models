@@ -11,8 +11,7 @@ weights = "https://huggingface.co/ai-sage/GigaAM-v4"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 2
-codes = ["ru", "en"]
+codes = ["en", "ru"]
 source = "https://huggingface.co/ai-sage/GigaAM-v4"
 
 [undocumented]

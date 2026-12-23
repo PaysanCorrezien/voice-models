@@ -15,9 +15,12 @@ description = "Polish or generate the text before speech synthesis."
 field = { path = "audio.optimize_text_preview" }
 source = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
 
+[languages]
+codes = ["en", "zh"]
+source = "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/audio/speech-synthesis-v2.5"
+
 [undocumented]
 pronunciation = "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/audio/speech-synthesis-v2.5"
-languageCount = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
 language = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
 speed = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
 timestamps = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"

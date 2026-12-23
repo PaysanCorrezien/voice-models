@@ -14,7 +14,7 @@ unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/revai"
 
 [languages]
-count = 9
+codes = ["de", "en", "es", "fr", "it", "ja", "ko", "pt", "zh"]
 source = "https://docs.rev.ai/api/streaming/changelog.md"
 
 [other.detailedPartials]

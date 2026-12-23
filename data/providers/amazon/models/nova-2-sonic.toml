@@ -16,7 +16,7 @@ note = "Speech tokens in US East. Text tokens cost less."
 source = "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/us-east-1/index.json"
 
 [languages]
-count = 10
+codes = ["de", "en", "es", "fr", "hi", "it", "pt"]
 source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-language-support.html"
 
 [other.textInput]

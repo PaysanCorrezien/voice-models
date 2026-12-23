@@ -1,0 +1,17 @@
+provider = "nvidia"
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "languageCount"
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+quote = "ar, de, en, es, fr, hi, it, ja, ko, pt, vi, zh - **License:** [NVIDIA Open Model License]("
+replaces = true
+value = { codes = ["ar", "de", "en", "es", "fr", "hi", "it", "ja", "ko", "pt", "vi", "zh"] }
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "languageCount"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+quote = "en-us/agreements/enterprise-software/nvidia-open-model-license/ library_name: nemo dataset"
+replaces = true
+value = { codes = ["en"] }

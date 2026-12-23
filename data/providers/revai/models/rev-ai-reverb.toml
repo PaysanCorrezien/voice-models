@@ -15,7 +15,7 @@ unit = "hour"
 source = "https://www.rev.ai/pricing"
 
 [languages]
-count = 1
+codes = ["en"]
 source = "https://docs.rev.ai/api/asynchronous/transcribers.md"
 
 [other.exactVocabulary]

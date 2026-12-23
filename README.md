@@ -18,6 +18,7 @@ The same data is available as JSON:
 | `/api.json` | Every provider and its models |
 | `/stt.json`, `/tts.json`, `/s2s.json` | The same, for one type of model |
 | `/features.json` | The shared feature names |
+| `/languages.json` | The name of each language code |
 | `/logos/<file>` | Provider logos |
 
 [`packages/sdk`](packages/sdk) is a typed TypeScript client for these files. It is generated from the schemas and the data.
@@ -41,7 +42,8 @@ To add a feature, add it to `data/features.toml`. The site's filters and the SDK
 ## Data
 
 ```
-data/features.toml                        shared feature names and filters
+data/features.toml                        shared feature names, groups and filters
+data/languages.toml                       the name of each language code
 data/providers/<provider>/provider.toml   links, sources and default field names
 data/providers/<provider>/models/*.toml   one file per model and price
 data/logos/                               one logo per provider
@@ -51,6 +53,8 @@ data/logos/                               one logo per provider
 - Use `supported = false` only when the provider says the feature is missing.
 - A model with two prices has two files. `modelId` holds the name to send when it differs from the file name.
 - A feature only one provider offers goes in the model's `[other]` section, with its own name and description. The model page lists it under the shared features, so nothing is left out to fit the shared list.
+- `languages.codes` lists every language a model supports. A model has a bare `count` only when its maker gives a number without a list, and the language filter leaves those models out.
+- Dialects, accents and scripts count as one language, so a count can be lower than the maker’s. Cantonese (`yue`) is kept apart from Chinese (`zh`).
 - `addOn` is the extra cost of switching a feature on, per hour or as a percentage.
 - For models found on Hugging Face, `released` is the date the repository was created.
 

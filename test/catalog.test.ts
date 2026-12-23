@@ -29,6 +29,16 @@ test("rejects a feature that is not in the registry", async () => {
   await expect(loadWith((text) => text.replace("[features.diarize]", "[features.diarise]"))).rejects.toThrow("diarise");
 });
 
+test("rejects a language that has no name", async () => {
+  await expect(loadWith((text) => text.replace(/codes = \[/, 'codes = ["tl", '))).rejects.toThrow('language "tl"');
+});
+
+test("counts the languages a model lists", () => {
+  const { languages } = model("soniox", "stt-rt-v6");
+  expect(languages!.count).toBe(languages!.codes!.length);
+  expect(languages!.codes).toContain("fr");
+});
+
 test("rejects a claim without a listed source", async () => {
   await expect(loadWith((text) => text.replace('source = "pricing"', 'source = "blog"'))).rejects.toThrow('unknown source "blog"');
 });

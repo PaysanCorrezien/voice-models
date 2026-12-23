@@ -15,7 +15,7 @@ unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/pulse-pro"
 
 [languages]
-count = 1
+codes = ["en"]
 source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
 
 [undocumented]

@@ -13,7 +13,6 @@ unit = "million_characters"
 source = "https://openrouter.ai/resembleai/chatterbox-multilingual"
 
 [languages]
-count = 23
 codes = ["ar", "da", "de", "el", "en", "es", "fi", "fr", "he", "hi", "it", "ja", "ko", "ms", "nl", "no", "pl", "pt", "ru", "sv", "sw", "tr", "zh"]
 source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
 

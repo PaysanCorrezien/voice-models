@@ -11,8 +11,7 @@ openWeights = false
 synced = ["released", "openWeights"]
 
 [languages]
-count = 42
-codes = ["bg", "bn", "ca", "cs", "da", "de", "el", "en", "es", "et", "fi", "fr", "gu", "hi", "hr", "hu", "id", "it", "ja", "kn", "ko", "lt", "lv", "mr", "ms", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "ta", "te", "tl", "tr", "uk", "ur", "vi", "zh"]
+codes = ["bg", "bn", "ca", "cs", "da", "de", "el", "en", "es", "et", "fi", "fil", "fr", "gu", "hi", "hr", "hu", "id", "it", "ja", "kn", "ko", "lt", "lv", "mr", "ms", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "ta", "te", "tr", "uk", "ur", "vi", "zh"]
 source = "flux-voices"
 
 [price]

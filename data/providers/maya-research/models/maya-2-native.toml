@@ -10,7 +10,7 @@ openWeights = false
 synced = ["model", "released", "openWeights"]
 
 [languages]
-count = 11
+codes = ["bn", "en", "gu", "hi", "kn", "ml", "mr", "or", "pa", "ta", "te"]
 source = "https://docs.mayaresearch.ai/reference/languages"
 
 [undocumented]

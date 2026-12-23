@@ -1,0 +1,17 @@
+provider = "bytedance"
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "languageCount"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-language-support"
+quote = "Chinese or `en` for English. With a cloned voice, you can choose a supported language that"
+replaces = true
+value = { codes = ["af", "am", "ar", "as", "ast", "az", "be", "bg", "bn", "bs", "ca", "ceb", "cs", "cy", "da", "de", "el", "en", "es", "et", "fa", "ff", "fi", "fil", "fr", "gl", "gu", "ha", "he", "hi", "hr", "hu", "hy", "id", "ig", "is", "it", "ja", "jv", "ka", "kam", "kea", "kk", "km", "kn", "ko", "ku", "ky", "lb", "lg", "ln", "lo", "lt", "luo", "lv", "mi", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "nso", "ny", "oc", "or", "pa", "pl", "ps", "pt", "ro", "ru", "sd", "sk", "sl", "sn", "sq", "sr", "sv", "sw", "ta", "te", "tg", "th", "tr", "uk", "umb", "ur", "uz", "vi", "wo", "xh", "yo", "yue", "zh", "zu"] }
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "languageCount"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+quote = "English` `Chinese` `Japanese` `Korean` `Mexican Spanish` `Indonesian` `German` `Brazilian`"
+replaces = true
+value = { codes = ["de", "en", "es", "fil", "fr", "id", "it", "ja", "ko", "ms", "nl", "pl", "pt", "ru", "sv", "th", "tr", "vi", "zh"] }

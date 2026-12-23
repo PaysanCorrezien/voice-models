@@ -39,6 +39,7 @@ export function make(options: ClientOptions) {
   return {
     providers: <T extends ModelType = ModelType>({ type, ...call }: CallOptions & { readonly type?: T } = {}) =>
       get<ProviderMap<T>>(type ? `${type}.json` : "api.json", call),
+    languages: (call?: CallOptions) => get<Record<string, string>>("languages.json", call),
     features: (call?: CallOptions) => get<Feature[]>("features.json", call),
   };
 }

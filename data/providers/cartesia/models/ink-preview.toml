@@ -9,8 +9,7 @@ openWeights = false
 synced = ["openWeights"]
 
 [languages]
-count = 44
-codes = ["ar", "ms", "bn", "ml", "bg", "zh", "yue", "mr", "cs", "no", "da", "or", "nl", "pl", "en", "pt", "fi", "pa", "fr", "ro", "ka", "ru", "de", "sk", "el", "es", "gu", "sv", "he", "tl", "hi", "ta", "hu", "te", "id", "th", "it", "tr", "ja", "uk", "kn", "ur", "ko", "vi"]
+codes = ["ar", "bg", "bn", "cs", "da", "de", "el", "en", "es", "fi", "fil", "fr", "gu", "he", "hi", "hu", "id", "it", "ja", "ka", "kn", "ko", "ml", "mr", "ms", "nl", "no", "or", "pa", "pl", "pt", "ro", "ru", "sk", "sv", "ta", "te", "th", "tr", "uk", "ur", "vi", "yue", "zh"]
 source = "languages"
 
 [price]

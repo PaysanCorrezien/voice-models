@@ -11,8 +11,7 @@ openWeights = false
 synced = ["released", "openWeights"]
 
 [languages]
-count = 99
-codes = ["ab", "ady", "af", "ak", "sq", "am", "ar", "hy", "as", "az", "eu", "be", "bn", "brx", "bs", "bg", "ca", "ckb", "zh", "hr", "cs", "da", "dv", "nl", "mhr", "en", "et", "fi", "fr", "gl", "ka", "de", "el", "gu", "ha", "he", "hi", "hu", "is", "id", "it", "ja", "kbd", "kab", "kln", "kn", "ks", "kk", "rw", "kok", "ko", "ky", "lv", "lt", "lg", "luo", "mk", "ms", "ml", "mr", "mn", "ne", "kmr", "no", "or", "ps", "fa", "pl", "pt", "pa", "ro", "ru", "sat", "sr", "sd", "si", "sk", "sl", "nr", "es", "sw", "sv", "tl", "dav", "ta", "te", "th", "tn", "tr", "uk", "ur", "ug", "uz", "ve", "vi", "cy", "fy", "yo", "zu"]
+codes = ["ab", "ady", "af", "ak", "am", "ar", "as", "az", "be", "bg", "bn", "brx", "bs", "ca", "chm", "cs", "cy", "da", "dav", "de", "dv", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fr", "fy", "gl", "gu", "ha", "he", "hi", "hr", "hu", "hy", "id", "is", "it", "ja", "ka", "kab", "kbd", "kk", "kln", "kn", "ko", "kok", "ks", "ku", "ky", "lg", "lt", "luo", "lv", "mk", "ml", "mn", "mr", "ms", "ne", "nl", "no", "nr", "or", "pa", "pl", "ps", "pt", "ro", "ru", "rw", "sat", "sd", "si", "sk", "sl", "sq", "sr", "sv", "sw", "ta", "te", "th", "tn", "tr", "ug", "uk", "ur", "uz", "ve", "vi", "yo", "zh", "zu"]
 source = "models"
 
 [price]

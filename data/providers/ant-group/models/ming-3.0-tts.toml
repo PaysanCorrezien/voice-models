@@ -9,9 +9,12 @@ released = "2026-10-19"
 openWeights = true
 synced = ["model", "released", "openWeights"]
 
+[languages]
+codes = ["en", "zh"]
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+
 [undocumented]
 price = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
-languageCount = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
 onDevice = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
 voice = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
 language = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"

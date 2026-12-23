@@ -14,7 +14,7 @@ unit = "minute"
 source = "https://dev.meta.ai/models/muse-realtime-voice"
 
 [languages]
-count = 11
+codes = ["de", "en", "es", "fr", "hi", "it", "ja", "ko", "ms", "pt", "zh"]
 source = "https://dev.meta.ai/docs/muse-realtime-voice"
 
 [undocumented]

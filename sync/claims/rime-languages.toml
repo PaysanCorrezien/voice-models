@@ -1,0 +1,25 @@
+provider = "rime"
+
+[[claims]]
+models = ["coda-v2"]
+field = "languageCount"
+source = "https://www.rime.ai/pricing"
+quote = "English, Spanish, Portuguese, French, German, Italian, Dutch, Japanese, Arabic, Hindi Mist"
+replaces = true
+value = { codes = ["ar", "de", "en", "es", "fr", "hi", "it", "ja", "nl", "pt"] }
+
+[[claims]]
+models = ["coda"]
+field = "languageCount"
+source = "https://docs.rime.ai/docs/models"
+quote = "English, Arabic, Dutch, French, German, Hindi, Italian, Japanese, Portuguese, and Spanish."
+replaces = true
+value = { codes = ["ar", "de", "en", "es", "fr", "hi", "it", "ja", "nl", "pt"] }
+
+[[claims]]
+models = ["prism"]
+field = "languageCount"
+source = "https://docs.rime.ai/docs/prism/overview.md"
+quote = "English, Spanish, or German, one per session. The LiveKit and Pipecat plugins don't set it"
+replaces = true
+value = { codes = ["de", "en", "es"] }

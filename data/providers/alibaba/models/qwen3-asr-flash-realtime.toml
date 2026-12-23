@@ -14,7 +14,7 @@ unit = "hour"
 source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
 
 [languages]
-count = 26
+codes = ["ar", "cs", "da", "de", "en", "es", "fi", "fil", "fr", "hi", "id", "is", "it", "ja", "ko", "ms", "no", "pl", "pt", "ru", "sv", "th", "tr", "uk", "vi", "yue", "zh"]
 source = "https://www.alibabacloud.com/help/en/model-studio/asr-model.md"
 
 [other.speechSensitivity]

@@ -20,8 +20,8 @@ note = "Assumes 1,250 audio tokens per minute of speech."
 inputTokens = 2000
 
 [languages]
-count = 57
-source = "https://developers.openai.com/api/docs/guides/text-to-speech"
+codes = ["af", "ar", "az", "be", "bg", "bs", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "fa", "fi", "fil", "fr", "gl", "he", "hi", "hr", "hu", "hy", "id", "is", "it", "ja", "kk", "kn", "ko", "lt", "lv", "mi", "mk", "mr", "ms", "ne", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sr", "sv", "sw", "ta", "th", "tr", "uk", "ur", "vi", "zh"]
+source = "https://developers.openai.com/api/docs/guides/text-to-speech.md"
 
 [undocumented]
 language = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"

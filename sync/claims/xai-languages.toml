@@ -1,0 +1,17 @@
+provider = "xai"
+
+[[claims]]
+models = ["grok-tts"]
+field = "languageCount"
+source = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech.md"
+quote = "en` | | Arabic (Egypt) | `ar-EG` | | Arabic (Saudi Arabia) | `ar-SA` | | Arabic (United Ar"
+replaces = true
+value = { codes = ["ar", "bn", "de", "en", "es", "fr", "hi", "id", "it", "ja", "ko", "pt", "ru", "tr", "vi", "zh"] }
+
+[[claims]]
+models = ["grok-voice-3.0"]
+field = "languageCount"
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+quote = "en` | | Arabic (Egypt) | `ar-EG` | | Arabic (Saudi Arabia) | `ar-SA` | | Arabic (United Ar"
+replaces = true
+value = { codes = ["ar", "bn", "de", "en", "es", "fr", "hi", "id", "it", "ja", "ko", "pt", "ru", "tr", "vi", "zh"] }

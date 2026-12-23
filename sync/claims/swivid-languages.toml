@@ -1,0 +1,9 @@
+provider = "swivid"
+
+[[claims]]
+models = ["f5-tts"]
+field = "languageCount"
+source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/src/f5_tts/infer/SHARED.md"
+quote = "zh&en](https://huggingface.co/datasets/amphion/Emilia-Dataset/tree/fc71e07)|cc-by-nc-4.0|"
+replaces = true
+value = { codes = ["en", "zh"] }

@@ -14,7 +14,7 @@ unit = "hour"
 source = "https://prices.azure.com/api/retail/prices?$filter=contains(meterName,'MAI')"
 
 [languages]
-count = 60
+codes = ["af", "ar", "as", "az", "bg", "bn", "bs", "ca", "cs", "da", "de", "el", "en", "es", "et", "fa", "fi", "fil", "fr", "gl", "gu", "he", "hi", "hu", "hy", "id", "is", "it", "ja", "kk", "kn", "ko", "lt", "lv", "mk", "ml", "mr", "ms", "ne", "nl", "no", "or", "pa", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "vi", "yue", "zh"]
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 
 [undocumented]

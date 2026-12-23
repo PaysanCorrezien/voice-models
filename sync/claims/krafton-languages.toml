@@ -1,0 +1,9 @@
+provider = "krafton"
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "languageCount"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+quote = "English. Built on top of Raon-Speech-9B , it extends the base model with full-duplex decod"
+replaces = true
+value = { codes = ["en"] }

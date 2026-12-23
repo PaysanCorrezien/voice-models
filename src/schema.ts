@@ -26,6 +26,7 @@ export const Feature = z.strictObject({
   id: z.string().regex(/^[a-z][a-zA-Z]*$/),
   name: z.string(),
   type: ModelType,
+  group: z.string(),
   description: z.string(),
   value: z.enum(["boolean", "string", "number", "list", "pairs", "capability"]),
   example: Json.optional(),
@@ -68,6 +69,13 @@ const Price = z.strictObject({
   source: z.string(),
 }).meta({ id: "Price" });
 
+const Languages = z.strictObject({
+  count: z.number().int().positive(),
+  atLeast: z.boolean().default(false),
+  codes: z.array(z.string()).min(1).optional(),
+  source: z.string(),
+}).meta({ id: "Languages" });
+
 export const Model = z.strictObject({
   name: z.string(),
   type: ModelType,
@@ -84,12 +92,10 @@ export const Model = z.strictObject({
   checked: DateString,
   source: z.string(),
   synced: z.array(z.string()).optional(),
-  languages: z.strictObject({
-    count: z.number().int().positive(),
-    atLeast: z.boolean().default(false),
-    codes: z.array(z.string()).optional(),
-    source: z.string(),
-  }).optional(),
+  languages: z.union([
+    Languages.omit({ count: true }).required({ codes: true }),
+    Languages.omit({ codes: true }),
+  ]).optional(),
   price: Price.optional(),
   limits: z.record(z.string(), z.union([z.number(), z.string()])).default({}),
   formats: z.array(z.string()).optional(),
@@ -127,13 +133,14 @@ export type ModelInput = z.input<typeof Model>;
 export type ProviderInput = z.input<typeof Provider>;
 export type ProviderData = z.infer<typeof Provider>;
 
-export const CatalogModel = Model.extend({ id: z.string(), provider: z.string() });
+export const CatalogModel = Model.extend({ id: z.string(), provider: z.string(), languages: Languages.optional() });
 export const CatalogProvider = Provider.omit({ fields: true, sources: true, tokensPerMinute: true }).extend({
   id: z.string(),
   models: z.record(z.string(), CatalogModel),
 });
 export const Catalog = z.strictObject({
   features: z.array(Feature),
+  languages: z.record(z.string(), z.string()),
   providers: z.record(z.string(), CatalogProvider),
 });
 

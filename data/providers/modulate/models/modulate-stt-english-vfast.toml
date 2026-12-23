@@ -14,7 +14,7 @@ unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/modulate"
 
 [languages]
-count = 1
+codes = ["en"]
 source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
 
 [other.medicalDomain]

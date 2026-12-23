@@ -1,0 +1,17 @@
+provider = "revai"
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "languageCount"
+source = "https://docs.rev.ai/api/asynchronous/transcribers.md"
+quote = "English only and has full feature parity with our older v1 ASR model. It is our default mo"
+replaces = true
+value = { codes = ["en"] }
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "languageCount"
+source = "https://docs.rev.ai/api/streaming/changelog.md"
+quote = "English and Spanish languages. ## 2022-05-26 Added - Added `machine_v2` transcriber. Route"
+replaces = true
+value = { codes = ["de", "en", "es", "fr", "it", "ja", "ko", "pt", "zh"] }

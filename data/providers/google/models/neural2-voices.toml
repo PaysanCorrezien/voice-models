@@ -15,7 +15,7 @@ unit = "million_characters"
 source = "https://cloud.google.com/text-to-speech/pricing"
 
 [languages]
-count = 12
+codes = ["da", "de", "en", "es", "fr", "hi", "it", "ja", "ko", "pt", "th", "vi"]
 source = "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types"
 
 [undocumented]

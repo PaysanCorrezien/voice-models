@@ -1,0 +1,17 @@
+provider = "mistral"
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-small-transcribe-3-0"]
+field = "languageCount"
+source = "https://docs.mistral.ai/studio/audio/specs-and-limits/languages"
+quote = "ar Bengali bn Bulgarian bg Burmese my Cantonese yue Catalan ca Chinese zh Czech cs Danish"
+replaces = true
+value = { codes = ["ar", "bg", "bn", "ca", "cs", "da", "de", "el", "en", "es", "et", "fa", "fi", "fil", "fr", "gu", "hi", "hu", "id", "is", "it", "ja", "km", "kn", "ko", "lb", "lt", "lv", "mk", "ml", "mr", "ms", "mt", "my", "nl", "no", "or", "pa", "pl", "pt", "ro", "ru", "sk", "sl", "sr", "sv", "ta", "te", "th", "tr", "uk", "vi", "yue", "zh"] }
+
+[[claims]]
+models = ["voxtral-mini-tts-3", "voxtral-mini-tts-3-1"]
+field = "languageCount"
+source = "https://docs.mistral.ai/studio/audio/specs-and-limits/languages"
+quote = "ar 1 Bulgarian bg — Cantonese yue 1 Catalan ca 1 Chinese zh 1 Croatian hr — Czech cs — Dan"
+replaces = true
+value = { codes = ["ar", "bg", "ca", "cs", "da", "de", "el", "en", "es", "fi", "fil", "fr", "hi", "hr", "hu", "id", "is", "it", "ja", "ko", "lb", "lv", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "ta", "th", "tr", "uk", "ur", "vi", "yue", "zh"] }

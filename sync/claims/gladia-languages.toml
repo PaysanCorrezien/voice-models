@@ -1,0 +1,17 @@
+provider = "gladia"
+
+[[claims]]
+models = ["solaria-1", "solaria-1-realtime"]
+field = "languageCount"
+source = "https://docs.gladia.io/chapters/language/supported-languages"
+quote = "af Yes No Yes Yes Albanian sq Yes No Yes Yes Amharic am Yes No Yes Yes Arabic ar Yes No Ye"
+replaces = true
+value = { codes = ["af", "am", "ar", "as", "az", "ba", "be", "bg", "bn", "bo", "br", "bs", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fo", "fr", "gl", "gu", "ha", "haw", "he", "hi", "hr", "ht", "hu", "hy", "id", "is", "it", "ja", "jv", "ka", "kk", "km", "kn", "ko", "la", "lb", "ln", "lo", "lt", "lv", "mg", "mi", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "oc", "pa", "pl", "ps", "pt", "ro", "ru", "sa", "sd", "si", "sk", "sl", "sn", "so", "sq", "sr", "su", "sv", "sw", "ta", "te", "tg", "th", "tk", "tr", "tt", "uk", "ur", "uz", "vi", "wo", "yi", "yo", "zh"] }
+
+[[claims]]
+models = ["solaria-3"]
+field = "languageCount"
+source = "https://docs.gladia.io/chapters/language/supported-languages"
+quote = "French fr Yes Yes Yes Yes Galician gl Yes No Yes Yes Georgian ka Yes No Yes Yes German de"
+replaces = true
+value = { codes = ["de", "en", "es", "fr", "it"] }

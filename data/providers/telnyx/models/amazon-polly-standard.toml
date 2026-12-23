@@ -14,6 +14,10 @@ amount = 6
 unit = "million_characters"
 source = "https://telnyx.com/pricing/text-to-speech"
 
+[languages]
+codes = ["ar", "cy", "da", "de", "en", "es", "fr", "hi", "is", "it", "ja", "ko", "nl", "no", "pl", "pt", "ro", "ru", "sv", "tr", "zh"]
+source = "https://docs.aws.amazon.com/polly/latest/dg/standard-voices.html"
+
 [undocumented]
 instructions = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
 emotion = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"

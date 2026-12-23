@@ -11,8 +11,7 @@ weights = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 5
-codes = ["zh", "en", "ja", "ko", "yue"]
+codes = ["en", "ja", "ko", "yue", "zh"]
 source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
 
 [onDevice]

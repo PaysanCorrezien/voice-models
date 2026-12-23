@@ -20,6 +20,10 @@ name = "Profanity filter"
 description = "Block or rewrite rude words before they are spoken."
 source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
 
+[languages]
+codes = ["ar", "bn", "de", "el", "en", "es", "fi", "fr", "gu", "hi", "id", "it", "ja", "kn", "ko", "ml", "mr", "ms", "nl", "no", "or", "pa", "pl", "pt", "ru", "sv", "ta", "te", "tr", "vi", "zh"]
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+
 [undocumented]
 voiceDesign = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
 ssml = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"

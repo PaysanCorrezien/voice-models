@@ -13,7 +13,7 @@ unit = "minute"
 source = "https://rime.ai/pricing"
 
 [languages]
-count = 3
+codes = ["de", "en", "es"]
 source = "https://docs.rime.ai/docs/prism/overview.md"
 
 [other.interruptMinWords]

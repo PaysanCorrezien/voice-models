@@ -11,7 +11,6 @@ weights = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 2
 codes = ["en", "zh"]
 source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
 

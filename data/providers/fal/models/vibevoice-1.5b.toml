@@ -20,8 +20,11 @@ description = "Set how closely the result follows the text and the voice."
 field = { path = "cfg_scale" }
 source = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
 
+[languages]
+codes = ["en", "zh"]
+source = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+
 [undocumented]
-languageCount = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
 language = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
 speed = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
 instructions = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"

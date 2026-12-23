@@ -18,8 +18,11 @@ source = "https://docs.together.ai/docs/serverless/models"
 note = "Through NeMo-Speech.cpp."
 source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
 
+[languages]
+codes = ["bg", "cs", "da", "de", "el", "en", "es", "et", "fi", "fr", "hr", "hu", "it", "lt", "lv", "mt", "nl", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "uk"]
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+
 [undocumented]
-languageCount = "https://docs.together.ai/reference/audio-transcriptions"
 languages = "https://docs.together.ai/reference/audio-transcriptions"
 keyterms = "https://docs.together.ai/reference/audio-transcriptions"
 diarizationThreshold = "https://docs.together.ai/reference/audio-transcriptions"

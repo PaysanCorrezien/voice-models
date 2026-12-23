@@ -10,8 +10,8 @@ openWeights = false
 synced = ["released", "openWeights"]
 
 [languages]
-count = 20
-source = "tts"
+codes = ["ar", "bn", "de", "en", "es", "fr", "hi", "id", "it", "ja", "ko", "pt", "ru", "tr", "vi", "zh"]
+source = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech.md"
 
 [price]
 amount = 15

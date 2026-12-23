@@ -11,8 +11,7 @@ weights = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 9
-codes = ["zh", "en", "fr", "es", "ja", "ko", "it", "ru", "de"]
+codes = ["de", "en", "es", "fr", "it", "ja", "ko", "ru", "zh"]
 source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
 
 [undocumented]

@@ -13,8 +13,8 @@ unit = "million_characters"
 source = "https://elevenlabs.io/pricing/api"
 
 [languages]
-count = 1
-source = "https://elevenlabs.io/docs/overview/models"
+codes = ["en"]
+source = "https://elevenlabs.io/docs/overview/models.md"
 
 [other.stability]
 name = "Steadiness"

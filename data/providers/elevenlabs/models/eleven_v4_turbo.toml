@@ -10,9 +10,9 @@ openWeights = false
 synced = ["released", "openWeights"]
 
 [languages]
-count = 90
+codes = ["ace", "af", "am", "ar", "as", "ast", "az", "ba", "ban", "be", "bg", "bik", "bn", "bo", "bs", "ca", "ceb", "cs", "cy", "da", "de", "doi", "ee", "el", "en", "es", "et", "eu", "fa", "fan", "ff", "fi", "fil", "fr", "ga", "gcf", "gl", "gu", "ha", "he", "hi", "hr", "hu", "hy", "id", "ilo", "is", "it", "ja", "jam", "jv", "ka", "kab", "kam", "kk", "km", "kn", "ko", "kok", "ks", "ku", "ky", "lb", "lg", "lo", "lt", "lv", "mg", "mi", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "oc", "or", "pa", "pap", "pl", "ps", "pt", "ro", "ru", "rw", "sd", "si", "sk", "sl", "sn", "so", "sr", "su", "sv", "sw", "ta", "te", "tg", "th", "ti", "tn", "tr", "tt", "ug", "uk", "ur", "uz", "vi", "wo", "yo", "yue", "zh", "zu"]
 atLeast = true
-source = "models"
+source = "https://elevenlabs.io/docs/overview/models.md"
 
 [price]
 amount = 40

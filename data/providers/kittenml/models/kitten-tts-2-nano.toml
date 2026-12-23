@@ -11,8 +11,7 @@ weights = "https://huggingface.co/KittenML/kitten-tts-2-nano"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 8
-codes = ["en", "de", "es", "it", "pt", "ru", "hi", "fr"]
+codes = ["de", "en", "es", "fr", "hi", "it", "pt", "ru"]
 source = "https://huggingface.co/KittenML/kitten-tts-2-nano"
 
 [onDevice]

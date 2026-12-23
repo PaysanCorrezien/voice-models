@@ -9,9 +9,12 @@ released = "2026-12-07"
 openWeights = false
 synced = ["model", "released", "openWeights"]
 
+[languages]
+codes = ["ar", "da", "de", "el", "en", "es", "fi", "fr", "he", "hi", "id", "it", "ja", "ko", "nl", "no", "pl", "pt", "ru", "sv", "tr", "vi", "yue", "zh"]
+source = "https://developers.nlpearl.ai/pages/languages"
+
 [undocumented]
 price = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
-languageCount = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
 voice = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
 language = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
 speed = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"

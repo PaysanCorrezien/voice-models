@@ -16,7 +16,7 @@ unit = "million_characters"
 source = "https://openrouter.ai/qwen/qwen3-tts-1.7b"
 
 [languages]
-count = 10
+codes = ["de", "en", "es", "fr", "it", "ja", "ko", "pt", "ru", "zh"]
 source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
 
 [other.topP]

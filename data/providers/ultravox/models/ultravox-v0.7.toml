@@ -13,7 +13,7 @@ unit = "minute"
 source = "https://www.ultravox.ai/pricing"
 
 [languages]
-count = 26
+codes = ["ar", "bg", "cs", "da", "de", "el", "en", "es", "fi", "fr", "hi", "hu", "it", "ja", "nl", "pl", "pt", "ro", "ru", "sk", "sv", "ta", "tr", "uk", "vi", "zh"]
 source = "https://docs.ultravox.ai/overview.md"
 
 [other.idleTimeout]

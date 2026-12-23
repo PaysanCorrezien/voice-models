@@ -15,6 +15,10 @@ unit = "million_characters"
 note = "Azure lists one price for its HD voices."
 source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
 
+[languages]
+codes = ["en", "zh"]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support"
+
 [undocumented]
 seed = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
 voiceDesign = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"

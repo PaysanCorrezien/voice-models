@@ -1,0 +1,9 @@
+provider = "phonic"
+
+[[claims]]
+models = ["phonic-1.1", "phonic-1"]
+field = "languageCount"
+source = "https://docs.phonic.co/docs/build/agents/supported_languages"
+quote = "Arabic, MSA az Azerbaijani Azeri bg Bulgarian bn Bengali Bangla cs Czech da Danish de Germ"
+replaces = true
+value = { codes = ["ar", "az", "bg", "bn", "cs", "da", "de", "el", "en", "es", "fa", "fi", "fil", "fr", "gu", "he", "hi", "hu", "id", "it", "ja", "ka", "km", "kn", "ko", "lt", "lv", "ml", "mr", "ms", "ne", "nl", "no", "pa", "pl", "pt", "ro", "ru", "si", "sk", "sq", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "vi", "yue", "zh"] }

@@ -1,0 +1,25 @@
+provider = "fal"
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "languageCount"
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+quote = "af\"`, `\"am\"`, `\"ar\"`, `\"as\"`, `\"az\"`, `\"ba\"`, `\"be\"`, `\"bg\"`, `\"bn\"`,"
+replaces = true
+value = { codes = ["af", "am", "ar", "as", "az", "ba", "be", "bg", "bn", "bo", "br", "bs", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fo", "fr", "gl", "gu", "ha", "haw", "he", "hi", "hr", "ht", "hu", "hy", "id", "is", "it", "ja", "jv", "ka", "kk", "km", "kn", "ko", "la", "lb", "ln", "lo", "lt", "lv", "mg", "mi", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "oc", "pa", "pl", "ps", "pt", "ro", "ru", "sa", "sd", "si", "sk", "sl", "sn", "so", "sq", "sr", "su", "sv", "sw", "ta", "te", "tg", "th", "tk", "tr", "tt", "uk", "ur", "uz", "vi", "yi", "yo", "zh"] }
+
+[[claims]]
+models = ["wizper-large-v3"]
+field = "languageCount"
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+quote = "en\"` - Options: `\"af\"`, `\"am\"`, `\"ar\"`, `\"as\"`, `\"az\"`, `\"ba\"`, `\"be\"`"
+replaces = true
+value = { codes = ["af", "am", "ar", "as", "az", "ba", "be", "bg", "bn", "bo", "br", "bs", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fo", "fr", "gl", "gu", "ha", "haw", "he", "hi", "hr", "ht", "hu", "hy", "id", "is", "it", "ja", "jv", "ka", "kk", "km", "kn", "ko", "la", "lb", "ln", "lo", "lt", "lv", "mg", "mi", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "oc", "pa", "pl", "ps", "pt", "ro", "ru", "sa", "sd", "si", "sk", "sl", "sn", "so", "sq", "sr", "su", "sv", "sw", "ta", "te", "tg", "th", "tk", "tr", "tt", "uk", "ur", "uz", "vi", "yi", "yo", "zh"] }
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "languageCount"
+source = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+quote = "the model is trained only on English and Chinese data"
+replaces = true
+value = { codes = ["en", "zh"] }

@@ -16,7 +16,7 @@ note = "Billed per UTF-8 byte: a plain English letter is one byte, a Chinese or 
 source = "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"
 
 [languages]
-count = 83
+codes = ["af", "am", "ar", "as", "az", "be", "bg", "bn", "bo", "br", "bs", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fo", "fr", "gl", "gu", "he", "hi", "hr", "ht", "hu", "hy", "id", "is", "it", "ja", "jv", "ka", "kk", "km", "kn", "ko", "la", "lt", "lv", "mi", "ml", "mn", "mr", "ms", "my", "ne", "nl", "no", "pa", "pl", "ps", "pt", "ro", "ru", "sa", "sd", "si", "sk", "sl", "sn", "sq", "sr", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "vi", "yi", "yo", "zh"]
 source = "https://docs.fish.audio/developer-guide/models-pricing/models/legacy"
 
 [other.loudness]

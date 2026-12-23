@@ -1,0 +1,9 @@
+provider = "soniox"
+
+[[claims]]
+models = ["tts-rt-v2"]
+field = "languageCount"
+source = "https://docs.soniox.com/tts/concepts/supported-languages.mdx"
+quote = "Latin). * **Chinese (`zh`)**: Simplified Chinese only (not Traditional Chinese). *** ## Su"
+replaces = true
+value = { codes = ["af", "ar", "az", "be", "bg", "bn", "bs", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fr", "gl", "gu", "he", "hi", "hr", "hu", "id", "is", "it", "ja", "kk", "kn", "ko", "la", "lt", "lv", "mk", "ml", "mr", "ms", "nl", "no", "pa", "pl", "pt", "ro", "ru", "sk", "sl", "sq", "sr", "su", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "uz", "vi", "zh"] }

@@ -8,10 +8,10 @@ source = "artificial-analysis-tts"
 released = "2026-06-04"
 openWeights = true
 weights = "https://huggingface.co/bosonai/higgs-tts-3-4b"
-synced = ["model", "released", "openWeights", "weights", "languages"]
+synced = ["model", "released", "openWeights", "weights"]
 
 [languages]
-count = 100
+codes = ["af", "ar", "as", "ast", "az", "ba", "be", "bg", "bn", "bs", "ca", "ceb", "chm", "cs", "cy", "da", "de", "el", "en", "eo", "es", "et", "eu", "fa", "fi", "fil", "fr", "ga", "gl", "gu", "ha", "he", "hi", "hr", "ht", "hu", "hy", "id", "is", "it", "jv", "ka", "kab", "kam", "kea", "kk", "kn", "ko", "ku", "ky", "la", "lb", "lg", "ln", "lt", "luo", "lv", "mi", "mk", "ml", "mn", "mr", "ms", "mt", "ne", "nl", "no", "nso", "ny", "oc", "om", "pa", "pl", "ps", "pt", "ro", "ru", "rw", "sd", "sk", "sl", "sn", "so", "sq", "sr", "sv", "sw", "ta", "te", "tg", "tr", "ug", "uk", "umb", "ur", "uz", "vi", "xh", "zh", "zu"]
 source = "https://huggingface.co/bosonai/higgs-tts-3-4b"
 
 [price]

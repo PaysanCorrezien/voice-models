@@ -11,8 +11,7 @@ weights = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
 synced = ["model", "openWeights", "weights", "languages"]
 
 [languages]
-count = 14
-codes = ["en", "zh", "ja", "ko", "de", "fr", "es", "ru", "it", "pt", "vi", "th", "ar", "yue"]
+codes = ["ar", "de", "en", "es", "fr", "it", "ja", "ko", "pt", "ru", "th", "vi", "yue", "zh"]
 source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
 
 [onDevice]

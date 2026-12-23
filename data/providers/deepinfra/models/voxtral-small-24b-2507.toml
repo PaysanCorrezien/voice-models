@@ -15,8 +15,8 @@ unit = "minute"
 source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
 
 [languages]
-count = 8
-source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+codes = ["de", "en", "es", "fr", "hi", "it", "nl", "pt"]
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
 
 [other.temperature]
 name = "Temperature"

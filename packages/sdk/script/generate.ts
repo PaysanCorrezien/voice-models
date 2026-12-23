@@ -39,7 +39,7 @@ function declare(name: string, schema: Schema) {
 }
 
 export async function render() {
-  const { features, providers } = await loadCatalog();
+  const { features, languages, providers } = await loadCatalog();
   const root = z.object({
     Feature,
     Support,
@@ -73,9 +73,10 @@ ${own.map((feature) => `  /** ${feature.description} */\n  readonly ${feature.id
   ];
   return {
     "generated.ts": `${HEADER}\n${declarations.join("\n")}`,
-    "snapshot.js": `${HEADER}const data = /* @__PURE__ */ JSON.parse(${JSON.stringify(JSON.stringify({ providers, features }))});
+    "snapshot.js": `${HEADER}const data = /* @__PURE__ */ JSON.parse(${JSON.stringify(JSON.stringify({ providers, features, languages }))});
 export const providers = data.providers;
 export const features = data.features;
+export const languages = data.languages;
 `,
   };
 }

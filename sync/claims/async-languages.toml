@@ -1,0 +1,25 @@
+provider = "async"
+
+[[claims]]
+models = ["async-pro-v1.0"]
+field = "languageCount"
+source = "https://docs.async.com/models-2161359m0"
+quote = "English Highest quality, content production, audiobooks async_flash_v1.5 Standard 6 langua"
+replaces = true
+value = { codes = ["en"] }
+
+[[claims]]
+models = ["async-flash-v1.0"]
+field = "languageCount"
+source = "https://docs.async.com/models-2161359m0"
+quote = "English, French, Spanish, German, Italian, Portuguese, Arabic, Russian, Romanian, Japanese"
+replaces = true
+value = { codes = ["ar", "de", "en", "es", "fr", "he", "hi", "hy", "it", "ja", "pt", "ro", "ru", "tr", "zh"] }
+
+[[claims]]
+models = ["async-flash-v1.5"]
+field = "languageCount"
+source = "https://docs.async.com/models-2161359m0"
+quote = "English, Spanish, French, German, Italian, Portuguese Text normalization: Built-in (dates,"
+replaces = true
+value = { codes = ["de", "en", "es", "fr", "it", "pt"] }

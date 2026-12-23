@@ -1,0 +1,9 @@
+provider = "ant-group"
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "languageCount"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+quote = "en - zh license: mit library_name: transformers pipeline_tag: audio-to-audio tags: - audio"
+replaces = true
+value = { codes = ["en", "zh"] }

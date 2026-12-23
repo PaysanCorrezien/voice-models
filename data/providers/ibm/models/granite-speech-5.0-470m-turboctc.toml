@@ -11,8 +11,7 @@ weights = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 7
-codes = ["en", "fr", "de", "es", "pt", "it", "ja"]
+codes = ["de", "en", "es", "fr", "it", "ja", "pt"]
 source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
 
 [onDevice]

@@ -17,8 +17,8 @@ note = "Converted at the ECB rate of 22 December 2026, $1.069 per euro."
 source = "https://www.gladia.io/pricing"
 
 [languages]
-count = 29
-source = "https://www.gladia.io/pricing"
+codes = ["de", "en", "es", "fr", "it"]
+source = "https://docs.gladia.io/chapters/language/supported-languages"
 
 [other.audioToLlm]
 name = "Questions about the transcript"

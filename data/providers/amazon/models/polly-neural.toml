@@ -15,7 +15,7 @@ unit = "million_characters"
 source = "https://aws.amazon.com/polly/pricing/"
 
 [languages]
-count = 36
+codes = ["ar", "ca", "cs", "da", "de", "en", "es", "fi", "fr", "hi", "it", "ja", "ko", "nl", "no", "pl", "pt", "sv", "tr", "yue", "zh"]
 source = "https://docs.aws.amazon.com/polly/latest/dg/neural-voices.html"
 
 [other.dynamicRange]

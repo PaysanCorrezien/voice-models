@@ -11,8 +11,7 @@ weights = "https://huggingface.co/ampixa/sanoTTS"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 17
-codes = ["en", "ne", "hi", "vi", "id", "zh", "de", "fr", "es", "it", "pt", "ru", "cs", "ro", "tr", "ar", "pl"]
+codes = ["ar", "cs", "de", "en", "es", "fr", "hi", "id", "it", "ne", "pl", "pt", "ro", "ru", "tr", "vi", "zh"]
 source = "https://huggingface.co/ampixa/sanoTTS"
 
 [onDevice]

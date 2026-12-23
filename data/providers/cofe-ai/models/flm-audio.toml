@@ -9,7 +9,7 @@ openWeights = true
 synced = ["model", "openWeights"]
 
 [languages]
-count = 2
+codes = ["en", "zh"]
 source = "https://github.com/cofe-ai/flm-audio"
 
 [undocumented]

@@ -11,7 +11,6 @@ weights = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 2
 codes = ["en", "zh"]
 source = "https://huggingface.co/stepfun-ai/Step-Audio-2-mini"
 

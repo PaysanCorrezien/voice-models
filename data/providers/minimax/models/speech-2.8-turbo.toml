@@ -15,7 +15,7 @@ unit = "million_characters"
 source = "https://platform.minimax.io/docs/pricing/overview"
 
 [languages]
-count = 40
+codes = ["af", "ar", "bg", "ca", "cs", "da", "de", "el", "en", "es", "fa", "fi", "fil", "fr", "he", "hi", "hr", "hu", "id", "it", "ja", "ko", "ms", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "ta", "th", "tr", "uk", "vi", "yue", "zh"]
 source = "https://platform.minimax.io/docs/guides/speech-t2a-async"
 
 [other.watermark]

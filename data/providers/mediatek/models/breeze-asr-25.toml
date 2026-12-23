@@ -11,8 +11,7 @@ weights = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 2
-codes = ["zh", "en"]
+codes = ["en", "zh"]
 source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
 
 [undocumented]

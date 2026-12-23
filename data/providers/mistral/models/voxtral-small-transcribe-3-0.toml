@@ -14,9 +14,8 @@ unit = "minute"
 source = "https://docs.mistral.ai/inference/pricing"
 
 [languages]
-count = 50
-atLeast = true
-source = "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-0"
+codes = ["ar", "bg", "bn", "ca", "cs", "da", "de", "el", "en", "es", "et", "fa", "fi", "fil", "fr", "gu", "hi", "hu", "id", "is", "it", "ja", "km", "kn", "ko", "lb", "lt", "lv", "mk", "ml", "mr", "ms", "mt", "my", "nl", "no", "or", "pa", "pl", "pt", "ro", "ru", "sk", "sl", "sr", "sv", "ta", "te", "th", "tr", "uk", "vi", "yue", "zh"]
+source = "https://docs.mistral.ai/studio/audio/specs-and-limits/languages"
 
 [other.temperature]
 name = "Temperature"

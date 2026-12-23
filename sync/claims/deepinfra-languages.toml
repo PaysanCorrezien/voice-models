@@ -1,0 +1,57 @@
+provider = "deepinfra"
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "languageCount"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+quote = "English, Chinese, Japanese, Korean, German, French, Russian, Spanish, Italian, Portuguese"
+replaces = true
+value = { codes = ["de", "en", "es", "fr", "it", "ja", "ko", "pt", "ru", "zh"] }
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "languageCount"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+quote = "English, Spanish, French, Portuguese, Hindi, German, Dutch, Italian) Function-calling stra"
+replaces = true
+value = { codes = ["de", "en", "es", "fr", "hi", "it", "nl", "pt"] }
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "languageCount"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+quote = "English, Spanish, French, Portuguese, Hindi, German, Dutch, Italian) Function-calling stra"
+replaces = true
+value = { codes = ["de", "en", "es", "fr", "hi", "it", "nl", "pt"] }
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "languageCount"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+quote = "cs\",\"nl\",\"en\",\"fr\",\"de\",\"hi\",\"it\",\"ko\",\"pl\",\"pt\",\"ru\",\"sk\",\"es\",\"bg\",\"hr\",\"da\",\"et\",\"fi\",\""
+replaces = true
+value = { codes = ["ar", "bg", "bn", "cs", "da", "de", "el", "en", "es", "et", "fi", "fil", "fr", "he", "hi", "hr", "hu", "id", "it", "ja", "ko", "lt", "lv", "mr", "mt", "nl", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "ta", "te", "th", "tr", "uk", "vi", "zh"] }
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "languageCount"
+source = "https://huggingface.co/openai/whisper-large-v3"
+quote = "en\",\"zh\",\"de\",\"es\",\"ru\",\"ko\",\"fr\",\"ja\",\"pt\",\"tr\",\"pl\",\"ca\",\"nl\",\"ar\",\"sv\",\"it\",\"id\",\"hi\",\""
+replaces = true
+value = { codes = ["af", "am", "ar", "as", "az", "ba", "be", "bg", "bn", "bo", "br", "bs", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fo", "fr", "gl", "gu", "ha", "haw", "he", "hi", "hr", "ht", "hu", "hy", "id", "is", "it", "ja", "jv", "ka", "kk", "km", "kn", "ko", "la", "lb", "ln", "lo", "lt", "lv", "mg", "mi", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "oc", "pa", "pl", "ps", "pt", "ro", "ru", "sa", "sd", "si", "sk", "sl", "sn", "so", "sq", "sr", "su", "sv", "sw", "ta", "te", "tg", "th", "tk", "tr", "tt", "uk", "ur", "uz", "vi", "yi", "yo", "zh"] }
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "languageCount"
+source = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+quote = "English, British English, French, Hindi > > **Model SHA256 Hash:** `496dba118d1a58f5f3db2e"
+replaces = true
+value = { codes = ["en", "es", "fr", "hi", "it", "ja", "pt", "zh"] }
+
+[[claims]]
+models = ["mimo-v2.5-tts"]
+field = "languageCount"
+source = "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/audio/speech-synthesis-v2.5"
+quote = "Chinese and English are supported : the model supports both Chinese and English voice timb"
+replaces = true
+value = { codes = ["en", "zh"] }

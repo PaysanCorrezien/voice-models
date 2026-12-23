@@ -11,7 +11,6 @@ weights = "https://huggingface.co/kyutai/tts-1.6b-en_fr"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 2
 codes = ["en", "fr"]
 source = "https://huggingface.co/kyutai/tts-1.6b-en_fr"
 

@@ -13,9 +13,8 @@ unit = "hour"
 source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
 
 [languages]
-count = 100
-atLeast = true
-source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+codes = ["af", "am", "ar", "as", "ast", "az", "be", "bg", "bho", "bn", "bs", "ca", "ceb", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "ff", "fi", "fil", "fj", "fr", "ga", "gl", "gu", "ha", "he", "hi", "hr", "ht", "hu", "hy", "id", "ig", "is", "it", "ja", "jv", "ka", "kam", "kea", "kk", "km", "kn", "ko", "ku", "lb", "lg", "ln", "lo", "lt", "luo", "lv", "mg", "mi", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "nso", "ny", "oc", "om", "or", "pa", "pl", "ps", "pt", "ro", "ru", "sd", "si", "sk", "sl", "sn", "so", "sq", "sr", "su", "sv", "sw", "ta", "te", "tg", "th", "tk", "tn", "tpi", "tr", "uk", "umb", "ur", "uz", "vi", "wo", "wuu", "xh", "yo", "yue", "zh", "zu"]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support"
 
 [undocumented]
 diarizationThreshold = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"

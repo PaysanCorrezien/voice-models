@@ -10,8 +10,8 @@ openWeights = false
 synced = ["released", "openWeights"]
 
 [languages]
-count = 32
-source = "models"
+codes = ["af", "ar", "ca", "da", "de", "en", "es", "et", "fa", "fi", "fr", "gl", "he", "hi", "it", "ja", "ko", "mr", "nl", "no", "pt", "ro", "ru", "sv", "tr", "ur", "vi", "xh", "yue", "zh", "zu"]
+source = "https://www.assemblyai.com/docs/getting-started/models.md"
 
 [price]
 amount = 0.45

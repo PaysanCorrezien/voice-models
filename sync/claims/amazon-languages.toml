@@ -1,0 +1,57 @@
+provider = "amazon"
+
+[[claims]]
+models = ["polly-generative"]
+field = "languageCount"
+source = "https://docs.aws.amazon.com/polly/latest/dg/generative-voices.html"
+quote = "Dutch (Netherlands) nl-NL Laura Female 11 Finnish fi-FI Suvi Female 12 French (Belgian) fr"
+replaces = true
+value = { codes = ["de", "en", "es", "fi", "fr", "hi", "it", "ko", "nl", "pl", "pt"] }
+
+[[claims]]
+models = ["polly-long-form"]
+field = "languageCount"
+source = "https://docs.aws.amazon.com/polly/latest/dg/long-form-voices.html"
+quote = "en-US and two es-ES long-form voices. Both languages have female and male voices available"
+replaces = true
+value = { codes = ["en", "es"] }
+
+[[claims]]
+models = ["polly-neural"]
+field = "languageCount"
+source = "https://docs.aws.amazon.com/polly/latest/dg/neural-voices.html"
+quote = "Catalan ca-ES Arlet Female 4 Czech cs-CZ Jitka Female 5 Chinese (Cantonese) yue-CN Hiujin"
+replaces = true
+value = { codes = ["ar", "ca", "cs", "da", "de", "en", "es", "fi", "fr", "hi", "it", "ja", "ko", "nl", "no", "pl", "pt", "sv", "tr", "yue", "zh"] }
+
+[[claims]]
+models = ["polly-standard"]
+field = "languageCount"
+source = "https://docs.aws.amazon.com/polly/latest/dg/standard-voices.html"
+quote = "Arabic arb Zeina Female 2 Chinese (Mandarin) cmn-CN Zhiyu Female 3 Danish da-DK Naja Mads"
+replaces = true
+value = { codes = ["ar", "cy", "da", "de", "en", "es", "fr", "hi", "is", "it", "ja", "ko", "nl", "no", "pl", "pt", "ro", "ru", "sv", "tr", "zh"] }
+
+[[claims]]
+models = ["nova-2-sonic"]
+field = "languageCount"
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-language-support.html"
+quote = "English French Italian German Spanish Portuguese Hindi This makes Tiffany and Matthew idea"
+replaces = true
+value = { codes = ["de", "en", "es", "fr", "hi", "it", "pt"] }
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "languageCount"
+source = "https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html"
+quote = "Asturian ast-ES batch no batch no no no Azerbaijani az-AZ batch no batch no no no Bashkir"
+replaces = true
+value = { codes = ["ab", "af", "am", "ar", "ast", "az", "ba", "be", "bg", "bn", "bs", "ca", "chm", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fr", "gl", "gu", "ha", "he", "hi", "hr", "ht", "hu", "hy", "id", "is", "it", "ja", "jv", "ka", "kab", "kk", "km", "kn", "ko", "ku", "ky", "lg", "lt", "lv", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "or", "pa", "pl", "ps", "pt", "ro", "ru", "rw", "si", "sk", "sl", "so", "sq", "sr", "su", "sv", "sw", "ta", "te", "th", "tr", "tt", "ug", "uk", "uz", "vi", "wo", "zh", "zu"] }
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "languageCount"
+source = "https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html"
+quote = "Afrikaans af-ZA batch, streaming no batch, streaming no no no Albanian sq-AL batch, stream"
+replaces = true
+value = { codes = ["af", "am", "ar", "be", "bg", "bn", "bs", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fr", "gl", "gu", "he", "hi", "hr", "ht", "hu", "hy", "id", "is", "it", "ja", "jv", "ka", "kab", "kk", "km", "kn", "ko", "ku", "lg", "lt", "lv", "mk", "ml", "mr", "ms", "my", "ne", "nl", "no", "or", "pa", "pl", "ps", "pt", "ro", "ru", "si", "sk", "sl", "so", "sq", "sr", "su", "sv", "sw", "ta", "te", "th", "tr", "uk", "uz", "vi", "zh", "zu"] }

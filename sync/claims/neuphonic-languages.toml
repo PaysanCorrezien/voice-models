@@ -1,0 +1,9 @@
+provider = "neuphonic"
+
+[[claims]]
+models = ["neutts-air"]
+field = "languageCount"
+source = "https://huggingface.co/neuphonic/neutts-air"
+quote = "english-neucodec qwen2 audio speech speech-language-models conversational License: apache-"
+replaces = true
+value = { codes = ["en"] }

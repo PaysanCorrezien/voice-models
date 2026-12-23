@@ -11,8 +11,7 @@ weights = "https://huggingface.co/LiquidAI/LFM3-Omni-2B"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 23
-codes = ["en", "ar", "zh", "fr", "de", "it", "ja", "ko", "pt", "es", "vi", "th", "id", "hi", "ru", "pl", "da", "el", "fi", "he", "nl", "sv", "tr"]
+codes = ["ar", "da", "de", "el", "en", "es", "fi", "fr", "he", "hi", "id", "it", "ja", "ko", "nl", "pl", "pt", "ru", "sv", "th", "tr", "vi", "zh"]
 source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B"
 
 [onDevice]

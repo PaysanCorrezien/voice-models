@@ -11,8 +11,7 @@ weights = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 
 [languages]
-count = 10
-codes = ["zh", "en", "ja", "ko", "de", "fr", "ru", "pt", "es", "it"]
+codes = ["de", "en", "es", "fr", "it", "ja", "ko", "pt", "ru", "zh"]
 source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base"
 
 [other.topP]

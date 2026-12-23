@@ -14,8 +14,7 @@ unit = "hour"
 source = "https://docs.lokutor.com/pricing.md"
 
 [languages]
-count = 9
-codes = ["en", "es", "ca", "gl", "eu", "pt", "fr", "it", "de"]
+codes = ["ca", "de", "en", "es", "eu", "fr", "gl", "it", "pt"]
 source = "https://docs.lokutor.com/sdk/stt.md"
 
 [other.smartTurn]
