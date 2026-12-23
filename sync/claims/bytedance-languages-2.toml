@@ -1,0 +1,9 @@
+provider = "bytedance"
+
+[[claims]]
+models = ["seed-audio-1-5"]
+field = "languageCount"
+source = "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/seed-audio-1-5"
+quote = "Finnish fi, Danish da, Norwegian no, Czech cs, Hungarian hu, Greek el, Romanian ro, Hindi hi"
+replaces = true
+value = { codes = ["ar", "cs", "da", "de", "el", "en", "es", "fi", "fil", "fr", "hi", "hu", "id", "it", "ja", "ko", "ms", "nl", "no", "pl", "pt", "ro", "ru", "th", "tr", "vi", "zh"] }

@@ -1,0 +1,29 @@
+provider = "alibaba"
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus"]
+field = "languageCount"
+source = "https://www.alibabacloud.com/help/en/model-studio/tts-model.md"
+quote = "Chinese (Mandarin, Cantonese, Chongqing, Northeastern, Gansu, Guizhou, Zhejiang, Hebei, Henan, Hubei, Hunan, Jiangxi, Ningbo, Ningxia, Qingdao, Shaanxi, Shanxi, Shandong, Shanghainese, Sichuan, Yunnan), English, Japanese, Korean, Russian, French, German, Portuguese, Thai, Indonesian, Vietnamese, Spanish, Italian, Malaysian, Filipino, and Arabic (dialects are configured through instruction control)"
+replaces = true
+value = { codes = ["ar", "de", "en", "es", "fil", "fr", "id", "it", "ja", "ko", "ms", "pt", "ru", "th", "vi", "yue", "zh"] }
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "languageCount"
+source = "https://www.alibabacloud.com/help/en/model-studio/tts-model.md"
+quote = "Chinese (Mandarin, Beijing, Shanghainese, Sichuan, Nanjing, Shaanxi, Hokkien, Tianjin, Cantonese — varies by voice), English, German, Italian, Portuguese, Spanish, Japanese, Korean, French, and Russian"
+replaces = true
+value = { codes = ["de", "en", "es", "fr", "it", "ja", "ko", "pt", "ru", "yue", "zh"] }
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "languageCount"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+documented = false
+
+[[claims]]
+models = ["fun-realtime-asr-preview"]
+field = "languageCount"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+documented = false

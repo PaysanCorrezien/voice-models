@@ -9,6 +9,10 @@ released = "2026-04-02"
 openWeights = false
 synced = ["model", "released", "openWeights"]
 
+[languages]
+codes = ["en"]
+source = "https://web.archive.org/web/20260604062021/https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
+
 [undocumented]
 volume = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
 pitch = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"

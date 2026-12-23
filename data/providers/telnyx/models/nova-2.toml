@@ -15,9 +15,8 @@ unit = "hour"
 source = "https://telnyx.com/pricing/speech-to-text"
 
 [languages]
-count = 33
-atLeast = true
-source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+codes = ["bg", "ca", "cs", "da", "de", "el", "en", "es", "et", "fi", "fr", "hi", "hu", "id", "it", "ja", "ko", "lt", "lv", "ms", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sv", "th", "tr", "uk", "vi", "yue", "zh"]
+source = "https://developers.deepgram.com/docs/models-languages-overview.md"
 
 [other.utterances]
 name = "Utterances"

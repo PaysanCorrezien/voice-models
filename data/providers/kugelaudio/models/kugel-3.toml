@@ -18,8 +18,8 @@ note = "Converted at the ECB rate of 22 December 2026, $1.069 per euro."
 source = "https://docs.elbic.com/pricing"
 
 [languages]
-count = 39
-source = "https://docs.elbic.com/models"
+codes = ["ar", "bg", "bn", "cs", "da", "de", "el", "en", "es", "fa", "fi", "fr", "he", "hi", "hr", "hu", "id", "it", "ja", "ko", "ms", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sr", "sv", "ta", "th", "tr", "uk", "ur", "vi", "yue", "zh"]
+source = "https://docs.elbic.com/features/text-processing"
 
 [other.guidance]
 name = "Guidance strength"

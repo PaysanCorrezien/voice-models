@@ -38,6 +38,7 @@ source = "https://developers.openai.com/api/reference/resources/realtime.md"
 [undocumented]
 keyterms = "https://developers.openai.com/api/reference/resources/realtime.md"
 temperature = "https://developers.openai.com/api/reference/resources/realtime.md"
+languageCount = "https://developers.openai.com/api/docs/models/gpt-realtime-2.1.md"
 
 [features.voice]
 source = "https://developers.openai.com/api/docs/guides/realtime-webrtc.md"

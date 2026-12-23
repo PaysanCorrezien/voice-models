@@ -1,0 +1,9 @@
+provider = "telnyx"
+
+[[claims]]
+models = ["nova-2"]
+field = "languageCount"
+source = "https://developers.deepgram.com/docs/models-languages-overview.md"
+quote = "Bulgarian: `bg`, Catalan: `ca`, Chinese (Mandarin, Simplified)"
+replaces = true
+value = { codes = ["bg", "ca", "cs", "da", "de", "el", "en", "es", "et", "fi", "fr", "hi", "hu", "id", "it", "ja", "ko", "lt", "lv", "ms", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sv", "th", "tr", "uk", "vi", "yue", "zh"] }

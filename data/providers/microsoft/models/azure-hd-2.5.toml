@@ -19,6 +19,7 @@ source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
 seed = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
 voiceDesign = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
 continuity = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+languageCount = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
 
 [features.voice]
 field = { path = "voice.name" }

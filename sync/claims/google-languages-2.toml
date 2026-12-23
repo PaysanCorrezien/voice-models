@@ -1,0 +1,9 @@
+provider = "google"
+
+[[claims]]
+models = ["gemini-4-live-translate"]
+field = "languageCount"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"
+quote = "The following languages are supported for Live Translation."
+replaces = true
+value = { codes = ["af", "ak", "am", "ar", "az", "be", "bg", "bn", "ca", "cs", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fr", "gl", "gu", "ha", "he", "hi", "hr", "hu", "hy", "id", "is", "it", "ja", "jv", "ka", "kk", "km", "kn", "ko", "lo", "lt", "lv", "mk", "ml", "mn", "mr", "ms", "my", "ne", "nl", "no", "pa", "pl", "pt", "ro", "ru", "rw", "sd", "si", "sk", "sl", "sq", "sr", "su", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "uz", "vi", "zh", "zu"] }

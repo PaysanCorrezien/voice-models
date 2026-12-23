@@ -3,7 +3,11 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Open weights speech to speech model from NVIDIA."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-s2s"
 openWeights = true
 synced = ["model", "openWeights"]
+
+[languages]
+codes = ["en"]
+source = "https://huggingface.co/nvidia/NVIDIA-NemotronLabs-VoiceChat-11B/raw/main/README.md"

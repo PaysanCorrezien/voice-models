@@ -1,0 +1,8 @@
+provider = "fal"
+
+[[claims]]
+models = ["chatterbox"]
+field = "languageCount"
+source = "https://huggingface.co/ResembleAI/chatterbox"
+quote = "English\nCFG and exaggeration tuning"
+value = { codes = ["en"] }

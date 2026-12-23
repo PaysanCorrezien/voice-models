@@ -1,0 +1,23 @@
+provider = "stepfun"
+
+[[claims]]
+models = ["step-audio-editx"]
+field = "languageCount"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-EditX/raw/main/README.md"
+quote = "Excellent zero-shot TTS cloning for Mandarin, English, Sichuanese, and Cantonese"
+replaces = true
+value = { codes = ["en", "ja", "ko", "yue", "zh"] }
+
+[[claims]]
+models = ["step-tts-2"]
+field = "languageCount"
+source = "https://platform.stepfun.com/docs/zh/guides/developer/tts.md"
+quote = "阶跃星辰 TTS 模型支持输出中文、英文，中英混合和日语音频"
+replaces = true
+value = { codes = ["en", "ja", "zh"], atLeast = true }
+
+[[claims]]
+models = ["step-audio-r1.1"]
+field = "languageCount"
+source = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1/raw/main/README.md"
+documented = false

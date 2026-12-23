@@ -8,9 +8,8 @@ source = "https://aistudio.google.com/docs/models/gemini-4-live-translate.md"
 released = "2026-12-02"
 
 [languages]
-count = 70
-atLeast = true
-source = "https://aistudio.google.com/docs/models/gemini-4-live-translate.md"
+codes = ["af", "ak", "am", "ar", "az", "be", "bg", "bn", "ca", "cs", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fr", "gl", "gu", "ha", "he", "hi", "hr", "hu", "hy", "id", "is", "it", "ja", "jv", "ka", "kk", "km", "kn", "ko", "lo", "lt", "lv", "mk", "ml", "mn", "mr", "ms", "my", "ne", "nl", "no", "pa", "pl", "pt", "ro", "ru", "rw", "sd", "si", "sk", "sl", "sq", "sr", "su", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "uz", "vi", "zh", "zu"]
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"
 
 [price]
 amount = 0.0053

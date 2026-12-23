@@ -8,6 +8,10 @@ source = "https://openrouter.ai/bytedance-seed/seed-audio-1-5"
 synced = ["model"]
 released = "2026-12-02"
 
+[languages]
+codes = ["ar", "cs", "da", "de", "el", "en", "es", "fi", "fil", "fr", "hi", "hu", "id", "it", "ja", "ko", "ms", "nl", "no", "pl", "pt", "ro", "ru", "th", "tr", "vi", "zh"]
+source = "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/seed-audio-1-5"
+
 [undocumented]
 volume = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio1-5colaunch"
 pitch = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio1-5colaunch"

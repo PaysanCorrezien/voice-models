@@ -15,9 +15,8 @@ unit = "minute"
 source = "https://docs.mistral.ai/inference/pricing"
 
 [languages]
-count = 40
-atLeast = true
-source = "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-0"
+count = 46
+source = "https://docs.mistral.ai/studio/audio/specs-and-limits/languages"
 
 [other.maxDelay]
 name = "Longest wait"

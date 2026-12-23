@@ -1,0 +1,81 @@
+provider = "openai"
+
+[[claims]]
+models = ["gpt-4o-mini-transcribe", "gpt-4o-transcribe", "gpt-4o-transcribe-diarize"]
+field = "languageCount"
+source = "https://web.archive.org/web/20260110012357/https://platform.openai.com/docs/guides/speech-to-text"
+quote = "We currently support the following languages through both the transcriptions and translations endpoint: Afrikaans, Arabic, Armenian"
+replaces = true
+value = { codes = ["af", "ar", "az", "be", "bg", "bs", "ca", "cs", "cy", "da", "de", "el", "en", "es", "et", "fa", "fi", "fil", "fr", "gl", "he", "hi", "hr", "hu", "hy", "id", "is", "it", "ja", "kk", "kn", "ko", "lt", "lv", "mi", "mk", "mr", "ms", "ne", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sr", "sv", "sw", "ta", "th", "tr", "uk", "ur", "vi", "zh"] }
+
+[[claims]]
+models = ["gpt-transcribe"]
+field = "languageCount"
+source = "https://developers.openai.com/api/docs/guides/speech-to-text.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-transcribe"]
+field = "languageCount"
+source = "https://developers.openai.com/api/docs/models/gpt-live-transcribe.md"
+documented = false
+
+[[claims]]
+models = ["gpt-realtime-whisper"]
+field = "languageCount"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-whisper.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-1"]
+field = "languageCount"
+source = "https://developers.openai.com/api/docs/models/gpt-live-1.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-1.1"]
+field = "languageCount"
+source = "https://developers.openai.com/api/docs/models/gpt-live-1.1.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-1.2"]
+field = "languageCount"
+source = "https://developers.openai.com/api/docs/models/gpt-live-1.2.md"
+documented = false
+
+[[claims]]
+models = ["gpt-realtime"]
+field = "languageCount"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime.md"
+documented = false
+
+[[claims]]
+models = ["gpt-realtime-mini"]
+field = "languageCount"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-mini.md"
+documented = false
+
+[[claims]]
+models = ["gpt-realtime-1.5"]
+field = "languageCount"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-1.5.md"
+documented = false
+
+[[claims]]
+models = ["gpt-realtime-2"]
+field = "languageCount"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.md"
+documented = false
+
+[[claims]]
+models = ["gpt-realtime-2.1"]
+field = "languageCount"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.1.md"
+documented = false
+
+[[claims]]
+models = ["gpt-realtime-2.1-mini"]
+field = "languageCount"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini.md"
+documented = false

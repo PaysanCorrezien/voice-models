@@ -1,0 +1,9 @@
+provider = "minimax"
+
+[[claims]]
+models = ["speech-02-hd", "speech-02-turbo"]
+field = "languageCount"
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-http.md"
+quote = "The speech-01 and speech-02 series models do not currently support Persian, Filipino, or Tamil"
+replaces = true
+value = { codes = ["af", "ar", "bg", "ca", "cs", "da", "de", "el", "en", "es", "fi", "fr", "he", "hi", "hr", "hu", "id", "it", "ja", "ko", "ms", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "th", "tr", "uk", "vi", "yue", "zh"] }

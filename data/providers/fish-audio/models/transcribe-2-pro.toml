@@ -12,8 +12,8 @@ unit = "hour"
 source = "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"
 
 [languages]
-count = 39
-source = "https://docs.fish.audio/developer-guide/models-pricing/models/transcribe-2"
+codes = ["ar", "as", "az", "bn", "bs", "cs", "da", "de", "el", "en", "es", "fa", "fil", "fr", "gu", "he", "hi", "hr", "hy", "id", "it", "ja", "kn", "ko", "ml", "mr", "nl", "or", "pa", "pl", "pt", "ru", "si", "sq", "sr", "ta", "te", "th", "tr", "ur", "uz", "vi", "zh"]
+source = "https://docs.fish.audio/features/speech-to-text.md"
 
 [undocumented]
 prompt = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"

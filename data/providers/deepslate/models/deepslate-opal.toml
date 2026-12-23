@@ -8,6 +8,41 @@ source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
 
+[other.latencyMode]
+name = "Speech latency mode"
+description = "Choose higher quality or faster hosted speech generation."
+field = { path = "initializeSessionRequest.ttsConfiguration.hosted.mode" }
+values = ["HIGH_QUALITY", "LOW_LATENCY"]
+source = "https://docs.deepslate.eu/api-reference/realtime"
+
+[other.vadTelemetry]
+name = "VAD frame telemetry"
+description = "Stream voice activity analysis frames at about 50 Hz."
+field = { path = "initializeSessionRequest.enableVadFrameTelemetry" }
+source = "https://docs.deepslate.eu/api-reference/realtime"
+
+[other.playbackReporting]
+name = "Playback reporting"
+description = "Report played audio so interruptions match what the caller heard."
+field = { path = "initializeSessionRequest.supportsPlaybackReporting" }
+source = "https://docs.deepslate.eu/api-reference/realtime"
+
+[other.directSpeech]
+name = "Direct speech"
+description = "Speak supplied text immediately without asking the language model to generate it."
+field = { path = "directSpeech.text" }
+source = "https://docs.deepslate.eu/api-reference/realtime"
+
+[other.contextCompression]
+name = "Conversation query"
+description = "Run a one-off query over the conversation history for a side task."
+field = { path = "conversationQuery.prompt" }
+source = "https://docs.deepslate.eu/api-reference/realtime"
+
+[languages]
+count = 27
+source = "https://deepslate.eu/"
+
 [undocumented]
 fullDuplex = "https://docs.deepslate.eu/api-reference/realtime.md"
 translation = "https://docs.deepslate.eu/api-reference/realtime.md"
@@ -65,35 +100,4 @@ source = "https://docs.deepslate.eu/api-reference/realtime"
 
 [features.textOutput]
 always = true
-source = "https://docs.deepslate.eu/api-reference/realtime"
-
-[other.latencyMode]
-name = "Speech latency mode"
-description = "Choose higher quality or faster hosted speech generation."
-field = { path = "initializeSessionRequest.ttsConfiguration.hosted.mode" }
-values = ["HIGH_QUALITY", "LOW_LATENCY"]
-source = "https://docs.deepslate.eu/api-reference/realtime"
-
-[other.vadTelemetry]
-name = "VAD frame telemetry"
-description = "Stream voice activity analysis frames at about 50 Hz."
-field = { path = "initializeSessionRequest.enableVadFrameTelemetry" }
-source = "https://docs.deepslate.eu/api-reference/realtime"
-
-[other.playbackReporting]
-name = "Playback reporting"
-description = "Report played audio so interruptions match what the caller heard."
-field = { path = "initializeSessionRequest.supportsPlaybackReporting" }
-source = "https://docs.deepslate.eu/api-reference/realtime"
-
-[other.directSpeech]
-name = "Direct speech"
-description = "Speak supplied text immediately without asking the language model to generate it."
-field = { path = "directSpeech.text" }
-source = "https://docs.deepslate.eu/api-reference/realtime"
-
-[other.contextCompression]
-name = "Conversation query"
-description = "Run a one-off query over the conversation history for a side task."
-field = { path = "conversationQuery.prompt" }
 source = "https://docs.deepslate.eu/api-reference/realtime"

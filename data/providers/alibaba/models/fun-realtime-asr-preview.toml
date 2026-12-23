@@ -31,6 +31,7 @@ endpointDelay = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realt
 noiseReduction = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
 alternatives = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
 knownSpeakers = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+languageCount = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
 
 [features.codeSwitching]
 always = true

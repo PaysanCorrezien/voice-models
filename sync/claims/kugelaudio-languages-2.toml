@@ -1,0 +1,9 @@
+provider = "kugelaudio"
+
+[[claims]]
+models = ["kugel-3"]
+field = "languageCount"
+source = "https://docs.elbic.com/features/text-processing"
+quote = "German | `nl` | Dutch | | `en` | English | `pl` | Polish"
+replaces = true
+value = { codes = ["ar", "bg", "bn", "cs", "da", "de", "el", "en", "es", "fa", "fi", "fr", "he", "hi", "hr", "hu", "id", "it", "ja", "ko", "ms", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sr", "sv", "ta", "th", "tr", "uk", "ur", "vi", "yue", "zh"] }

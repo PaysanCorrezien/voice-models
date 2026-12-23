@@ -1,0 +1,9 @@
+provider = "deepslate"
+
+[[claims]]
+models = ["deepslate-opal"]
+field = "languageCount"
+source = "https://deepslate.eu/"
+quote = "It listens, reasons and responds in 27 languages"
+replaces = true
+value = { count = 27 }

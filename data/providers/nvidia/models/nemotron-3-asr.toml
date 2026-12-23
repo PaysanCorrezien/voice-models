@@ -8,6 +8,10 @@ source = "https://artificialanalysis.ai/speech-to-text/models/nvidia-nemotron-as
 openWeights = true
 synced = ["model", "openWeights"]
 
+[languages]
+codes = ["en"]
+source = "https://build.nvidia.com/nvidia/nemotron-asr-streaming/modelcard"
+
 [undocumented]
 keytermWeights = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
 keytermPronunciations = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"

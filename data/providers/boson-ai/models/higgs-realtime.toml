@@ -21,9 +21,13 @@ description = "Set the most tokens one reply may use."
 field = { path = "max_output_tokens" }
 source = "https://docs.boson.ai/api-reference/realtime/client-events"
 
+[languages]
+count = 100
+atLeast = true
+source = "https://www.boson.ai/blog/higgs-realtime"
+
 [undocumented]
 sip = "https://docs.boson.ai/api-reference/realtime/overview"
-languageCount = "https://docs.boson.ai/models/higgs-realtime/overview.md"
 translation = "https://docs.boson.ai/api-reference/realtime/client-events"
 sessionResume = "https://docs.boson.ai/models/higgs-realtime/guides/connections-and-sessions"
 released = "https://docs.boson.ai/models/higgs-realtime/guides/audio-and-voices"

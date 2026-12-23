@@ -9,7 +9,7 @@ source = "realtime"
 
 [languages]
 count = 46
-source = "languages"
+source = "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1"
 
 [price]
 amount = 0.008

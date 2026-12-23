@@ -1,0 +1,17 @@
+provider = "elevenlabs"
+
+[[claims]]
+models = ["eleven-turbo-v2.5"]
+field = "languageCount"
+source = "https://elevenlabs.io/docs/overview/models.md"
+quote = "First generation low-latency model (outclassed by Flash models) | `en`, `ja`, `zh`, `de`, `hi`, `fr`"
+value = { codes = ["ar", "bg", "cs", "da", "de", "el", "en", "es", "fi", "fil", "fr", "hi", "hr", "hu", "id", "it", "ja", "ko", "ms", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sv", "ta", "tr", "uk", "vi", "zh"] }
+replaces = true
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "languageCount"
+source = "https://elevenlabs.io/docs/overview/capabilities/speech-to-text"
+quote = "Scribe v3 and Scribe v2 support 90+ languages, including: *Afrikaans (afr), Amharic (amh)"
+replaces = true
+value = { codes = ["af", "am", "ar", "as", "ast", "az", "be", "bg", "bn", "bs", "ca", "ceb", "cs", "cy", "da", "de", "el", "en", "es", "et", "fa", "ff", "fi", "fil", "fr", "ga", "gl", "gu", "ha", "he", "hi", "hr", "hu", "hy", "id", "ig", "is", "it", "ja", "jv", "ka", "kea", "kk", "km", "kn", "ko", "ku", "ky", "lb", "lg", "ln", "lo", "lt", "luo", "lv", "mi", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "nso", "ny", "oc", "or", "pa", "pl", "ps", "pt", "ro", "ru", "sd", "si", "sk", "sl", "sn", "so", "sr", "sv", "sw", "ta", "te", "tg", "th", "tr", "uk", "umb", "ur", "uz", "vi", "wo", "xh", "yue", "zh", "zu"], atLeast = true }

@@ -1,0 +1,9 @@
+provider = "together"
+
+[[claims]]
+models = ["nemotron-3-asr"]
+field = "languageCount"
+source = "https://build.nvidia.com/nvidia/nemotron-asr-streaming/modelcard"
+quote = "engineered for high-quality English transcription"
+replaces = true
+value = { codes = ["en"] }

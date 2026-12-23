@@ -46,6 +46,7 @@ endpointDelay = "https://docs.fish.audio/features/speech-to-text/realtime"
 noiseReduction = "https://docs.fish.audio/features/speech-to-text/realtime"
 alternatives = "https://docs.fish.audio/features/speech-to-text/realtime"
 knownSpeakers = "https://docs.fish.audio/features/speech-to-text/realtime"
+languageCount = "https://docs.fish.audio/features/speech-to-text/realtime"
 
 [features.interimResults]
 source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime.md"

@@ -9,6 +9,10 @@ released = "2026-02-12"
 openWeights = true
 synced = ["model", "released", "openWeights"]
 
+[languages]
+codes = ["en", "ja", "ko", "yue", "zh"]
+source = "https://huggingface.co/stepfun-ai/Step-Audio-EditX/raw/main/README.md"
+
 [undocumented]
 volume = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
 pitch = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"

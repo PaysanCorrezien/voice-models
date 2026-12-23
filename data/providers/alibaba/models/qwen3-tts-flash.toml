@@ -15,7 +15,7 @@ unit = "million_characters"
 source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
 
 [languages]
-count = 10
+codes = ["de", "en", "es", "fr", "it", "ja", "ko", "pt", "ru", "yue", "zh"]
 source = "https://www.alibabacloud.com/help/en/model-studio/tts-model.md"
 
 [undocumented]

@@ -23,6 +23,10 @@ description = "Keep the main speaker and leave out voices in the background."
 field = { path = "results.primary_speaker" }
 source = "https://docs.fish.audio/features/speech-to-text/realtime"
 
+[languages]
+codes = ["ar", "as", "az", "bn", "bs", "cs", "da", "de", "el", "en", "es", "fa", "fil", "fr", "gu", "he", "hi", "hr", "hy", "id", "it", "ja", "jv", "kk", "kn", "ko", "lv", "ml", "mr", "ms", "ne", "nl", "or", "pa", "pl", "ps", "pt", "ro", "ru", "sk", "sr", "sw", "ta", "te", "th", "tr", "uk", "ur", "uz", "vi", "yue", "zh"]
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime.md"
+
 [undocumented]
 prompt = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
 numSpeakers = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"

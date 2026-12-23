@@ -15,8 +15,8 @@ unit = "million_characters"
 source = "https://platform.minimax.io/docs/pricing/overview"
 
 [languages]
-count = 24
-source = "https://platform.minimax.io/docs"
+codes = ["af", "ar", "bg", "ca", "cs", "da", "de", "el", "en", "es", "fi", "fr", "he", "hi", "hr", "hu", "id", "it", "ja", "ko", "ms", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "th", "tr", "uk", "vi", "yue", "zh"]
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-http.md"
 
 [other.watermark]
 name = "Watermark"

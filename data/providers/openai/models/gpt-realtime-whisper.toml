@@ -47,6 +47,7 @@ topics = "https://developers.openai.com/api/reference/resources/realtime.md"
 endpointDelay = "https://developers.openai.com/api/reference/resources/realtime.md"
 alternatives = "https://developers.openai.com/api/reference/resources/realtime.md"
 knownSpeakers = "https://developers.openai.com/api/reference/resources/realtime.md"
+languageCount = "https://developers.openai.com/api/docs/models/gpt-realtime-whisper.md"
 
 [features.interimResults]
 source = "https://developers.openai.com/api/docs/models/gpt-realtime-whisper.md"

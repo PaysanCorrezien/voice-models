@@ -20,6 +20,11 @@ description = "Read Markdown text without saying its symbols."
 field = { syntax = "markdown_filter" }
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
 
+[languages]
+codes = ["en", "ja", "zh"]
+atLeast = true
+source = "https://platform.stepfun.com/docs/zh/guides/developer/tts.md"
+
 [undocumented]
 pitch = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
 pauses = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"

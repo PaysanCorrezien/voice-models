@@ -37,3 +37,4 @@ noiseReduction = "https://platform.stepfun.ai/docs/en/api-reference/realtime/cha
 speed = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
 temperature = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
 textOutput = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+languageCount = "https://huggingface.co/stepfun-ai/Step-Audio-R1.1/raw/main/README.md"

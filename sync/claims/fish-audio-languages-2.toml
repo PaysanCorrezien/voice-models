@@ -1,0 +1,23 @@
+provider = "fish-audio"
+
+[[claims]]
+models = ["transcribe-2-pro"]
+field = "languageCount"
+source = "https://docs.fish.audio/features/speech-to-text.md"
+quote = "recognizes hints for these languages: Albanian, Arabic, Armenian"
+replaces = true
+value = { codes = ["ar", "as", "az", "bn", "bs", "cs", "da", "de", "el", "en", "es", "fa", "fil", "fr", "gu", "he", "hi", "hr", "hy", "id", "it", "ja", "kn", "ko", "ml", "mr", "nl", "or", "pa", "pl", "pt", "ru", "si", "sq", "sr", "ta", "te", "th", "tr", "ur", "uz", "vi", "zh"] }
+
+[[claims]]
+models = ["transcribe-stream-2"]
+field = "languageCount"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime.md"
+quote = "The 52 supported hint codes on `transcribe-stream-2` are: `ar`, `as`, `az`, `bn`"
+replaces = true
+value = { codes = ["ar", "as", "az", "bn", "bs", "cs", "da", "de", "el", "en", "es", "fa", "fil", "fr", "gu", "he", "hi", "hr", "hy", "id", "it", "ja", "jv", "kk", "kn", "ko", "lv", "ml", "mr", "ms", "ne", "nl", "or", "pa", "pl", "ps", "pt", "ro", "ru", "sk", "sr", "sw", "ta", "te", "th", "tr", "uk", "ur", "uz", "vi", "yue", "zh"] }
+
+[[claims]]
+models = ["transcribe-stream-1"]
+field = "languageCount"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+documented = false

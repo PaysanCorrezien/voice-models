@@ -1,0 +1,9 @@
+provider = "openmoss"
+
+[[claims]]
+models = ["moss-tts-2.0-pro-preview"]
+field = "languageCount"
+source = "https://platform.moss.cn/en/docs/reference/speech"
+quote = "moss-tts-2.0-flash-preview and moss-tts-2.0-pro-preview support one of the following values"
+replaces = true
+value = { codes = ["ar", "be", "bg", "bs", "ca", "cs", "da", "de", "el", "en", "es", "fa", "fi", "fil", "fr", "hi", "hr", "hu", "id", "is", "it", "ja", "ka", "ko", "lt", "lv", "mk", "ms", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "sw", "th", "tr", "uk", "vi", "zh"] }

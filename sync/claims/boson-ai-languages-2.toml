@@ -1,0 +1,9 @@
+provider = "boson-ai"
+
+[[claims]]
+models = ["higgs-realtime"]
+field = "languageCount"
+source = "https://www.boson.ai/blog/higgs-realtime"
+quote = "languages, one voice across all of them"
+replaces = true
+value = { count = 100, atLeast = true }

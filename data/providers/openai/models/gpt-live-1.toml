@@ -22,6 +22,7 @@ noiseReduction = "https://developers.openai.com/api/docs/guides/live-conversatio
 speed = "https://developers.openai.com/api/docs/guides/live-conversations"
 temperature = "https://developers.openai.com/api/docs/guides/live-conversations"
 textOutput = "https://developers.openai.com/api/docs/guides/live-conversations"
+languageCount = "https://developers.openai.com/api/docs/models/gpt-live-1.md"
 
 [features.fullDuplex]
 source = "https://developers.openai.com/api/docs/models/gpt-live-1.md"

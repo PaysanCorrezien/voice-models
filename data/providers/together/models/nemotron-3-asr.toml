@@ -13,8 +13,11 @@ amount = 0.27
 unit = "hour"
 source = "https://docs.together.ai/docs/serverless/models"
 
+[languages]
+codes = ["en"]
+source = "https://build.nvidia.com/nvidia/nemotron-asr-streaming/modelcard"
+
 [undocumented]
-languageCount = "https://docs.together.ai/reference/audio-transcriptions-realtime"
 language = "https://docs.together.ai/reference/audio-transcriptions-realtime"
 languages = "https://docs.together.ai/reference/audio-transcriptions-realtime"
 keyterms = "https://docs.together.ai/reference/audio-transcriptions-realtime"

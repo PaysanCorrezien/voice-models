@@ -20,8 +20,11 @@ description = "Set how strong the feeling in the voice is."
 field = { path = "exaggeration" }
 source = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
 
+[languages]
+codes = ["en"]
+source = "https://huggingface.co/ResembleAI/chatterbox"
+
 [undocumented]
-languageCount = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
 language = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
 speed = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
 instructions = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"

@@ -14,8 +14,11 @@ amount = 2.99
 unit = "million_characters"
 source = "artificial-analysis-tts"
 
+[languages]
+codes = ["ar", "be", "bg", "bs", "ca", "cs", "da", "de", "el", "en", "es", "fa", "fi", "fil", "fr", "hi", "hr", "hu", "id", "is", "it", "ja", "ka", "ko", "lt", "lv", "mk", "ms", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "sw", "th", "tr", "uk", "vi", "zh"]
+source = "https://platform.moss.cn/en/docs/reference/speech"
+
 [undocumented]
-languageCount = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
 voice = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
 language = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
 speed = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"

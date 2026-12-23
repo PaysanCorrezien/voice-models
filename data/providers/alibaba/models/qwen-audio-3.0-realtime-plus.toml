@@ -41,6 +41,7 @@ imageInput = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-cl
 translation = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
 noiseReduction = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
 temperature = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+languageCount = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
 
 [features.turnDetection]
 field = { path = "session.turn_detection" }

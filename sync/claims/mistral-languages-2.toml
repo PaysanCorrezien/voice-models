@@ -1,0 +1,17 @@
+provider = "mistral"
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3"]
+field = "languageCount"
+source = "https://docs.mistral.ai/studio/audio/specs-and-limits/languages"
+quote = "voxtral-mini-transcribe-realtime-3-0 Realtime transcription 46 languages and dialects"
+value = { count = 46 }
+replaces = true
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1"]
+field = "languageCount"
+source = "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1"
+quote = "across 46 languages and dialects"
+value = { count = 46 }
+replaces = true

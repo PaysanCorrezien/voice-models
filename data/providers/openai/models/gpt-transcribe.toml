@@ -57,6 +57,7 @@ endpointDelay = "https://developers.openai.com/api/reference/resources/audio/sub
 noiseReduction = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
 alternatives = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
 knownSpeakers = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+languageCount = "https://developers.openai.com/api/docs/guides/speech-to-text.md"
 
 [features.languages]
 source = "stt"

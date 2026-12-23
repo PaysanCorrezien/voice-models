@@ -14,6 +14,10 @@ amount = 0.36
 unit = "hour"
 source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
 
+[languages]
+codes = ["ar", "as", "bg", "bn", "ca", "cs", "da", "de", "el", "en", "es", "et", "fi", "fr", "gu", "hi", "hu", "id", "it", "ja", "kn", "ko", "lt", "ml", "mr", "nl", "no", "or", "pa", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "ta", "te", "th", "tr", "uk", "vi"]
+source = "https://web.archive.org/web/20260609072413/https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+
 [undocumented]
 keytermWeights = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 keytermPronunciations = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
