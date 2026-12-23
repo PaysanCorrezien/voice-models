@@ -2,14 +2,14 @@
 
 Typed client for the voice-models catalogue. It has no dependencies, and it reads the catalogue only: it does not call speech providers.
 
-Install it from the `.tgz` file in a release. The package is not on npm, and the catalogue has no public address, so the client needs a `baseUrl`. The [snapshot](#work-offline) needs none.
+Install it from the `.tgz` file in a release. The package is not on npm.
 
 ## Read the catalogue
 
 ```ts
 import { VoiceModels } from "@voice-models/sdk";
 
-const client = VoiceModels.make({ baseUrl: "http://localhost:4400" });
+const client = VoiceModels.make({ baseUrl: "https://paysancorrezien.github.io/voice-models" });
 
 const providers = await client.providers();              // /api.json
 const speechToText = await client.providers({ type: "stt" }); // /stt.json

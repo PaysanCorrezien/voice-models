@@ -2,7 +2,17 @@
 
 An open-source database of voice models: speech to text, text to speech, and speech to speech. It records prices, languages, features, and the request field each provider uses for each feature.
 
+**Site:** https://paysancorrezien.github.io/voice-models/ · **Data:** https://paysancorrezien.github.io/voice-models/api.json
+
 ## Use it in a project
+
+Read the JSON straight from the site, and keep a copy instead of fetching it on every request:
+
+```sh
+curl https://paysancorrezien.github.io/voice-models/api.json
+```
+
+Or install a release, which needs no network.
 
 Each [release](../../releases) has two files:
 
@@ -31,7 +41,7 @@ bun run dev
 
 This serves the site at http://localhost:4400 and rebuilds it when a file in `data/` changes.
 
-The same data is available as JSON:
+The same data is available as JSON, here and on the public site:
 
 | File | Content |
 | --- | --- |
@@ -98,6 +108,8 @@ bun run sync
 This finds new models on Artificial Analysis, OpenRouter and Hugging Face, fills in missing dates, prices, languages and weights, and downloads missing logos. It never replaces a value written by hand: `synced` in a model file lists the fields it may update. `sync/rules.toml` maps each source's names to ours and lists the Hugging Face repositories to follow.
 
 Features are not synced, because no source publishes them. They come from each provider's documentation.
+
+Every push to `main` runs `bun run check` and publishes the site to GitHub Pages. `BASE_PATH` is the folder the site is served from.
 
 `bun run check` regenerates the SDK, validates the data, checks types, runs the tests, and builds the site and the SDK.
 

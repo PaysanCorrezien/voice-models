@@ -6,6 +6,9 @@ import { CatalogPage, FeaturesPage, ModelPage, modelHref, ProviderPage, Provider
 
 export const DIST_DIR = path.join(import.meta.dir, "..", "dist");
 const SITE_DIR = path.join(import.meta.dir, "site");
+const BASE_PATH = process.env.BASE_PATH ?? "";
+
+const rebase = (html: string) => html.replace(/ (href|src)="\//g, ` $1="${BASE_PATH}/`);
 
 function onlyType(catalog: Catalog, type: ModelType) {
   return Object.fromEntries(Object.entries(catalog.providers).flatMap(([id, provider]) => {
@@ -29,14 +32,14 @@ export async function build() {
     ...Object.fromEntries(TYPES.map((type) => [`${type}.json`, onlyType(catalog, type)])),
     "features.json": catalog.features,
     "languages.json": catalog.languages,
-    "search.json": searchEntries(catalog),
+    "search.json": searchEntries(catalog).map((entry) => ({ ...entry, href: BASE_PATH + entry.href })),
   };
   const client = await Bun.build({ entrypoints: [path.join(SITE_DIR, "client.ts")], target: "browser", minify: true });
 
   await rm(DIST_DIR, { recursive: true, force: true });
   await mkdir(DIST_DIR);
   await Promise.all([
-    ...pages.map(([url, page]) => Bun.write(path.join(DIST_DIR, url, "index.html"), `<!doctype html>${page}`)),
+    ...pages.map(([url, page]) => Bun.write(path.join(DIST_DIR, url, "index.html"), rebase(`<!doctype html>${page}`))),
     ...Object.entries(json).map(([file, value]) => Bun.write(path.join(DIST_DIR, file), JSON.stringify(value))),
     cp(path.join(DATA_DIR, "logos"), path.join(DIST_DIR, "logos"), { recursive: true }),
     Bun.write(path.join(DIST_DIR, "client.js"), client.outputs[0]!),

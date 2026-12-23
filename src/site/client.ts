@@ -92,7 +92,7 @@ function titleRank(entry: SearchEntry, terms: string[]): number {
 }
 
 async function search() {
-  entries ??= fetch("/search.json").then((response) => response.json());
+  entries ??= fetch(new URL("search.json", import.meta.url)).then((response) => response.json());
   const all = await entries;
   const terms = input.value.toLowerCase().split(/\s+/).filter(Boolean);
   const found = all.filter((entry) => {
