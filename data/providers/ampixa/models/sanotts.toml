@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from Ampixa."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/ampixa/sanoTTS"
 released = "2026-07-13"
 openWeights = true
@@ -34,6 +34,12 @@ voiceDesign = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md
 multiSpeaker = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
 streamInput = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
 ssml = "https://raw.githubusercontent.com/Ampixa/sanoTTS/master/README.md"
+volume = "https://huggingface.co/ampixa/sanoTTS/raw/main/README.md"
+pitch = "https://huggingface.co/ampixa/sanoTTS/raw/main/README.md"
+pauses = "https://huggingface.co/ampixa/sanoTTS/raw/main/README.md"
+normalization = "https://huggingface.co/ampixa/sanoTTS/raw/main/README.md"
+temperature = "https://huggingface.co/ampixa/sanoTTS/raw/main/README.md"
+continuity = "https://huggingface.co/ampixa/sanoTTS/raw/main/README.md"
 
 [features.voice]
 field = { path = "voice" }

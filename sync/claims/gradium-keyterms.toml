@@ -1,0 +1,9 @@
+provider = "gradium"
+
+[[claims]]
+models = ["gradium-stt", "gradium-stt-realtime"]
+field = "keyterms"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+quote = "keywords object { \"words\": string[], \"boost\": -6..6 }"
+value = { field = { path = "json_config.keywords.words", as = "list" }, limits = { terms = 500 }, note = "Every variant of a word, such as upper case or accented, counts as one term." }
+replaces = true

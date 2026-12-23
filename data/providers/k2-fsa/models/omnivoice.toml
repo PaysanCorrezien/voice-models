@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from k2-fsa."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/k2-fsa/OmniVoice"
 released = "2026-03-30"
 openWeights = true
@@ -18,6 +18,12 @@ source = "https://huggingface.co/k2-fsa/OmniVoice"
 note = "Apple silicon Macs."
 source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
 
+[other.steps]
+name = "Steps"
+description = "Use fewer steps for speed or more for quality."
+field = { path = "num_step" }
+source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
+
 [undocumented]
 price = "https://huggingface.co/k2-fsa/OmniVoice"
 timestamps = "https://huggingface.co/k2-fsa/OmniVoice"
@@ -27,6 +33,11 @@ seed = "https://huggingface.co/k2-fsa/OmniVoice"
 multiSpeaker = "https://huggingface.co/k2-fsa/OmniVoice"
 streamInput = "https://huggingface.co/k2-fsa/OmniVoice"
 ssml = "https://huggingface.co/k2-fsa/OmniVoice"
+volume = "https://huggingface.co/k2-fsa/OmniVoice"
+pauses = "https://huggingface.co/k2-fsa/OmniVoice"
+normalization = "https://huggingface.co/k2-fsa/OmniVoice"
+temperature = "https://huggingface.co/k2-fsa/OmniVoice"
+continuity = "https://huggingface.co/k2-fsa/OmniVoice"
 
 [features.sampleRate]
 values = ["24000"]
@@ -65,3 +76,8 @@ source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
 [features.voiceDesign]
 field = { path = "instruct" }
 source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
+
+[features.pitch]
+supported = true
+note = "Choose it in the voice description."
+source = "https://huggingface.co/k2-fsa/OmniVoice"

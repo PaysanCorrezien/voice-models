@@ -60,6 +60,26 @@ quote = "September 18, 2026"
 value = "2026-09-18"
 ```
 
+```toml
+[[claims]]                                  # a feature only this provider has
+models = ["model-a"]
+field = "other.stability"
+source = "https://docs.example.com/api/speech"
+quote = "Higher values make the voice more consistent"
+value = { name = "Stability", description = "Set how consistent the voice stays.", field = { path = "voice.stability" } }
+```
+
+Never drop a feature because it doesn't fit the shared list: use `other.<id>`.
+
+A request field is a `path`. Add these to it when the provider wants another shape:
+
+- `item = "text"` wraps each list entry: `[{ text: "Name" }]`
+- `pair = { key = "from", value = "to" }` turns a record into a list of objects
+- `separator = ", "` joins a list into one string
+- `json = true` sends the value as a JSON string
+
+For any other shape, use `field = { syntax = "..." }` with a short example.
+
 `data/features.toml` defines each feature. `src/schema.ts` lists the keys `value` accepts (`Support` and `Price`). `data/providers/mistral` is a complete example.
 
 `apply` refuses to overwrite an answer that already has a source. Add `replaces = true` to a claim only to correct a wrong answer.

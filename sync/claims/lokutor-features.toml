@@ -1,0 +1,124 @@
+provider = "lokutor"
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "punctuation"
+source = "https://docs.lokutor.com/sdk/stt.md"
+quote = "text is written (punctuation, casing, numbers)"
+value = { always = true }
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "formatting"
+source = "https://docs.lokutor.com/sdk/stt.md"
+quote = "is written (punctuation, casing, numbers)"
+value = { always = true }
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "other.smartTurn"
+source = "https://docs.lokutor.com/sdk/stt.md"
+quote = "for faster finals"
+value = { name = "Smart turn end", description = "Let a model judge whether the speaker has finished.", field = { path = "endpointing" }, example = "semantic" }
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "keytermWeights"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "keytermPronunciations"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "savedVocabulary"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "contextFacts"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "history"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "spellingRules"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "translationTerms"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "strictLanguages"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "profanityFilter"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "captions"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "summary"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "sentiment"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "topics"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "endpointDelay"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "noiseReduction"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "alternatives"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "knownSpeakers"
+source = "https://docs.lokutor.com/sdk/stt.md"
+documented = false

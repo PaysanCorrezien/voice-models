@@ -3,10 +3,17 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Xiaomi text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 openWeights = false
 synced = ["model", "openWeights"]
+released = "2026-12-08"
+
+[other.optimizeTextPreview]
+name = "Text optimization"
+description = "Polish or generate the text before speech synthesis."
+field = { path = "audio.optimize_text_preview" }
+source = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
 
 [undocumented]
 pronunciation = "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/audio/speech-synthesis-v2.5"
@@ -18,6 +25,10 @@ sampleRate = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
 seed = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
 streamInput = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
 ssml = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+volume = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+normalization = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+temperature = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
+continuity = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
 
 [features.voice]
 field = { path = "audio.voice" }
@@ -51,3 +62,12 @@ source = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"
 [features.multiSpeaker]
 field = { path = "messages[].content" }
 source = "https://mimo.mi.com/models/en-US/mimo-v2.5-tts"
+
+[features.pauses]
+field = { syntax = "inline text tag, e.g. [pause]" }
+source = "https://mimo.mi.com/docs/en-US/news/previous-news/v2-tts-release"
+
+[features.pitch]
+field = { syntax = "natural-language instruction, e.g. rising pitch at the end" }
+note = "Pitch is described in the text instruction; no numeric pitch parameter is documented."
+source = "https://mimo.mi.com/docs/en-US/api/audio/tts-post"

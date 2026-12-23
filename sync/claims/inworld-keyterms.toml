@@ -1,0 +1,9 @@
+provider = "inworld"
+
+[[claims]]
+models = ["stt-1", "stt-1-realtime", "inworld-stt-1.5"]
+field = "keyterms"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+quote = "Maximum 100 prompts per request"
+value = { field = { path = "transcribeConfig.prompts", as = "list" }, limits = { terms = 100 }, note = "Letters, digits, spaces, straight apostrophes and hyphens only." }
+replaces = true

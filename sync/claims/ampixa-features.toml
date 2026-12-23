@@ -1,0 +1,37 @@
+provider = "ampixa"
+
+[[claims]]
+models = ["sanotts"]
+field = "volume"
+source = "https://huggingface.co/ampixa/sanoTTS/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["sanotts"]
+field = "pitch"
+source = "https://huggingface.co/ampixa/sanoTTS/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["sanotts"]
+field = "pauses"
+source = "https://huggingface.co/ampixa/sanoTTS/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["sanotts"]
+field = "normalization"
+source = "https://huggingface.co/ampixa/sanoTTS/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["sanotts"]
+field = "temperature"
+source = "https://huggingface.co/ampixa/sanoTTS/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["sanotts"]
+field = "continuity"
+source = "https://huggingface.co/ampixa/sanoTTS/raw/main/README.md"
+documented = false

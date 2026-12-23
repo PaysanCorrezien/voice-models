@@ -101,7 +101,7 @@ models = ["coda-v2"]
 field = "price"
 source = "https://www.rime.ai/pricing"
 quote = "Coda v2 Text to speech $0.050 / min"
-value = { amount = 0.05, unit = "minute", note = "Pay as you go. The Scale plan pays $0.04." }
+value = { amount = 0.05, unit = "minute" }
 replaces = true
 
 [[claims]]

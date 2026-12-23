@@ -1,0 +1,376 @@
+provider = "meta"
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "punctuation"
+source = "https://dev.meta.ai/docs/speech-to-text"
+quote = "Note the added punctuation and capitalization"
+value = { always = true }
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "sentiment"
+source = "https://dev.meta.ai/docs/speech-to-text"
+quote = "emotion detection, and transcript reformatting are not available"
+value = { supported = false }
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "textOutput"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+quote = "there's no text-only output"
+value = { supported = false }
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "keytermWeights"
+source = "https://huggingface.co/facebook/mms-1b-all"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/facebook/mms-1b-all"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "savedVocabulary"
+source = "https://huggingface.co/facebook/mms-1b-all"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "contextFacts"
+source = "https://huggingface.co/facebook/mms-1b-all"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "history"
+source = "https://huggingface.co/facebook/mms-1b-all"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "spellingRules"
+source = "https://huggingface.co/facebook/mms-1b-all"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "translationTerms"
+source = "https://huggingface.co/facebook/mms-1b-all"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "strictLanguages"
+source = "https://huggingface.co/facebook/mms-1b-all"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "punctuation"
+source = "https://huggingface.co/facebook/mms-1b-all"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "formatting"
+source = "https://huggingface.co/facebook/mms-1b-all"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "profanityFilter"
+source = "https://huggingface.co/facebook/mms-1b-all"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "captions"
+source = "https://huggingface.co/facebook/mms-1b-all"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "summary"
+source = "https://huggingface.co/facebook/mms-1b-all"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "sentiment"
+source = "https://huggingface.co/facebook/mms-1b-all"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "topics"
+source = "https://huggingface.co/facebook/mms-1b-all"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "endpointDelay"
+source = "https://huggingface.co/facebook/mms-1b-all"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "noiseReduction"
+source = "https://huggingface.co/facebook/mms-1b-all"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "alternatives"
+source = "https://huggingface.co/facebook/mms-1b-all"
+documented = false
+
+[[claims]]
+models = ["mms-1b-all"]
+field = "knownSpeakers"
+source = "https://huggingface.co/facebook/mms-1b-all"
+documented = false
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "keyterms"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+documented = false
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "noiseReduction"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+documented = false
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "speed"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+documented = false
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "temperature"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "keytermWeights"
+source = "https://dev.meta.ai/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "keytermPronunciations"
+source = "https://dev.meta.ai/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "savedVocabulary"
+source = "https://dev.meta.ai/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "contextFacts"
+source = "https://dev.meta.ai/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "history"
+source = "https://dev.meta.ai/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "spellingRules"
+source = "https://dev.meta.ai/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "translationTerms"
+source = "https://dev.meta.ai/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "strictLanguages"
+source = "https://dev.meta.ai/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "formatting"
+source = "https://dev.meta.ai/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "profanityFilter"
+source = "https://dev.meta.ai/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "captions"
+source = "https://dev.meta.ai/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "summary"
+source = "https://dev.meta.ai/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "topics"
+source = "https://dev.meta.ai/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "endpointDelay"
+source = "https://dev.meta.ai/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "noiseReduction"
+source = "https://dev.meta.ai/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "alternatives"
+source = "https://dev.meta.ai/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "knownSpeakers"
+source = "https://dev.meta.ai/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "keytermWeights"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "savedVocabulary"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "contextFacts"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "history"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "spellingRules"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "translationTerms"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "strictLanguages"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "punctuation"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "formatting"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "profanityFilter"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "captions"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "summary"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "sentiment"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "topics"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "endpointDelay"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "noiseReduction"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "alternatives"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+documented = false
+
+[[claims]]
+models = ["seamless-m4t-v2-large"]
+field = "knownSpeakers"
+source = "https://huggingface.co/facebook/seamless-m4t-v2-large"
+documented = false

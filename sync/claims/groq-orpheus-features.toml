@@ -1,0 +1,37 @@
+provider = "groq"
+
+[[claims]]
+models = ["canopylabs/orpheus-arabic-saudi", "canopylabs/orpheus-v1-english"]
+field = "volume"
+source = "https://console.groq.com/docs/text-to-speech/orpheus"
+documented = false
+
+[[claims]]
+models = ["canopylabs/orpheus-arabic-saudi", "canopylabs/orpheus-v1-english"]
+field = "pitch"
+source = "https://console.groq.com/docs/text-to-speech/orpheus"
+documented = false
+
+[[claims]]
+models = ["canopylabs/orpheus-arabic-saudi", "canopylabs/orpheus-v1-english"]
+field = "pauses"
+source = "https://console.groq.com/docs/text-to-speech/orpheus"
+documented = false
+
+[[claims]]
+models = ["canopylabs/orpheus-arabic-saudi", "canopylabs/orpheus-v1-english"]
+field = "normalization"
+source = "https://console.groq.com/docs/text-to-speech/orpheus"
+documented = false
+
+[[claims]]
+models = ["canopylabs/orpheus-arabic-saudi", "canopylabs/orpheus-v1-english"]
+field = "temperature"
+source = "https://console.groq.com/docs/text-to-speech/orpheus"
+documented = false
+
+[[claims]]
+models = ["canopylabs/orpheus-arabic-saudi", "canopylabs/orpheus-v1-english"]
+field = "continuity"
+source = "https://console.groq.com/docs/text-to-speech/orpheus"
+documented = false

@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Open weights speech to speech model from Moonshot AI."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
 released = "2025-04-25"
 openWeights = true
@@ -31,6 +31,9 @@ webrtc = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
 sip = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
 sessionResume = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
 onDevice = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+keyterms = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+noiseReduction = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+speed = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
 
 [features.instructions]
 field = { path = "messages[].content" }
@@ -46,3 +49,11 @@ source = "https://raw.githubusercontent.com/MoonshotAI/Kimi-Audio/master/README.
 field = { path = "output_type" }
 note = "Use output_type=both for transcript alongside generated speech."
 source = "https://raw.githubusercontent.com/MoonshotAI/Kimi-Audio/master/README.md"
+
+[features.temperature]
+field = { path = "audio_temperature" }
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+
+[features.textOutput]
+note = "The model supports generating text without audio."
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"

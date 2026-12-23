@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Alibaba speech to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-s2s"
 released = "2025-09-20"
 openWeights = true
@@ -32,6 +32,10 @@ inputTranscript = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
 reasoning = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
 webrtc = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
 onDevice = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+keyterms = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+noiseReduction = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+speed = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+temperature = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
 
 [features.voice]
 source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct/raw/main/README.md"
@@ -51,4 +55,8 @@ source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
 source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
 
 [features.translation]
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+
+[features.textOutput]
+field = { path = "return_audio" }
 source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"

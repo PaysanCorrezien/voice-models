@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Open weights speech to text model from Replicate."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/nvidia"
 released = "2025-07-17"
 openWeights = true
@@ -13,6 +13,12 @@ synced = ["model", "released", "openWeights", "price"]
 amount = 0.321
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/nvidia"
+
+[other.askAboutText]
+name = "Question about the text"
+description = "Ask the model to work on the finished transcript."
+field = { path = "llm_prompt" }
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 
 [undocumented]
 language = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
@@ -36,6 +42,25 @@ confidence = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 languageCount = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 diarize = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 onDevice = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+keytermWeights = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+keytermPronunciations = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+savedVocabulary = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+contextFacts = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+history = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+spellingRules = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+translationTerms = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+strictLanguages = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+punctuation = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+formatting = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+profanityFilter = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+captions = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+summary = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+sentiment = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+topics = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+endpointDelay = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+noiseReduction = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+alternatives = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+knownSpeakers = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 
 [features.timestampGranularities]
 values = ["segment"]

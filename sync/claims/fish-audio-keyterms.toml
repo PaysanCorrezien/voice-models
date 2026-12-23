@@ -1,0 +1,17 @@
+provider = "fish-audio"
+
+[[claims]]
+models = ["transcribe-2-pro"]
+field = "keyterms"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+quote = "each term at most 50 characters and 8 words"
+value = { field = { path = "keyterms" }, limits = { terms = 128, charactersPerTerm = 50, wordsPerTerm = 8 } }
+replaces = true
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "keyterms"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+quote = "Up to 100 terms of up to 32 characters each"
+value = { field = { path = "context.terms" }, limits = { terms = 100, charactersPerTerm = 32 }, note = "Can be replaced during a session." }
+replaces = true

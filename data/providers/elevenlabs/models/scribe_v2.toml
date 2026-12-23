@@ -3,7 +3,7 @@ type = "stt"
 status = "ga"
 modes = ["batch"]
 description = "The previous Scribe model for recorded audio."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "models"
 released = "2026-01-09"
 openWeights = false
@@ -28,10 +28,45 @@ features = ["diarize", "useMultiChannel"]
 note = "Speaker labels cannot be combined with separate channels."
 source = "stt-api"
 
+[other.speakerRoles]
+name = "Speaker roles"
+description = "Label speakers as agent or customer."
+field = { path = "detect_speaker_roles" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+
+[other.temperature]
+name = "Temperature"
+description = "Set how much the output varies between requests."
+field = { path = "temperature" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+
+[other.transcriptEdit]
+name = "Edit instructions"
+description = "Describe in plain words how the final text should be changed."
+field = { path = "transcript_edit" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+
 [undocumented]
 prompt = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
 interimResults = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
 turnDetection = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+keytermWeights = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+keytermPronunciations = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+savedVocabulary = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+contextFacts = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+history = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+spellingRules = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+translationTerms = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+strictLanguages = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+punctuation = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+formatting = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+profanityFilter = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+summary = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+sentiment = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+topics = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+endpointDelay = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+noiseReduction = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+alternatives = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
 
 [features.language]
 source = "stt-api"
@@ -95,3 +130,11 @@ source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
 [features.translation]
 supported = false
 source = "https://elevenlabs.io/docs/overview/capabilities/speech-to-text"
+
+[features.captions]
+field = { path = "additional_formats" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+
+[features.knownSpeakers]
+field = { path = "use_speaker_library" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"

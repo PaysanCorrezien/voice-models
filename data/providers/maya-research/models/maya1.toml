@@ -3,12 +3,24 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from Maya Research."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2025-06-25"
 openWeights = true
 weights = "https://huggingface.co/maya-research/maya1"
 synced = ["model", "released", "openWeights", "weights"]
+
+[other.topP]
+name = "Top P"
+description = "Limit how wide a choice the model has at each step."
+field = { path = "top_p" }
+source = "https://huggingface.co/maya-research/maya1"
+
+[other.repetitionPenalty]
+name = "Repetition penalty"
+description = "Reduce repeated sounds."
+field = { path = "repetition_penalty" }
+source = "https://huggingface.co/maya-research/maya1"
 
 [undocumented]
 voice = "https://huggingface.co/maya-research/maya1"
@@ -23,6 +35,12 @@ multiSpeaker = "https://huggingface.co/maya-research/maya1"
 streamInput = "https://huggingface.co/maya-research/maya1"
 ssml = "https://huggingface.co/maya-research/maya1"
 onDevice = "https://huggingface.co/maya-research/maya1"
+price = "https://huggingface.co/maya-research/maya1"
+voiceCloning = "https://huggingface.co/maya-research/maya1"
+volume = "https://huggingface.co/maya-research/maya1"
+pauses = "https://huggingface.co/maya-research/maya1"
+normalization = "https://huggingface.co/maya-research/maya1"
+continuity = "https://huggingface.co/maya-research/maya1"
 
 [features.emotion]
 field = { syntax = "<laugh>" }
@@ -42,4 +60,13 @@ source = "https://huggingface.co/maya-research/maya1"
 
 [features.voiceDesign]
 field = { syntax = "<description=\"VOICE DESCRIPTION\"> UTTERANCE TEXT" }
+source = "https://huggingface.co/maya-research/maya1"
+
+[features.pitch]
+supported = true
+note = "Describe it in the voice description."
+source = "https://huggingface.co/maya-research/maya1"
+
+[features.temperature]
+field = { path = "temperature" }
 source = "https://huggingface.co/maya-research/maya1"

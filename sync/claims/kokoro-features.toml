@@ -1,0 +1,37 @@
+provider = "kokoro"
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "volume"
+source = "https://huggingface.co/hexgrad/Kokoro-82M/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "pitch"
+source = "https://huggingface.co/hexgrad/Kokoro-82M/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "pauses"
+source = "https://huggingface.co/hexgrad/Kokoro-82M/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "normalization"
+source = "https://huggingface.co/hexgrad/Kokoro-82M/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "temperature"
+source = "https://huggingface.co/hexgrad/Kokoro-82M/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "continuity"
+source = "https://huggingface.co/hexgrad/Kokoro-82M/raw/main/README.md"
+documented = false

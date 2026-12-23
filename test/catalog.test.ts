@@ -4,7 +4,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { allModels, DATA_DIR, loadCatalog } from "../src/load.ts";
 import { mapRequest } from "../packages/sdk/src/mapping.ts";
-import { comparablePrice, priceOn, totalPrice } from "../src/price.ts";
+import { comparablePrice, totalPrice } from "../src/price.ts";
 import { exampleOptions } from "../src/site/render.tsx";
 
 const catalog = await loadCatalog();
@@ -46,6 +46,14 @@ test("key terms and prompt share Mistral's context_bias", () => {
   expect(request.context_bias).toEqual(["Brassica", "A botany lecture."]);
 });
 
+test("key terms and prompt share a text field", () => {
+  expect(mapRequest(model("openai", "whisper-1"), { keyterms: ["Brassica", "Kew"], prompt: "A botany lecture." }).request.prompt).toBe("Brassica, Kew\nA botany lecture.");
+});
+
+test("a language and candidate languages share one list", () => {
+  expect(mapRequest(model("soniox", "stt-rt-v6"), { language: "fr", languages: ["fr", "en"] }).request.language_hints).toEqual(["fr", "en"]);
+});
+
 test("reports a value the model does not accept", () => {
   const { request, unsupported } = mapRequest(model("mistral", small), { timestampGranularities: ["word"] });
   expect(unsupported).toEqual(["timestampGranularities"]);
@@ -66,10 +74,4 @@ test("compares prices in one unit and adds feature costs", () => {
   expect(comparablePrice("stt", { amount: 0.004, unit: "minute" })).toBeCloseTo(0.24);
   expect(comparablePrice("tts", { amount: 0.6, unit: "hour" })).toBeCloseTo(10);
   expect(totalPrice(0.2, [{ perHour: 0.05 }, { percent: 20 }])).toBeCloseTo(0.29);
-});
-
-test("a scheduled price starts on its date", () => {
-  const price = model("google", "gemini-3.8-flash-tts").price!;
-  expect(priceOn(price, "2026-12-31").amount).toBe(price.amount);
-  expect(priceOn(price, "2027-01-01").amount).toBe(price.next!.amount);
 });

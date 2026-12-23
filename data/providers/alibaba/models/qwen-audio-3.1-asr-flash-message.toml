@@ -3,7 +3,7 @@ type = "stt"
 modes = ["realtime"]
 status = "ga"
 description = "Alibaba speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/qwen3-asr"
 openWeights = false
 synced = ["model", "openWeights"]
@@ -19,6 +19,12 @@ source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
 count = 30
 source = "https://www.alibabacloud.com/help/en/model-studio/asr-model.md"
 
+[other.speechSensitivity]
+name = "Speech sensitivity"
+description = "Set how clear speech must be before it counts."
+field = { path = "speech_noise_threshold" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+
 [undocumented]
 confidence = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-server-events.md"
 tagAudioEvents = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
@@ -27,6 +33,21 @@ translation = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-sp
 diarizationThreshold = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
 codeSwitching = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
 numSpeakers = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speech-recognition.md"
+keytermPronunciations = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+contextFacts = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+spellingRules = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+translationTerms = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+strictLanguages = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+punctuation = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+formatting = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+profanityFilter = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+captions = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+summary = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+sentiment = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+topics = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+noiseReduction = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+alternatives = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+knownSpeakers = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
 
 [features.interimResults]
 source = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speech-recognition"
@@ -36,7 +57,9 @@ note = "Off by default."
 source = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speech-recognition"
 
 [features.keyterms]
-field = { path = "parameters.vocabulary" }
+field = { syntax = "parameters.vocabulary = { \"Brassica\": 4 }" }
+limits = { terms = 2000, charactersPerTerm = 15 }
+note = "Each term has a weight from 1 to 5; up to 50 terms can have 50. The length limit is 7 words for plain ASCII terms."
 source = "https://www.alibabacloud.com/help/en/model-studio/improve-asr-accuracy.md"
 
 [features.turnDetection]
@@ -79,3 +102,21 @@ source = "https://www.alibabacloud.com/help/en/model-studio/real-time-speech-rec
 
 [features.languageDetection]
 source = "https://www.alibabacloud.com/help/en/model-studio/real-time-speech-recognition-user-guide.md"
+
+[features.keytermWeights]
+field = { path = "vocabulary" }
+note = "From 1 to 5, or 50 for a super term."
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+
+[features.savedVocabulary]
+field = { path = "vocabulary_id" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+
+[features.history]
+field = { path = "context" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+
+[features.endpointDelay]
+field = { path = "max_sentence_silence" }
+note = "From 200 to 6000 ms; 800 is the default."
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"

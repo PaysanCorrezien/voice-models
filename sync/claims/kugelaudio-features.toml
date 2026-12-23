@@ -1,0 +1,53 @@
+provider = "kugelaudio"
+
+[[claims]]
+models = ["kugel-3"]
+field = "temperature"
+source = "https://docs.elbic.com/api-reference/tts/multi-context"
+quote = "temperature number unset Sampling variance"
+value = { field = { path = "temperature" }, note = "From 0 to 1." }
+
+[[claims]]
+models = ["kugel-3"]
+field = "normalization"
+source = "https://docs.elbic.com/api-reference/tts/stream"
+quote = "\"normalize\" : true"
+value = { field = { path = "normalize" } }
+
+[[claims]]
+models = ["kugel-3"]
+field = "other.guidance"
+source = "https://docs.elbic.com/api-reference/tts/stream"
+quote = "\"cfg_scale\" : 2.0"
+value = { name = "Guidance strength", description = "Set how closely the result follows the text and the voice.", field = { path = "cfg_scale" } }
+
+[[claims]]
+models = ["kugel-3"]
+field = "other.watermark"
+source = "https://docs.elbic.com/api-reference/tts/audio-formats"
+quote = "AI-generated audio marking (watermark"
+value = { name = "Watermark", description = "Mark the audio as made by AI.", always = true }
+
+[[claims]]
+models = ["kugel-3"]
+field = "volume"
+source = "https://docs.elbic.com/api-reference/tts/audio-formats"
+documented = false
+
+[[claims]]
+models = ["kugel-3"]
+field = "pitch"
+source = "https://docs.elbic.com/api-reference/tts/audio-formats"
+documented = false
+
+[[claims]]
+models = ["kugel-3"]
+field = "pauses"
+source = "https://docs.elbic.com/api-reference/tts/audio-formats"
+documented = false
+
+[[claims]]
+models = ["kugel-3"]
+field = "continuity"
+source = "https://docs.elbic.com/api-reference/tts/audio-formats"
+documented = false

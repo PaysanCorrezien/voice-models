@@ -1,0 +1,523 @@
+provider = "speechmatics"
+
+[[claims]]
+models = ["enhanced", "standard"]
+field = "keytermPronunciations"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+quote = "additional_vocab[] . sounds_like"
+value = { field = { syntax = "transcription_config.additional_vocab[].sounds_like" } }
+
+[[claims]]
+models = ["enhanced", "standard"]
+field = "knownSpeakers"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+quote = "speaker_diarization_config . speakers[] . speaker_identifiers"
+value = { field = { syntax = "transcription_config.speaker_diarization_config.speakers" }, note = "Uses speaker identifiers from an earlier transcript." }
+
+[[claims]]
+models = ["enhanced-realtime", "standard-realtime"]
+field = "keytermPronunciations"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "additional_vocab[] . sounds_like"
+value = { field = { syntax = "transcription_config.additional_vocab[].sounds_like" } }
+
+[[claims]]
+models = ["enhanced-realtime", "standard-realtime"]
+field = "knownSpeakers"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "speaker_diarization_config . speakers[] . speaker_identifiers"
+value = { field = { syntax = "transcription_config.speaker_diarization_config.speakers" }, note = "Uses speaker identifiers from an earlier transcript." }
+
+[[claims]]
+models = ["linden-1"]
+field = "keytermPronunciations"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+quote = "additional_vocab[] . sounds_like"
+value = { field = { syntax = "transcription_config.additional_vocab[].sounds_like" } }
+
+[[claims]]
+models = ["linden-1"]
+field = "knownSpeakers"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+quote = "speaker_diarization_config . speakers[] . speaker_identifiers"
+value = { field = { syntax = "transcription_config.speaker_diarization_config.speakers" }, note = "Uses speaker identifiers from an earlier transcript." }
+
+[[claims]]
+models = ["enhanced", "standard"]
+field = "punctuation"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+quote = "The punctuation marks which the client is prepared to accept in transcription output"
+value = { field = { syntax = "transcription_config.punctuation_overrides" }, note = "Always on. Choose the marks and how often they appear." }
+
+[[claims]]
+models = ["enhanced", "standard"]
+field = "spellingRules"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+quote = "Each replacement contains a pair of strings: the text to find from"
+value = { field = { syntax = "transcription_config.transcript_filtering_config.replacements: [{\"from\": \"heard\", \"to\": \"Written\"}]" } }
+
+[[claims]]
+models = ["enhanced", "standard"]
+field = "other.volumeFilter"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+quote = "audio_filtering_config . volume_threshold"
+value = { name = "Quiet sound filter", description = "Ignore sound below a chosen volume.", field = { path = "transcription_config.audio_filtering_config.volume_threshold" } }
+
+[[claims]]
+models = ["enhanced-realtime", "standard-realtime"]
+field = "punctuation"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "The punctuation marks which the client is prepared to accept in transcription output"
+value = { field = { syntax = "transcription_config.punctuation_overrides" }, note = "Always on. Choose the marks and how often they appear." }
+
+[[claims]]
+models = ["enhanced-realtime", "standard-realtime"]
+field = "spellingRules"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "Each rule consists of a pattern to match and a replacement string"
+value = { field = { syntax = "transcription_config.transcript_filtering_config.replacements: [{\"from\": \"heard\", \"to\": \"Written\"}]" } }
+
+[[claims]]
+models = ["enhanced-realtime", "standard-realtime"]
+field = "other.volumeFilter"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "audio_filtering_config . volume_threshold"
+value = { name = "Quiet sound filter", description = "Ignore sound below a chosen volume.", field = { path = "transcription_config.audio_filtering_config.volume_threshold" } }
+
+[[claims]]
+models = ["enhanced", "standard", "melia", "oak-1"]
+field = "captions"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+quote = "format \"json-v2\" | \"txt\" | \"srt\" optional"
+value = { field = { syntax = "format=srt" } }
+
+[[claims]]
+models = ["enhanced", "standard", "melia", "oak-1"]
+field = "strictLanguages"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+quote = "Whether to treat the provided language hints as strict"
+value = { field = { path = "transcription_config.language_hints_strict" } }
+
+[[claims]]
+models = ["enhanced", "standard"]
+field = "summary"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+quote = "summarization_config SummarizationConfig optional"
+value = { field = { syntax = "summarization_config" } }
+
+[[claims]]
+models = ["enhanced", "standard"]
+field = "sentiment"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+quote = "sentiment_analysis_config SentimentAnalysisConfig optional"
+value = { field = { syntax = "sentiment_analysis_config" } }
+
+[[claims]]
+models = ["enhanced", "standard"]
+field = "topics"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+quote = "topic_detection_config TopicDetectionConfig optional"
+value = { field = { path = "topic_detection_config.topics" } }
+
+[[claims]]
+models = ["enhanced", "standard"]
+field = "other.chapters"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+quote = "auto_chapters_config AutoChaptersConfig optional"
+value = { name = "Chapters", description = "Split the recording into chapters with a summary each.", field = { syntax = "auto_chapters_config" } }
+
+[[claims]]
+models = ["melia", "oak-1"]
+field = "punctuation"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "including diarization, word timings, punctuation, notifications, and output locale"
+value = { always = true }
+
+[[claims]]
+models = ["enhanced", "standard"]
+field = "formatting"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+quote = "enable_entities boolean"
+value = { field = { path = "transcription_config.enable_entities" } }
+
+[[claims]]
+models = ["enhanced-realtime", "standard-realtime"]
+field = "formatting"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "enable_entities boolean"
+value = { field = { path = "transcription_config.enable_entities" } }
+
+[[claims]]
+models = ["melia", "oak-1"]
+field = "spellingRules"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "find and replace, spoken form output, profanity tagging"
+value = { supported = false }
+
+[[claims]]
+models = ["melia", "oak-1"]
+field = "profanityFilter"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "find and replace, spoken form output, profanity tagging"
+value = { supported = false }
+
+[[claims]]
+models = ["melia", "oak-1"]
+field = "summary"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "Speech intelligence: audio events, translation, summarization, chapters, topics, sentiment"
+value = { supported = false }
+
+[[claims]]
+models = ["melia", "oak-1"]
+field = "sentiment"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "Speech intelligence: audio events, translation, summarization, chapters, topics, sentiment"
+value = { supported = false }
+
+[[claims]]
+models = ["melia", "oak-1"]
+field = "topics"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "Speech intelligence: audio events, translation, summarization, chapters, topics, sentiment"
+value = { supported = false }
+
+[[claims]]
+models = ["melia", "oak-1"]
+field = "formatting"
+source = "https://docs.speechmatics.com/speech-to-text/formatting"
+quote = "Smart formatting converts spoken numbers, dates, currencies, and other entities"
+value = { always = true }
+
+[[claims]]
+models = ["melia-realtime", "oak-1-realtime"]
+field = "formatting"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "Melia 1 and Oak 1 on Realtime support Partials and Finals, speaker diarization, channel diarization, word timings, word-level language labeling, output locale, smart formatting"
+value = { always = true }
+
+[[claims]]
+models = ["melia-realtime", "oak-1-realtime"]
+field = "strictLanguages"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "Language labels are restricted to these languages"
+value = { always = true, note = "The language hints themselves limit the languages." }
+
+[[claims]]
+models = ["enhanced", "standard"]
+field = "profanityFilter"
+source = "https://docs.speechmatics.com/speech-to-text/formatting"
+quote = "Tagged profanities appear in the transcript with the profanity tag"
+value = { supported = false, note = "Profanity is tagged in the output, not removed." }
+
+[[claims]]
+models = ["melia-realtime", "oak-1-realtime"]
+field = "profanityFilter"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "Disfluency removal, profanity tagging, and audio filtering"
+value = { supported = false }
+
+[[claims]]
+models = ["melia-realtime", "oak-1-realtime"]
+field = "keytermPronunciations"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "Custom dictionary (coming soon)"
+value = { supported = false }
+
+[[claims]]
+models = ["melia-realtime", "oak-1-realtime"]
+field = "endpointDelay"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "Automatic silence-based end of utterance detection. Both models reject"
+value = { supported = false }
+
+[[claims]]
+models = ["melia-realtime", "oak-1-realtime"]
+field = "knownSpeakers"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "end_of_utterance_silence_trigger in conversation_config . Speaker identification"
+value = { supported = false }
+
+[[claims]]
+models = ["melia", "oak-1"]
+field = "knownSpeakers"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "without Entity Detection ), audio filtering Speaker identification"
+value = { supported = false }
+
+[[claims]]
+models = ["enhanced-realtime", "standard-realtime"]
+field = "profanityFilter"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "This is a set list of profanities and disfluencies respectively that cannot be altered by the end user"
+value = { supported = false, note = "Profanity is tagged in the output, not removed." }
+
+[[claims]]
+models = ["enhanced-realtime", "standard-realtime"]
+field = "endpointDelay"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "end_of_utterance_silence_trigger is the time in seconds after which the server will assume that the speaker has finished speaking"
+value = { field = { path = "conversation_config.end_of_utterance_silence_trigger" }, example = 0.5, note = "In seconds. 0 turns it off." }
+
+[[claims]]
+models = ["linden-1"]
+field = "endpointDelay"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+quote = "How long, in seconds, to wait after speech ends before deciding the turn has ended"
+value = { field = { syntax = "turn_config.min_turn_silence" }, note = "From 0.2 to 3 seconds." }
+
+[[claims]]
+models = ["linden-1"]
+field = "spellingRules"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+quote = "transcript_filtering_config . replacements"
+value = { field = { syntax = "transcription_config.transcript_filtering_config.replacements: [{\"from\": \"heard\", \"to\": \"Written\"}]" } }
+
+[[claims]]
+models = ["linden-1"]
+field = "other.sentenceSegments"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+quote = "Whether or not to split multi-sentence segments on sentence boundaries"
+value = { name = "Sentence segments", description = "Send one segment per sentence.", field = { syntax = "emit_sentences" } }
+
+[[claims]]
+models = ["enhanced-realtime", "standard-realtime"]
+field = "other.maxDelay"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+quote = "This is the delay in seconds between the end of a spoken word and returning the Final transcript results"
+value = { name = "Maximum delay", description = "Set how long the final text may take, from 0.7 to 4 seconds.", field = { path = "transcription_config.max_delay" } }
+
+[[claims]]
+models = ["enhanced", "standard", "melia", "oak-1"]
+field = "other.outputLocale"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+quote = "Language locale to be used when generating the transcription output"
+value = { name = "Output spelling", description = "Choose the regional spelling, such as British or American English.", field = { path = "transcription_config.output_locale" } }
+
+[[claims]]
+models = ["enhanced-realtime", "melia-realtime", "oak-1-realtime", "standard-realtime"]
+field = "keytermWeights"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+documented = false
+
+[[claims]]
+models = ["enhanced-realtime", "melia-realtime", "oak-1-realtime", "standard-realtime"]
+field = "savedVocabulary"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+documented = false
+
+[[claims]]
+models = ["enhanced-realtime", "melia-realtime", "oak-1-realtime", "standard-realtime"]
+field = "contextFacts"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+documented = false
+
+[[claims]]
+models = ["enhanced-realtime", "melia-realtime", "oak-1-realtime", "standard-realtime"]
+field = "history"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+documented = false
+
+[[claims]]
+models = ["enhanced-realtime", "melia-realtime", "oak-1-realtime", "standard-realtime"]
+field = "translationTerms"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+documented = false
+
+[[claims]]
+models = ["enhanced-realtime", "standard-realtime"]
+field = "strictLanguages"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+documented = false
+
+[[claims]]
+models = ["enhanced-realtime", "melia-realtime", "oak-1-realtime", "standard-realtime"]
+field = "captions"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+documented = false
+
+[[claims]]
+models = ["enhanced-realtime", "melia-realtime", "oak-1-realtime", "standard-realtime"]
+field = "summary"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+documented = false
+
+[[claims]]
+models = ["enhanced-realtime", "melia-realtime", "oak-1-realtime", "standard-realtime"]
+field = "sentiment"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+documented = false
+
+[[claims]]
+models = ["enhanced-realtime", "melia-realtime", "oak-1-realtime", "standard-realtime"]
+field = "topics"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+documented = false
+
+[[claims]]
+models = ["enhanced-realtime", "melia-realtime", "oak-1-realtime", "standard-realtime"]
+field = "noiseReduction"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+documented = false
+
+[[claims]]
+models = ["enhanced-realtime", "melia-realtime", "oak-1-realtime", "standard-realtime"]
+field = "alternatives"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+documented = false
+
+[[claims]]
+models = ["enhanced", "melia", "oak-1", "standard"]
+field = "keytermWeights"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+documented = false
+
+[[claims]]
+models = ["enhanced", "melia", "oak-1", "standard"]
+field = "savedVocabulary"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+documented = false
+
+[[claims]]
+models = ["enhanced", "melia", "oak-1", "standard"]
+field = "contextFacts"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+documented = false
+
+[[claims]]
+models = ["enhanced", "melia", "oak-1", "standard"]
+field = "history"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+documented = false
+
+[[claims]]
+models = ["enhanced", "melia", "oak-1", "standard"]
+field = "translationTerms"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+documented = false
+
+[[claims]]
+models = ["enhanced", "melia", "oak-1", "standard"]
+field = "endpointDelay"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+documented = false
+
+[[claims]]
+models = ["enhanced", "melia", "oak-1", "standard"]
+field = "noiseReduction"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+documented = false
+
+[[claims]]
+models = ["enhanced", "melia", "oak-1", "standard"]
+field = "alternatives"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+documented = false
+
+[[claims]]
+models = ["linden-1"]
+field = "keytermWeights"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+documented = false
+
+[[claims]]
+models = ["linden-1"]
+field = "savedVocabulary"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+documented = false
+
+[[claims]]
+models = ["linden-1"]
+field = "contextFacts"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+documented = false
+
+[[claims]]
+models = ["linden-1"]
+field = "history"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+documented = false
+
+[[claims]]
+models = ["linden-1"]
+field = "translationTerms"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+documented = false
+
+[[claims]]
+models = ["linden-1"]
+field = "strictLanguages"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+documented = false
+
+[[claims]]
+models = ["linden-1"]
+field = "punctuation"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+documented = false
+
+[[claims]]
+models = ["linden-1"]
+field = "formatting"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+documented = false
+
+[[claims]]
+models = ["linden-1"]
+field = "profanityFilter"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+documented = false
+
+[[claims]]
+models = ["linden-1"]
+field = "captions"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+documented = false
+
+[[claims]]
+models = ["linden-1"]
+field = "summary"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+documented = false
+
+[[claims]]
+models = ["linden-1"]
+field = "sentiment"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+documented = false
+
+[[claims]]
+models = ["linden-1"]
+field = "topics"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+documented = false
+
+[[claims]]
+models = ["linden-1"]
+field = "noiseReduction"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+documented = false
+
+[[claims]]
+models = ["linden-1"]
+field = "alternatives"
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+documented = false
+
+[[claims]]
+models = ["melia-realtime", "oak-1-realtime"]
+field = "spellingRules"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+documented = false
+
+[[claims]]
+models = ["melia-realtime", "oak-1-realtime"]
+field = "punctuation"
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+documented = false
+
+[[claims]]
+models = ["melia", "oak-1"]
+field = "keytermPronunciations"
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+documented = false

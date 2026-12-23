@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Open weights speech to speech model from Meituan LongCat."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
 released = "2025-10-23"
 openWeights = true
@@ -29,6 +29,11 @@ webrtc = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
 sip = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
 sessionResume = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
 onDevice = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+keyterms = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+noiseReduction = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+speed = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+temperature = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+textOutput = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
 
 [features.imageInput]
 source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni/raw/main/README.md"

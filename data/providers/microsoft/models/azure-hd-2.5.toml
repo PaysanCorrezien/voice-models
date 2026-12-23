@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Microsoft text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2026-03-30"
 openWeights = false
@@ -18,6 +18,7 @@ source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
 [undocumented]
 seed = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
 voiceDesign = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+continuity = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
 
 [features.voice]
 field = { path = "voice.name" }
@@ -66,3 +67,24 @@ source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/hig
 field = { syntax = "<mstts:turn speaker=\"andrew\">text</mstts:turn>" }
 note = "Only with the multi-talker voices."
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
+
+[features.pauses]
+field = { syntax = "<break time=\"750ms\"/>" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.normalization]
+field = { syntax = "<say-as interpret-as=\"date\">" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.volume]
+supported = false
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.pitch]
+supported = false
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+
+[features.temperature]
+field = { syntax = "<voice parameters=\"temperature=0.8\">" }
+note = "From 0 to 1; 1 is the default."
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"

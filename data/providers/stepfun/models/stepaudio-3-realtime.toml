@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "StepFun speech to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
@@ -25,6 +25,10 @@ translation = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
 webrtc = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
 sip = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
 sessionResume = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+keyterms = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+noiseReduction = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+speed = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+temperature = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
 
 [features.fullDuplex]
 always = true
@@ -60,5 +64,9 @@ source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
 source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
 
 [features.imageInput]
+supported = false
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+
+[features.textOutput]
 supported = false
 source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"

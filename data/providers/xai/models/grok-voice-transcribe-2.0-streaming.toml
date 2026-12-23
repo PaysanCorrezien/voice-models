@@ -4,7 +4,7 @@ modelId = "grok-voice-transcribe-2.0"
 status = "ga"
 modes = ["realtime"]
 description = "xAI's transcription model for live audio."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "stt"
 released = "2026-09-18"
 openWeights = false
@@ -20,6 +20,30 @@ amount = 0.2
 unit = "hour"
 source = "pricing"
 
+[other.smartTurn]
+name = "Smart turn end"
+description = "Let a model judge whether the speaker has finished, with a confidence threshold."
+field = { path = "smart_turn" }
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+
+[other.maxDelay]
+name = "Longest wait"
+description = "Set the longest silence before the turn is closed anyway."
+field = { path = "smart_turn_timeout" }
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+
+[other.manualFinalization]
+name = "Finish on demand"
+description = "Ask for the final text now, without waiting for silence."
+field = { syntax = "{\"type\":\"Finalize\"}" }
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+
+[other.speechSensitivity]
+name = "Speech sensitivity"
+description = "Set how clear speech must be before it is transcribed."
+field = { path = "vad_threshold" }
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+
 [undocumented]
 prompt = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
 numSpeakers = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
@@ -28,6 +52,24 @@ tagAudioEvents = "https://docs.grok.com/developers/rest-api-reference/inference/
 confidence = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
 translation = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
 languages = "https://docs.x.ai/developers/model-capabilities/audio/speech-to-text.md"
+keytermWeights = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+keytermPronunciations = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+savedVocabulary = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+contextFacts = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+history = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+spellingRules = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+translationTerms = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+strictLanguages = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+punctuation = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+formatting = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+profanityFilter = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+captions = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+summary = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+sentiment = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+topics = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+noiseReduction = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+alternatives = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+knownSpeakers = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
 
 [features.language]
 source = "stt"
@@ -79,3 +121,8 @@ source = "https://docs.x.ai/developers/model-capabilities/audio/speech-to-text.m
 [features.turnDetection]
 field = { path = "endpointing" }
 source = "https://docs.x.ai/developers/model-capabilities/audio/speech-to-text.md"
+
+[features.endpointDelay]
+field = { path = "endpointing" }
+note = "From 0 to 5000 ms; 400 is the default."
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"

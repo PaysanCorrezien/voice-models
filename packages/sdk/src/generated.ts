@@ -11,8 +11,8 @@ export interface Feature {
   name: string;
   type: ModelType;
   description: string;
-  value: "boolean" | "string" | "number" | "list" | "capability";
-  example?: string | number | boolean | string[];
+  value: "boolean" | "string" | "number" | "list" | "pairs" | "capability";
+  example?: string | number | boolean | string[] | Record<string, string>;
   filter?: {
     label: string;
     value?: string;
@@ -22,9 +22,16 @@ export interface Feature {
 export type FieldMapping = {
   path: string;
   as: "value" | "inverted" | "list" | "first";
-  whenTrue?: string | number | boolean | string[];
-  also?: Record<string, string | number | boolean | string[]>;
-  whenUnset?: Record<string, string | number | boolean | string[]>;
+  item?: string;
+  pair?: {
+    key: string;
+    value: string;
+  };
+  separator?: string;
+  json?: boolean;
+  whenTrue?: string | number | boolean | string[] | Record<string, string>;
+  also?: Record<string, string | number | boolean | string[] | Record<string, string>>;
+  whenUnset?: Record<string, string | number | boolean | string[] | Record<string, string>>;
 } | {
   syntax: string;
 };
@@ -34,7 +41,7 @@ export type Mode = "batch" | "realtime";
 export interface ModelFields {
   name: string;
   modelId?: string;
-  request?: Record<string, string | number | boolean | string[]>;
+  request?: Record<string, string | number | boolean | string[] | Record<string, string>>;
   modes: Mode[];
   status: Status;
   description: string;
@@ -64,11 +71,26 @@ export interface ModelFields {
     source: string;
   }[];
   undocumented: Record<string, string>;
+  other: Record<string, OtherFeature>;
   id: string;
   provider: string;
 }
 
 export type ModelType = "stt" | "tts" | "s2s";
+
+export interface OtherFeature {
+  always: boolean;
+  evidence: "documented" | "tested";
+  source: string;
+  values?: string[];
+  limits?: Record<string, number>;
+  addOn?: AddOn;
+  note?: string;
+  example?: string | number | boolean | string[] | Record<string, string>;
+  field?: FieldMapping;
+  name: string;
+  description: string;
+}
 
 export interface Price {
   amount: number;
@@ -82,10 +104,6 @@ export interface Price {
   official?: string;
   note?: string;
   source: string;
-  next?: {
-    from: string;
-    amount: number;
-  };
 }
 
 export interface ProviderFields {
@@ -106,11 +124,11 @@ export interface Support {
   limits?: Record<string, number>;
   addOn?: AddOn;
   note?: string;
-  example?: string | number | boolean | string[];
+  example?: string | number | boolean | string[] | Record<string, string>;
   field?: FieldMapping;
 }
 
-export type SttFeature = "language" | "languages" | "keyterms" | "prompt" | "diarize" | "numSpeakers" | "diarizationThreshold" | "timestampGranularities" | "noVerbatim" | "tagAudioEvents" | "entityDetection" | "entityRedaction" | "entityRedactionMode" | "useMultiChannel" | "numbersFormat" | "languageDetection" | "codeSwitching" | "confidence" | "translation" | "interimResults" | "turnDetection";
+export type SttFeature = "language" | "languages" | "keyterms" | "prompt" | "diarize" | "numSpeakers" | "diarizationThreshold" | "timestampGranularities" | "noVerbatim" | "tagAudioEvents" | "entityDetection" | "entityRedaction" | "entityRedactionMode" | "useMultiChannel" | "numbersFormat" | "languageDetection" | "codeSwitching" | "confidence" | "translation" | "interimResults" | "turnDetection" | "keytermWeights" | "keytermPronunciations" | "savedVocabulary" | "contextFacts" | "history" | "spellingRules" | "translationTerms" | "strictLanguages" | "punctuation" | "formatting" | "profanityFilter" | "captions" | "summary" | "sentiment" | "topics" | "endpointDelay" | "noiseReduction" | "alternatives" | "knownSpeakers";
 
 export interface SttModel extends ModelFields {
   type: "stt";
@@ -160,9 +178,47 @@ export interface SttOptions {
   readonly interimResults?: boolean;
   /** Detect when the speaker has finished. */
   readonly turnDetection?: unknown;
+  /** Set how strongly key terms are favoured. */
+  readonly keytermWeights?: unknown;
+  /** Say how a key term sounds, for words that are spelled differently. */
+  readonly keytermPronunciations?: unknown;
+  /** Refer to a vocabulary stored with the provider. */
+  readonly savedVocabulary?: string;
+  /** Short facts about the audio, such as the topic, the business or the people. */
+  readonly contextFacts?: Readonly<Record<string, string>>;
+  /** Give the model what was said before. */
+  readonly history?: unknown;
+  /** Replace a written word or phrase with another in the transcript. */
+  readonly spellingRules?: Readonly<Record<string, string>>;
+  /** Say how specific words should be translated. */
+  readonly translationTerms?: Readonly<Record<string, string>>;
+  /** Limit recognition to the languages in the request. */
+  readonly strictLanguages?: boolean;
+  /** Add punctuation and capital letters. */
+  readonly punctuation?: boolean;
+  /** Write dates, amounts, addresses and similar text the way people read them. */
+  readonly formatting?: boolean;
+  /** Mask or remove swear words. */
+  readonly profanityFilter?: boolean;
+  /** Return subtitles, such as SRT or VTT. */
+  readonly captions?: unknown;
+  /** Summarise the recording. */
+  readonly summary?: unknown;
+  /** Label the feeling of what is said. */
+  readonly sentiment?: unknown;
+  /** Find the subjects talked about. */
+  readonly topics?: unknown;
+  /** Set how much silence ends a sentence or turn. */
+  readonly endpointDelay?: number;
+  /** Clean background noise before transcribing. */
+  readonly noiseReduction?: unknown;
+  /** Return more than one possible transcript. */
+  readonly alternatives?: number;
+  /** Name speakers from voice samples or a stored profile. */
+  readonly knownSpeakers?: unknown;
 }
 
-export type TtsFeature = "voice" | "language" | "speed" | "instructions" | "emotion" | "voiceCloning" | "timestamps" | "stream" | "outputFormat" | "sampleRate" | "seed" | "pronunciation" | "voiceDesign" | "multiSpeaker" | "streamInput" | "ssml";
+export type TtsFeature = "voice" | "language" | "speed" | "instructions" | "emotion" | "voiceCloning" | "timestamps" | "stream" | "outputFormat" | "sampleRate" | "seed" | "pronunciation" | "voiceDesign" | "multiSpeaker" | "streamInput" | "ssml" | "volume" | "pitch" | "pauses" | "normalization" | "temperature" | "continuity";
 
 export interface TtsModel extends ModelFields {
   type: "tts";
@@ -202,9 +258,21 @@ export interface TtsOptions {
   readonly streamInput?: unknown;
   /** Accept SSML markup in the text. */
   readonly ssml?: unknown;
+  /** Set how loud the voice is. */
+  readonly volume?: number;
+  /** Set how high or low the voice is. */
+  readonly pitch?: number;
+  /** Add a pause of a chosen length. */
+  readonly pauses?: unknown;
+  /** Choose how numbers, dates and symbols are read aloud. */
+  readonly normalization?: unknown;
+  /** Set how much the delivery varies between requests. */
+  readonly temperature?: number;
+  /** Give the text or audio before and after, so that separate parts sound joined. */
+  readonly continuity?: unknown;
 }
 
-export type S2sFeature = "fullDuplex" | "interruption" | "turnDetection" | "tools" | "instructions" | "voice" | "voiceCloning" | "language" | "inputTranscript" | "outputTranscript" | "imageInput" | "reasoning" | "translation" | "webrtc" | "sip" | "sessionResume";
+export type S2sFeature = "fullDuplex" | "interruption" | "turnDetection" | "tools" | "instructions" | "voice" | "voiceCloning" | "language" | "inputTranscript" | "outputTranscript" | "imageInput" | "reasoning" | "translation" | "webrtc" | "sip" | "sessionResume" | "keyterms" | "noiseReduction" | "speed" | "temperature" | "textOutput";
 
 export interface S2sModel extends ModelFields {
   type: "s2s";
@@ -244,6 +312,16 @@ export interface S2sOptions {
   readonly sip?: unknown;
   /** Continue a conversation after the connection drops. */
   readonly sessionResume?: unknown;
+  /** Names and jargon the model should recognise. */
+  readonly keyterms?: readonly string[];
+  /** Clean background noise from the user's audio. */
+  readonly noiseReduction?: unknown;
+  /** Speaking rate, where 1 is normal. */
+  readonly speed?: number;
+  /** Set how much replies vary. */
+  readonly temperature?: number;
+  /** Reply with text instead of speech. */
+  readonly textOutput?: unknown;
 }
 
 export interface ModelByType {

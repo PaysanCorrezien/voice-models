@@ -213,7 +213,7 @@ models = ["sonic-3.5", "sonic-3"]
 field = "price"
 source = "https://cartesia.ai/pricing"
 quote = "Sonic text-to-speech: 1 credit per character, about 750 to 800 credits per minute of audio."
-value = { amount = 38, unit = "million_characters", official = "1 credit per character", note = "Scale plan at $38 per 1M credits." }
+value = { amount = 65, unit = "million_characters", official = "1 credit per character", note = "Pro plan at $65 per 1M credits." }
 
 [[claims]]
 models = ["sonic-3.5"]

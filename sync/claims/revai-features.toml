@@ -1,0 +1,267 @@
+provider = "revai"
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "punctuation"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+quote = "Specify if \"punct\" type elements will be skipped by the speech engine"
+value = { field = { syntax = "skip_punctuation: false" }, note = "On by default. Set skip_punctuation to true to turn it off." }
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "formatting"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+quote = "User-supplied preference on whether to skip post-processing operations such as inverse text normalization"
+value = { field = { syntax = "skip_postprocessing: false" }, note = "On by default for English and Spanish. Set skip_postprocessing to true to turn it off." }
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "formatting"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+quote = "You can choose to skip post-processing operations, such as inverse text normalization"
+value = { field = { syntax = "skip_postprocessing: false" }, note = "On by default for English and Spanish. Set skip_postprocessing to true to turn it off." }
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "punctuation"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+quote = "You can choose to skip post-processing operations, such as inverse text normalization (ITN), casing and punctuation"
+value = { field = { syntax = "skip_postprocessing: false" }, note = "On by default. skip_postprocessing turns it off together with number formatting." }
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "profanityFilter"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+quote = "Enabling this option will filter for approx. 600 profanities"
+value = { field = { path = "filter_profanity" } }
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "profanityFilter"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+quote = "We filter approximately 600 profanities"
+value = { field = { path = "filter_profanity" } }
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "savedVocabulary"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+quote = "You can supply the id of a pre-completed custom vocabulary"
+value = { field = { path = "custom_vocabulary_id" }, note = "In beta." }
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "savedVocabulary"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+quote = "The custom vocabulary `id` can be included as a query parameter"
+value = { field = { path = "custom_vocabulary_id" } }
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "summary"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+quote = "Use to specify summarization options"
+value = { field = { path = "summarization_config.type" }, values = ["paragraph", "bullets"] }
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "captions"
+source = "https://docs.rev.ai/api/asynchronous/reference.md"
+quote = "Returns the caption output for a transcription job. We currently support SubRip (SRT) and Web Video Text Tracks (VTT) output"
+value = { field = { syntax = "GET /jobs/{id}/captions" } }
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "other.exactVocabulary"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+quote = "If true, only exact phrases will be used as custom vocabulary"
+value = { name = "Exact phrases", description = "Match whole vocabulary phrases, not their separate words.", field = { path = "strict_custom_vocabulary" } }
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "other.detailedPartials"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+quote = "You can choose to receive timestamps and confidence scores in the partial hypotheses"
+value = { name = "Detailed partial results", description = "Get times and confidence in partial results too.", field = { path = "detailed_partials" } }
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "other.maxDelay"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+quote = "You can provide a maximum time you are willing to wait between final hypotheses"
+value = { name = "Maximum delay", description = "Set the longest wait for final text, from 5 to 30 seconds.", field = { path = "max_segment_duration_seconds" } }
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "other.latencyMode"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+quote = "You can configure what our engine should prioritize for your stream"
+value = { name = "Speed or accuracy preset", description = "Favour a quick answer or the best accuracy.", field = { path = "priority" }, values = ["speed", "accuracy"] }
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "keytermWeights"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "keytermPronunciations"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "contextFacts"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "history"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "spellingRules"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "translationTerms"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "strictLanguages"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "sentiment"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "topics"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "endpointDelay"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "noiseReduction"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "alternatives"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "knownSpeakers"
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "keytermWeights"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "keytermPronunciations"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "contextFacts"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "history"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "spellingRules"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "translationTerms"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "strictLanguages"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "captions"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "summary"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "sentiment"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "topics"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "endpointDelay"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "noiseReduction"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "alternatives"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false
+
+[[claims]]
+models = ["rev-ai-streaming"]
+field = "knownSpeakers"
+source = "https://docs.rev.ai/api/streaming/requests.md"
+documented = false

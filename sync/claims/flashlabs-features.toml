@@ -1,0 +1,39 @@
+provider = "flashlabs"
+
+[[claims]]
+models = ["chroma-4b"]
+field = "temperature"
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+quote = "temperature= 0.7 , top_p= 0.9"
+value = { field = { path = "temperature" } }
+
+[[claims]]
+models = ["chroma-4b"]
+field = "other.topP"
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+quote = "temperature= 0.7 , top_p= 0.9"
+value = { name = "Top P", description = "Limit how wide a choice the model has at each step.", field = { path = "top_p" } }
+
+[[claims]]
+models = ["chroma-4b"]
+field = "keyterms"
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+documented = false
+
+[[claims]]
+models = ["chroma-4b"]
+field = "noiseReduction"
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+documented = false
+
+[[claims]]
+models = ["chroma-4b"]
+field = "speed"
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+documented = false
+
+[[claims]]
+models = ["chroma-4b"]
+field = "textOutput"
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+documented = false

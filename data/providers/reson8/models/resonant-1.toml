@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "deprecated"
 description = "Reson8 speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/reson8"
 synced = ["model", "price"]
 
@@ -16,6 +16,12 @@ source = "https://artificialanalysis.ai/speech-to-text/models/reson8"
 count = 10
 source = "https://docs.reson8.dev/speech-to-text/models/"
 
+[other.termStrength]
+name = "Key term strength"
+description = "Set how strongly all key terms are favoured."
+field = { path = "bias_strength" }
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+
 [undocumented]
 prompt = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
 diarizationThreshold = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
@@ -25,13 +31,32 @@ entityRedaction = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
 entityRedactionMode = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
 useMultiChannel = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
 translation = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+keytermWeights = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+keytermPronunciations = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+contextFacts = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+history = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+spellingRules = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+translationTerms = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+strictLanguages = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+punctuation = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+formatting = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+profanityFilter = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+captions = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+summary = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+sentiment = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+topics = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+endpointDelay = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+noiseReduction = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+alternatives = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+knownSpeakers = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
 
 [features.language]
 field = { path = "language" }
 source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
 
 [features.keyterms]
-field = { path = "phrases" }
+field = { path = "phrases", separator = "," }
+limits = { terms = 250 }
 source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
 
 [features.diarize]
@@ -72,4 +97,8 @@ source = "https://docs.reson8.dev/speech-to-text/features/languages/"
 
 [features.numbersFormat]
 supported = false
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+
+[features.savedVocabulary]
+field = { path = "custom_model_id" }
 source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"

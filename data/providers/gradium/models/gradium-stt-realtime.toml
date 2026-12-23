@@ -3,23 +3,42 @@ type = "stt"
 modes = ["realtime"]
 status = "ga"
 description = "Gradium speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/gradium"
 openWeights = false
 synced = ["model", "openWeights"]
 
 [price]
-amount = 0.2664
+amount = 0.36
 unit = "hour"
 official = "2 credits per second"
-note = "M plan at $37 per 1M credits. XS works out at $50 and S at $39."
 source = "https://gradium.ai/pricing"
+note = "XS plan at $50 per 1M credits."
 
 [languages]
 count = 15
 source = "https://docs.gradium.ai/guides/languages"
 
+[other.temperature]
+name = "Temperature"
+description = "Set how much the output varies between requests."
+field = { path = "json_config.temp" }
+source = "https://docs.gradium.ai/guides/transcription-settings"
+
+[other.latencyMode]
+name = "Speed or accuracy delay"
+description = "Wait longer for better accuracy, or less for quicker text."
+field = { path = "json_config.delay_in_frames" }
+source = "https://docs.gradium.ai/guides/transcription-settings"
+
+[other.manualFinalization]
+name = "Finish on demand"
+description = "Ask for the final text now, without waiting for silence."
+field = { syntax = "{\"type\":\"flush\"}" }
+source = "https://docs.gradium.ai/guides/transcription-settings"
+
 [undocumented]
+codeSwitching = "https://docs.gradium.ai/guides/transcription-settings"
 prompt = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
 diarize = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
 numSpeakers = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
@@ -31,6 +50,24 @@ entityRedaction = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
 entityRedactionMode = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
 useMultiChannel = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
 confidence = "https://docs.gradium.ai/api-reference/endpoint/stt-post"
+keytermPronunciations = "https://docs.gradium.ai/guides/transcription-settings"
+savedVocabulary = "https://docs.gradium.ai/guides/transcription-settings"
+contextFacts = "https://docs.gradium.ai/guides/transcription-settings"
+history = "https://docs.gradium.ai/guides/transcription-settings"
+spellingRules = "https://docs.gradium.ai/guides/transcription-settings"
+translationTerms = "https://docs.gradium.ai/guides/transcription-settings"
+strictLanguages = "https://docs.gradium.ai/guides/transcription-settings"
+punctuation = "https://docs.gradium.ai/guides/transcription-settings"
+formatting = "https://docs.gradium.ai/guides/transcription-settings"
+profanityFilter = "https://docs.gradium.ai/guides/transcription-settings"
+captions = "https://docs.gradium.ai/guides/transcription-settings"
+summary = "https://docs.gradium.ai/guides/transcription-settings"
+sentiment = "https://docs.gradium.ai/guides/transcription-settings"
+topics = "https://docs.gradium.ai/guides/transcription-settings"
+endpointDelay = "https://docs.gradium.ai/guides/transcription-settings"
+noiseReduction = "https://docs.gradium.ai/guides/transcription-settings"
+alternatives = "https://docs.gradium.ai/guides/transcription-settings"
+knownSpeakers = "https://docs.gradium.ai/guides/transcription-settings"
 
 [features.language]
 source = "https://docs.gradium.ai/guides/speech-to-text-overview.md"
@@ -40,8 +77,10 @@ field = { path = "json_config.language" }
 source = "https://docs.gradium.ai/guides/speech-to-text-overview.md"
 
 [features.keyterms]
-source = "https://docs.gradium.ai/guides/transcription-settings.md"
-field = { path = "json_config.keywords", as = "list" }
+field = { path = "json_config.keywords.words", as = "list" }
+limits = { terms = 500 }
+note = "Every variant of a word, such as upper case or accented, counts as one term."
+source = "https://docs.gradium.ai/guides/transcription-settings"
 
 [features.turnDetection]
 source = "https://docs.gradium.ai/guides/speech-to-text.md"
@@ -63,11 +102,13 @@ source = "https://docs.gradium.ai/guides/speech-to-text"
 note = "Applied automatically."
 source = "https://docs.gradium.ai/guides/release-notes/2026-11"
 
-[features.codeSwitching]
-supported = false
-source = "https://docs.gradium.ai/guides/transcription-settings"
-
 [features.translation]
 supported = false
 note = "A separate model, stt-translate, translates."
 source = "https://docs.gradium.ai/guides/speech-to-text-overview"
+
+[features.keytermWeights]
+field = { path = "json_config.keywords.boost" }
+limits = { max = 6 }
+note = "The accepted boost range is -6 to 6; one boost applies to the submitted keyword list."
+source = "https://docs.gradium.ai/guides/transcription-settings"

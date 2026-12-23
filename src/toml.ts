@@ -25,5 +25,5 @@ function section(path: string[], table: Table, nested: (path: string[]) => boole
 }
 
 export function modelToml(model: Table): string {
-  return `${section([], model, (path) => (path.length === 1 && path[0] !== "request") || (path[0] === "features" && path.length === 2)).join("\n\n")}\n`;
+  return `${section([], model, (path) => (path.length === 1 && path[0] !== "request") || (["features", "other"].includes(path[0]!) && path.length === 2)).join("\n\n")}\n`;
 }

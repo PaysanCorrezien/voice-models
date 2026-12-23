@@ -3,7 +3,7 @@ type = "tts"
 status = "ga"
 modes = ["batch", "realtime"]
 description = "xAI's voices. The endpoint takes no model id."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "tts"
 released = "2026-03-16"
 openWeights = false
@@ -21,12 +21,21 @@ source = "pricing"
 [limits]
 characters = 60000
 
+[other.latencyMode]
+name = "Speed or quality preset"
+description = "Trade a little quality for a faster first sound."
+field = { path = "optimize_streaming_latency" }
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+
 [undocumented]
 instructions = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech.md"
 seed = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech.md"
 voiceDesign = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech.md"
 multiSpeaker = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech.md"
 ssml = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech.md"
+pitch = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+temperature = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+continuity = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
 
 [features.voice]
 source = "tts"
@@ -66,4 +75,17 @@ source = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech.m
 
 [features.streamInput]
 field = { syntax = "text.delta" }
+source = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech.md"
+
+[features.normalization]
+field = { path = "text_normalization" }
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+
+[features.pauses]
+field = { syntax = "[pause]" }
+source = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech.md"
+
+[features.volume]
+field = { syntax = "<soft>Goodnight, sleep well.</soft>" }
+note = "Only as tags on parts of the text."
 source = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech.md"

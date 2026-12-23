@@ -173,11 +173,11 @@ models = ["gradium-stt", "gradium-stt-realtime"]
 field = "price"
 source = "https://gradium.ai/pricing"
 quote = "Speech-to-Text 2 credits per second, 1 hour of audio corresponds to 7,200 credits."
-value = { amount = 0.2664, unit = "hour", official = "2 credits per second", note = "M plan at $37 per 1M credits. XS works out at $50 and S at $39." }
+value = { amount = 0.36, unit = "hour", official = "2 credits per second", note = "XS plan at $50 per 1M credits." }
 
 [[claims]]
 models = ["gradium-tts"]
 field = "price"
 source = "https://gradium.ai/pricing"
 quote = "Text-to-Speech 1 credit per character"
-value = { amount = 37, unit = "million_characters", official = "1 credit per character", note = "M plan at $37 per 1M credits. XS works out at $50 and S at $39." }
+value = { amount = 50, unit = "million_characters", official = "1 credit per character", note = "XS plan at $50 per 1M credits." }

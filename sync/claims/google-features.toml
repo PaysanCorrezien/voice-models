@@ -1,0 +1,1787 @@
+provider = "google"
+
+[[claims]]
+models = ["chirp-3"]
+field = "noiseReduction"
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+quote = "Set denoise_audio=true to reduce non-speech background noise"
+value = { field = { path = "denoiser_config.denoise_audio" } }
+
+[[claims]]
+models = ["chirp-3"]
+field = "other.noiseGate"
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+quote = "to skip audio segments with a low signal-to-noise ratio"
+value = { name = "Skip quiet or noisy parts", description = "Leave out audio where speech is hard to tell from noise.", field = { path = "denoiser_config.snr_threshold" } }
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "noiseReduction"
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+quote = "Set denoise_audio=true to reduce non-speech background noise"
+value = { field = { path = "denoiser_config.denoise_audio" } }
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "other.noiseGate"
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+quote = "to skip audio segments with a low signal-to-noise ratio"
+value = { name = "Skip quiet or noisy parts", description = "Leave out audio where speech is hard to tell from noise.", field = { path = "denoiser_config.snr_threshold" } }
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "endpointDelay"
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+quote = "Adjust endpointing sensitivity"
+value = { supported = true, note = "Choose a sensitivity level instead of a time." }
+
+[[claims]]
+models = ["gemini-live-1", "gemini-4-live"]
+field = "keyterms"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+quote = "speech biasing (`custom_vocabulary`) on `gemini-live-1` and `gemini-4-live`"
+value = { field = { syntax = "input_audio_transcription.custom_vocabulary" }, note = "Up to 1,000 terms; about 100 works best." }
+
+[[claims]]
+models = ["studio-voices"]
+field = "pitch"
+source = "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types"
+quote = "except for the following tags: <mark> , <emphasis> , <prosody pitch>"
+value = { supported = false }
+
+[[claims]]
+models = ["gemini-3.1-flash-tts", "gemini-3.8-flash-lite-tts", "gemini-3.8-flash-tts"]
+field = "temperature"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "The API ignores the temperature"
+value = { supported = false }
+
+[[claims]]
+models = ["chirp-3-hd"]
+field = "volume"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+quote = "\\\"volumeGainDb\\\" : number ,"
+value = { field = { path = "audioConfig.volumeGainDb" } }
+
+[[claims]]
+models = ["chirp-3-hd"]
+field = "pitch"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3-hd"]
+field = "pauses"
+source = "https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd"
+quote = "Adding Realistic Pauses"
+value = { field = { syntax = "<break time=\"1s\"/>" } }
+
+[[claims]]
+models = ["chirp-3-hd"]
+field = "normalization"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3-hd"]
+field = "temperature"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3-hd"]
+field = "continuity"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "keytermWeights"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "keytermPronunciations"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "savedVocabulary"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "contextFacts"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "history"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "spellingRules"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "translationTerms"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "strictLanguages"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "punctuation"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "formatting"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "profanityFilter"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "captions"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "summary"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "sentiment"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "topics"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "alternatives"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "knownSpeakers"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3"]
+field = "keytermWeights"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3"]
+field = "keytermPronunciations"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3"]
+field = "savedVocabulary"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3"]
+field = "contextFacts"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3"]
+field = "history"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3"]
+field = "spellingRules"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3"]
+field = "translationTerms"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3"]
+field = "strictLanguages"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3"]
+field = "formatting"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3"]
+field = "profanityFilter"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3"]
+field = "captions"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3"]
+field = "summary"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3"]
+field = "sentiment"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3"]
+field = "topics"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3"]
+field = "endpointDelay"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3"]
+field = "alternatives"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["chirp-3"]
+field = "knownSpeakers"
+source = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-flash-lite-tts"]
+field = "volume"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-flash-lite-tts"]
+field = "pitch"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-flash-lite-tts"]
+field = "pauses"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "Mode 4: Pacing and pauses"
+value = { field = { syntax = "[short pause]" } }
+
+[[claims]]
+models = ["gemini-2.5-flash-lite-tts"]
+field = "normalization"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "text normalization by default"
+value = { field = { syntax = "advancedVoiceOptions.enableTextNormalization: true" } }
+
+[[claims]]
+models = ["gemini-2.5-flash-lite-tts"]
+field = "temperature"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "ignores the temperature"
+value = { supported = false }
+
+[[claims]]
+models = ["gemini-2.5-flash-lite-tts"]
+field = "continuity"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-flash-native-audio"]
+field = "keyterms"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-flash-native-audio"]
+field = "noiseReduction"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-flash-native-audio"]
+field = "speed"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-flash-native-audio"]
+field = "temperature"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-flash-native-audio"]
+field = "textOutput"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-flash-tts"]
+field = "volume"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-flash-tts"]
+field = "pitch"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-flash-tts"]
+field = "pauses"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "Mode 4: Pacing and pauses"
+value = { field = { syntax = "[short pause]" } }
+
+[[claims]]
+models = ["gemini-2.5-flash-tts"]
+field = "normalization"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "text normalization by default"
+value = { field = { syntax = "advancedVoiceOptions.enableTextNormalization: true" } }
+
+[[claims]]
+models = ["gemini-2.5-flash-tts"]
+field = "temperature"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "ignores the temperature"
+value = { supported = false }
+
+[[claims]]
+models = ["gemini-2.5-flash-tts"]
+field = "continuity"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-pro-tts"]
+field = "volume"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-pro-tts"]
+field = "pitch"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-2.5-pro-tts"]
+field = "pauses"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "Mode 4: Pacing and pauses"
+value = { field = { syntax = "[short pause]" } }
+
+[[claims]]
+models = ["gemini-2.5-pro-tts"]
+field = "normalization"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "text normalization by default"
+value = { field = { syntax = "advancedVoiceOptions.enableTextNormalization: true" } }
+
+[[claims]]
+models = ["gemini-2.5-pro-tts"]
+field = "temperature"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "ignores the temperature"
+value = { supported = false }
+
+[[claims]]
+models = ["gemini-2.5-pro-tts"]
+field = "continuity"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.1-flash-live-preview"]
+field = "keyterms"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.1-flash-live-preview"]
+field = "noiseReduction"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.1-flash-live-preview"]
+field = "speed"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.1-flash-live-preview"]
+field = "temperature"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.1-flash-live-preview"]
+field = "textOutput"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.1-flash-tts"]
+field = "volume"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.1-flash-tts"]
+field = "pitch"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.1-flash-tts"]
+field = "pauses"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "Mode 4: Pacing and pauses"
+value = { field = { syntax = "[short pause]" } }
+
+[[claims]]
+models = ["gemini-3.1-flash-tts"]
+field = "normalization"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.1-flash-tts"]
+field = "continuity"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "keytermWeights"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "keytermPronunciations"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "savedVocabulary"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "contextFacts"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "history"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "spellingRules"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "translationTerms"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "strictLanguages"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "punctuation"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "formatting"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "profanityFilter"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "captions"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "summary"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "sentiment"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "topics"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "endpointDelay"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "noiseReduction"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "alternatives"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "knownSpeakers"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "keytermWeights"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "keytermPronunciations"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "savedVocabulary"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "contextFacts"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "history"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "spellingRules"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "translationTerms"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "strictLanguages"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "punctuation"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "formatting"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "profanityFilter"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "captions"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "summary"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "sentiment"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "topics"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "endpointDelay"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "noiseReduction"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "alternatives"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "knownSpeakers"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-flash-lite-tts"]
+field = "volume"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-flash-lite-tts"]
+field = "pitch"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-flash-lite-tts"]
+field = "pauses"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "Mode 4: Pacing and pauses"
+value = { field = { syntax = "[short pause]" } }
+
+[[claims]]
+models = ["gemini-3.8-flash-lite-tts"]
+field = "normalization"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-flash-lite-tts"]
+field = "continuity"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-flash-tts"]
+field = "volume"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-flash-tts"]
+field = "pitch"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-flash-tts"]
+field = "pauses"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "Mode 4: Pacing and pauses"
+value = { field = { syntax = "[short pause]" } }
+
+[[claims]]
+models = ["gemini-3.8-flash-tts"]
+field = "normalization"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-flash-tts"]
+field = "continuity"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-live-extended-thinking"]
+field = "keyterms"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-live-extended-thinking"]
+field = "noiseReduction"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-live-extended-thinking"]
+field = "speed"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-live-extended-thinking"]
+field = "temperature"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-live-extended-thinking"]
+field = "textOutput"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-live"]
+field = "keyterms"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-live"]
+field = "noiseReduction"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-live"]
+field = "speed"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-live"]
+field = "temperature"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-3.8-live"]
+field = "textOutput"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-4-live-translate"]
+field = "keyterms"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-4-live-translate"]
+field = "noiseReduction"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-4-live-translate"]
+field = "speed"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-4-live-translate"]
+field = "temperature"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-4-live-translate"]
+field = "textOutput"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-4-live"]
+field = "noiseReduction"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-4-live"]
+field = "speed"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-4-live"]
+field = "temperature"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-4-live"]
+field = "textOutput"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-live-1"]
+field = "noiseReduction"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-live-1"]
+field = "speed"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-live-1"]
+field = "temperature"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-live-1"]
+field = "textOutput"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-live-duplex-1"]
+field = "keyterms"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-live-duplex-1"]
+field = "noiseReduction"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-live-duplex-1"]
+field = "speed"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-live-duplex-1"]
+field = "temperature"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-live-duplex-1"]
+field = "textOutput"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-1"]
+field = "keytermWeights"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-1"]
+field = "keytermPronunciations"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-1"]
+field = "savedVocabulary"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-1"]
+field = "contextFacts"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-1"]
+field = "history"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-1"]
+field = "spellingRules"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-1"]
+field = "translationTerms"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-1"]
+field = "strictLanguages"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-1"]
+field = "punctuation"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+quote = " Applies capitalization, punctuation, and inverse text normalization "
+value = { always = true, note = "Smart transcription mode." }
+
+[[claims]]
+models = ["gemini-transcribe-1"]
+field = "formatting"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+quote = " Applies capitalization, punctuation, and inverse text normalization "
+value = { always = true, note = "Smart transcription mode." }
+
+[[claims]]
+models = ["gemini-transcribe-1"]
+field = "profanityFilter"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-1"]
+field = "captions"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-1"]
+field = "summary"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-1"]
+field = "sentiment"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-1"]
+field = "topics"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-1"]
+field = "endpointDelay"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-1"]
+field = "noiseReduction"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-1"]
+field = "alternatives"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-1"]
+field = "knownSpeakers"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "keytermWeights"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "keytermPronunciations"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "savedVocabulary"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "contextFacts"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "history"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "spellingRules"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "translationTerms"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "strictLanguages"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "punctuation"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+quote = " Applies natural capitalization and punctuation polish "
+value = { always = true, note = "Smart transcription mode." }
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "formatting"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+quote = " Automatically formats lists, bullet points, numbers, dates, and paragraph breaks "
+value = { always = true, note = "Smart transcription mode." }
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "profanityFilter"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "captions"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "summary"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "sentiment"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "topics"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "endpointDelay"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "alternatives"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "knownSpeakers"
+source = "https://ai.google.dev/api/live.md.txt"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "keytermWeights"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "savedVocabulary"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "contextFacts"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "history"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "spellingRules"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "translationTerms"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "strictLanguages"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "punctuation"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "formatting"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "profanityFilter"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "captions"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "summary"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "sentiment"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "topics"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "endpointDelay"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "noiseReduction"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "alternatives"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "knownSpeakers"
+source = "https://huggingface.co/google/gemma-4-E2B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "keytermWeights"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "savedVocabulary"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "contextFacts"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "history"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "spellingRules"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "translationTerms"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "strictLanguages"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "punctuation"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "formatting"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "profanityFilter"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "captions"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "summary"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "sentiment"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "topics"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "endpointDelay"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "noiseReduction"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "alternatives"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gemma-4-e4b-it"]
+field = "knownSpeakers"
+source = "https://huggingface.co/google/gemma-4-E4B-it/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "keytermWeights"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "savedVocabulary"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "contextFacts"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "history"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "spellingRules"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "translationTerms"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "strictLanguages"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "punctuation"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "formatting"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "profanityFilter"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "captions"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "summary"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "sentiment"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "topics"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "endpointDelay"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "noiseReduction"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "alternatives"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["medasr"]
+field = "knownSpeakers"
+source = "https://huggingface.co/google/medasr"
+documented = false
+
+[[claims]]
+models = ["neural2-voices"]
+field = "volume"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+quote = "\\\"volumeGainDb\\\" : number ,"
+value = { field = { path = "audioConfig.volumeGainDb" } }
+
+[[claims]]
+models = ["neural2-voices"]
+field = "pitch"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+quote = "\\\"pitch\\\" : number ,"
+value = { field = { path = "audioConfig.pitch" } }
+
+[[claims]]
+models = ["neural2-voices"]
+field = "pauses"
+source = "https://docs.cloud.google.com/text-to-speech/docs/ssml"
+quote = "pause between steps"
+value = { field = { syntax = "<break time=\"1s\"/>" } }
+
+[[claims]]
+models = ["neural2-voices"]
+field = "normalization"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+documented = false
+
+[[claims]]
+models = ["neural2-voices"]
+field = "temperature"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+documented = false
+
+[[claims]]
+models = ["neural2-voices"]
+field = "continuity"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+documented = false
+
+[[claims]]
+models = ["standard-voices"]
+field = "volume"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+quote = "\\\"volumeGainDb\\\" : number ,"
+value = { field = { path = "audioConfig.volumeGainDb" } }
+
+[[claims]]
+models = ["standard-voices"]
+field = "pitch"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+quote = "\\\"pitch\\\" : number ,"
+value = { field = { path = "audioConfig.pitch" } }
+
+[[claims]]
+models = ["standard-voices"]
+field = "pauses"
+source = "https://docs.cloud.google.com/text-to-speech/docs/ssml"
+quote = "pause between steps"
+value = { field = { syntax = "<break time=\"1s\"/>" } }
+
+[[claims]]
+models = ["standard-voices"]
+field = "normalization"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+documented = false
+
+[[claims]]
+models = ["standard-voices"]
+field = "temperature"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+documented = false
+
+[[claims]]
+models = ["standard-voices"]
+field = "continuity"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+documented = false
+
+[[claims]]
+models = ["studio-voices"]
+field = "volume"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+quote = "\\\"volumeGainDb\\\" : number ,"
+value = { field = { path = "audioConfig.volumeGainDb" } }
+
+[[claims]]
+models = ["studio-voices"]
+field = "pauses"
+source = "https://docs.cloud.google.com/text-to-speech/docs/ssml"
+quote = "pause between steps"
+value = { field = { syntax = "<break time=\"1s\"/>" } }
+
+[[claims]]
+models = ["studio-voices"]
+field = "normalization"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+documented = false
+
+[[claims]]
+models = ["studio-voices"]
+field = "temperature"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+documented = false
+
+[[claims]]
+models = ["studio-voices"]
+field = "continuity"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+documented = false
+
+[[claims]]
+models = ["wavenet-voices"]
+field = "volume"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+quote = "\\\"volumeGainDb\\\" : number ,"
+value = { field = { path = "audioConfig.volumeGainDb" } }
+
+[[claims]]
+models = ["wavenet-voices"]
+field = "pitch"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+quote = "\\\"pitch\\\" : number ,"
+value = { field = { path = "audioConfig.pitch" } }
+
+[[claims]]
+models = ["wavenet-voices"]
+field = "pauses"
+source = "https://docs.cloud.google.com/text-to-speech/docs/ssml"
+quote = "pause between steps"
+value = { field = { syntax = "<break time=\"1s\"/>" } }
+
+[[claims]]
+models = ["wavenet-voices"]
+field = "normalization"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+documented = false
+
+[[claims]]
+models = ["wavenet-voices"]
+field = "temperature"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+documented = false
+
+[[claims]]
+models = ["wavenet-voices"]
+field = "continuity"
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+documented = false
+
+[[claims]]
+models = ["gemini-4-live"]
+field = "other.proactiveVideo"
+source = "https://aistudio.google.com/docs/models/gemini-4-live.md"
+quote = "Proactive Video"
+value = { name = "Proactive video", description = "Process video proactively during a live session.", field = { path = "proactive_video" } }
+
+[[claims]]
+models = ["gemini-live-1"]
+field = "other.thinkingLevel"
+source = "https://aistudio.google.com/docs/models/gemini-live-1.md"
+quote = "Configurable reasoning (`thinking_level` set to `low`, `medium`, or `high`): Runs background reasoning for complex multi-step tasks and tool calling while speaking smooth progress narration."
+value = { name = "Thinking level", description = "Set the amount of background reasoning during a live session.", field = { path = "thinking_level" } }
+
+[[claims]]
+models = ["gemini-live-duplex-1"]
+field = "other.watermark"
+source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
+quote = "Generated audio outputs are watermarked with [SynthID](https://deepmind.google/models/synthid/)."
+value = { name = "Audio watermark", description = "Mark generated audio with SynthID.", always = true }
+
+[[claims]]
+models = ["gemini-live-duplex-1"]
+field = "other.contextCompression"
+source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
+quote = "Session context is managed automatically through server-side compaction (older audio and video frames are summarized during long sessions)."
+value = { name = "Context compaction", description = "Summarize older audio and video frames during long sessions.", always = true }
+
+[[claims]]
+models = ["gemini-live-duplex-1"]
+field = "other.videoInput"
+source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
+quote = "Streaming 16 kHz PCM audio (or WebRTC Opus RTP) and 1 FPS JPEG video (or WebRTC video track); optional create-time silent history seeding via `input` with `input_mode: \"silent\"`."
+value = { name = "Video input", description = "Send video frames as JPEG or a WebRTC video track.", field = { path = "video" } }
+
+[[claims]]
+models = ["gemini-2.5-flash-native-audio"]
+field = "other.search"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash-native-audio-preview-12-2025.md.txt"
+quote = "Google Search"
+value = { name = "Google Search", description = "Ground answers in current Google Search results." }
+
+[[claims]]
+models = ["gemini-3.1-flash-live-preview"]
+field = "other.search"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-live-preview.md.txt"
+quote = "Google Search"
+value = { name = "Google Search", description = "Ground answers in current Google Search results." }
+
+[[claims]]
+models = ["gemini-3.8-live"]
+field = "other.search"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-live.md.txt"
+quote = "Google Search"
+value = { name = "Google Search", description = "Ground answers in current Google Search results." }
+
+[[claims]]
+models = ["gemini-3.8-live-extended-thinking"]
+field = "other.search"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-live-extended-thinking.md.txt"
+quote = "Google Search"
+value = { name = "Google Search", description = "Ground answers in current Google Search results." }
+
+[[claims]]
+models = ["gemini-4-live"]
+field = "other.search"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-4-live.md.txt"
+quote = "Google Search"
+value = { name = "Google Search", description = "Ground answers in current Google Search results." }
+
+[[claims]]
+models = ["gemini-live-1"]
+field = "other.search"
+source = "https://aistudio.google.com/docs/models/gemini-live-1.md"
+quote = "Google Search"
+value = { name = "Google Search", description = "Ground answers in current Google Search results." }
+
+[[claims]]
+models = ["gemini-live-duplex-1"]
+field = "other.search"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-live-duplex-1.md.txt"
+quote = "Google Search"
+value = { name = "Google Search", description = "Ground answers in current Google Search results." }
+
+[[claims]]
+models = ["gemini-2.5-flash-tts", "gemini-2.5-flash-lite-tts", "gemini-2.5-pro-tts"]
+field = "other.contentModeration"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "While some safety checks cannot be disabled, you can adjust the thresholds for certain harm categories"
+value = { name = "Safety thresholds", description = "Adjust supported safety thresholds for harmful content categories.", field = { syntax = "advancedVoiceOptions.safetySettings.settings[]" } }
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "noiseReduction"
+source = "https://aistudio.google.com/docs/models/gemini-transcribe-live-1.md"
+quote = "Background noise filtering"
+value = { always = true }
+
+[[claims]]
+models = ["chirp-3"]
+field = "punctuation"
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+quote = "Automatic punctuation"
+value = { field = { path = "features.enableAutomaticPunctuation" } }

@@ -1,0 +1,45 @@
+provider = "swivid"
+
+[[claims]]
+models = ["f5-tts"]
+field = "pauses"
+source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/src/f5_tts/infer/README.md"
+quote = "to explicitly introduce some pauses"
+value = { supported = true, note = "Add spaces or punctuation in the text." }
+
+[[claims]]
+models = ["f5-tts"]
+field = "other.loudness"
+source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/src/f5_tts/infer/infer_cli.py"
+quote = "Target output speech loudness normalization value"
+value = { name = "Even loudness", description = "Bring the speech to a steady loudness.", field = { syntax = "--target_rms" } }
+
+[[claims]]
+models = ["f5-tts"]
+field = "volume"
+source = "https://huggingface.co/SWivid/F5-TTS"
+documented = false
+
+[[claims]]
+models = ["f5-tts"]
+field = "pitch"
+source = "https://huggingface.co/SWivid/F5-TTS"
+documented = false
+
+[[claims]]
+models = ["f5-tts"]
+field = "normalization"
+source = "https://huggingface.co/SWivid/F5-TTS"
+documented = false
+
+[[claims]]
+models = ["f5-tts"]
+field = "temperature"
+source = "https://huggingface.co/SWivid/F5-TTS"
+documented = false
+
+[[claims]]
+models = ["f5-tts"]
+field = "continuity"
+source = "https://huggingface.co/SWivid/F5-TTS"
+documented = false

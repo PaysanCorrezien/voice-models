@@ -1,0 +1,343 @@
+provider = "moonshine"
+
+[[claims]]
+models = ["moonshine-streaming-medium"]
+field = "keytermWeights"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-medium/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-medium/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium"]
+field = "savedVocabulary"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-medium/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium"]
+field = "contextFacts"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-medium/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium"]
+field = "history"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-medium/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium"]
+field = "spellingRules"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-medium/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium"]
+field = "translationTerms"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-medium/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium"]
+field = "strictLanguages"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-medium/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium"]
+field = "punctuation"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-medium/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium"]
+field = "formatting"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-medium/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium"]
+field = "profanityFilter"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-medium/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium"]
+field = "captions"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-medium/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium"]
+field = "summary"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-medium/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium"]
+field = "sentiment"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-medium/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium"]
+field = "topics"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-medium/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium"]
+field = "endpointDelay"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-medium/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium"]
+field = "noiseReduction"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-medium/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium"]
+field = "alternatives"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-medium/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-medium"]
+field = "knownSpeakers"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-medium/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-small"]
+field = "keytermWeights"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-small"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-small"]
+field = "savedVocabulary"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-small"]
+field = "contextFacts"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-small"]
+field = "history"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-small"]
+field = "spellingRules"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-small"]
+field = "translationTerms"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-small"]
+field = "strictLanguages"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-small"]
+field = "punctuation"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-small"]
+field = "formatting"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-small"]
+field = "profanityFilter"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-small"]
+field = "captions"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-small"]
+field = "summary"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-small"]
+field = "sentiment"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-small"]
+field = "topics"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-small"]
+field = "endpointDelay"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-small"]
+field = "noiseReduction"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-small"]
+field = "alternatives"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-small"]
+field = "knownSpeakers"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-small/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-tiny"]
+field = "keytermWeights"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-tiny"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-tiny"]
+field = "savedVocabulary"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-tiny"]
+field = "contextFacts"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-tiny"]
+field = "history"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-tiny"]
+field = "spellingRules"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-tiny"]
+field = "translationTerms"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-tiny"]
+field = "strictLanguages"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-tiny"]
+field = "punctuation"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-tiny"]
+field = "formatting"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-tiny"]
+field = "profanityFilter"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-tiny"]
+field = "captions"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-tiny"]
+field = "summary"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-tiny"]
+field = "sentiment"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-tiny"]
+field = "topics"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-tiny"]
+field = "endpointDelay"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-tiny"]
+field = "noiseReduction"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-tiny"]
+field = "alternatives"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["moonshine-streaming-tiny"]
+field = "knownSpeakers"
+source = "https://huggingface.co/moonshine-ai/moonshine-streaming-tiny/raw/main/README.md"
+documented = false

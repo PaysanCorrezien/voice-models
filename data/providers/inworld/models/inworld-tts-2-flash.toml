@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Inworld text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2026-08-25"
 openWeights = false
@@ -73,3 +73,43 @@ source = "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-s
 [features.ssml]
 field = { syntax = "<break time=\"Xs\" />" }
 source = "https://docs.inworld.ai/tts/capabilities/pause-controls"
+
+[features.normalization]
+field = { path = "applyTextNormalization" }
+source = "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech"
+
+[features.continuity]
+field = { path = "synthesisContext.previousRequests" }
+source = "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech"
+
+[features.pauses]
+field = { syntax = "<break time=\"1s\" />" }
+source = "https://docs.inworld.ai/tts/capabilities/pause-controls"
+
+[features.temperature]
+field = { path = "temperature" }
+source = "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech"
+
+[features.multiSpeaker]
+supported = false
+source = "https://docs.inworld.ai/tts/capabilities/script-synthesis"
+
+[features.volume]
+supported = false
+source = "https://docs.inworld.ai/tts/capabilities/steering"
+
+[features.pitch]
+supported = false
+source = "https://docs.inworld.ai/tts/capabilities/steering"
+
+[other.noiseCleanup]
+name = "Clean-up"
+description = "Remove noise from the generated voice."
+field = { path = "enhanceGeneration" }
+source = "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech"
+
+[other.soundEffects]
+name = "Sound effect"
+description = "Make the voice sound like a phone call, a busy street and more."
+field = { path = "audioConfig.effect" }
+source = "https://docs.inworld.ai/tts/capabilities/audio-effects"

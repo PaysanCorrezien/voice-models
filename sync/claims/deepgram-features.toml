@@ -1,0 +1,539 @@
+provider = "deepgram"
+
+[[claims]]
+models = ["nova-3", "nova-3-multilingual"]
+field = "punctuation"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+quote = "Add punctuation and capitalization to the transcript"
+value = { field = { path = "punctuate" } }
+
+[[claims]]
+models = ["nova-3", "nova-3-multilingual"]
+field = "formatting"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+quote = "additional formatting will be applied to transcripts to improve readability"
+value = { field = { path = "smart_format" } }
+
+[[claims]]
+models = ["nova-3", "nova-3-multilingual"]
+field = "spellingRules"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+quote = "Search for terms or phrases in submitted audio and replaces them"
+value = { field = { syntax = "replace=<from>:<to>" } }
+
+[[claims]]
+models = ["nova-3", "nova-3-multilingual"]
+field = "other.search"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+quote = "Search for terms or phrases in submitted audio"
+value = { name = "Word search", description = "Find terms or phrases in the audio.", field = { path = "search" } }
+
+[[claims]]
+models = ["nova-3", "nova-3-multilingual"]
+field = "other.dictation"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+quote = "Dictation mode for controlling formatting with dictated speech"
+value = { name = "Dictation", description = "Turn spoken commands such as \"comma\" into punctuation.", field = { path = "dictation" } }
+
+[[claims]]
+models = ["nova-3-streaming", "nova-3-multilingual-streaming"]
+field = "punctuation"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+quote = "Add punctuation and capitalization to the transcript"
+value = { field = { path = "punctuate" } }
+
+[[claims]]
+models = ["nova-3-streaming", "nova-3-multilingual-streaming"]
+field = "formatting"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+quote = "additional formatting will be applied to transcripts to improve readability"
+value = { field = { path = "smart_format" } }
+
+[[claims]]
+models = ["nova-3-streaming", "nova-3-multilingual-streaming"]
+field = "spellingRules"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+quote = "Search for terms or phrases in submitted audio and replaces them"
+value = { field = { syntax = "replace=<from>:<to>" } }
+
+[[claims]]
+models = ["nova-3-streaming", "nova-3-multilingual-streaming"]
+field = "other.search"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+quote = "Search for terms or phrases in submitted audio"
+value = { name = "Word search", description = "Find terms or phrases in the audio.", field = { path = "search" } }
+
+[[claims]]
+models = ["nova-3-streaming", "nova-3-multilingual-streaming"]
+field = "other.dictation"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+quote = "dictation enum Optional Defaults to false"
+value = { name = "Dictation", description = "Turn spoken commands such as \"comma\" into punctuation.", field = { path = "dictation" } }
+
+[[claims]]
+models = ["nova-3", "nova-3-multilingual"]
+field = "profanityFilter"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+quote = "Profanity Filter looks for recognized profanity and converts it to the nearest recognized non-profane word or removes it from the transcript completely"
+value = { field = { path = "profanity_filter" } }
+
+[[claims]]
+models = ["nova-3-streaming", "nova-3-multilingual-streaming"]
+field = "profanityFilter"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+quote = "Profanity Filter looks for recognized profanity and converts it to the nearest recognized non-profane word or removes it from the transcript completely"
+value = { field = { path = "profanity_filter" } }
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "profanityFilter"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+quote = "Profanity Filter looks for recognized profanity and converts it to the nearest recognized non-profane word or removes it from the transcript completely"
+value = { field = { path = "profanity_filter" } }
+
+[[claims]]
+models = ["nova-3", "nova-3-multilingual"]
+field = "summary"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+quote = "For Listen API, supports string version option."
+value = { field = { path = "summarize" } }
+
+[[claims]]
+models = ["nova-3-streaming", "nova-3-multilingual-streaming"]
+field = "summary"
+source = "https://developers.deepgram.com/developer-tools/cli/speech-to-text"
+quote = "`--sentiment`, `--topics`, and `--summarize` apply to pre-recorded audio only"
+value = { supported = false }
+
+[[claims]]
+models = ["nova-3", "nova-3-multilingual"]
+field = "sentiment"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+quote = "Recognizes the sentiment throughout a transcript or text"
+value = { field = { path = "sentiment" } }
+
+[[claims]]
+models = ["nova-3-streaming", "nova-3-multilingual-streaming"]
+field = "sentiment"
+source = "https://developers.deepgram.com/developer-tools/cli/speech-to-text"
+quote = "`--sentiment`, `--topics`, and `--summarize` apply to pre-recorded audio only"
+value = { supported = false }
+
+[[claims]]
+models = ["nova-3", "nova-3-multilingual"]
+field = "topics"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+quote = "Detect topics throughout a transcript or text"
+value = { field = { path = "topics" } }
+
+[[claims]]
+models = ["nova-3-streaming", "nova-3-multilingual-streaming"]
+field = "topics"
+source = "https://developers.deepgram.com/developer-tools/cli/speech-to-text"
+quote = "`--sentiment`, `--topics`, and `--summarize` apply to pre-recorded audio only"
+value = { supported = false }
+
+[[claims]]
+models = ["nova-3", "nova-3-multilingual"]
+field = "other.intents"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+quote = "Recognizes speaker intent throughout a transcript or text"
+value = { name = "Intents", description = "Find what the speaker wants.", field = { path = "intents" } }
+
+[[claims]]
+models = ["nova-3", "nova-3-multilingual"]
+field = "other.customTopics"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+quote = "Custom topics you want the model to detect within your input audio or text if present"
+value = { name = "Own topics", description = "Look for topics you name yourself, up to 100.", field = { path = "custom_topic" } }
+
+[[claims]]
+models = ["nova-3", "nova-3-multilingual"]
+field = "other.paragraphs"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+quote = "Splits audio into paragraphs to improve transcript readability"
+value = { name = "Paragraphs", description = "Split the transcript into paragraphs.", field = { path = "paragraphs" } }
+
+[[claims]]
+models = ["nova-3", "nova-3-multilingual"]
+field = "other.utterances"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+quote = "Segments speech into meaningful semantic units"
+value = { name = "Utterances", description = "Split the transcript into meaningful spoken units.", field = { path = "utterances" } }
+
+[[claims]]
+models = ["nova-3", "nova-3-multilingual"]
+field = "other.measurements"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+quote = "Spoken measurements will be converted to their corresponding abbreviations"
+value = { name = "Measurement abbreviations", description = "Write spoken measurements as abbreviations.", field = { path = "measurements" } }
+
+[[claims]]
+models = ["nova-3-streaming", "nova-3-multilingual-streaming"]
+field = "endpointDelay"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+quote = "Indicates how long Deepgram will wait to detect whether a speaker has finished speaking"
+value = { field = { path = "endpointing" }, example = 300 }
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "endpointDelay"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+quote = "A turn will be finished when this much time has passed after speech, regardless of EOT confidence."
+value = { field = { path = "eot_timeout_ms" }, example = 5000, note = "From 500 to 60,000 ms. A turn normally ends sooner, on confidence." }
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "other.endpointSensitivity"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+quote = "End-of-turn confidence required to finish a turn."
+value = { name = "End-of-turn confidence", description = "Set how sure the model must be before it ends a turn.", field = { path = "eot_threshold" } }
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "other.eagerTurnEnd"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+quote = "End-of-turn confidence required to fire an eager end-of-turn event."
+value = { name = "Early turn ending", description = "Get an early signal that a turn is probably over.", field = { path = "eager_eot_threshold" } }
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "other.manualFinalization"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+quote = "Force the current turn to end immediately."
+value = { name = "Manual turn ending", description = "End the current turn at a moment you choose.", field = { syntax = "{\"type\": \"ForceEndTurn\"}" } }
+
+[[claims]]
+models = ["flux-tts"]
+field = "normalization"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-flux"
+quote = "the server applies text normalization (numbers, dates, abbreviations) before synthesis"
+value = { always = true, note = "In ten languages; write numbers out in words in the others." }
+
+[[claims]]
+models = ["flux-tts"]
+field = "other.expressivity"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-flux"
+quote = "Expressive range of the generated speech, on a calm-to-animated axis."
+value = { name = "Expressivity", description = "Set the delivery from calm (-2) to animated (2).", field = { path = "expressivity" } }
+
+[[claims]]
+models = ["flux-tts"]
+field = "other.volumeNormalization"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-flux"
+quote = "Normalizes the loudness of the generated speech to a consistent level across voices and turns."
+value = { name = "Even loudness", description = "Keep the same loudness across voices and turns.", field = { path = "normalize_volume" } }
+
+[[claims]]
+models = ["flux-tts"]
+field = "pauses"
+source = "https://developers.deepgram.com/docs/tts-voice-controls"
+quote = "\\{pause:1s\\}"
+value = { field = { syntax = "\\{pause:1s\\}" }, note = "From 0.5 to 3 seconds, in English, and not on the streaming connection." }
+
+[[claims]]
+models = ["aura-2"]
+field = "pauses"
+source = "https://developers.deepgram.com/docs/tts-voice-controls"
+quote = "does not support pause control"
+value = { supported = false }
+
+[[claims]]
+models = ["aura-1", "aura-2"]
+field = "volume"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+documented = false
+
+[[claims]]
+models = ["aura-1", "aura-2"]
+field = "pitch"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+documented = false
+
+[[claims]]
+models = ["aura-1"]
+field = "pauses"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+documented = false
+
+[[claims]]
+models = ["aura-1", "aura-2"]
+field = "normalization"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+documented = false
+
+[[claims]]
+models = ["aura-1", "aura-2"]
+field = "temperature"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+documented = false
+
+[[claims]]
+models = ["aura-1", "aura-2"]
+field = "continuity"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "keytermWeights"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "keytermPronunciations"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "savedVocabulary"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "contextFacts"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "history"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "spellingRules"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "translationTerms"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "strictLanguages"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "punctuation"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "formatting"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "captions"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "summary"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "sentiment"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "topics"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "noiseReduction"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "alternatives"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi"]
+field = "knownSpeakers"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+documented = false
+
+[[claims]]
+models = ["flux-tts"]
+field = "volume"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-flux"
+documented = false
+
+[[claims]]
+models = ["flux-tts"]
+field = "pitch"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-flux"
+documented = false
+
+[[claims]]
+models = ["flux-tts"]
+field = "temperature"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-flux"
+documented = false
+
+[[claims]]
+models = ["flux-tts"]
+field = "continuity"
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-flux"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual-streaming", "nova-3-streaming"]
+field = "keytermWeights"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual-streaming", "nova-3-streaming"]
+field = "keytermPronunciations"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual-streaming", "nova-3-streaming"]
+field = "savedVocabulary"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual-streaming", "nova-3-streaming"]
+field = "contextFacts"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual-streaming", "nova-3-streaming"]
+field = "history"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual-streaming", "nova-3-streaming"]
+field = "translationTerms"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual-streaming", "nova-3-streaming"]
+field = "strictLanguages"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual-streaming", "nova-3-streaming"]
+field = "captions"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual-streaming", "nova-3-streaming"]
+field = "noiseReduction"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual-streaming", "nova-3-streaming"]
+field = "alternatives"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual-streaming", "nova-3-streaming"]
+field = "knownSpeakers"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3"]
+field = "keytermWeights"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3"]
+field = "keytermPronunciations"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3"]
+field = "savedVocabulary"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3"]
+field = "contextFacts"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3"]
+field = "history"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3"]
+field = "translationTerms"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3"]
+field = "strictLanguages"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3"]
+field = "captions"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3"]
+field = "endpointDelay"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3"]
+field = "noiseReduction"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3"]
+field = "alternatives"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+documented = false
+
+[[claims]]
+models = ["nova-3-multilingual", "nova-3"]
+field = "knownSpeakers"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+documented = false

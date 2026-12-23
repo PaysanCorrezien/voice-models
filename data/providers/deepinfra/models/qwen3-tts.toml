@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "DeepInfra text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2026-01-22"
 openWeights = false
@@ -28,6 +28,12 @@ pronunciation = "https://deepinfra.com/Qwen/Qwen3-TTS"
 multiSpeaker = "https://deepinfra.com/Qwen/Qwen3-TTS"
 streamInput = "https://deepinfra.com/Qwen/Qwen3-TTS"
 ssml = "https://deepinfra.com/Qwen/Qwen3-TTS"
+volume = "https://deepinfra.com/Qwen/Qwen3-TTS"
+pitch = "https://deepinfra.com/Qwen/Qwen3-TTS"
+pauses = "https://deepinfra.com/Qwen/Qwen3-TTS"
+normalization = "https://deepinfra.com/Qwen/Qwen3-TTS"
+temperature = "https://deepinfra.com/Qwen/Qwen3-TTS"
+continuity = "https://deepinfra.com/Qwen/Qwen3-TTS"
 
 [features.voice]
 field = { path = "voice" }

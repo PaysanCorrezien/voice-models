@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from MOSS AI."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5"
 released = "2026-05-25"
 openWeights = true
@@ -30,6 +30,11 @@ streamInput = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/READM
 ssml = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
 price = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
 onDevice = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+volume = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+pitch = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+normalization = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+temperature = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+continuity = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
 
 [features.language]
 field = { path = "language" }
@@ -47,3 +52,7 @@ source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
 [features.pronunciation]
 field = { syntax = "Put Pinyin or IPA pronunciation forms in the text." }
 source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5/raw/main/README.md"
+
+[features.pauses]
+field = { syntax = "[pause 1.5s]" }
+source = "https://github.com/OpenMOSS/MOSS-TTS"

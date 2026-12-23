@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "preview"
 description = "Alibaba speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/alibaba"
 synced = ["model", "price"]
 
@@ -14,7 +14,32 @@ source = "https://artificialanalysis.ai/speech-to-text/models/alibaba"
 
 [undocumented]
 diarizationThreshold = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime-websocket-api.md"
+keytermWeights = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+keytermPronunciations = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+savedVocabulary = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+contextFacts = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+history = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+spellingRules = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+translationTerms = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+strictLanguages = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+profanityFilter = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+captions = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+summary = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+sentiment = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+topics = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+endpointDelay = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+noiseReduction = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+alternatives = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+knownSpeakers = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
 
 [features.codeSwitching]
+always = true
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+
+[features.formatting]
+always = true
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+
+[features.punctuation]
 always = true
 source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"

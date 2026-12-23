@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "VUI Labs text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2026-06-18"
 openWeights = false
@@ -13,3 +13,36 @@ synced = ["model", "released", "openWeights"]
 amount = 15
 unit = "million_characters"
 source = "https://www.vuilabs.ai/pricing"
+
+[undocumented]
+languageCount = "https://www.vuilabs.ai/creator/clone-voice"
+voice = "https://www.vuilabs.ai/creator/clone-voice"
+language = "https://www.vuilabs.ai/creator/clone-voice"
+speed = "https://www.vuilabs.ai/creator/clone-voice"
+instructions = "https://www.vuilabs.ai/creator/clone-voice"
+emotion = "https://www.vuilabs.ai/creator/clone-voice"
+voiceCloning = "https://www.vuilabs.ai/creator/clone-voice"
+timestamps = "https://www.vuilabs.ai/creator/clone-voice"
+stream = "https://www.vuilabs.ai/creator/clone-voice"
+outputFormat = "https://www.vuilabs.ai/creator/clone-voice"
+sampleRate = "https://www.vuilabs.ai/creator/clone-voice"
+seed = "https://www.vuilabs.ai/creator/clone-voice"
+pronunciation = "https://www.vuilabs.ai/creator/clone-voice"
+voiceDesign = "https://www.vuilabs.ai/creator/clone-voice"
+multiSpeaker = "https://www.vuilabs.ai/creator/clone-voice"
+streamInput = "https://www.vuilabs.ai/creator/clone-voice"
+ssml = "https://www.vuilabs.ai/creator/clone-voice"
+pitch = "https://www.vuilabs.ai/creator/clone-voice"
+pauses = "https://www.vuilabs.ai/creator/clone-voice"
+temperature = "https://www.vuilabs.ai/creator/clone-voice"
+continuity = "https://www.vuilabs.ai/creator/clone-voice"
+
+[features.volume]
+supported = true
+note = "In the web editor, in decibels."
+source = "https://www.vuilabs.ai/hub/how-does-text-to-speech-work"
+
+[features.normalization]
+supported = true
+note = "A switch in the web editor."
+source = "https://www.vuilabs.ai/hub/how-does-text-to-speech-work"

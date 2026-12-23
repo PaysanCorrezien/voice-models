@@ -1,0 +1,123 @@
+provider = "sarvam"
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "endpointDelay"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+quote = "Silence (ms, ≥0) a"
+value = { field = { path = "silence_duration_ms" }, note = "1000 ms is the default." }
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "other.speechSensitivity"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+quote = "\"key\":[0,\"threshold\"]"
+value = { name = "Speech sensitivity", description = "Set how clear speech must be before it counts.", field = { path = "threshold" } }
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "keytermWeights"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "keytermPronunciations"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "savedVocabulary"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "contextFacts"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "history"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "spellingRules"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "translationTerms"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "strictLanguages"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "punctuation"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "formatting"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "profanityFilter"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "captions"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "summary"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "sentiment"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "topics"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "noiseReduction"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "alternatives"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "knownSpeakers"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+documented = false

@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from Z.ai."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/zai-org/GLM-TTS"
 released = "2025-12-10"
 openWeights = true
@@ -31,6 +31,12 @@ streamInput = "https://huggingface.co/zai-org/GLM-TTS"
 ssml = "https://huggingface.co/zai-org/GLM-TTS"
 emotion = "https://huggingface.co/zai-org/GLM-TTS"
 onDevice = "https://huggingface.co/zai-org/GLM-TTS"
+volume = "https://huggingface.co/zai-org/GLM-TTS"
+pitch = "https://huggingface.co/zai-org/GLM-TTS"
+pauses = "https://huggingface.co/zai-org/GLM-TTS"
+normalization = "https://huggingface.co/zai-org/GLM-TTS"
+temperature = "https://huggingface.co/zai-org/GLM-TTS"
+continuity = "https://huggingface.co/zai-org/GLM-TTS"
 
 [features.voiceCloning]
 source = "https://huggingface.co/zai-org/GLM-TTS"

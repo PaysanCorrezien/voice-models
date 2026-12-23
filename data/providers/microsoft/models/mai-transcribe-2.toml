@@ -3,16 +3,15 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Microsoft speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/azure"
 released = "2026-09-03"
 synced = ["model", "released"]
 
 [price]
-amount = 0.1
+amount = 0.54
 unit = "hour"
-note = "Promotional price until 31 December 2026."
-source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
+source = "https://prices.azure.com/api/retail/prices?$filter=contains(meterName,'MAI')"
 
 [languages]
 count = 60
@@ -28,6 +27,25 @@ interimResults = "https://learn.microsoft.com/en-us/azure/ai-services/speech-ser
 turnDetection = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 entityRedaction = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 entityRedactionMode = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+keytermWeights = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+keytermPronunciations = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+savedVocabulary = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+contextFacts = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+history = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+spellingRules = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+translationTerms = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+strictLanguages = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+punctuation = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+formatting = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+profanityFilter = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+captions = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+summary = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+sentiment = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+topics = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+endpointDelay = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+noiseReduction = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+alternatives = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+knownSpeakers = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 
 [features.diarize]
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"

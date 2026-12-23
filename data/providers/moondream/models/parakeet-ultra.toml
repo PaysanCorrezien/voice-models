@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Open weights speech to text model from Moondream."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/moondream/parakeet-ultra"
 released = "2026-09-22"
 openWeights = true
@@ -32,6 +32,24 @@ entityRedaction = "https://docs.moondream.ai/transcription"
 entityRedactionMode = "https://docs.moondream.ai/transcription"
 numbersFormat = "https://docs.moondream.ai/transcription"
 codeSwitching = "https://docs.moondream.ai/transcription"
+confidence = "https://huggingface.co/moondream/parakeet-ultra"
+keytermWeights = "https://huggingface.co/moondream/parakeet-ultra"
+keytermPronunciations = "https://huggingface.co/moondream/parakeet-ultra"
+savedVocabulary = "https://huggingface.co/moondream/parakeet-ultra"
+contextFacts = "https://huggingface.co/moondream/parakeet-ultra"
+history = "https://huggingface.co/moondream/parakeet-ultra"
+spellingRules = "https://huggingface.co/moondream/parakeet-ultra"
+translationTerms = "https://huggingface.co/moondream/parakeet-ultra"
+strictLanguages = "https://huggingface.co/moondream/parakeet-ultra"
+profanityFilter = "https://huggingface.co/moondream/parakeet-ultra"
+captions = "https://huggingface.co/moondream/parakeet-ultra"
+summary = "https://huggingface.co/moondream/parakeet-ultra"
+sentiment = "https://huggingface.co/moondream/parakeet-ultra"
+topics = "https://huggingface.co/moondream/parakeet-ultra"
+endpointDelay = "https://huggingface.co/moondream/parakeet-ultra"
+noiseReduction = "https://huggingface.co/moondream/parakeet-ultra"
+alternatives = "https://huggingface.co/moondream/parakeet-ultra"
+knownSpeakers = "https://huggingface.co/moondream/parakeet-ultra"
 
 [features.languages]
 supported = false
@@ -70,3 +88,11 @@ source = "https://docs.moondream.ai/transcription"
 [features.translation]
 supported = false
 source = "https://docs.moondream.ai/transcription"
+
+[features.punctuation]
+always = true
+source = "https://huggingface.co/moondream/parakeet-ultra"
+
+[features.formatting]
+always = true
+source = "https://huggingface.co/moondream/parakeet-ultra"

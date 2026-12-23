@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Phonic speech to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
@@ -25,6 +25,8 @@ fullDuplex = "https://docs.phonic.ai/api-reference/agents/upsert.md"
 voiceCloning = "https://docs.phonic.ai/api-reference/agents/upsert.md"
 translation = "https://docs.phonic.ai/api-reference/agents/upsert.md"
 imageInput = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+noiseReduction = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+temperature = "https://docs.phonic.ai/api-reference/agents/upsert.md"
 
 [features.voice]
 source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
@@ -68,4 +70,114 @@ source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
 [features.reasoning]
 field = { path = "intelligence_level" }
 values = ["standard", "high"]
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[features.keyterms]
+field = { path = "boosted_keywords" }
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[features.speed]
+field = { path = "audio_speed" }
+note = "Must be a multiple of 0.1."
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[features.textOutput]
+field = { path = "output_modality" }
+values = ["speech", "text"]
+note = "Text output must be enabled for the organization and input_modality must also be text."
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[other.backgroundNoise]
+name = "Background ambience"
+description = "Add an office, call center, or coffee shop sound to the agent audio."
+field = { path = "background_noise" }
+values = ["office", "call-center", "coffee-shop"]
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[other.latencyMode]
+name = "Reasoning level"
+description = "Choose standard low latency or higher reasoning capability."
+field = { path = "intelligence_level" }
+values = ["standard", "high"]
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[other.voicemailDetection]
+name = "Voicemail tone detection"
+description = "Detect the beep after an outbound voicemail greeting."
+field = { path = "detect_voicemail_tone" }
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[other.noInputPoke]
+name = "Silence follow-up"
+description = "Set when the agent follows up after a tool call if the user stays silent."
+field = { path = "no_input_poke_sec" }
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[other.maxConversationDuration]
+name = "Conversation duration"
+description = "Set the maximum length of a conversation in seconds."
+field = { path = "max_conversation_duration_sec" }
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[other.webSearch]
+name = "Web search"
+description = "Enable the built-in web search tool for the agent."
+field = { path = "tools", as = "list" }
+values = ["web_search"]
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[other.randomVoiceSelection]
+name = "Random voice selection"
+description = "Choose a voice randomly from the configured voice set for each conversation."
+field = { path = "additional_voice_ids", as = "list" }
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[other.redactAudio]
+name = "PII and PHI redaction"
+description = "Redact sensitive details from transcripts and bleep them in recordings."
+field = { path = "enable_redaction" }
+note = "Requires the Enterprise plan."
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[other.watermark]
+name = "Audio watermark"
+description = "Embed an inaudible watermark in generated audio."
+field = { path = "enable_watermarking" }
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[other.pushToTalk]
+name = "Push to talk"
+description = "Require mute and unmute messages to control when the agent listens."
+field = { path = "push_to_talk" }
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[other.backchannel]
+name = "Backchannel responses"
+description = "Let the agent give brief acknowledgements while the user is speaking."
+field = { path = "enable_assistant_backchannel" }
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[other.multilingualMode]
+name = "Language switching mode"
+description = "Choose how the agent selects a language during a conversation."
+field = { path = "multilingual_mode" }
+values = ["auto", "request", "initial"]
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[other.listenOnly]
+name = "Listen only"
+description = "Play a fixed greeting and transcribe incoming calls without replying."
+field = { path = "listen_only_inbound_enabled" }
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[other.silencePrompt]
+name = "Silence prompt"
+description = "Set how long the user can be silent before the agent prompts them."
+field = { path = "no_input_poke_sec" }
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[other.silenceHangup]
+name = "Silence hangup"
+description = "End the conversation after this many seconds of silence."
+field = { path = "no_input_end_conversation_sec" }
 source = "https://docs.phonic.ai/api-reference/agents/upsert.md"

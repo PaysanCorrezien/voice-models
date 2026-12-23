@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Inworld speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://openrouter.ai/inworld/inworld-stt-1.5"
 synced = ["model", "price"]
 released = "2026-12-17"
@@ -17,7 +17,38 @@ source = "https://openrouter.ai/inworld/inworld-stt-1.5"
 count = 30
 source = "https://docs.inworld.ai/stt/languages"
 
+[other.speakerTraits]
+name = "Speaker traits"
+description = "Guess age group, gender, accent and speaking style."
+note = "Paid add-on."
+source = "https://docs.inworld.ai/stt/voice-profiles"
+
+[other.maxDelay]
+name = "Longest wait"
+description = "Set the longest silence before the turn is closed anyway."
+field = { path = "inworldSttV1Config.maxTurnSilence" }
+source = "https://docs.inworld.ai/stt/turn-detection"
+
+[other.turnConfidence]
+name = "End-of-turn confidence"
+description = "Set how sure the model must be before it ends the turn."
+field = { path = "endOfTurnConfidenceThreshold" }
+source = "https://docs.inworld.ai/stt/turn-detection"
+
+[other.speechSensitivity]
+name = "Speech sensitivity"
+description = "Set how clear speech must be before it counts."
+field = { path = "inworldSttV1Config.vadThreshold" }
+source = "https://docs.inworld.ai/stt/turn-detection"
+
+[other.manualFinalization]
+name = "Finish on demand"
+description = "Ask for the final text now, without waiting for silence."
+field = { syntax = "{\"endTurn\":{}}" }
+source = "https://docs.inworld.ai/stt/turn-detection"
+
 [undocumented]
+prompt = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
 numSpeakers = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
 diarizationThreshold = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
 noVerbatim = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
@@ -28,6 +59,23 @@ entityRedactionMode = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext
 useMultiChannel = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
 numbersFormat = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
 translation = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+keytermWeights = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+keytermPronunciations = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+savedVocabulary = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+contextFacts = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+history = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+spellingRules = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+translationTerms = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+strictLanguages = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+punctuation = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+formatting = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+profanityFilter = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+captions = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+summary = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+topics = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+noiseReduction = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+alternatives = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+knownSpeakers = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
 
 [features.diarize]
 source = "https://docs.inworld.ai/stt/speaker-diarization.md"
@@ -49,18 +97,16 @@ source = "https://docs.inworld.ai/stt/turn-detection.md"
 always = true
 
 [features.keyterms]
-source = "https://docs.inworld.ai/stt/best-practices.md"
 field = { path = "transcribeConfig.prompts", as = "list" }
+limits = { terms = 100 }
+note = "Letters, digits, spaces, straight apostrophes and hyphens only."
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
 
 [features.language]
 source = "https://docs.inworld.ai/stt/best-practices.md"
 field = { path = "transcribeConfig.language" }
 
 [features.languages]
-supported = false
-source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
-
-[features.prompt]
 supported = false
 source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
 
@@ -74,3 +120,12 @@ source = "https://docs.inworld.ai/stt/languages"
 [features.confidence]
 supported = false
 source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe"
+
+[features.sentiment]
+field = { path = "voiceProfileConfig.enableVoiceProfile" }
+note = "Paid add-on."
+source = "https://docs.inworld.ai/stt/voice-profiles"
+
+[features.endpointDelay]
+field = { path = "inworldSttV1Config.minEndOfTurnSilenceWhenConfident" }
+source = "https://docs.inworld.ai/stt/turn-detection"

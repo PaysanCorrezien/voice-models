@@ -1,0 +1,1241 @@
+provider = "nvidia"
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "punctuation"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+quote = "Built-in support for punctuation and capitalization in output text"
+value = { always = true }
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "punctuation"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+quote = "does not output punctuation or capitalization"
+value = { supported = false }
+
+[[claims]]
+models = ["canary-1b-flash"]
+field = "punctuation"
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+quote = "with or without punctuation and capitalization"
+value = {  }
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "punctuation"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+quote = "punctuation and capitalization"
+value = { always = true }
+
+[[claims]]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
+field = "punctuation"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+quote = "punctuation and capitalization"
+value = { always = true }
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "punctuation"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+quote = "punctuation and capitalization"
+value = { always = true }
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "punctuation"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+quote = "punctuation, capitalization"
+value = { always = true }
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "punctuation"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+quote = "punctuation and capitalization"
+value = { always = true }
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "punctuation"
+source = "https://huggingface.co/nvidia/canary-1b-v2"
+quote = "content['punctuation']"
+value = { field = { syntax = "punctuation" } }
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "punctuation"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+quote = "Formatting: punctuation and capitalization"
+value = { note = "Ask for it in the prompt.", example = "Transcribe with punctuation and capitalization." }
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "formatting"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+quote = "Write numbers in their standard written form"
+value = { note = "Ask for it in the prompt." }
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2", "parakeet-tdt-0.6b-v3"]
+field = "keytermWeights"
+source = "https://docs.nvidia.com/nemo/speech/nightly/asr/asr_customization/word_boosting.html"
+quote = "To boost individual phrases by different amounts"
+value = { field = { path = "boosting_tree.key_phrase_items_list" }, note = "Each phrase takes its own alpha value." }
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "temperature"
+source = "https://docs.nvidia.com/nemo/speech/nightly/tts/magpietts.html"
+quote = "The temperature setting affects the randomness of token sampling"
+value = { field = { path = "temperature" } }
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "normalization"
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m"
+quote = "Built-in text normalization for handling numbers, abbreviations, and special characters"
+value = { always = true }
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "other.topK"
+source = "https://docs.nvidia.com/nemo/speech/nightly/tts/magpietts.html"
+quote = "Top-k sampling rest"
+value = { name = "Top K", description = "Limit how many choices the model has at each step.", field = { path = "topk" } }
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "other.guidance"
+source = "https://docs.nvidia.com/nemo/speech/nightly/tts/magpietts.html"
+quote = "--cfg_scale"
+value = { name = "Guidance strength", description = "Set how closely the result follows the text and the voice.", field = { path = "cfg_scale" } }
+
+[[claims]]
+models = ["canary-180m-flash", "canary-1b-flash"]
+field = "keytermWeights"
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash", "canary-1b-flash"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash", "canary-1b-flash"]
+field = "savedVocabulary"
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash", "canary-1b-flash"]
+field = "contextFacts"
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash", "canary-1b-flash"]
+field = "history"
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash", "canary-1b-flash"]
+field = "spellingRules"
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash", "canary-1b-flash"]
+field = "translationTerms"
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash", "canary-1b-flash"]
+field = "strictLanguages"
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash"]
+field = "punctuation"
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash", "canary-1b-flash"]
+field = "formatting"
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash", "canary-1b-flash"]
+field = "profanityFilter"
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash", "canary-1b-flash"]
+field = "captions"
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash", "canary-1b-flash"]
+field = "summary"
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash", "canary-1b-flash"]
+field = "sentiment"
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash", "canary-1b-flash"]
+field = "topics"
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash", "canary-1b-flash"]
+field = "endpointDelay"
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash", "canary-1b-flash"]
+field = "noiseReduction"
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash", "canary-1b-flash"]
+field = "alternatives"
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+documented = false
+
+[[claims]]
+models = ["canary-180m-flash", "canary-1b-flash"]
+field = "knownSpeakers"
+source = "https://huggingface.co/nvidia/canary-1b-flash"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "keytermWeights"
+source = "https://huggingface.co/nvidia/canary-1b-v2"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/nvidia/canary-1b-v2"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "savedVocabulary"
+source = "https://huggingface.co/nvidia/canary-1b-v2"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "contextFacts"
+source = "https://huggingface.co/nvidia/canary-1b-v2"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "history"
+source = "https://huggingface.co/nvidia/canary-1b-v2"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "spellingRules"
+source = "https://huggingface.co/nvidia/canary-1b-v2"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "translationTerms"
+source = "https://huggingface.co/nvidia/canary-1b-v2"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "strictLanguages"
+source = "https://huggingface.co/nvidia/canary-1b-v2"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "formatting"
+source = "https://huggingface.co/nvidia/canary-1b-v2"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "profanityFilter"
+source = "https://huggingface.co/nvidia/canary-1b-v2"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "captions"
+source = "https://huggingface.co/nvidia/canary-1b-v2"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "summary"
+source = "https://huggingface.co/nvidia/canary-1b-v2"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "sentiment"
+source = "https://huggingface.co/nvidia/canary-1b-v2"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "topics"
+source = "https://huggingface.co/nvidia/canary-1b-v2"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "endpointDelay"
+source = "https://huggingface.co/nvidia/canary-1b-v2"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "noiseReduction"
+source = "https://huggingface.co/nvidia/canary-1b-v2"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "alternatives"
+source = "https://huggingface.co/nvidia/canary-1b-v2"
+documented = false
+
+[[claims]]
+models = ["canary-1b-v2"]
+field = "knownSpeakers"
+source = "https://huggingface.co/nvidia/canary-1b-v2"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "keytermWeights"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "savedVocabulary"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "contextFacts"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "history"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "spellingRules"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "translationTerms"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "strictLanguages"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "formatting"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "profanityFilter"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "captions"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "summary"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "sentiment"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "topics"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "endpointDelay"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "noiseReduction"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "alternatives"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "knownSpeakers"
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+documented = false
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "volume"
+source = "https://docs.nvidia.com/nemo/speech/nightly/tts/magpietts.html"
+documented = false
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "pitch"
+source = "https://docs.nvidia.com/nemo/speech/nightly/tts/magpietts.html"
+documented = false
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "pauses"
+source = "https://docs.nvidia.com/nemo/speech/nightly/tts/magpietts.html"
+documented = false
+
+[[claims]]
+models = ["magpie-multilingual-357m"]
+field = "continuity"
+source = "https://docs.nvidia.com/nemo/speech/nightly/tts/magpietts.html"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+field = "keytermWeights"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+field = "savedVocabulary"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+field = "contextFacts"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+field = "history"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+field = "spellingRules"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+field = "translationTerms"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+field = "strictLanguages"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr"]
+field = "punctuation"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+field = "formatting"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+field = "profanityFilter"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+field = "captions"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+field = "summary"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+field = "sentiment"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+field = "topics"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+field = "endpointDelay"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+field = "noiseReduction"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+field = "alternatives"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+field = "knownSpeakers"
+source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "keytermWeights"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "savedVocabulary"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "contextFacts"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "history"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "spellingRules"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "translationTerms"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "strictLanguages"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "profanityFilter"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "captions"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "summary"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "sentiment"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "topics"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "endpointDelay"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "noiseReduction"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "alternatives"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe-30b"]
+field = "knownSpeakers"
+source = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "keytermWeights"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "savedVocabulary"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "contextFacts"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "history"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "spellingRules"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "translationTerms"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "strictLanguages"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "formatting"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "profanityFilter"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "captions"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "summary"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "sentiment"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "topics"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "endpointDelay"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "noiseReduction"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "alternatives"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+documented = false
+
+[[claims]]
+models = ["nemotron-speech-streaming-en-0.6b"]
+field = "knownSpeakers"
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "savedVocabulary"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "contextFacts"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "history"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "spellingRules"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "translationTerms"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "strictLanguages"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "formatting"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "profanityFilter"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "captions"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "summary"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "sentiment"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "topics"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "endpointDelay"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "noiseReduction"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "alternatives"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v2"]
+field = "knownSpeakers"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "savedVocabulary"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "contextFacts"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "history"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "spellingRules"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "translationTerms"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "strictLanguages"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "formatting"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "profanityFilter"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "captions"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "summary"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "sentiment"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "topics"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "endpointDelay"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "noiseReduction"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "alternatives"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "knownSpeakers"
+source = "https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "keytermWeights"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "savedVocabulary"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "contextFacts"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "history"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "spellingRules"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "translationTerms"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "strictLanguages"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "formatting"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "profanityFilter"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "captions"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "summary"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "sentiment"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "topics"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "endpointDelay"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "noiseReduction"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "alternatives"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet-unified-en-0.6b"]
+field = "knownSpeakers"
+source = "https://huggingface.co/nvidia/parakeet-unified-en-0.6b/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "keytermWeights"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "savedVocabulary"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "contextFacts"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "history"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "spellingRules"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "translationTerms"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "strictLanguages"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "formatting"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "profanityFilter"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "captions"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "summary"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "sentiment"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "topics"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "endpointDelay"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "noiseReduction"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "alternatives"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["parakeet_realtime_eou_120m-v1"]
+field = "knownSpeakers"
+source = "https://huggingface.co/nvidia/parakeet_realtime_eou_120m-v1/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["personaplex"]
+field = "keyterms"
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+documented = false
+
+[[claims]]
+models = ["personaplex"]
+field = "noiseReduction"
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+documented = false
+
+[[claims]]
+models = ["personaplex"]
+field = "speed"
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+documented = false
+
+[[claims]]
+models = ["personaplex"]
+field = "temperature"
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+documented = false
+
+[[claims]]
+models = ["personaplex"]
+field = "textOutput"
+source = "https://huggingface.co/nvidia/personaplex-7b-v1"
+documented = false

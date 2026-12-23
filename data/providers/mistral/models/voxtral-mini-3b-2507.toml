@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "deprecated"
 description = "Open weights speech to text model from Mistral."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507"
 released = "2025-07-01"
 openWeights = true
@@ -35,6 +35,24 @@ turnDetection = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/
 diarize = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
 interimResults = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
 onDevice = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507"
+keytermWeights = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+keytermPronunciations = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+savedVocabulary = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+contextFacts = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+history = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+spellingRules = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+translationTerms = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+strictLanguages = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+punctuation = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+formatting = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+profanityFilter = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+captions = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+sentiment = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+topics = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+endpointDelay = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+noiseReduction = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+alternatives = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+knownSpeakers = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
 
 [features.languageDetection]
 source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
@@ -45,4 +63,9 @@ source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.
 
 [features.translation]
 note = "Ask for it in a chat prompt, not in transcription mode."
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+
+[features.summary]
+supported = true
+note = "Ask for it in a chat message with the audio."
 source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"

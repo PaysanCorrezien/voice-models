@@ -1,0 +1,53 @@
+provider = "bland"
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "pauses"
+source = "https://docs.bland.ai/tts/writing-for-speech"
+quote = "where N is 0.1 to 10.0 seconds"
+value = { field = { syntax = "<|1.5|>" }, note = "From 0.1 to 10 seconds." }
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "normalization"
+source = "https://docs.bland.ai/tts/writing-for-speech"
+quote = "What is normalized for you These are handled already"
+value = { always = true }
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "other.expressiveness"
+source = "https://docs.bland.ai/tts/writing-for-speech"
+quote = "How much intonation varies"
+value = { name = "Emotion strength", description = "Set how lively or flat the voice is.", field = { path = "controls.expressiveness" } }
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "other.stability"
+source = "https://docs.bland.ai/api-v2/post/tts"
+quote = "Higher is more consistent between renders"
+value = { name = "Steadiness", description = "Set how even or how varied the voice is.", field = { path = "controls.stability" } }
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "volume"
+source = "https://docs.bland.ai/tts/writing-for-speech"
+documented = false
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "pitch"
+source = "https://docs.bland.ai/tts/writing-for-speech"
+documented = false
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "temperature"
+source = "https://docs.bland.ai/tts/writing-for-speech"
+documented = false
+
+[[claims]]
+models = ["bland-speech-v3"]
+field = "continuity"
+source = "https://docs.bland.ai/tts/writing-for-speech"
+documented = false

@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "HeyGen text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2026-10-09"
 openWeights = false
@@ -13,6 +13,9 @@ synced = ["model", "released", "openWeights", "price"]
 amount = 30
 unit = "million_characters"
 source = "artificial-analysis-tts"
+
+[undocumented]
+temperature = "https://developers.heygen.com/docs/reference/generate-model-speech"
 
 [features.voice]
 source = "https://developers.heygen.com/docs/voices/heygen-voice-speech.md#request-fields"
@@ -61,3 +64,38 @@ source = "https://developers.heygen.com/docs/voices/overview.md"
 [features.ssml]
 supported = false
 source = "https://developers.heygen.com/docs/voices/heygen-voice-speech.md#request-fields"
+
+[features.volume]
+field = { syntax = "[shouts]" }
+source = "https://developers.heygen.com/docs/voices/heygen-voice-audio-tags"
+
+[features.pitch]
+field = { path = "pitch_shift" }
+source = "https://developers.heygen.com/docs/reference/generate-model-speech"
+
+[features.pauses]
+field = { syntax = "[pause 1s]" }
+limits = { max = 5 }
+source = "https://developers.heygen.com/docs/reference/generate-model-speech"
+
+[features.normalization]
+always = true
+source = "https://developers.heygen.com/docs/voices/heygen-voice-speech"
+
+[features.continuity]
+field = { path = "previous_request_ids", as = "list" }
+note = "The API also accepts next_request_ids, with up to three IDs in either field."
+source = "https://developers.heygen.com/docs/reference/generate-model-speech"
+
+[other.pitchVariance]
+name = "Pitch variation"
+description = "Set how much the pitch varies between takes."
+field = { path = "pitch_variance" }
+source = "https://developers.heygen.com/docs/reference/generate-model-speech"
+
+[other.expressivenessBoost]
+name = "Expressiveness"
+description = "Set the amount of emphasis, pitch movement, and rhythm."
+field = { path = "expressiveness_boost" }
+limits = { max = 1 }
+source = "https://developers.heygen.com/docs/voices/heygen-voice-expressiveness-boost"

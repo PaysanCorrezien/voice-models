@@ -1,0 +1,580 @@
+provider = "deepinfra"
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "other.temperature"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+quote = "temperature to use for sampling"
+value = { name = "Temperature", description = "Set how much the output varies between requests.", field = { path = "temperature" } }
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "other.chunking"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+quote = "chunk length in seconds to split audio"
+value = { name = "Audio splitting", description = "Set how long each part of the audio is.", field = { path = "chunk_length_s" } }
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "other.temperature"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+quote = "temperature to use for sampling"
+value = { name = "Temperature", description = "Set how much the output varies between requests.", field = { path = "temperature" } }
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "other.chunking"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+quote = "chunk length in seconds to split audio"
+value = { name = "Audio splitting", description = "Set how long each part of the audio is.", field = { path = "chunk_length_s" } }
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "other.temperature"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+quote = "temperature to use for sampling"
+value = { name = "Temperature", description = "Set how much the output varies between requests.", field = { path = "temperature" } }
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "other.chunking"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+quote = "chunk length in seconds to split audio"
+value = { name = "Audio splitting", description = "Set how long each part of the audio is.", field = { path = "chunk_length_s" } }
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "punctuation"
+source = "https://docs.deepinfra.com/apis/speech"
+quote = "with punctuation and capitalization, without fillers and accidental repetitions"
+value = { field = { path = "instruction" }, note = "On by default; the instruction can change it." }
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "formatting"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+quote = "Write all numbers with digits"
+value = { field = { path = "instruction" }, example = "Write all numbers with digits." }
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "other.instructions"
+source = "https://docs.deepinfra.com/apis/speech"
+quote = "replaces the default instruction"
+value = { name = "Instructions", description = "Tell the model in plain words how to write the transcript.", field = { path = "instruction" } }
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "volume"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "pitch"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "pauses"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "normalization"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "temperature"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "continuity"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "keytermWeights"
+source = "https://docs.deepinfra.com/apis/speech"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "keytermPronunciations"
+source = "https://docs.deepinfra.com/apis/speech"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "savedVocabulary"
+source = "https://docs.deepinfra.com/apis/speech"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "contextFacts"
+source = "https://docs.deepinfra.com/apis/speech"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "history"
+source = "https://docs.deepinfra.com/apis/speech"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "spellingRules"
+source = "https://docs.deepinfra.com/apis/speech"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "translationTerms"
+source = "https://docs.deepinfra.com/apis/speech"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "strictLanguages"
+source = "https://docs.deepinfra.com/apis/speech"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "profanityFilter"
+source = "https://docs.deepinfra.com/apis/speech"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "captions"
+source = "https://docs.deepinfra.com/apis/speech"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "summary"
+source = "https://docs.deepinfra.com/apis/speech"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "sentiment"
+source = "https://docs.deepinfra.com/apis/speech"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "topics"
+source = "https://docs.deepinfra.com/apis/speech"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "endpointDelay"
+source = "https://docs.deepinfra.com/apis/speech"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "noiseReduction"
+source = "https://docs.deepinfra.com/apis/speech"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "alternatives"
+source = "https://docs.deepinfra.com/apis/speech"
+documented = false
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "knownSpeakers"
+source = "https://docs.deepinfra.com/apis/speech"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "volume"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "pitch"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "pauses"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "normalization"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "temperature"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "continuity"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "keytermWeights"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "keytermPronunciations"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "savedVocabulary"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "contextFacts"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "history"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "spellingRules"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "translationTerms"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "strictLanguages"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "punctuation"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "formatting"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "profanityFilter"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "captions"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "summary"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "sentiment"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "topics"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "endpointDelay"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "noiseReduction"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "alternatives"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "knownSpeakers"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "keytermWeights"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "keytermPronunciations"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "savedVocabulary"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "contextFacts"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "history"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "spellingRules"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "translationTerms"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "strictLanguages"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "punctuation"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "formatting"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "profanityFilter"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "captions"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "summary"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "sentiment"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "topics"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "endpointDelay"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "noiseReduction"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "alternatives"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "knownSpeakers"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "keytermWeights"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "keytermPronunciations"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "savedVocabulary"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "contextFacts"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "history"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "spellingRules"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "translationTerms"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "strictLanguages"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "punctuation"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "formatting"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "profanityFilter"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "captions"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "summary"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "sentiment"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "topics"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "endpointDelay"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "noiseReduction"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "alternatives"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "knownSpeakers"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+documented = false

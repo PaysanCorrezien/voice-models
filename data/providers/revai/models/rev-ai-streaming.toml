@@ -3,7 +3,7 @@ type = "stt"
 modes = ["realtime"]
 status = "ga"
 description = "Rev AI speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/revai"
 openWeights = false
 synced = ["model", "openWeights", "price"]
@@ -17,6 +17,25 @@ source = "https://artificialanalysis.ai/speech-to-text/models/revai"
 count = 9
 source = "https://docs.rev.ai/api/streaming/changelog.md"
 
+[other.detailedPartials]
+name = "Detailed partial results"
+description = "Get times and confidence in partial results too."
+field = { path = "detailed_partials" }
+source = "https://docs.rev.ai/api/streaming/requests.md"
+
+[other.maxDelay]
+name = "Maximum delay"
+description = "Set the longest wait for final text, from 5 to 30 seconds."
+field = { path = "max_segment_duration_seconds" }
+source = "https://docs.rev.ai/api/streaming/requests.md"
+
+[other.latencyMode]
+name = "Speed or accuracy preset"
+description = "Favour a quick answer or the best accuracy."
+field = { path = "priority" }
+values = ["speed", "accuracy"]
+source = "https://docs.rev.ai/api/streaming/requests.md"
+
 [undocumented]
 prompt = "https://docs.rev.ai/api/streaming/requests.md"
 numSpeakers = "https://docs.rev.ai/api/streaming/requests.md"
@@ -29,6 +48,21 @@ entityRedaction = "https://docs.rev.ai/api/streaming/requests.md"
 entityRedactionMode = "https://docs.rev.ai/api/streaming/requests.md"
 useMultiChannel = "https://docs.rev.ai/api/streaming/requests.md"
 tagAudioEvents = "https://docs.rev.ai/api/streaming/requests.md"
+keytermWeights = "https://docs.rev.ai/api/streaming/requests.md"
+keytermPronunciations = "https://docs.rev.ai/api/streaming/requests.md"
+contextFacts = "https://docs.rev.ai/api/streaming/requests.md"
+history = "https://docs.rev.ai/api/streaming/requests.md"
+spellingRules = "https://docs.rev.ai/api/streaming/requests.md"
+translationTerms = "https://docs.rev.ai/api/streaming/requests.md"
+strictLanguages = "https://docs.rev.ai/api/streaming/requests.md"
+captions = "https://docs.rev.ai/api/streaming/requests.md"
+summary = "https://docs.rev.ai/api/streaming/requests.md"
+sentiment = "https://docs.rev.ai/api/streaming/requests.md"
+topics = "https://docs.rev.ai/api/streaming/requests.md"
+endpointDelay = "https://docs.rev.ai/api/streaming/requests.md"
+noiseReduction = "https://docs.rev.ai/api/streaming/requests.md"
+alternatives = "https://docs.rev.ai/api/streaming/requests.md"
+knownSpeakers = "https://docs.rev.ai/api/streaming/requests.md"
 
 [features.language]
 source = "https://docs.rev.ai/api/streaming/requests.md"
@@ -63,3 +97,21 @@ source = "https://docs.rev.ai/api/streaming/responses.md"
 [features.confidence]
 always = true
 source = "https://docs.rev.ai/api/streaming/responses.md"
+
+[features.formatting]
+field = { syntax = "skip_postprocessing: false" }
+note = "On by default for English and Spanish. Set skip_postprocessing to true to turn it off."
+source = "https://docs.rev.ai/api/streaming/requests.md"
+
+[features.punctuation]
+field = { syntax = "skip_postprocessing: false" }
+note = "On by default. skip_postprocessing turns it off together with number formatting."
+source = "https://docs.rev.ai/api/streaming/requests.md"
+
+[features.profanityFilter]
+field = { path = "filter_profanity" }
+source = "https://docs.rev.ai/api/streaming/requests.md"
+
+[features.savedVocabulary]
+field = { path = "custom_vocabulary_id" }
+source = "https://docs.rev.ai/api/streaming/requests.md"

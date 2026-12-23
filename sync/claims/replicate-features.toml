@@ -1,0 +1,586 @@
+provider = "replicate"
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "captions"
+source = "https://replicate.com/openai/whisper/llms.txt"
+quote = "srt_file"
+value = { supported = true, note = "The reply holds an SRT file." }
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "other.temperature"
+source = "https://replicate.com/openai/whisper/llms.txt"
+quote = "temperature to use for sampling"
+value = { name = "Temperature", description = "Set how much the output varies between requests.", field = { path = "temperature" } }
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "other.previousText"
+source = "https://replicate.com/openai/whisper/llms.txt"
+quote = "if True, provide the previous output of the model as a prompt for the next window"
+value = { name = "Use previous text", description = "Feed earlier output back in, so that long audio stays consistent.", field = { path = "condition_on_previous_text" } }
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "other.silenceThreshold"
+source = "https://replicate.com/openai/whisper/llms.txt"
+quote = "if the probability of the <|nospeech|> token is higher than this value"
+value = { name = "Silence threshold", description = "Set when a part counts as having no speech.", field = { path = "no_speech_threshold" } }
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "other.suppressTokens"
+source = "https://replicate.com/openai/whisper/llms.txt"
+quote = "comma-separated list of token ids to suppress during sampling"
+value = { name = "Blocked tokens", description = "List pieces of text the model must not write.", field = { path = "suppress_tokens" } }
+
+[[claims]]
+models = ["whisperx"]
+field = "other.temperature"
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+quote = "Temperature to use for sampling"
+value = { name = "Temperature", description = "Set how much the output varies between requests.", field = { path = "temperature" } }
+
+[[claims]]
+models = ["whisperx"]
+field = "other.speechSensitivity"
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+quote = "VAD onset"
+value = { name = "Speech sensitivity", description = "Set how clear speech must be before it counts.", field = { path = "vad_onset" } }
+
+[[claims]]
+models = ["xtts-v2"]
+field = "other.cleanVoice"
+source = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+quote = "Whether to apply denoising to the speaker audio"
+value = { name = "Clean the voice sample", description = "Remove noise from the recording used to copy a voice.", field = { path = "cleanup_voice" } }
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "other.askAboutText"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+quote = "Optional LLM analysis prompt"
+value = { name = "Question about the text", description = "Ask the model to work on the finished transcript.", field = { path = "llm_prompt" } }
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "keytermWeights"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "keytermPronunciations"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "savedVocabulary"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "contextFacts"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "history"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "spellingRules"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "translationTerms"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "strictLanguages"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "punctuation"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "formatting"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "profanityFilter"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "captions"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "summary"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "sentiment"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "topics"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "endpointDelay"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "noiseReduction"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "alternatives"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+documented = false
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "knownSpeakers"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+documented = false
+
+[[claims]]
+models = ["incredibly-fast-whisper"]
+field = "keytermWeights"
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["incredibly-fast-whisper"]
+field = "keytermPronunciations"
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["incredibly-fast-whisper"]
+field = "savedVocabulary"
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["incredibly-fast-whisper"]
+field = "contextFacts"
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["incredibly-fast-whisper"]
+field = "history"
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["incredibly-fast-whisper"]
+field = "spellingRules"
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["incredibly-fast-whisper"]
+field = "translationTerms"
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["incredibly-fast-whisper"]
+field = "strictLanguages"
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["incredibly-fast-whisper"]
+field = "punctuation"
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["incredibly-fast-whisper"]
+field = "formatting"
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["incredibly-fast-whisper"]
+field = "profanityFilter"
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["incredibly-fast-whisper"]
+field = "captions"
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["incredibly-fast-whisper"]
+field = "summary"
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["incredibly-fast-whisper"]
+field = "sentiment"
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["incredibly-fast-whisper"]
+field = "topics"
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["incredibly-fast-whisper"]
+field = "endpointDelay"
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["incredibly-fast-whisper"]
+field = "noiseReduction"
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["incredibly-fast-whisper"]
+field = "alternatives"
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["incredibly-fast-whisper"]
+field = "knownSpeakers"
+source = "https://replicate.com/vaibhavs10/incredibly-fast-whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "volume"
+source = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "pitch"
+source = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "pauses"
+source = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "normalization"
+source = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "temperature"
+source = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "continuity"
+source = "https://replicate.com/jaaari/kokoro-82m/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "keytermWeights"
+source = "https://replicate.com/openai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "keytermPronunciations"
+source = "https://replicate.com/openai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "savedVocabulary"
+source = "https://replicate.com/openai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "contextFacts"
+source = "https://replicate.com/openai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "history"
+source = "https://replicate.com/openai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "spellingRules"
+source = "https://replicate.com/openai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "translationTerms"
+source = "https://replicate.com/openai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "strictLanguages"
+source = "https://replicate.com/openai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "punctuation"
+source = "https://replicate.com/openai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "formatting"
+source = "https://replicate.com/openai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "profanityFilter"
+source = "https://replicate.com/openai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "summary"
+source = "https://replicate.com/openai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "sentiment"
+source = "https://replicate.com/openai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "topics"
+source = "https://replicate.com/openai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "endpointDelay"
+source = "https://replicate.com/openai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "noiseReduction"
+source = "https://replicate.com/openai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "alternatives"
+source = "https://replicate.com/openai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "knownSpeakers"
+source = "https://replicate.com/openai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisperx"]
+field = "keytermWeights"
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisperx"]
+field = "keytermPronunciations"
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisperx"]
+field = "savedVocabulary"
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisperx"]
+field = "contextFacts"
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisperx"]
+field = "history"
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisperx"]
+field = "spellingRules"
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisperx"]
+field = "translationTerms"
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisperx"]
+field = "strictLanguages"
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisperx"]
+field = "punctuation"
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisperx"]
+field = "formatting"
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisperx"]
+field = "profanityFilter"
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisperx"]
+field = "captions"
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisperx"]
+field = "summary"
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisperx"]
+field = "sentiment"
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisperx"]
+field = "topics"
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisperx"]
+field = "endpointDelay"
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisperx"]
+field = "noiseReduction"
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisperx"]
+field = "alternatives"
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisperx"]
+field = "knownSpeakers"
+source = "https://replicate.com/victor-upmeet/whisperx/llms.txt"
+documented = false
+
+[[claims]]
+models = ["xtts-v2"]
+field = "volume"
+source = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+documented = false
+
+[[claims]]
+models = ["xtts-v2"]
+field = "pitch"
+source = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+documented = false
+
+[[claims]]
+models = ["xtts-v2"]
+field = "pauses"
+source = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+documented = false
+
+[[claims]]
+models = ["xtts-v2"]
+field = "normalization"
+source = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+documented = false
+
+[[claims]]
+models = ["xtts-v2"]
+field = "temperature"
+source = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+documented = false
+
+[[claims]]
+models = ["xtts-v2"]
+field = "continuity"
+source = "https://replicate.com/lucataco/xtts-v2/llms.txt"
+documented = false

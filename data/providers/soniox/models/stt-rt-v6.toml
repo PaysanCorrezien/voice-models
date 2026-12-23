@@ -3,7 +3,7 @@ type = "stt"
 status = "ga"
 modes = ["realtime"]
 description = "Live audio, with every feature included in the price."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "models"
 released = "2026-11-03"
 openWeights = false
@@ -21,6 +21,24 @@ source = "pricing"
 estimated = true
 official = "$2 per 1M audio tokens in, $4 per 1M text tokens out"
 
+[other.endpointSensitivity]
+name = "End-of-speech sensitivity"
+description = "Set how readily a pause counts as the end of a turn."
+field = { path = "endpoint_sensitivity" }
+source = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+
+[other.latencyMode]
+name = "Faster turn ending"
+description = "Trade some accuracy for a quicker end of turn, from 0 to 3."
+field = { path = "endpoint_latency_adjustment_level" }
+source = "https://docs.soniox.com/stt/rt/endpoint-detection.mdx"
+
+[other.manualFinalization]
+name = "Manual finalization"
+description = "Ask for the final text at a moment you choose, for example in push-to-talk."
+field = { syntax = "{\"type\": \"finalize\"}" }
+source = "https://docs.soniox.com/stt/rt/manual-finalization.mdx"
+
 [undocumented]
 numSpeakers = "https://docs.soniox.com/api-reference/stt/websocket-api"
 diarizationThreshold = "https://docs.soniox.com/api-reference/stt/websocket-api"
@@ -31,6 +49,19 @@ entityRedaction = "https://docs.soniox.com/api-reference/stt/websocket-api"
 entityRedactionMode = "https://docs.soniox.com/api-reference/stt/websocket-api"
 useMultiChannel = "https://docs.soniox.com/api-reference/stt/websocket-api"
 numbersFormat = "https://docs.soniox.com/api-reference/stt/websocket-api"
+keytermWeights = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+keytermPronunciations = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+savedVocabulary = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+spellingRules = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+punctuation = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+profanityFilter = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+captions = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+summary = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+sentiment = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+topics = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+noiseReduction = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+alternatives = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+knownSpeakers = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
 
 [features.language]
 source = "languages"
@@ -40,9 +71,9 @@ note = "A hint; other languages are still recognised."
 source = "languages"
 
 [features.keyterms]
-source = "context"
 limits = { tokens = 8000 }
-note = "The limit covers terms and context text together."
+note = "The limit covers the whole context object: terms, text, key facts and translation terms."
+source = "https://docs.soniox.com/stt/concepts/context.mdx"
 
 [features.prompt]
 source = "context"
@@ -81,3 +112,35 @@ source = "https://docs.soniox.com/api-reference/stt/websocket-api"
 [features.interimResults]
 always = true
 source = "https://docs.soniox.com/stt/rt/real-time-transcription"
+
+[features.contextFacts]
+field = { path = "context.general", pair = { key = "key", value = "value" } }
+limits = { tokens = 8000 }
+note = "Best with 2 to 8 pairs. The limit covers the whole context object."
+source = "https://docs.soniox.com/stt/concepts/context.mdx"
+
+[features.translationTerms]
+field = { path = "context.translation_terms", pair = { key = "source", value = "target" } }
+limits = { tokens = 8000 }
+note = "Map a name to itself to keep it unchanged."
+source = "https://docs.soniox.com/stt/concepts/context.mdx"
+
+[features.strictLanguages]
+field = { path = "language_hints_strict" }
+note = "Strongly preferred, not guaranteed."
+source = "https://docs.soniox.com/stt/concepts/language-restrictions.mdx"
+
+[features.formatting]
+always = true
+source = "https://docs.soniox.com/stt/models.mdx"
+
+[features.endpointDelay]
+field = { path = "max_endpoint_delay_ms" }
+example = 1500
+note = "The longest wait after speech ends, from 500 to 3000 ms."
+source = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+
+[features.history]
+field = { path = "enable_agent_text_input" }
+note = "Takes the voice agent's own words during the session."
+source = "https://docs.soniox.com/stt/rt/agent-text-input.mdx"

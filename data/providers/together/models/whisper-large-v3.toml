@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Open weights speech to text model from Together AI."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/whisper"
 released = "2023-11-06"
 openWeights = true
@@ -17,6 +17,12 @@ source = "https://docs.together.ai/docs/serverless/models"
 [onDevice]
 note = "Computers, phones and browsers through whisper.cpp."
 source = "https://raw.githubusercontent.com/ggml-org/whisper.cpp/master/README.md"
+
+[other.temperature]
+name = "Temperature"
+description = "Set how much the output varies between requests."
+field = { path = "temperature" }
+source = "https://docs.together.ai/reference/audio-transcriptions"
 
 [undocumented]
 languageCount = "https://docs.together.ai/reference/audio-transcriptions"
@@ -34,6 +40,25 @@ codeSwitching = "https://docs.together.ai/reference/audio-transcriptions"
 confidence = "https://docs.together.ai/reference/audio-transcriptions"
 interimResults = "https://docs.together.ai/reference/audio-transcriptions"
 turnDetection = "https://docs.together.ai/reference/audio-transcriptions"
+keytermWeights = "https://docs.together.ai/reference/audio-transcriptions"
+keytermPronunciations = "https://docs.together.ai/reference/audio-transcriptions"
+savedVocabulary = "https://docs.together.ai/reference/audio-transcriptions"
+contextFacts = "https://docs.together.ai/reference/audio-transcriptions"
+history = "https://docs.together.ai/reference/audio-transcriptions"
+spellingRules = "https://docs.together.ai/reference/audio-transcriptions"
+translationTerms = "https://docs.together.ai/reference/audio-transcriptions"
+strictLanguages = "https://docs.together.ai/reference/audio-transcriptions"
+punctuation = "https://docs.together.ai/reference/audio-transcriptions"
+formatting = "https://docs.together.ai/reference/audio-transcriptions"
+profanityFilter = "https://docs.together.ai/reference/audio-transcriptions"
+captions = "https://docs.together.ai/reference/audio-transcriptions"
+summary = "https://docs.together.ai/reference/audio-transcriptions"
+sentiment = "https://docs.together.ai/reference/audio-transcriptions"
+topics = "https://docs.together.ai/reference/audio-transcriptions"
+endpointDelay = "https://docs.together.ai/reference/audio-transcriptions"
+noiseReduction = "https://docs.together.ai/reference/audio-transcriptions"
+alternatives = "https://docs.together.ai/reference/audio-transcriptions"
+knownSpeakers = "https://docs.together.ai/reference/audio-transcriptions"
 
 [features.language]
 field = { path = "language" }

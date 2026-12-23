@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from Alibaba."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://openrouter.ai/qwen/qwen3-tts-1.7b"
 released = "2026-01-21"
 openWeights = true
@@ -19,6 +19,12 @@ source = "https://openrouter.ai/qwen/qwen3-tts-1.7b"
 count = 10
 source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
 
+[other.topP]
+name = "Top P"
+description = "Limit how wide a choice the model has at each step."
+field = { path = "top_p" }
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+
 [undocumented]
 speed = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
 timestamps = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
@@ -29,6 +35,12 @@ multiSpeaker = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/
 ssml = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
 pronunciation = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"
 onDevice = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+volume = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+pitch = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+pauses = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+normalization = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+temperature = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+continuity = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
 
 [features.instructions]
 source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice/raw/main/README.md"

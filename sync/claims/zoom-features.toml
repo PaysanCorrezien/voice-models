@@ -1,0 +1,249 @@
+provider = "zoom"
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "profanityFilter"
+source = "https://developers.zoom.us/docs/api/ai-services/"
+quote = "Whether to enable profanity filtering"
+value = { field = { path = "profanity_filter" } }
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2.1-pro-live"]
+field = "profanityFilter"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+quote = "Whether to filter profanity"
+value = { field = { path = "config.profanity_filter" } }
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "savedVocabulary"
+source = "https://developers.zoom.us/docs/api/ai-services/"
+quote = "The unique identifier of the custom vocabulary"
+value = { field = { path = "vocabulary_id" } }
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2.1-pro-live"]
+field = "savedVocabulary"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+quote = "Persistent Vocabulary Asset to apply"
+value = { field = { path = "config.vocabulary_id" } }
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "punctuation"
+source = "https://developers.zoom.us/docs/api/ai-services/"
+quote = "with punctuation and capitalization"
+value = { always = true }
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "captions"
+source = "https://developers.zoom.us/docs/api/ai-services/"
+quote = "Reserved for future (srt/vtt)"
+value = { supported = false, note = "The output format field is reserved for SRT and VTT later." }
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "other.textPolishing"
+source = "https://developers.zoom.us/docs/api/ai-services/"
+quote = "Whether to return polished text under"
+value = { name = "Polished text", description = "Return a cleaned-up version of the text as well.", field = { path = "text_polishing.enabled" } }
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2.1-pro-live"]
+field = "other.textPolishing"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+quote = "outputs.text_polishing"
+value = { name = "Polished text", description = "Return a cleaned-up version of the text as well.", field = { syntax = "outputs.text_polishing" } }
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2.1-pro-live"]
+field = "keytermWeights"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2.1-pro-live"]
+field = "keytermPronunciations"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2.1-pro-live"]
+field = "contextFacts"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2.1-pro-live"]
+field = "history"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2.1-pro-live"]
+field = "spellingRules"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2.1-pro-live"]
+field = "translationTerms"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2.1-pro-live"]
+field = "strictLanguages"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2.1-pro-live"]
+field = "punctuation"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2.1-pro-live"]
+field = "formatting"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2.1-pro-live"]
+field = "captions"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2.1-pro-live"]
+field = "summary"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2.1-pro-live"]
+field = "sentiment"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2.1-pro-live"]
+field = "topics"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2.1-pro-live"]
+field = "endpointDelay"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2.1-pro-live"]
+field = "noiseReduction"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2.1-pro-live"]
+field = "alternatives"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2.1-pro-live"]
+field = "knownSpeakers"
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "keytermWeights"
+source = "https://developers.zoom.us/docs/api/ai-services/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "keytermPronunciations"
+source = "https://developers.zoom.us/docs/api/ai-services/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "contextFacts"
+source = "https://developers.zoom.us/docs/api/ai-services/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "history"
+source = "https://developers.zoom.us/docs/api/ai-services/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "spellingRules"
+source = "https://developers.zoom.us/docs/api/ai-services/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "translationTerms"
+source = "https://developers.zoom.us/docs/api/ai-services/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "strictLanguages"
+source = "https://developers.zoom.us/docs/api/ai-services/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "formatting"
+source = "https://developers.zoom.us/docs/api/ai-services/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "summary"
+source = "https://developers.zoom.us/docs/api/ai-services/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "sentiment"
+source = "https://developers.zoom.us/docs/api/ai-services/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "topics"
+source = "https://developers.zoom.us/docs/api/ai-services/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "endpointDelay"
+source = "https://developers.zoom.us/docs/api/ai-services/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "noiseReduction"
+source = "https://developers.zoom.us/docs/api/ai-services/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "alternatives"
+source = "https://developers.zoom.us/docs/api/ai-services/"
+documented = false
+
+[[claims]]
+models = ["zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro"]
+field = "knownSpeakers"
+source = "https://developers.zoom.us/docs/api/ai-services/"
+documented = false

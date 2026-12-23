@@ -1,0 +1,237 @@
+provider = "together"
+
+[[claims]]
+models = ["nemotron-3-asr"]
+field = "endpointDelay"
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+quote = "\"min_silence_duration_ms\": 500"
+value = { field = { syntax = "turn_detection: {\"min_silence_duration_ms\": 500}" } }
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "other.temperature"
+source = "https://docs.together.ai/reference/audio-transcriptions"
+quote = "name=\\\"temperature"
+value = { name = "Temperature", description = "Set how much the output varies between requests.", field = { path = "temperature" } }
+
+[[claims]]
+models = ["nemotron-3-asr"]
+field = "keytermWeights"
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr"]
+field = "keytermPronunciations"
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr"]
+field = "savedVocabulary"
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr"]
+field = "contextFacts"
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr"]
+field = "history"
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr"]
+field = "spellingRules"
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr"]
+field = "translationTerms"
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr"]
+field = "strictLanguages"
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr"]
+field = "punctuation"
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr"]
+field = "formatting"
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr"]
+field = "profanityFilter"
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr"]
+field = "captions"
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr"]
+field = "summary"
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr"]
+field = "sentiment"
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr"]
+field = "topics"
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr"]
+field = "noiseReduction"
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr"]
+field = "alternatives"
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+documented = false
+
+[[claims]]
+models = ["nemotron-3-asr"]
+field = "knownSpeakers"
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3", "whisper-large-v3"]
+field = "keytermWeights"
+source = "https://docs.together.ai/reference/audio-transcriptions"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3", "whisper-large-v3"]
+field = "keytermPronunciations"
+source = "https://docs.together.ai/reference/audio-transcriptions"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3", "whisper-large-v3"]
+field = "savedVocabulary"
+source = "https://docs.together.ai/reference/audio-transcriptions"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3", "whisper-large-v3"]
+field = "contextFacts"
+source = "https://docs.together.ai/reference/audio-transcriptions"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3", "whisper-large-v3"]
+field = "history"
+source = "https://docs.together.ai/reference/audio-transcriptions"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3", "whisper-large-v3"]
+field = "spellingRules"
+source = "https://docs.together.ai/reference/audio-transcriptions"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3", "whisper-large-v3"]
+field = "translationTerms"
+source = "https://docs.together.ai/reference/audio-transcriptions"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3", "whisper-large-v3"]
+field = "strictLanguages"
+source = "https://docs.together.ai/reference/audio-transcriptions"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3", "whisper-large-v3"]
+field = "punctuation"
+source = "https://docs.together.ai/reference/audio-transcriptions"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3", "whisper-large-v3"]
+field = "formatting"
+source = "https://docs.together.ai/reference/audio-transcriptions"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3", "whisper-large-v3"]
+field = "profanityFilter"
+source = "https://docs.together.ai/reference/audio-transcriptions"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3", "whisper-large-v3"]
+field = "captions"
+source = "https://docs.together.ai/reference/audio-transcriptions"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3", "whisper-large-v3"]
+field = "summary"
+source = "https://docs.together.ai/reference/audio-transcriptions"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3", "whisper-large-v3"]
+field = "sentiment"
+source = "https://docs.together.ai/reference/audio-transcriptions"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3", "whisper-large-v3"]
+field = "topics"
+source = "https://docs.together.ai/reference/audio-transcriptions"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3", "whisper-large-v3"]
+field = "endpointDelay"
+source = "https://docs.together.ai/reference/audio-transcriptions"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3", "whisper-large-v3"]
+field = "noiseReduction"
+source = "https://docs.together.ai/reference/audio-transcriptions"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3", "whisper-large-v3"]
+field = "alternatives"
+source = "https://docs.together.ai/reference/audio-transcriptions"
+documented = false
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3", "whisper-large-v3"]
+field = "knownSpeakers"
+source = "https://docs.together.ai/reference/audio-transcriptions"
+documented = false

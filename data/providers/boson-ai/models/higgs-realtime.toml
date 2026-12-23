@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Boson AI speech to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
@@ -15,11 +15,19 @@ unit = "minute"
 estimated = true
 source = "https://docs.boson.ai/pricing.md"
 
+[other.maxOutput]
+name = "Reply length limit"
+description = "Set the most tokens one reply may use."
+field = { path = "max_output_tokens" }
+source = "https://docs.boson.ai/api-reference/realtime/client-events"
+
 [undocumented]
 sip = "https://docs.boson.ai/api-reference/realtime/overview"
 languageCount = "https://docs.boson.ai/models/higgs-realtime/overview.md"
 translation = "https://docs.boson.ai/api-reference/realtime/client-events"
 sessionResume = "https://docs.boson.ai/models/higgs-realtime/guides/connections-and-sessions"
+released = "https://docs.boson.ai/models/higgs-realtime/guides/audio-and-voices"
+speed = "https://docs.boson.ai/models/higgs-realtime/guides/audio-and-voices"
 
 [features.fullDuplex]
 source = "https://docs.boson.ai/models/higgs-realtime/overview.md"
@@ -69,3 +77,22 @@ source = "https://docs.boson.ai/api-reference/realtime/client-events.md"
 [features.voiceCloning]
 supported = true
 source = "https://docs.boson.ai/models/higgs-realtime/overview"
+
+[features.keyterms]
+field = { syntax = "audio.input.transcription.keywords" }
+note = "Up to 100 terms of 50 characters."
+source = "https://docs.boson.ai/api-reference/realtime/client-events"
+
+[features.noiseReduction]
+field = { path = "audio.input.noise_reduction.type" }
+example = "near_field"
+source = "https://docs.boson.ai/models/higgs-realtime/guides/connections-and-sessions"
+
+[features.temperature]
+field = { path = "temperature" }
+source = "https://docs.boson.ai/models/higgs-realtime/guides/connections-and-sessions"
+
+[features.textOutput]
+field = { path = "output_modalities" }
+example = ["text"]
+source = "https://docs.boson.ai/api-reference/realtime/client-events"

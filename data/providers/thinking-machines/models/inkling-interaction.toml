@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Thinking Machines speech to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
@@ -24,6 +24,11 @@ reasoning = "https://thinkingmachines.ai/news/inkling-interaction/"
 webrtc = "https://thinkingmachines.ai/news/inkling-interaction/"
 sip = "https://thinkingmachines.ai/news/inkling-interaction/"
 sessionResume = "https://thinkingmachines.ai/news/inkling-interaction/"
+keyterms = "https://thinkingmachines.ai/news/inkling-interaction/"
+noiseReduction = "https://thinkingmachines.ai/news/inkling-interaction/"
+speed = "https://thinkingmachines.ai/news/inkling-interaction/"
+temperature = "https://thinkingmachines.ai/news/inkling-interaction/"
+textOutput = "https://thinkingmachines.ai/news/inkling-interaction/"
 
 [features.fullDuplex]
 note = "The launch post describes concurrent listening and speaking in its demo and goals; no public API reference is available."

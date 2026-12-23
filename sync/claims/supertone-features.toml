@@ -1,0 +1,37 @@
+provider = "supertone"
+
+[[claims]]
+models = ["supertonic-3"]
+field = "volume"
+source = "https://huggingface.co/Supertone/supertonic-3"
+documented = false
+
+[[claims]]
+models = ["supertonic-3"]
+field = "pitch"
+source = "https://huggingface.co/Supertone/supertonic-3"
+documented = false
+
+[[claims]]
+models = ["supertonic-3"]
+field = "pauses"
+source = "https://huggingface.co/Supertone/supertonic-3"
+documented = false
+
+[[claims]]
+models = ["supertonic-3"]
+field = "normalization"
+source = "https://huggingface.co/Supertone/supertonic-3"
+documented = false
+
+[[claims]]
+models = ["supertonic-3"]
+field = "temperature"
+source = "https://huggingface.co/Supertone/supertonic-3"
+documented = false
+
+[[claims]]
+models = ["supertonic-3"]
+field = "continuity"
+source = "https://huggingface.co/Supertone/supertonic-3"
+documented = false

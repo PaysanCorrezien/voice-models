@@ -1,4 +1,4 @@
-checked = "2026-12-22"
+checked = "2026-12-23"
 type = "stt"
 modes = ["realtime"]
 status = "ga"
@@ -11,7 +11,14 @@ amount = 0.36
 unit = "hour"
 source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime.md"
 
+[other.eagerTurnEnd]
+name = "Early end of turn"
+description = "Get an early signal that the speaker is probably done."
+field = { path = "turn_detection.eager" }
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+
 [undocumented]
+prompt = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
 numSpeakers = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
 diarizationThreshold = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
 entityDetection = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
@@ -21,6 +28,24 @@ useMultiChannel = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-
 codeSwitching = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
 confidence = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
 translation = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+keytermWeights = "https://docs.fish.audio/features/speech-to-text/realtime"
+keytermPronunciations = "https://docs.fish.audio/features/speech-to-text/realtime"
+savedVocabulary = "https://docs.fish.audio/features/speech-to-text/realtime"
+contextFacts = "https://docs.fish.audio/features/speech-to-text/realtime"
+spellingRules = "https://docs.fish.audio/features/speech-to-text/realtime"
+translationTerms = "https://docs.fish.audio/features/speech-to-text/realtime"
+strictLanguages = "https://docs.fish.audio/features/speech-to-text/realtime"
+punctuation = "https://docs.fish.audio/features/speech-to-text/realtime"
+formatting = "https://docs.fish.audio/features/speech-to-text/realtime"
+profanityFilter = "https://docs.fish.audio/features/speech-to-text/realtime"
+captions = "https://docs.fish.audio/features/speech-to-text/realtime"
+summary = "https://docs.fish.audio/features/speech-to-text/realtime"
+sentiment = "https://docs.fish.audio/features/speech-to-text/realtime"
+topics = "https://docs.fish.audio/features/speech-to-text/realtime"
+endpointDelay = "https://docs.fish.audio/features/speech-to-text/realtime"
+noiseReduction = "https://docs.fish.audio/features/speech-to-text/realtime"
+alternatives = "https://docs.fish.audio/features/speech-to-text/realtime"
+knownSpeakers = "https://docs.fish.audio/features/speech-to-text/realtime"
 
 [features.interimResults]
 source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime.md"
@@ -31,6 +56,8 @@ source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
 
 [features.keyterms]
 field = { path = "context.terms" }
+limits = { terms = 100, charactersPerTerm = 32 }
+note = "Can be replaced during a session."
 source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
 
 [features.noVerbatim]
@@ -66,7 +93,6 @@ source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
 supported = false
 source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
 
-[features.prompt]
+[features.history]
 field = { path = "context.history" }
-note = "Takes earlier conversation turns, not free text."
-source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime"
+source = "https://docs.fish.audio/developer-guide/models-pricing/models/transcribe-2"

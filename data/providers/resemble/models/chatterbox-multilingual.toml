@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Resemble AI text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://openrouter.ai/resembleai/chatterbox-multilingual"
 synced = ["model", "price"]
 
@@ -15,6 +15,24 @@ source = "https://openrouter.ai/resembleai/chatterbox-multilingual"
 [languages]
 count = 23
 codes = ["ar", "da", "de", "el", "en", "es", "fi", "fr", "he", "hi", "it", "ja", "ko", "ms", "nl", "no", "pl", "pt", "ru", "sv", "sw", "tr", "zh"]
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+
+[other.emotionStrength]
+name = "Emotion strength"
+description = "Set how strong the feeling in the voice is."
+field = { path = "exaggeration" }
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+
+[other.guidance]
+name = "Guidance strength"
+description = "Set how closely the result follows the text and the voice."
+field = { path = "cfg_weight" }
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+
+[other.watermark]
+name = "Watermark"
+description = "Mark the audio as made by AI."
+always = true
 source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
 
 [undocumented]
@@ -30,6 +48,12 @@ voiceDesign = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/R
 multiSpeaker = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
 streamInput = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
 ssml = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+volume = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+pitch = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+pauses = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+normalization = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+temperature = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+continuity = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
 
 [features.language]
 field = { path = "language_id" }

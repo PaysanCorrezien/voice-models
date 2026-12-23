@@ -1,0 +1,17 @@
+provider = "google"
+
+[[claims]]
+models = ["chirp-3"]
+field = "keyterms"
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+quote = "A request can include up to 1,000 total phrases across all inline and referenced PhraseSet resources."
+value = { field = { syntax = "config.adaptation.phraseSets[].inlinePhraseSet.phrases[].value" }, limits = { terms = 1000 } }
+replaces = true
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "keyterms"
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+quote = "A request can include up to 1,000 total phrases across all inline and referenced PhraseSet resources."
+value = { field = { syntax = "streamingConfig.config.adaptation.phraseSets[].inlinePhraseSet.phrases[].value" }, limits = { terms = 1000 } }
+replaces = true

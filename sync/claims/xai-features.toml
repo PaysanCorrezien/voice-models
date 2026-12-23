@@ -1,0 +1,249 @@
+provider = "xai"
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0"]
+field = "formatting"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+quote = "When \\`true\\`, enables text formatting"
+value = { field = { path = "format" }, note = "Needs a language." }
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0-streaming"]
+field = "endpointDelay"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+quote = "Silence duration in milliseconds before the server fires a"
+value = { field = { path = "endpointing" }, note = "From 0 to 5000 ms; 400 is the default." }
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0-streaming"]
+field = "other.smartTurn"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+quote = "Enable Smart Turn end-of-turn detection"
+value = { name = "Smart turn end", description = "Let a model judge whether the speaker has finished, with a confidence threshold.", field = { path = "smart_turn" } }
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0-streaming"]
+field = "other.maxDelay"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+quote = "Maximum silence duration in milliseconds before forcing"
+value = { name = "Longest wait", description = "Set the longest silence before the turn is closed anyway.", field = { path = "smart_turn_timeout" } }
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0-streaming"]
+field = "other.manualFinalization"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+quote = "omit \\`channel\\` to finalize every channel"
+value = { name = "Finish on demand", description = "Ask for the final text now, without waiting for silence.", field = { syntax = "{\"type\":\"Finalize\"}" } }
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0", "grok-voice-transcribe-2.0-streaming"]
+field = "other.speechSensitivity"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+quote = "Speech-probability threshold for the voice-activity gate"
+value = { name = "Speech sensitivity", description = "Set how clear speech must be before it is transcribed.", field = { path = "vad_threshold" } }
+
+[[claims]]
+models = ["grok-tts"]
+field = "normalization"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+quote = "Enable text normalization before synthesis"
+value = { field = { path = "text_normalization" } }
+
+[[claims]]
+models = ["grok-tts"]
+field = "pauses"
+source = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech.md"
+quote = "walked in and \\[pause"
+value = { field = { syntax = "[pause]" } }
+
+[[claims]]
+models = ["grok-tts"]
+field = "volume"
+source = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech.md"
+quote = "Goodnight, sleep well"
+value = { field = { syntax = "<soft>Goodnight, sleep well.</soft>" }, note = "Only as tags on parts of the text." }
+
+[[claims]]
+models = ["grok-tts"]
+field = "other.latencyMode"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+quote = "Latency optimization level for streaming synthesis"
+value = { name = "Speed or quality preset", description = "Trade a little quality for a faster first sound.", field = { path = "optimize_streaming_latency" } }
+
+[[claims]]
+models = ["grok-voice-3.0"]
+field = "keyterms"
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+quote = "List of key terms (e.g. product names, proper nouns) to bias transcription toward"
+value = { field = { path = "audio.input.transcription.keyterms" }, note = "Up to 100 terms of 50 characters." }
+
+[[claims]]
+models = ["grok-voice-3.0"]
+field = "speed"
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+quote = "Playback speed multiplier for assistant audio output"
+value = { field = { path = "audio.output.speed" }, note = "From 0.7 to 1.5." }
+
+[[claims]]
+models = ["grok-voice-3.0"]
+field = "other.idleTimeout"
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+quote = "the server proactively re-engages the user if no speech is detected"
+value = { name = "Silence prompt", description = "Let the model speak again after a long silence.", field = { path = "turn_detection.idle_timeout_ms" } }
+
+[[claims]]
+models = ["grok-voice-3.0"]
+field = "other.pronunciation"
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+quote = "Map of phrases to spoken substitutions applied to the model's output before TTS"
+value = { name = "Pronunciation", description = "Replace words with the way they should be said.", field = { path = "replace" } }
+
+[[claims]]
+models = ["grok-tts"]
+field = "pitch"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+documented = false
+
+[[claims]]
+models = ["grok-tts"]
+field = "temperature"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+documented = false
+
+[[claims]]
+models = ["grok-tts"]
+field = "continuity"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+documented = false
+
+[[claims]]
+models = ["grok-voice-3.0"]
+field = "noiseReduction"
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+documented = false
+
+[[claims]]
+models = ["grok-voice-3.0"]
+field = "temperature"
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+documented = false
+
+[[claims]]
+models = ["grok-voice-3.0"]
+field = "textOutput"
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+documented = false
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0-streaming", "grok-voice-transcribe-2.0"]
+field = "keytermWeights"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+documented = false
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0-streaming", "grok-voice-transcribe-2.0"]
+field = "keytermPronunciations"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+documented = false
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0-streaming", "grok-voice-transcribe-2.0"]
+field = "savedVocabulary"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+documented = false
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0-streaming", "grok-voice-transcribe-2.0"]
+field = "contextFacts"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+documented = false
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0-streaming", "grok-voice-transcribe-2.0"]
+field = "history"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+documented = false
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0-streaming", "grok-voice-transcribe-2.0"]
+field = "spellingRules"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+documented = false
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0-streaming", "grok-voice-transcribe-2.0"]
+field = "translationTerms"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+documented = false
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0-streaming", "grok-voice-transcribe-2.0"]
+field = "strictLanguages"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+documented = false
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0-streaming", "grok-voice-transcribe-2.0"]
+field = "punctuation"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+documented = false
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0-streaming"]
+field = "formatting"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+documented = false
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0-streaming", "grok-voice-transcribe-2.0"]
+field = "profanityFilter"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+documented = false
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0-streaming", "grok-voice-transcribe-2.0"]
+field = "captions"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+documented = false
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0-streaming", "grok-voice-transcribe-2.0"]
+field = "summary"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+documented = false
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0-streaming", "grok-voice-transcribe-2.0"]
+field = "sentiment"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+documented = false
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0-streaming", "grok-voice-transcribe-2.0"]
+field = "topics"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+documented = false
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0-streaming", "grok-voice-transcribe-2.0"]
+field = "noiseReduction"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+documented = false
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0-streaming", "grok-voice-transcribe-2.0"]
+field = "alternatives"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+documented = false
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0-streaming", "grok-voice-transcribe-2.0"]
+field = "knownSpeakers"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+documented = false
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0"]
+field = "endpointDelay"
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+documented = false

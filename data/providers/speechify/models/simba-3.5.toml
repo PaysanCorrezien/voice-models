@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Speechify text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2026-11-03"
 openWeights = false
@@ -23,6 +23,8 @@ source = "https://docs.speechify.ai/build/api-reference/v1/audio/models"
 seed = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
 instructions = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
 voiceDesign = "https://docs.speechify.ai/build/api-reference/v1/audio/models"
+temperature = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
+continuity = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
 
 [features.voice]
 source = "https://docs.speechify.ai/build/api-reference/v1/audio/stream/with-timestamps.md"
@@ -65,9 +67,31 @@ field = { path = "pronunciations" }
 source = "https://docs.speechify.ai/build/guides/concepts/models.md"
 
 [features.sampleRate]
-field = { path = "output_format" }
 source = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
+field = { syntax = "part of output_format" }
 
 [features.multiSpeaker]
 supported = false
 source = "https://docs.speechify.ai/build/api-reference/v1/audio/models"
+
+[features.volume]
+field = { syntax = "<prosody volume=\"+2dB\">text</prosody>" }
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
+
+[features.pitch]
+field = { syntax = "<prosody pitch=\"+2st\">text</prosody>" }
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
+
+[features.pauses]
+field = { syntax = "<break time=\"500ms\" />" }
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
+
+[features.normalization]
+field = { path = "text_normalization" }
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
+
+[other.loudnessNormalization]
+name = "Loudness normalization"
+description = "Normalize the generated audio loudness to a standard level."
+field = { path = "loudness_normalization" }
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"

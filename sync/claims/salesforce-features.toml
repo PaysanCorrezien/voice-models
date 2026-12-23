@@ -1,0 +1,32 @@
+provider = "salesforce"
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "temperature"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+quote = "tools=tools, temperature= 0.0"
+value = { field = { path = "temperature" } }
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "keyterms"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+documented = false
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "noiseReduction"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+documented = false
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "speed"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+documented = false
+
+[[claims]]
+models = ["sov-omni-1-mini"]
+field = "textOutput"
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+documented = false

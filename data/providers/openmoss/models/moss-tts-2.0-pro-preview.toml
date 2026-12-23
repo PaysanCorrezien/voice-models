@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "preview"
 description = "MOSS AI text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2026-12-15"
 openWeights = false
@@ -13,3 +13,34 @@ synced = ["model", "released", "openWeights", "price"]
 amount = 2.99
 unit = "million_characters"
 source = "artificial-analysis-tts"
+
+[undocumented]
+languageCount = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+voice = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+language = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+speed = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+instructions = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+emotion = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+voiceCloning = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+timestamps = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+stream = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+outputFormat = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+sampleRate = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+seed = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+pronunciation = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+voiceDesign = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+multiSpeaker = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+streamInput = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+ssml = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+volume = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+pitch = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+normalization = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+continuity = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+
+[features.pauses]
+field = { syntax = "[pause 1.5s]" }
+source = "https://github.com/OpenMOSS/MOSS-TTS"
+
+[features.temperature]
+field = { path = "audio_temperature" }
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"

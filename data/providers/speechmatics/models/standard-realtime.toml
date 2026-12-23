@@ -1,4 +1,4 @@
-checked = "2026-12-22"
+checked = "2026-12-23"
 type = "stt"
 modes = ["realtime"]
 status = "ga"
@@ -17,8 +17,32 @@ count = 55
 atLeast = true
 source = "https://www.speechmatics.com/pricing"
 
+[other.volumeFilter]
+name = "Quiet sound filter"
+description = "Ignore sound below a chosen volume."
+field = { path = "transcription_config.audio_filtering_config.volume_threshold" }
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+
+[other.maxDelay]
+name = "Maximum delay"
+description = "Set how long the final text may take, from 0.7 to 4 seconds."
+field = { path = "transcription_config.max_delay" }
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+
 [undocumented]
 prompt = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+keytermWeights = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+savedVocabulary = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+contextFacts = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+history = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+translationTerms = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+strictLanguages = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+captions = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+summary = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+sentiment = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+topics = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+noiseReduction = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+alternatives = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
 
 [features.interimResults]
 field = { path = "transcription_config.enable_partials" }
@@ -29,8 +53,10 @@ field = { path = "transcription_config.language" }
 source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
 
 [features.keyterms]
-field = { path = "transcription_config.additional_vocab", as = "list" }
-source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+field = { path = "transcription_config.additional_vocab", as = "list", item = "content" }
+limits = { terms = 20000 }
+note = "Best results with up to 1,000 terms."
+source = "https://docs.speechmatics.com/speech-to-text/features/custom-dictionary"
 
 [features.diarize]
 field = { path = "transcription_config.diarization", whenTrue = "speaker" }
@@ -96,3 +122,36 @@ source = "https://docs.speechmatics.com/speech-to-text/features/entity-detection
 [features.entityRedactionMode]
 supported = false
 source = "https://docs.speechmatics.com/speech-to-text/features/pii-redaction"
+
+[features.keytermPronunciations]
+field = { syntax = "transcription_config.additional_vocab[].sounds_like" }
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+
+[features.knownSpeakers]
+field = { syntax = "transcription_config.speaker_diarization_config.speakers" }
+note = "Uses speaker identifiers from an earlier transcript."
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+
+[features.punctuation]
+field = { syntax = "transcription_config.punctuation_overrides" }
+note = "Always on. Choose the marks and how often they appear."
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+
+[features.spellingRules]
+field = { syntax = "transcription_config.transcript_filtering_config.replacements: [{\"from\": \"heard\", \"to\": \"Written\"}]" }
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+
+[features.formatting]
+field = { path = "transcription_config.enable_entities" }
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+
+[features.profanityFilter]
+supported = false
+note = "Profanity is tagged in the output, not removed."
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+
+[features.endpointDelay]
+field = { path = "conversation_config.end_of_utterance_silence_trigger" }
+example = 0.5
+note = "In seconds. 0 turns it off."
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"

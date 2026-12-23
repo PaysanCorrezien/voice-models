@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Amazon speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/aws"
 released = "2023-11-26"
 openWeights = false
@@ -20,6 +20,18 @@ source = "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/transcribe/cur
 count = 112
 source = "https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html"
 
+[other.toxicity]
+name = "Toxic speech detection"
+description = "Flag threats, insults and other harmful speech."
+field = { syntax = "ToxicityDetection" }
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+
+[other.customModel]
+name = "Custom language model"
+description = "Use a model trained on your own text."
+field = { path = "ModelSettings.LanguageModelName" }
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+
 [undocumented]
 prompt = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
 diarizationThreshold = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
@@ -30,6 +42,18 @@ entityRedactionMode = "https://docs.aws.amazon.com/transcribe/latest/APIReferenc
 entityDetection = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
 interimResults = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
 turnDetection = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+keytermWeights = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+keytermPronunciations = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+contextFacts = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+history = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+spellingRules = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+translationTerms = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+summary = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+sentiment = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+topics = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+endpointDelay = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+noiseReduction = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+knownSpeakers = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
 
 [features.language]
 source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
@@ -78,3 +102,35 @@ always = true
 [features.keyterms]
 source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_Settings.html"
 note = "Through a custom vocabulary created beforehand."
+
+[features.punctuation]
+always = true
+source = "https://docs.aws.amazon.com/transcribe/latest/dg/how-numbers.html"
+
+[features.savedVocabulary]
+field = { path = "Settings.VocabularyName" }
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+
+[features.profanityFilter]
+field = { path = "Settings.VocabularyFilterMethod" }
+values = ["remove", "mask", "tag"]
+note = "You supply the word list and name it in VocabularyFilterName."
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_Settings.html"
+
+[features.captions]
+field = { path = "Subtitles.Formats" }
+values = ["srt", "vtt"]
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+
+[features.alternatives]
+field = { path = "Settings.MaxAlternatives" }
+note = "Also set ShowAlternatives to true."
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_Settings.html"
+
+[features.formatting]
+always = true
+source = "https://docs.aws.amazon.com/transcribe/latest/dg/how-numbers.html"
+
+[features.strictLanguages]
+field = { path = "LanguageOptions" }
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"

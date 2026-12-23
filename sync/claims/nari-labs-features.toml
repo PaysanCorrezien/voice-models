@@ -1,0 +1,59 @@
+provider = "nari-labs"
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "temperature"
+source = "https://raw.githubusercontent.com/nari-labs/dia/main/README.md"
+quote = "temperature=1.8, top_p=0.90"
+value = { field = { path = "temperature" } }
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "other.topP"
+source = "https://raw.githubusercontent.com/nari-labs/dia/main/README.md"
+quote = "temperature=1.8, top_p=0.90"
+value = { name = "Top P", description = "Limit how wide a choice the model has at each step.", field = { path = "top_p" } }
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "other.topK"
+source = "https://raw.githubusercontent.com/nari-labs/dia/main/README.md"
+quote = "top_p=0.90, top_k=45"
+value = { name = "Top K", description = "Limit how many choices the model has at each step.", field = { path = "top_k" } }
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "other.guidance"
+source = "https://raw.githubusercontent.com/nari-labs/dia/main/README.md"
+quote = "guidance_scale=3.0"
+value = { name = "Guidance strength", description = "Set how closely the result follows the text and the voice.", field = { path = "guidance_scale" } }
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "volume"
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+documented = false
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "pitch"
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+documented = false
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "pauses"
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+documented = false
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "normalization"
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+documented = false
+
+[[claims]]
+models = ["dia-1.6b"]
+field = "continuity"
+source = "https://huggingface.co/nari-labs/Dia-1.6B"
+documented = false

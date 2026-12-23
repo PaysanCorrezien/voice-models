@@ -3,11 +3,23 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Open weights speech to speech model from VITA."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-s2s"
 openWeights = true
 synced = ["model", "openWeights"]
 released = "2024-11-04"
+
+[other.topP]
+name = "Top P"
+description = "Limit how wide a choice the model has at each step."
+field = { syntax = "--top_p 0.8" }
+source = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
+
+[other.topK]
+name = "Top K"
+description = "Limit how many choices the model has at each step."
+field = { syntax = "--top_k 20" }
+source = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
 
 [undocumented]
 price = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
@@ -26,6 +38,10 @@ webrtc = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
 sip = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
 sessionResume = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
 onDevice = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
+keyterms = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+noiseReduction = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+speed = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+textOutput = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
 
 [features.turnDetection]
 note = "A separate voice activity detector starts a turn."
@@ -35,4 +51,8 @@ source = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md
 source = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
 
 [features.interruption]
+source = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
+
+[features.temperature]
+field = { path = "temperature" }
 source = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"

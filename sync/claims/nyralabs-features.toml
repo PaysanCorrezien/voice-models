@@ -1,0 +1,229 @@
+provider = "nyralabs"
+
+[[claims]]
+models = ["crisperwhisper-2.0-large"]
+field = "keytermWeights"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large"]
+field = "savedVocabulary"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large"]
+field = "contextFacts"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large"]
+field = "history"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large"]
+field = "spellingRules"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large"]
+field = "translationTerms"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large"]
+field = "strictLanguages"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large"]
+field = "punctuation"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large"]
+field = "formatting"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large"]
+field = "profanityFilter"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large"]
+field = "captions"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large"]
+field = "summary"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large"]
+field = "sentiment"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large"]
+field = "topics"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large"]
+field = "endpointDelay"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large"]
+field = "noiseReduction"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large"]
+field = "alternatives"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-large"]
+field = "knownSpeakers"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_large/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-turbo"]
+field = "keytermWeights"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-turbo"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-turbo"]
+field = "savedVocabulary"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-turbo"]
+field = "contextFacts"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-turbo"]
+field = "history"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-turbo"]
+field = "spellingRules"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-turbo"]
+field = "translationTerms"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-turbo"]
+field = "strictLanguages"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-turbo"]
+field = "punctuation"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-turbo"]
+field = "formatting"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-turbo"]
+field = "profanityFilter"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-turbo"]
+field = "captions"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-turbo"]
+field = "summary"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-turbo"]
+field = "sentiment"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-turbo"]
+field = "topics"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-turbo"]
+field = "endpointDelay"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-turbo"]
+field = "noiseReduction"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-turbo"]
+field = "alternatives"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["crisperwhisper-2.0-turbo"]
+field = "knownSpeakers"
+source = "https://huggingface.co/nyralabs/CrisperWhisper2.0_turbo/raw/main/README.md"
+documented = false

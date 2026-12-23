@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from Neuphonic."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/neuphonic/neutts-2e"
 released = "2026-07-21"
 openWeights = true
@@ -32,6 +32,12 @@ multiSpeaker = "https://huggingface.co/neuphonic/neutts-2e"
 streamInput = "https://huggingface.co/neuphonic/neutts-2e"
 ssml = "https://huggingface.co/neuphonic/neutts-2e"
 price = "https://huggingface.co/neuphonic/neutts-2e"
+volume = "https://huggingface.co/neuphonic/neutts-2e"
+pitch = "https://huggingface.co/neuphonic/neutts-2e"
+pauses = "https://huggingface.co/neuphonic/neutts-2e"
+normalization = "https://huggingface.co/neuphonic/neutts-2e"
+temperature = "https://huggingface.co/neuphonic/neutts-2e"
+continuity = "https://huggingface.co/neuphonic/neutts-2e"
 
 [features.voiceCloning]
 supported = false

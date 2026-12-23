@@ -1,0 +1,38 @@
+provider = "sesame"
+
+[[claims]]
+models = ["csm-1b"]
+field = "volume"
+source = "https://huggingface.co/sesame/csm-1b"
+documented = false
+
+[[claims]]
+models = ["csm-1b"]
+field = "pitch"
+source = "https://huggingface.co/sesame/csm-1b"
+documented = false
+
+[[claims]]
+models = ["csm-1b"]
+field = "pauses"
+source = "https://huggingface.co/sesame/csm-1b"
+documented = false
+
+[[claims]]
+models = ["csm-1b"]
+field = "normalization"
+source = "https://huggingface.co/sesame/csm-1b"
+documented = false
+
+[[claims]]
+models = ["csm-1b"]
+field = "temperature"
+source = "https://huggingface.co/sesame/csm-1b"
+
+quote = "\"temperature\": 1.0,"
+value = { field = { path = "temperature" } }
+[[claims]]
+models = ["csm-1b"]
+field = "continuity"
+source = "https://huggingface.co/sesame/csm-1b"
+documented = false

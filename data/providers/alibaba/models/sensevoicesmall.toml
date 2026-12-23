@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Open weights speech to text model from Alibaba."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
 released = "2024-07-03"
 openWeights = true
@@ -38,6 +38,23 @@ translation = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/READM
 interimResults = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
 turnDetection = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
 keyterms = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+keytermWeights = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+keytermPronunciations = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+savedVocabulary = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+contextFacts = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+history = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+spellingRules = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+translationTerms = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+strictLanguages = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+punctuation = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+profanityFilter = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+summary = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+sentiment = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+topics = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+endpointDelay = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+noiseReduction = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+alternatives = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+knownSpeakers = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
 
 [features.tagAudioEvents]
 source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
@@ -52,3 +69,12 @@ field = { path = "use_itn" }
 [features.language]
 field = { path = "language" }
 source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall/raw/main/README.md"
+
+[features.formatting]
+field = { path = "use_itn" }
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+
+[features.captions]
+supported = true
+note = "The model card has a script that makes the files."
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"

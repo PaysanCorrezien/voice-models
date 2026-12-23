@@ -178,6 +178,161 @@ value = "capability"
 filter = { label = "Turn detection" }
 
 [[features]]
+id = "keytermWeights"
+type = "stt"
+name = "Key term weights"
+description = "Set how strongly key terms are favoured."
+value = "capability"
+filter = { label = "Key term weights" }
+
+[[features]]
+id = "keytermPronunciations"
+type = "stt"
+name = "Key term pronunciations"
+description = "Say how a key term sounds, for words that are spelled differently."
+value = "capability"
+
+[[features]]
+id = "savedVocabulary"
+type = "stt"
+name = "Saved vocabulary"
+description = "Refer to a vocabulary stored with the provider."
+value = "string"
+example = "vocabulary-id"
+filter = { label = "Saved vocabulary" }
+
+[[features]]
+id = "contextFacts"
+type = "stt"
+name = "Key facts"
+description = "Short facts about the audio, such as the topic, the business or the people."
+value = "pairs"
+example = { "domain" = "physiotherapy" }
+filter = { label = "Key facts" }
+
+[[features]]
+id = "history"
+type = "stt"
+name = "Earlier conversation"
+description = "Give the model what was said before."
+value = "capability"
+
+[[features]]
+id = "spellingRules"
+type = "stt"
+name = "Spelling replacements"
+description = "Replace a written word or phrase with another in the transcript."
+value = "pairs"
+example = { "cooper netties" = "Kubernetes" }
+filter = { label = "Spelling replacements" }
+
+[[features]]
+id = "translationTerms"
+type = "stt"
+name = "Translation terms"
+description = "Say how specific words should be translated."
+value = "pairs"
+example = { "dry needling" = "punción seca" }
+
+[[features]]
+id = "strictLanguages"
+type = "stt"
+name = "Only the given languages"
+description = "Limit recognition to the languages in the request."
+value = "boolean"
+example = true
+
+[[features]]
+id = "punctuation"
+type = "stt"
+name = "Punctuation"
+description = "Add punctuation and capital letters."
+value = "boolean"
+example = true
+filter = { label = "Punctuation" }
+
+[[features]]
+id = "formatting"
+type = "stt"
+name = "Readable formatting"
+description = "Write dates, amounts, addresses and similar text the way people read them."
+value = "boolean"
+example = true
+
+[[features]]
+id = "profanityFilter"
+type = "stt"
+name = "Profanity filter"
+description = "Mask or remove swear words."
+value = "boolean"
+example = true
+filter = { label = "Profanity filter" }
+
+[[features]]
+id = "captions"
+type = "stt"
+name = "Subtitles"
+description = "Return subtitles, such as SRT or VTT."
+value = "capability"
+filter = { label = "Subtitles" }
+
+[[features]]
+id = "summary"
+type = "stt"
+name = "Summary"
+description = "Summarise the recording."
+value = "capability"
+filter = { label = "Summary" }
+
+[[features]]
+id = "sentiment"
+type = "stt"
+name = "Sentiment"
+description = "Label the feeling of what is said."
+value = "capability"
+filter = { label = "Sentiment" }
+
+[[features]]
+id = "topics"
+type = "stt"
+name = "Topics"
+description = "Find the subjects talked about."
+value = "capability"
+filter = { label = "Topics" }
+
+[[features]]
+id = "endpointDelay"
+type = "stt"
+name = "End-of-speech delay"
+description = "Set how much silence ends a sentence or turn."
+value = "number"
+example = 500
+
+[[features]]
+id = "noiseReduction"
+type = "stt"
+name = "Noise reduction"
+description = "Clean background noise before transcribing."
+value = "capability"
+filter = { label = "Noise reduction" }
+
+[[features]]
+id = "alternatives"
+type = "stt"
+name = "Alternative transcripts"
+description = "Return more than one possible transcript."
+value = "number"
+example = 2
+
+[[features]]
+id = "knownSpeakers"
+type = "stt"
+name = "Known speakers"
+description = "Name speakers from voice samples or a stored profile."
+value = "capability"
+filter = { label = "Known speakers" }
+
+[[features]]
 id = "voice"
 type = "tts"
 name = "Voice"
@@ -311,6 +466,55 @@ value = "capability"
 filter = { label = "SSML" }
 
 [[features]]
+id = "volume"
+type = "tts"
+name = "Volume"
+description = "Set how loud the voice is."
+value = "number"
+example = 1
+filter = { label = "Volume" }
+
+[[features]]
+id = "pitch"
+type = "tts"
+name = "Pitch"
+description = "Set how high or low the voice is."
+value = "number"
+example = 1
+filter = { label = "Pitch" }
+
+[[features]]
+id = "pauses"
+type = "tts"
+name = "Pauses"
+description = "Add a pause of a chosen length."
+value = "capability"
+filter = { label = "Pauses" }
+
+[[features]]
+id = "normalization"
+type = "tts"
+name = "Text normalization"
+description = "Choose how numbers, dates and symbols are read aloud."
+value = "capability"
+
+[[features]]
+id = "temperature"
+type = "tts"
+name = "Temperature"
+description = "Set how much the delivery varies between requests."
+value = "number"
+example = 0.7
+
+[[features]]
+id = "continuity"
+type = "tts"
+name = "Surrounding text"
+description = "Give the text or audio before and after, so that separate parts sound joined."
+value = "capability"
+filter = { label = "Surrounding text" }
+
+[[features]]
 id = "fullDuplex"
 type = "s2s"
 name = "Full duplex"
@@ -434,4 +638,44 @@ id = "sessionResume"
 type = "s2s"
 name = "Session resume"
 description = "Continue a conversation after the connection drops."
+value = "capability"
+
+[[features]]
+id = "keyterms"
+type = "s2s"
+name = "Key terms"
+description = "Names and jargon the model should recognise."
+value = "list"
+example = ["Brassica", "Kubernetes"]
+filter = { label = "Key terms" }
+
+[[features]]
+id = "noiseReduction"
+type = "s2s"
+name = "Noise reduction"
+description = "Clean background noise from the user's audio."
+value = "capability"
+filter = { label = "Noise reduction" }
+
+[[features]]
+id = "speed"
+type = "s2s"
+name = "Speed"
+description = "Speaking rate, where 1 is normal."
+value = "number"
+example = 1.1
+
+[[features]]
+id = "temperature"
+type = "s2s"
+name = "Temperature"
+description = "Set how much replies vary."
+value = "number"
+example = 0.7
+
+[[features]]
+id = "textOutput"
+type = "s2s"
+name = "Text replies"
+description = "Reply with text instead of speech."
 value = "capability"

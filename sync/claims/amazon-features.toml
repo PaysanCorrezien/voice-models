@@ -1,0 +1,354 @@
+provider = "amazon"
+
+[[claims]]
+models = ["amazon-transcribe", "amazon-transcribe-streaming"]
+field = "punctuation"
+source = "https://docs.aws.amazon.com/transcribe/latest/dg/how-numbers.html"
+quote = "Amazon Transcribe automatically adds punctuation"
+value = { always = true }
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "savedVocabulary"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+quote = "VocabularyName"
+value = { field = { path = "Settings.VocabularyName" } }
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "savedVocabulary"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+quote = "VocabularyName"
+value = { field = { path = "VocabularyName" } }
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "profanityFilter"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_Settings.html"
+quote = "Specify how you want your custom vocabulary filter applied to your transcript"
+value = { field = { path = "Settings.VocabularyFilterMethod" }, values = ["remove", "mask", "tag"], note = "You supply the word list and name it in VocabularyFilterName." }
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "profanityFilter"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+quote = "Specify how you want your vocabulary filter applied to your transcript"
+value = { field = { path = "VocabularyFilterMethod" }, values = ["remove", "mask", "tag"], note = "You supply the word list and name it in VocabularyFilterName." }
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "captions"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+quote = "Produces subtitle files for your input media"
+value = { field = { path = "Subtitles.Formats" }, values = ["srt", "vtt"] }
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "alternatives"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_Settings.html"
+quote = "To include alternative transcriptions within your transcription output, include ShowAlternatives"
+value = { field = { path = "Settings.MaxAlternatives" }, note = "Also set ShowAlternatives to true." }
+
+[[claims]]
+models = ["amazon-transcribe", "amazon-transcribe-streaming"]
+field = "formatting"
+source = "https://docs.aws.amazon.com/transcribe/latest/dg/how-numbers.html"
+quote = "Amazon Transcribe treats numbers differently depending on the context"
+value = { always = true }
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "strictLanguages"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+quote = "Including LanguageOptions restricts IdentifyLanguage to only the language options that you specify"
+value = { field = { path = "LanguageOptions" } }
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "alternatives"
+source = "https://docs.aws.amazon.com/transcribe/latest/dg/feature-matrix.html"
+quote = "Alternative transcriptions batch, streaming"
+value = { always = true }
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "other.toxicity"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+quote = "Enables toxic speech detection in your transcript"
+value = { name = "Toxic speech detection", description = "Flag threats, insults and other harmful speech.", field = { syntax = "ToxicityDetection" } }
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "other.customModel"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+quote = "Specify the custom language model you want to include with your transcription job"
+value = { name = "Custom language model", description = "Use a model trained on your own text.", field = { path = "ModelSettings.LanguageModelName" } }
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "other.customModel"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+quote = "Specify the name of the custom language model that you want to use"
+value = { name = "Custom language model", description = "Use a model trained on your own text.", field = { path = "LanguageModelName" } }
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "other.partialStability"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+quote = "Specify the level of stability to use when you enable partial results stabilization"
+value = { name = "Partial result stability", description = "Choose how much partial results may still change.", field = { path = "PartialResultsStability" }, values = ["low", "medium", "high"] }
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "other.sessionResume"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+quote = "Specify the time window, in minutes, during which your transcription session can be resumed"
+value = { name = "Session resume", description = "Continue a session after the connection drops.", field = { path = "SessionResumeWindow" } }
+
+[[claims]]
+models = ["polly-generative", "polly-long-form", "polly-neural", "polly-standard"]
+field = "pauses"
+source = "https://docs.aws.amazon.com/polly/latest/dg/supportedtags.html"
+quote = "Adding a pause <break>"
+value = { field = { syntax = "<break time=\"1s\"/>" } }
+
+[[claims]]
+models = ["polly-generative", "polly-long-form", "polly-neural", "polly-standard"]
+field = "normalization"
+source = "https://docs.aws.amazon.com/polly/latest/dg/supportedtags.html"
+quote = "Controlling how special types of words are spoken <say-as>"
+value = { field = { syntax = "<say-as interpret-as=\"digits\">" } }
+
+[[claims]]
+models = ["polly-generative", "polly-long-form", "polly-neural", "polly-standard"]
+field = "volume"
+source = "https://docs.aws.amazon.com/polly/latest/dg/supportedtags.html"
+quote = "Controlling volume, speaking rate, and pitch <prosody>"
+value = { field = { syntax = "<prosody volume=\"loud\">" } }
+
+[[claims]]
+models = ["polly-generative", "polly-neural", "polly-long-form"]
+field = "pitch"
+source = "https://docs.aws.amazon.com/polly/latest/dg/prosody-tag.html"
+quote = "Generative, Neural, and Long-Form voices support the volume and rate attributes, but don't support the pitch attribute"
+value = { supported = false }
+
+[[claims]]
+models = ["polly-standard"]
+field = "pitch"
+source = "https://docs.aws.amazon.com/polly/latest/dg/supportedtags.html"
+quote = "Controlling volume, speaking rate, and pitch <prosody>"
+value = { field = { syntax = "<prosody pitch=\"high\">" } }
+
+[[claims]]
+models = ["polly-neural", "polly-long-form"]
+field = "other.dynamicRange"
+source = "https://docs.aws.amazon.com/polly/latest/dg/supportedtags.html"
+quote = "Adding dynamic range compression <amazon:effect name=\"drc\">"
+value = { name = "Louder in noisy places", description = "Compress the dynamic range so quiet parts stay audible.", field = { syntax = "<amazon:effect name=\"drc\">" } }
+
+[[claims]]
+models = ["nova-2-sonic"]
+field = "temperature"
+source = "https://docs.aws.amazon.com/nova/latest/userguide/input-events.html"
+quote = "\"temperature\": \"float\""
+value = { field = { path = "inferenceConfiguration.temperature" } }
+
+[[claims]]
+models = ["nova-2-sonic"]
+field = "other.textInput"
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-input-events.html"
+quote = "Enables cross-modal input, allowing text messages during an active voice session"
+value = { name = "Typed messages", description = "Send text during a voice conversation.", field = { path = "interactive" } }
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "keytermWeights"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "keytermPronunciations"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "contextFacts"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "history"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "spellingRules"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "translationTerms"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "strictLanguages"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "captions"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "summary"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "sentiment"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "topics"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "endpointDelay"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "noiseReduction"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe-streaming"]
+field = "knownSpeakers"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "keytermWeights"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "keytermPronunciations"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "contextFacts"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "history"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "spellingRules"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "translationTerms"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "summary"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "sentiment"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "topics"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "endpointDelay"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "noiseReduction"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+documented = false
+
+[[claims]]
+models = ["amazon-transcribe"]
+field = "knownSpeakers"
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_StartTranscriptionJob.html"
+documented = false
+
+[[claims]]
+models = ["nova-2-sonic"]
+field = "keyterms"
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-input-events.html"
+documented = false
+
+[[claims]]
+models = ["nova-2-sonic"]
+field = "noiseReduction"
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-input-events.html"
+documented = false
+
+[[claims]]
+models = ["nova-2-sonic"]
+field = "speed"
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-input-events.html"
+documented = false
+
+[[claims]]
+models = ["nova-2-sonic"]
+field = "textOutput"
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-input-events.html"
+documented = false
+
+[[claims]]
+models = ["polly-generative", "polly-long-form", "polly-neural", "polly-standard"]
+field = "temperature"
+source = "https://docs.aws.amazon.com/polly/latest/dg/supportedtags.html"
+documented = false
+
+[[claims]]
+models = ["polly-generative", "polly-long-form", "polly-neural", "polly-standard"]
+field = "continuity"
+source = "https://docs.aws.amazon.com/polly/latest/dg/supportedtags.html"
+documented = false

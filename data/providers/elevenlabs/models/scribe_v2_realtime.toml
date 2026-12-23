@@ -3,7 +3,7 @@ type = "stt"
 status = "ga"
 modes = ["realtime"]
 description = "The previous live Scribe model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "models"
 openWeights = false
 synced = ["openWeights"]
@@ -19,11 +19,63 @@ amount = 0.22
 unit = "hour"
 source = "pricing"
 
+[other.transcriptEdit]
+name = "Edit instructions"
+description = "Describe in plain words how the final text should be changed."
+field = { path = "transcript_edit" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+
+[other.turnConfidence]
+name = "End-of-turn confidence"
+description = "Set how sure the model must be before it ends the turn."
+field = { path = "end_of_turn_threshold" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+
+[other.eagerTurnEnd]
+name = "Early end of turn"
+description = "Get an early signal that the speaker is probably done."
+field = { path = "eager_end_of_turn_threshold" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+
+[other.speechSensitivity]
+name = "Speech sensitivity"
+description = "Set how clear speech must be before it counts."
+field = { path = "vad_threshold" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+
+[other.manualFinalization]
+name = "Finish on demand"
+description = "Ask for the final text now, without waiting for silence."
+field = { path = "commit" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+
+[other.speakerNames]
+name = "Speaker names"
+description = "Work out names from what people say."
+field = { path = "infer_speaker_names" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+
 [undocumented]
 numSpeakers = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
 diarizationThreshold = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
 tagAudioEvents = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
 numbersFormat = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+keytermWeights = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+keytermPronunciations = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+savedVocabulary = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+contextFacts = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+spellingRules = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+translationTerms = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+strictLanguages = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+punctuation = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+formatting = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+profanityFilter = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+captions = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+summary = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+sentiment = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+topics = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+alternatives = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+knownSpeakers = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
 
 [features.language]
 source = "realtime-api"
@@ -87,4 +139,17 @@ source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-
 
 [features.entityRedactionMode]
 field = { path = "entity_redaction_mode" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+
+[features.history]
+field = { path = "previous_text" }
+note = "Only with the first piece of audio."
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+
+[features.noiseReduction]
+field = { path = "filter_background_audio" }
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+
+[features.endpointDelay]
+field = { path = "end_of_turn_silence_ms" }
 source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"

@@ -3,7 +3,7 @@ type = "stt"
 status = "ga"
 modes = ["realtime"]
 description = "Cartesia's live model for voice agents."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "ink"
 openWeights = false
 synced = ["openWeights"]
@@ -14,14 +14,45 @@ codes = ["en", "fr", "hi", "ja", "es"]
 source = "languages"
 
 [price]
-amount = 0.41
+amount = 0.7
 unit = "hour"
 source = "pricing"
 estimated = true
 official = "3 credits per second"
-note = "Converted at the Scale plan's $38 per 1M credits."
+note = "Pro plan at $65 per 1M credits."
+
+[other.eagerTurnEnd]
+name = "Early end of turn"
+description = "Get an early signal that the speaker is probably done."
+field = { path = "turn.eager_end_threshold" }
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+
+[other.turnConfidence]
+name = "End-of-turn confidence"
+description = "Set how sure the model must be before it ends the turn."
+field = { path = "turn.end_threshold" }
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+
+[other.speechSensitivity]
+name = "Speech sensitivity"
+description = "Set how clear speech must be before it counts."
+field = { path = "turn.start_threshold" }
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+
+[other.maxDelay]
+name = "Longest wait"
+description = "Set the longest silence before the turn is closed anyway."
+field = { path = "turn.end_timeout_ms" }
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+
+[other.manualFinalization]
+name = "Finish on demand"
+description = "Ask for the final text now, without waiting for silence."
+field = { syntax = "finalize" }
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
 
 [undocumented]
+language = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
 prompt = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
 diarize = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
 numSpeakers = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
@@ -36,6 +67,24 @@ numbersFormat = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
 codeSwitching = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
 confidence = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
 translation = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+keytermWeights = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+keytermPronunciations = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+savedVocabulary = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+contextFacts = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+history = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+spellingRules = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+translationTerms = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+strictLanguages = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+formatting = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+profanityFilter = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+captions = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+summary = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+sentiment = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+topics = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+endpointDelay = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+noiseReduction = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+alternatives = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+knownSpeakers = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
 
 [features.keyterms]
 source = "keyterms"
@@ -45,10 +94,6 @@ limits = { terms = 100, characters = 1200 }
 supported = false
 source = "word-timestamps"
 note = "Not available yet."
-
-[features.language]
-supported = false
-source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
 
 [features.languageDetection]
 always = true
@@ -65,3 +110,7 @@ source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
 [features.languages]
 supported = false
 source = "https://docs.cartesia.ai/use-the-api/stt/languages"
+
+[features.punctuation]
+always = true
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"

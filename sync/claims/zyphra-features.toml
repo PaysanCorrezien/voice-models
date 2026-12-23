@@ -1,0 +1,83 @@
+provider = "zyphra"
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "pitch"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+quote = "fine control over speaking rate, pitch variation"
+value = { supported = true, note = "Sets how much the pitch varies." }
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "normalization"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+quote = "text normalization and phonemization via eSpeak"
+value = { always = true }
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "normalization"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+quote = "The model reads normalized text, where numbers, dates, currencies and units are written out"
+value = { supported = false, note = "Write numbers out as words first." }
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "other.guidance"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+quote = "guidance_scale= 1.5"
+value = { name = "Guidance strength", description = "Set how closely the result follows the text and the voice.", field = { path = "guidance_scale" } }
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "volume"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+documented = false
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "pauses"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+documented = false
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "temperature"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+documented = false
+
+[[claims]]
+models = ["zonos-v0.1"]
+field = "continuity"
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+documented = false
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "volume"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+documented = false
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "pitch"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+documented = false
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "pauses"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+documented = false
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "temperature"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+documented = false
+
+[[claims]]
+models = ["zonos3-mini"]
+field = "continuity"
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+documented = false

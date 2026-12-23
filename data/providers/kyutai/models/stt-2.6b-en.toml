@@ -3,7 +3,7 @@ type = "stt"
 modes = ["realtime"]
 status = "ga"
 description = "Open weights speech to text model from Kyutai."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/kyutai/stt-2.6b-en"
 released = "2025-06-06"
 openWeights = true
@@ -39,6 +39,24 @@ confidence = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-mode
 translation = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
 turnDetection = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
 price = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+keytermWeights = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+keytermPronunciations = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+savedVocabulary = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+contextFacts = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+history = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+spellingRules = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+translationTerms = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+strictLanguages = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+formatting = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+profanityFilter = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+captions = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+summary = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+sentiment = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+topics = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+endpointDelay = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+noiseReduction = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+alternatives = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+knownSpeakers = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
 
 [features.timestampGranularities]
 values = ["word"]
@@ -51,3 +69,7 @@ source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling
 field = { syntax = "--prompt_text" }
 note = "Experimental."
 source = "https://raw.githubusercontent.com/kyutai-labs/delayed-streams-modeling/main/README.md"
+
+[features.punctuation]
+always = true
+source = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"

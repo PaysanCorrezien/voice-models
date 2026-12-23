@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Open weights speech to text model from NVIDIA."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/nvidia/canary-qwen-2.5b"
 released = "2025-07-17"
 openWeights = true
@@ -35,8 +35,30 @@ timestampGranularities = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/mai
 translation = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
 price = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
 onDevice = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+keytermWeights = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+keytermPronunciations = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+savedVocabulary = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+contextFacts = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+history = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+spellingRules = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+translationTerms = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+strictLanguages = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+formatting = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+profanityFilter = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+captions = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+summary = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+sentiment = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+topics = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+endpointDelay = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+noiseReduction = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+alternatives = "https://huggingface.co/nvidia/canary-qwen-2.5b"
+knownSpeakers = "https://huggingface.co/nvidia/canary-qwen-2.5b"
 
 [features.languageDetection]
 supported = false
 source = "https://huggingface.co/nvidia/canary-qwen-2.5b/raw/main/README.md"
 note = "English only."
+
+[features.punctuation]
+always = true
+source = "https://huggingface.co/nvidia/canary-qwen-2.5b"

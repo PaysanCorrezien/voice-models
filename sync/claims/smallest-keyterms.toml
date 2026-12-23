@@ -1,0 +1,17 @@
+provider = "smallest"
+
+[[claims]]
+models = ["pulse"]
+field = "keyterms"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "Max 1000 keywords per request"
+value = { field = { path = "keywords", separator = "," }, limits = { terms = 1000 }, note = "Case-sensitive. Write a term as term:2 to weigh it." }
+replaces = true
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "keyterms"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+quote = "Max 100 keywords per session"
+value = { field = { path = "keywords", separator = "," }, limits = { terms = 100 }, note = "Case-sensitive. Write a term as term:2 to weigh it." }
+replaces = true

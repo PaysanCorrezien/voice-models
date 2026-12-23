@@ -3,23 +3,34 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Bland text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2026-08-05"
 openWeights = false
 synced = ["model", "released", "openWeights"]
 
 [price]
-amount = 15
+amount = 40
 unit = "million_characters"
-official = "$0.015 per 1,000 characters"
-note = "Limited-time launch price; the standard price is $0.04 per 1,000 characters."
 source = "https://docs.bland.ai/api-v2/post/tts"
+official = "$0.04 per 1,000 characters"
 
 [languages]
 count = 17
 atLeast = true
 source = "https://docs.bland.ai/tts/voices"
+
+[other.expressiveness]
+name = "Emotion strength"
+description = "Set how lively or flat the voice is."
+field = { path = "controls.expressiveness" }
+source = "https://docs.bland.ai/tts/writing-for-speech"
+
+[other.stability]
+name = "Steadiness"
+description = "Set how even or how varied the voice is."
+field = { path = "controls.stability" }
+source = "https://docs.bland.ai/api-v2/post/tts"
 
 [undocumented]
 emotion = "https://docs.bland.ai/api-v2/post/tts"
@@ -27,6 +38,10 @@ timestamps = "https://docs.bland.ai/api-v2/post/tts"
 seed = "https://docs.bland.ai/api-v2/post/tts"
 voiceDesign = "https://docs.bland.ai/api-v2/post/tts"
 ssml = "https://docs.bland.ai/api-v2/post/tts"
+volume = "https://docs.bland.ai/tts/writing-for-speech"
+pitch = "https://docs.bland.ai/tts/writing-for-speech"
+temperature = "https://docs.bland.ai/tts/writing-for-speech"
+continuity = "https://docs.bland.ai/tts/writing-for-speech"
 
 [features.voice]
 field = { path = "voice" }
@@ -59,3 +74,12 @@ source = "https://docs.bland.ai/api-v2/post/tts"
 always = true
 note = "Realtime Speech WebSocket only."
 source = "https://docs.bland.ai/api-v2/post/tts-ws"
+
+[features.pauses]
+field = { syntax = "<|1.5|>" }
+note = "From 0.1 to 10 seconds."
+source = "https://docs.bland.ai/tts/writing-for-speech"
+
+[features.normalization]
+always = true
+source = "https://docs.bland.ai/tts/writing-for-speech"

@@ -3,7 +3,7 @@ type = "stt"
 modes = ["realtime"]
 status = "ga"
 description = "Yoob speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/yoob"
 openWeights = false
 synced = ["model", "openWeights", "price"]
@@ -13,6 +13,56 @@ amount = 0.1
 unit = "hour"
 source = "https://artificialanalysis.ai/speech-to-text/models/yoob"
 
+[undocumented]
+languageCount = "https://yoob.com/pricing/"
+released = "https://yoob.com/pricing/"
+language = "https://yoob.com/pricing/"
+languages = "https://yoob.com/pricing/"
+keyterms = "https://yoob.com/pricing/"
+prompt = "https://yoob.com/pricing/"
+diarize = "https://yoob.com/pricing/"
+numSpeakers = "https://yoob.com/pricing/"
+diarizationThreshold = "https://yoob.com/pricing/"
+timestampGranularities = "https://yoob.com/pricing/"
+noVerbatim = "https://yoob.com/pricing/"
+tagAudioEvents = "https://yoob.com/pricing/"
+entityDetection = "https://yoob.com/pricing/"
+entityRedaction = "https://yoob.com/pricing/"
+entityRedactionMode = "https://yoob.com/pricing/"
+useMultiChannel = "https://yoob.com/pricing/"
+numbersFormat = "https://yoob.com/pricing/"
+languageDetection = "https://yoob.com/pricing/"
+codeSwitching = "https://yoob.com/pricing/"
+confidence = "https://yoob.com/pricing/"
+translation = "https://yoob.com/pricing/"
+turnDetection = "https://yoob.com/pricing/"
+keytermWeights = "https://yoob.com/pricing/"
+keytermPronunciations = "https://yoob.com/pricing/"
+savedVocabulary = "https://yoob.com/pricing/"
+contextFacts = "https://yoob.com/pricing/"
+history = "https://yoob.com/pricing/"
+spellingRules = "https://yoob.com/pricing/"
+translationTerms = "https://yoob.com/pricing/"
+strictLanguages = "https://yoob.com/pricing/"
+formatting = "https://yoob.com/pricing/"
+profanityFilter = "https://yoob.com/pricing/"
+summary = "https://yoob.com/pricing/"
+sentiment = "https://yoob.com/pricing/"
+topics = "https://yoob.com/pricing/"
+endpointDelay = "https://yoob.com/pricing/"
+noiseReduction = "https://yoob.com/pricing/"
+alternatives = "https://yoob.com/pricing/"
+knownSpeakers = "https://yoob.com/pricing/"
+
 [features.interimResults]
 always = true
 source = "https://yoob.com/speech-to-text/emotion/"
+
+[features.punctuation]
+always = true
+source = "https://yoob.com/speech-to-text/"
+
+[features.captions]
+supported = true
+note = "Built from the word times."
+source = "https://yoob.com/speech-to-text/"

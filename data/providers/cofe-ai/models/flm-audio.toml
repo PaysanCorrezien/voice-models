@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Open weights speech to speech model from Cofe AI."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-s2s"
 openWeights = true
 synced = ["model", "openWeights"]
@@ -29,6 +29,12 @@ webrtc = "https://github.com/cofe-ai/flm-audio"
 sip = "https://github.com/cofe-ai/flm-audio"
 sessionResume = "https://github.com/cofe-ai/flm-audio"
 onDevice = "https://github.com/cofe-ai/flm-audio"
+released = "https://github.com/cofe-ai/flm-audio"
+keyterms = "https://github.com/cofe-ai/flm-audio"
+noiseReduction = "https://github.com/cofe-ai/flm-audio"
+speed = "https://github.com/cofe-ai/flm-audio"
+temperature = "https://github.com/cofe-ai/flm-audio"
+textOutput = "https://github.com/cofe-ai/flm-audio"
 
 [features.fullDuplex]
 always = true

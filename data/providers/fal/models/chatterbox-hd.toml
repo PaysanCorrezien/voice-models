@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "fal text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2025-05-28"
 openWeights = false
@@ -12,6 +12,30 @@ synced = ["model", "released", "openWeights"]
 [price]
 amount = 40
 unit = "million_characters"
+source = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
+
+[other.emotionStrength]
+name = "Emotion strength"
+description = "Set how strong the feeling in the voice is."
+field = { path = "exaggeration" }
+source = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
+
+[other.guidance]
+name = "Guidance strength"
+description = "Set how closely the result follows the text and the voice."
+field = { path = "cfg" }
+source = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
+
+[other.watermark]
+name = "Watermark"
+description = "Mark the audio as made by AI."
+always = true
+source = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
+
+[other.upscale]
+name = "48 kHz audio"
+description = "Raise the sound quality after the speech is made."
+field = { path = "high_quality_audio" }
 source = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
 
 [undocumented]
@@ -27,6 +51,11 @@ voiceDesign = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llm
 multiSpeaker = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
 streamInput = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
 ssml = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
+volume = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
+pitch = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
+pauses = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
+normalization = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
+continuity = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
 
 [features.voice]
 field = { path = "voice" }
@@ -46,4 +75,8 @@ source = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt
 
 [features.seed]
 field = { path = "seed" }
+source = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
+
+[features.temperature]
+field = { path = "temperature" }
 source = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"

@@ -1,0 +1,122 @@
+provider = "groq"
+
+[[claims]]
+models = ["whisper-large-v3", "whisper-large-v3-turbo"]
+field = "other.temperature"
+source = "https://console.groq.com/docs/speech-to-text"
+quote = "The temperature between 0 and 1. For translations and transcriptions, we recommend the default value of 0"
+value = { name = "Temperature", description = "Set how much the output varies between requests.", field = { path = "temperature" } }
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "keytermWeights"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "keytermPronunciations"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "savedVocabulary"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "contextFacts"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "history"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "spellingRules"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "translationTerms"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "strictLanguages"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "punctuation"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "formatting"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "profanityFilter"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "captions"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "summary"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "sentiment"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "topics"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "endpointDelay"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "noiseReduction"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "alternatives"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo", "whisper-large-v3"]
+field = "knownSpeakers"
+source = "https://console.groq.com/docs/speech-to-text"
+documented = false

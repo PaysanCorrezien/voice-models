@@ -3,7 +3,7 @@ type = "stt"
 modes = ["realtime"]
 status = "ga"
 description = "Alibaba speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/qwen3-asr"
 openWeights = false
 synced = ["model", "openWeights"]
@@ -16,6 +16,12 @@ source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
 [languages]
 count = 26
 source = "https://www.alibabacloud.com/help/en/model-studio/asr-model.md"
+
+[other.speechSensitivity]
+name = "Speech sensitivity"
+description = "Set how clear speech must be before it counts."
+field = { path = "turn_detection.threshold" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
 
 [undocumented]
 diarizationThreshold = "https://www.alibabacloud.com/help/en/model-studio/qwen-real-time-speech-recognition.md"
@@ -31,6 +37,24 @@ tagAudioEvents = "https://www.alibabacloud.com/help/en/model-studio/non-realtime
 entityDetection = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
 numbersFormat = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
 translation = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+keytermWeights = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+keytermPronunciations = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+savedVocabulary = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+contextFacts = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+history = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+spellingRules = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+translationTerms = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+strictLanguages = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+punctuation = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+formatting = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+profanityFilter = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+captions = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+summary = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+sentiment = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+topics = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+noiseReduction = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+alternatives = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+knownSpeakers = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
 
 [features.timestampGranularities]
 supported = false
@@ -49,7 +73,7 @@ field = { path = "input_audio_transcription.corpus.text" }
 source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
 
 [features.keyterms]
-field = { path = "input_audio_transcription.corpus.text" }
+field = { path = "input_audio_transcription.corpus.text", separator = ", " }
 note = "Terms go in the context text."
 source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
 
@@ -63,3 +87,8 @@ source = "https://www.alibabacloud.com/help/en/model-studio/real-time-speech-rec
 
 [features.languageDetection]
 source = "https://www.alibabacloud.com/help/en/model-studio/real-time-speech-recognition-user-guide.md"
+
+[features.endpointDelay]
+field = { path = "turn_detection.silence_duration_ms" }
+note = "From 200 to 6000 ms; 800 is the default."
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"

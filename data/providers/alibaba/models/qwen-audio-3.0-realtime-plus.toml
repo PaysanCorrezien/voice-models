@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Alibaba speech to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
@@ -15,12 +15,32 @@ unit = "million_tokens"
 note = "Singapore International realtime table. The four columns are input text, input audio, output text, and output audio; amount and outputAmount record the audio token rates."
 source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
 
+[other.knownVoice]
+name = "Listen to one person"
+description = "Give voice samples so the model ignores everyone else."
+field = { path = "voiceprint_audio_urls" }
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+
+[other.emotionBoost]
+name = "Stronger emotion"
+description = "Make the feeling in the voice clearer."
+field = { path = "enable_speech_emotion" }
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+
+[other.historyLimit]
+name = "Turns remembered"
+description = "Set how many earlier turns the model keeps."
+field = { path = "max_history_turns" }
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+
 [undocumented]
 sip = "https://www.alibabacloud.com/help/en/model-studio/audio-realtime-websocket-access.md"
 sessionResume = "https://www.alibabacloud.com/help/en/model-studio/audio-realtime-websocket-access.md"
 reasoning = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
 imageInput = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
 translation = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+noiseReduction = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+temperature = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
 
 [features.turnDetection]
 field = { path = "session.turn_detection" }
@@ -63,3 +83,18 @@ source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client
 supported = false
 note = "Turn-based with barge-in."
 source = "https://www.alibabacloud.com/help/en/model-studio/audio-realtime-websocket-access.md"
+
+[features.keyterms]
+field = { path = "corpus.vocabulary" }
+note = "Each term takes a weight from 1 to 5, or 50."
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+
+[features.speed]
+field = { path = "speech_rate" }
+note = "From 0.5 to 2."
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+
+[features.textOutput]
+field = { path = "modalities" }
+example = ["text"]
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"

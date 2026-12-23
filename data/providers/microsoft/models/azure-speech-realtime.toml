@@ -3,7 +3,7 @@ type = "stt"
 modes = ["realtime"]
 status = "ga"
 description = "Microsoft speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/azure"
 openWeights = false
 synced = ["model", "openWeights"]
@@ -21,6 +21,20 @@ entityDetection = "https://learn.microsoft.com/en-us/azure/ai-services/speech-se
 entityRedaction = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
 entityRedactionMode = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
 prompt = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+keytermWeights = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+keytermPronunciations = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+savedVocabulary = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+contextFacts = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+history = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+spellingRules = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+translationTerms = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+strictLanguages = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+captions = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+summary = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+sentiment = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+topics = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+noiseReduction = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+knownSpeakers = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
 
 [features.interimResults]
 always = true
@@ -55,7 +69,9 @@ source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how
 
 [features.keyterms]
 field = { syntax = "Speech SDK PhraseListGrammar" }
-source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/captioning-concepts"
+limits = { characters = 70000 }
+note = "About 10,000 words or 5,000 phrases."
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/improve-accuracy-phrase-list"
 
 [features.diarize]
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-started-stt-diarization"
@@ -75,3 +91,24 @@ source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get
 [features.translation]
 note = "Uses the Speech SDK translation recognizer."
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-translation"
+
+[features.profanityFilter]
+field = { syntax = "speechConfig.SetProfanity(ProfanityOption.Removed)" }
+values = ["Masked", "Removed", "Raw"]
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/display-text-format"
+
+[features.endpointDelay]
+field = { syntax = "Speech_SegmentationSilenceTimeoutMs" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+
+[features.formatting]
+always = true
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/display-text-format"
+
+[features.alternatives]
+always = true
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+
+[features.punctuation]
+always = true
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/display-text-format"

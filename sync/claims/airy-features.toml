@@ -1,0 +1,139 @@
+provider = "airy"
+
+[[claims]]
+models = ["airy-tts"]
+field = "languageCount"
+source = "https://airy.so"
+documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "voice"
+source = "https://airy.so"
+documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "language"
+source = "https://airy.so"
+documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "speed"
+source = "https://airy.so"
+documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "instructions"
+source = "https://airy.so"
+documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "emotion"
+source = "https://airy.so"
+documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "voiceCloning"
+source = "https://airy.so"
+documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "timestamps"
+source = "https://airy.so"
+documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "stream"
+source = "https://airy.so"
+documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "outputFormat"
+source = "https://airy.so"
+documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "sampleRate"
+source = "https://airy.so"
+documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "seed"
+source = "https://airy.so"
+documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "pronunciation"
+source = "https://airy.so"
+documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "voiceDesign"
+source = "https://airy.so"
+documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "multiSpeaker"
+source = "https://airy.so"
+documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "streamInput"
+source = "https://airy.so"
+documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "ssml"
+source = "https://airy.so"
+documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "volume"
+source = "https://airy.so"
+documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "pitch"
+source = "https://airy.so"
+documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "pauses"
+source = "https://airy.so"
+documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "normalization"
+source = "https://airy.so"
+documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "temperature"
+source = "https://airy.so"
+documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "continuity"
+source = "https://airy.so"
+documented = false

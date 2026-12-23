@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Open weights speech to text model from Fermion Research."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/FermionResearch/Phonon-2"
 released = "2026-09-28"
 openWeights = true
@@ -18,6 +18,12 @@ source = "https://huggingface.co/FermionResearch/Phonon-2"
 [onDevice]
 note = "Runs on Linux and Windows CPUs."
 source = "https://huggingface.co/FermionResearch/Phonon-2"
+
+[other.termStrength]
+name = "Key term strength"
+description = "Set how strongly all key terms are favoured."
+field = { path = "hotword_lambda" }
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/hotwords.md"
 
 [undocumented]
 price = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
@@ -34,6 +40,23 @@ entityRedactionMode = "https://raw.githubusercontent.com/fermionresearch/phonon/
 numbersFormat = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
 translation = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
 languageDetection = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+keytermPronunciations = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+savedVocabulary = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+contextFacts = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+history = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+spellingRules = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+translationTerms = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+strictLanguages = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+formatting = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+profanityFilter = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+captions = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+summary = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+sentiment = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+topics = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+endpointDelay = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+noiseReduction = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+alternatives = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+knownSpeakers = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
 
 [features.language]
 supported = false
@@ -46,8 +69,8 @@ source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/ser
 
 [features.keyterms]
 field = { path = "hotwords" }
-limits = { maxItems = 25 }
-source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+limits = { terms = 25 }
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/hotwords.md"
 
 [features.timestampGranularities]
 field = { path = "timestamp_granularities" }
@@ -69,3 +92,12 @@ source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/ser
 [features.turnDetection]
 note = "Closes a segment after about 0.7 seconds of silence."
 source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/server.md"
+
+[features.punctuation]
+always = true
+source = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+
+[features.keytermWeights]
+supported = false
+note = "One strength applies to all terms."
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/hotwords.md"

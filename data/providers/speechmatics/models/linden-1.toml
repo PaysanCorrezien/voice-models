@@ -3,7 +3,7 @@ type = "stt"
 modes = ["realtime"]
 status = "ga"
 description = "Speechmatics speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/speechmatics-agent-stt"
 released = "2026-09-16"
 openWeights = false
@@ -15,6 +15,12 @@ unit = "hour"
 note = "Real-time self-serve rate"
 source = "https://www.speechmatics.com/pricing"
 
+[other.sentenceSegments]
+name = "Sentence segments"
+description = "Send one segment per sentence."
+field = { syntax = "emit_sentences" }
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+
 [undocumented]
 confidence = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
 prompt = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
@@ -22,6 +28,21 @@ languages = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
 useMultiChannel = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
 languageDetection = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
 codeSwitching = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+keytermWeights = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+savedVocabulary = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+contextFacts = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+history = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+translationTerms = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+strictLanguages = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+punctuation = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+formatting = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+profanityFilter = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+captions = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+summary = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+sentiment = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+topics = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+noiseReduction = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+alternatives = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
 
 [features.turnDetection]
 source = "https://www.speechmatics.com/pricing"
@@ -31,8 +52,10 @@ field = { path = "transcription_config.language" }
 source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
 
 [features.keyterms]
-field = { path = "transcription_config.additional_vocab", as = "list" }
-source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+field = { path = "transcription_config.additional_vocab", as = "list", item = "content" }
+limits = { terms = 20000 }
+note = "Best results with up to 1,000 terms."
+source = "https://docs.speechmatics.com/speech-to-text/features/custom-dictionary"
 
 [features.diarize]
 field = { path = "transcription_config.diarization", whenTrue = "speaker" }
@@ -82,3 +105,21 @@ source = "https://docs.speechmatics.com/speech-to-text/features/audio-events"
 [features.entityDetection]
 supported = false
 source = "https://docs.speechmatics.com/speech-to-text/features/entity-detection"
+
+[features.keytermPronunciations]
+field = { syntax = "transcription_config.additional_vocab[].sounds_like" }
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+
+[features.knownSpeakers]
+field = { syntax = "transcription_config.speaker_diarization_config.speakers" }
+note = "Uses speaker identifiers from an earlier transcript."
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+
+[features.endpointDelay]
+field = { syntax = "turn_config.min_turn_silence" }
+note = "From 0.2 to 3 seconds."
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"
+
+[features.spellingRules]
+field = { syntax = "transcription_config.transcript_filtering_config.replacements: [{\"from\": \"heard\", \"to\": \"Written\"}]" }
+source = "https://docs.speechmatics.com/api-ref/agent-stt-websocket"

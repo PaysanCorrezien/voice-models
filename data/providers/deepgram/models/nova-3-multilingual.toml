@@ -4,7 +4,7 @@ modelId = "nova-3"
 status = "ga"
 modes = ["batch"]
 description = "Nova-3 for audio that switches between languages."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "models"
 request = { language = "multi" }
 
@@ -18,6 +18,48 @@ amount = 0.0052
 unit = "minute"
 source = "pricing"
 
+[other.search]
+name = "Word search"
+description = "Find terms or phrases in the audio."
+field = { path = "search" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+
+[other.dictation]
+name = "Dictation"
+description = "Turn spoken commands such as \"comma\" into punctuation."
+field = { path = "dictation" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+
+[other.intents]
+name = "Intents"
+description = "Find what the speaker wants."
+field = { path = "intents" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+
+[other.customTopics]
+name = "Own topics"
+description = "Look for topics you name yourself, up to 100."
+field = { path = "custom_topic" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+
+[other.paragraphs]
+name = "Paragraphs"
+description = "Split the transcript into paragraphs."
+field = { path = "paragraphs" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+
+[other.utterances]
+name = "Utterances"
+description = "Split the transcript into meaningful spoken units."
+field = { path = "utterances" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+
+[other.measurements]
+name = "Measurement abbreviations"
+description = "Write spoken measurements as abbreviations."
+field = { path = "measurements" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+
 [undocumented]
 prompt = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
 numSpeakers = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
@@ -25,11 +67,23 @@ diarizationThreshold = "https://developers.deepgram.com/reference/speech-to-text
 tagAudioEvents = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
 entityRedactionMode = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
 translation = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+keytermWeights = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+keytermPronunciations = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+savedVocabulary = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+contextFacts = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+history = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+translationTerms = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+strictLanguages = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+captions = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+endpointDelay = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+noiseReduction = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+alternatives = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+knownSpeakers = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
 
 [features.keyterms]
-source = "keyterm"
 addOn = { perHour = 0.078 }
-limits = { terms = 100, tokens = 500 }
+limits = { tokens = 500 }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
 
 [features.diarize]
 source = "diarization"
@@ -86,3 +140,31 @@ source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-re
 [features.languageDetection]
 always = true
 source = "https://developers.deepgram.com/docs/language-detection"
+
+[features.punctuation]
+field = { path = "punctuate" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+
+[features.formatting]
+field = { path = "smart_format" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+
+[features.spellingRules]
+field = { syntax = "replace=<from>:<to>" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+
+[features.profanityFilter]
+field = { path = "profanity_filter" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+
+[features.summary]
+field = { path = "summarize" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+
+[features.sentiment]
+field = { path = "sentiment" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"
+
+[features.topics]
+field = { path = "topics" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-pre-recorded"

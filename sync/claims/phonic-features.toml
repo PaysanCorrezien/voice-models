@@ -1,0 +1,139 @@
+provider = "phonic"
+
+[[claims]]
+models = ["phonic-1", "phonic-1.1"]
+field = "keyterms"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+quote = "These words, or short phrases, will be more accurately recognized by the agent."
+value = { field = { path = "boosted_keywords" } }
+
+[[claims]]
+models = ["phonic-1", "phonic-1.1"]
+field = "noiseReduction"
+documented = false
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[[claims]]
+models = ["phonic-1", "phonic-1.1"]
+field = "speed"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+quote = "The audio speed of the agent. Must be a multiple of 0.1."
+value = { field = { path = "audio_speed" }, note = "Must be a multiple of 0.1." }
+
+[[claims]]
+models = ["phonic-1", "phonic-1.1"]
+field = "temperature"
+documented = false
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+
+[[claims]]
+models = ["phonic-1", "phonic-1.1"]
+field = "textOutput"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+quote = "How the agent replies. `speech` streams synthesized audio; `text` sends text only. Must match `input_modality`."
+value = { field = { path = "output_modality" }, values = ["speech", "text"], note = "Text output must be enabled for the organization and input_modality must also be text." }
+
+[[claims]]
+models = ["phonic-1", "phonic-1.1"]
+field = "other.backgroundNoise"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+quote = "The background noise type. Can be \"office\", \"call-center\", \"coffee-shop\", or null."
+value = { name = "Background ambience", description = "Add an office, call center, or coffee shop sound to the agent audio.", field = { path = "background_noise" }, values = ["office", "call-center", "coffee-shop"] }
+
+[[claims]]
+models = ["phonic-1", "phonic-1.1"]
+field = "other.latencyMode"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+quote = "`high` uses a more capable model for more complex reasoning, while `standard` is optimized for lower latency."
+value = { name = "Reasoning level", description = "Choose standard low latency or higher reasoning capability.", field = { path = "intelligence_level" }, values = ["standard", "high"] }
+
+[[claims]]
+models = ["phonic-1", "phonic-1.1"]
+field = "other.voicemailDetection"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+quote = "Whether to listen for the beep at the end of a voicemail greeting and tell the agent when it hears one."
+value = { name = "Voicemail tone detection", description = "Detect the beep after an outbound voicemail greeting.", field = { path = "detect_voicemail_tone" } }
+
+[[claims]]
+models = ["phonic-1", "phonic-1.1"]
+field = "other.noInputPoke"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+quote = "Number of seconds to wait after the tool fires before the assistant speaks a follow-up if the user stays silent."
+value = { name = "Silence follow-up", description = "Set when the agent follows up after a tool call if the user stays silent.", field = { path = "no_input_poke_sec" } }
+
+[[claims]]
+models = ["phonic-1", "phonic-1.1"]
+field = "other.maxConversationDuration"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+quote = "Maximum duration of a conversation, in seconds."
+value = { name = "Conversation duration", description = "Set the maximum length of a conversation in seconds.", field = { path = "max_conversation_duration_sec" } }
+
+[[claims]]
+models = ["phonic-1", "phonic-1.1"]
+field = "other.webSearch"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+quote = "Allowed values: `keypad_input`, `natural_conversation_ending`, `choose_not_to_respond`, `web_search`, `web_fetch`"
+value = { name = "Web search", description = "Enable the built-in web search tool for the agent.", field = { path = "tools", as = "list" }, values = ["web_search"] }
+
+[[claims]]
+models = ["phonic-1", "phonic-1.1"]
+field = "other.randomVoiceSelection"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+quote = "Each conversation is assigned one voice from the set, chosen at random with equal probability."
+value = { name = "Random voice selection", description = "Choose a voice randomly from the configured voice set for each conversation.", field = { path = "additional_voice_ids", as = "list" } }
+
+[[claims]]
+models = ["phonic-1", "phonic-1.1"]
+field = "other.redactAudio"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+quote = "When `true`, PII and PHI are redacted from text transcripts (e.g. replaced with tags like `[PHONE]`) and bleeped from audio recordings after the conversation ends."
+value = { name = "PII and PHI redaction", description = "Redact sensitive details from transcripts and bleep them in recordings.", field = { path = "enable_redaction" }, note = "Requires the Enterprise plan." }
+
+[[claims]]
+models = ["phonic-1", "phonic-1.1"]
+field = "other.watermark"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+quote = "When `true`, an inaudible watermark is embedded in the audio the agent generates."
+value = { name = "Audio watermark", description = "Embed an inaudible watermark in generated audio.", field = { path = "enable_watermarking" } }
+
+[[claims]]
+models = ["phonic-1", "phonic-1.1"]
+field = "other.pushToTalk"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+quote = "Push to talk mode. User must send mute/unmute messages to turn on/off listening to audio."
+value = { name = "Push to talk", description = "Require mute and unmute messages to control when the agent listens.", field = { path = "push_to_talk" } }
+
+[[claims]]
+models = ["phonic-1", "phonic-1.1"]
+field = "other.backchannel"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+quote = "When `true`, the assistant will produce backchannel responses (e.g. \"mm-hmm\") while the user is speaking."
+value = { name = "Backchannel responses", description = "Let the agent give brief acknowledgements while the user is speaking.", field = { path = "enable_assistant_backchannel" } }
+
+[[claims]]
+models = ["phonic-1", "phonic-1.1"]
+field = "other.multilingualMode"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+quote = "If \"auto\", each user audio is automatically identified for the language to respond in. If \"request\", user must request to change language (recommended). If \"initial\" the first turn user audio determines the language for the rest of the conversation."
+value = { name = "Language switching mode", description = "Choose how the agent selects a language during a conversation.", field = { path = "multilingual_mode" }, values = ["auto", "request", "initial"] }
+
+[[claims]]
+models = ["phonic-1", "phonic-1.1"]
+field = "other.listenOnly"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+quote = "Play an uninterruptible welcome message on incoming calls, then transcribe the caller without responding."
+value = { name = "Listen only", description = "Play a fixed greeting and transcribe incoming calls without replying.", field = { path = "listen_only_inbound_enabled" } }
+
+[[claims]]
+models = ["phonic-1", "phonic-1.1"]
+field = "other.silencePrompt"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+quote = "Seconds of silence before the agent prompts the user. `null` disables the prompt."
+value = { name = "Silence prompt", description = "Set how long the user can be silent before the agent prompts them.", field = { path = "no_input_poke_sec" } }
+
+[[claims]]
+models = ["phonic-1", "phonic-1.1"]
+field = "other.silenceHangup"
+source = "https://docs.phonic.ai/api-reference/agents/upsert.md"
+quote = "Seconds of silence before ending the conversation."
+value = { name = "Silence hangup", description = "End the conversation after this many seconds of silence.", field = { path = "no_input_end_conversation_sec" } }

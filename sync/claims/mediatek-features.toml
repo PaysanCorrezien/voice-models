@@ -1,0 +1,116 @@
+provider = "mediatek"
+
+[[claims]]
+models = ["breeze-asr-25"]
+field = "captions"
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25/raw/main/README.md"
+quote = "for subtitles generation"
+value = { supported = true, note = "The code on GitHub has a script for it." }
+
+[[claims]]
+models = ["breeze-asr-25"]
+field = "keytermWeights"
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+documented = false
+
+[[claims]]
+models = ["breeze-asr-25"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+documented = false
+
+[[claims]]
+models = ["breeze-asr-25"]
+field = "savedVocabulary"
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+documented = false
+
+[[claims]]
+models = ["breeze-asr-25"]
+field = "contextFacts"
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+documented = false
+
+[[claims]]
+models = ["breeze-asr-25"]
+field = "history"
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+documented = false
+
+[[claims]]
+models = ["breeze-asr-25"]
+field = "spellingRules"
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+documented = false
+
+[[claims]]
+models = ["breeze-asr-25"]
+field = "translationTerms"
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+documented = false
+
+[[claims]]
+models = ["breeze-asr-25"]
+field = "strictLanguages"
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+documented = false
+
+[[claims]]
+models = ["breeze-asr-25"]
+field = "punctuation"
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+documented = false
+
+[[claims]]
+models = ["breeze-asr-25"]
+field = "formatting"
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+documented = false
+
+[[claims]]
+models = ["breeze-asr-25"]
+field = "profanityFilter"
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+documented = false
+
+[[claims]]
+models = ["breeze-asr-25"]
+field = "summary"
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+documented = false
+
+[[claims]]
+models = ["breeze-asr-25"]
+field = "sentiment"
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+documented = false
+
+[[claims]]
+models = ["breeze-asr-25"]
+field = "topics"
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+documented = false
+
+[[claims]]
+models = ["breeze-asr-25"]
+field = "endpointDelay"
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+documented = false
+
+[[claims]]
+models = ["breeze-asr-25"]
+field = "noiseReduction"
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+documented = false
+
+[[claims]]
+models = ["breeze-asr-25"]
+field = "alternatives"
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+documented = false
+
+[[claims]]
+models = ["breeze-asr-25"]
+field = "knownSpeakers"
+source = "https://huggingface.co/MediaTek-Research/Breeze-ASR-25"
+documented = false

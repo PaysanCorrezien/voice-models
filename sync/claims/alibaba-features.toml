@@ -1,0 +1,1308 @@
+provider = "alibaba"
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus", "qwen-audio-3.1-tts-flash", "qwen-audio-3.1-tts-next", "qwen-audio-3.1-tts-plus"]
+field = "volume"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+quote = "Volume. Range: \\[0, 100]"
+value = { field = { path = "volume" }, note = "From 0 to 100; 50 is the default." }
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus", "qwen-audio-3.1-tts-flash", "qwen-audio-3.1-tts-next", "qwen-audio-3.1-tts-plus"]
+field = "pitch"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+quote = "Pitch. Range: \\[0.5, 2.0]"
+value = { field = { path = "pitch" }, note = "From 0.5 to 2." }
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus", "qwen-audio-3.1-tts-flash", "qwen-audio-3.1-tts-next", "qwen-audio-3.1-tts-plus"]
+field = "normalization"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+quote = "Specifies whether to enable intelligent text normalization"
+value = { field = { path = "enable_llm_tn" } }
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus", "qwen-audio-3.1-tts-flash", "qwen-audio-3.1-tts-next", "qwen-audio-3.1-tts-plus"]
+field = "other.markdown"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+quote = "Whether to enable Markdown filtering"
+value = { name = "Markdown clean-up", description = "Read Markdown text without saying its symbols.", field = { path = "enable_markdown_filter" } }
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus", "qwen-audio-3.1-tts-flash", "qwen-audio-3.1-tts-next", "qwen-audio-3.1-tts-plus"]
+field = "other.watermark"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+quote = "Whether to embed an invisible AIGC identifier"
+value = { name = "Watermark", description = "Mark the audio as made by AI.", field = { path = "enable_aigc_tag" } }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "keytermWeights"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+quote = "Higher weights make the model more likely to recognize the term"
+value = { field = { path = "vocabulary" }, note = "From 1 to 5, or 50 for a super term." }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "keytermWeights"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+quote = "makes the model more likely to output the word as the value increases"
+value = { field = { path = "vocabulary" }, note = "From 1 to 5, or 50 for a super term." }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "savedVocabulary"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+quote = "The ID of a precompiled hot word list"
+value = { field = { path = "vocabulary_id" } }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "savedVocabulary"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+quote = "The ID of a precompiled hot word list"
+value = { field = { path = "vocabulary_id" } }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "history"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+quote = "Optional conversation history precedes the audio"
+value = { field = { path = "messages" } }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "history"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+quote = "Message count: Provide at most 5 context messages"
+value = { field = { path = "context" } }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "endpointDelay"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+quote = "The VAD silence threshold for segmentation"
+value = { field = { path = "max_sentence_silence" }, note = "From 200 to 6000 ms; 800 is the default." }
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "other.speechSensitivity"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+quote = "The threshold for distinguishing speech from noise"
+value = { name = "Speech sensitivity", description = "Set how clear speech must be before it counts.", field = { path = "speech_noise_threshold" } }
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "endpointDelay"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+quote = "Silence duration in milliseconds marking utterance end"
+value = { field = { path = "turn_detection.silence_duration_ms" }, note = "From 200 to 6000 ms; 800 is the default." }
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "other.speechSensitivity"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+quote = "VAD sensitivity threshold"
+value = { name = "Speech sensitivity", description = "Set how clear speech must be before it counts.", field = { path = "turn_detection.threshold" } }
+
+[[claims]]
+models = ["fun-realtime-asr-preview"]
+field = "formatting"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+quote = "ITN normalization, punctuation prediction"
+value = { always = true }
+
+[[claims]]
+models = ["fun-realtime-asr-preview"]
+field = "punctuation"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+quote = "punctuation prediction"
+value = { always = true }
+
+[[claims]]
+models = ["qwen3.5-omni-flash-realtime", "qwen3.5-omni-plus-realtime", "qwen3.8-omni-flash-realtime"]
+field = "textOutput"
+source = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+quote = "\\[\"text\"] Text only"
+value = { field = { path = "modalities" }, example = ["text"] }
+
+[[claims]]
+models = ["qwen3.5-omni-flash-realtime", "qwen3.5-omni-plus-realtime", "qwen3.8-omni-flash-realtime"]
+field = "temperature"
+source = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+quote = "The sampling temperature, controlling output diversity"
+value = { field = { path = "temperature" } }
+
+[[claims]]
+models = ["qwen3.5-omni-flash-realtime", "qwen3.5-omni-plus-realtime", "qwen3.8-omni-flash-realtime"]
+field = "other.webSearch"
+source = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+quote = "Whether to enable web search"
+value = { name = "Web search", description = "Let the model look things up on the web.", field = { path = "enable_search" } }
+
+[[claims]]
+models = ["qwen3.5-omni-flash-realtime", "qwen3.5-omni-plus-realtime", "qwen3.8-omni-flash-realtime"]
+field = "other.maxOutput"
+source = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+quote = "The maximum number of tokens to return"
+value = { name = "Reply length limit", description = "Set the most tokens one reply may use.", field = { path = "max_tokens" } }
+
+[[claims]]
+models = ["qwen3.5-omni-flash-realtime", "qwen3.5-omni-plus-realtime"]
+field = "other.idleTimeout"
+source = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+quote = "The idle timeout in milliseconds"
+value = { name = "Silence prompt", description = "Let the model speak again after a long silence.", field = { path = "idle_timeout_ms" } }
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "keyterms"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+quote = "Instant hotword configuration for input audio transcription"
+value = { field = { path = "corpus.vocabulary" }, note = "Each term takes a weight from 1 to 5, or 50." }
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "speed"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+quote = "Controls the speaking rate of model audio output"
+value = { field = { path = "speech_rate" }, note = "From 0.5 to 2." }
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "textOutput"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+quote = "Output modalities for the model"
+value = { field = { path = "modalities" }, example = ["text"] }
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "other.knownVoice"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+quote = "the model locks onto the target speaker during duplex conversations"
+value = { name = "Listen to one person", description = "Give voice samples so the model ignores everyone else.", field = { path = "voiceprint_audio_urls" } }
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "other.emotionBoost"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+quote = "Specifies whether to enable speech emotion enhancement"
+value = { name = "Stronger emotion", description = "Make the feeling in the voice clearer.", field = { path = "enable_speech_emotion" } }
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "other.historyLimit"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+quote = "Maximum number of conversation turns"
+value = { name = "Turns remembered", description = "Set how many earlier turns the model keeps.", field = { path = "max_history_turns" } }
+
+[[claims]]
+models = ["cosyvoice3-0.5b"]
+field = "normalization"
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+quote = "Supports reading of numbers, special symbols and various text formats"
+value = { always = true }
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "formatting"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+quote = "use_itn= True"
+value = { field = { path = "use_itn" } }
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "captions"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+quote = "Export SRT and WebVTT subtitles"
+value = { supported = true, note = "The model card has a script that makes the files." }
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "formatting"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+quote = "itn= True"
+value = { field = { path = "itn" } }
+
+[[claims]]
+models = ["qwen2.5-omni-7b", "qwen2.5-omni-3b"]
+field = "textOutput"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+quote = "return_audio=False"
+value = { field = { path = "return_audio" } }
+
+[[claims]]
+models = ["qwen3-omni-30b-a3b-instruct"]
+field = "textOutput"
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+quote = "return_audio=False"
+value = { field = { path = "return_audio" } }
+
+[[claims]]
+models = ["qwen3-tts-0.6b", "qwen3-tts-1.7b"]
+field = "other.topP"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+quote = "generation kwargs supported by Hugging Face Transformers"
+value = { name = "Top P", description = "Limit how wide a choice the model has at each step.", field = { path = "top_p" } }
+
+[[claims]]
+models = ["cosyvoice3-0.5b"]
+field = "volume"
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+documented = false
+
+[[claims]]
+models = ["cosyvoice3-0.5b"]
+field = "pitch"
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+documented = false
+
+[[claims]]
+models = ["cosyvoice3-0.5b"]
+field = "pauses"
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+documented = false
+
+[[claims]]
+models = ["cosyvoice3-0.5b"]
+field = "temperature"
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+documented = false
+
+[[claims]]
+models = ["cosyvoice3-0.5b"]
+field = "continuity"
+source = "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "keytermWeights"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "savedVocabulary"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "contextFacts"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "history"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "spellingRules"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "translationTerms"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "strictLanguages"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "punctuation"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "profanityFilter"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "captions"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "summary"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "sentiment"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "topics"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "endpointDelay"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "noiseReduction"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "alternatives"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["fun-asr-nano-2512"]
+field = "knownSpeakers"
+source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
+documented = false
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "keyterms"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+documented = false
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "noiseReduction"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+documented = false
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "speed"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+documented = false
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "temperature"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+documented = false
+
+[[claims]]
+models = ["fun-audio-chat-8b"]
+field = "textOutput"
+source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
+documented = false
+
+[[claims]]
+models = ["fun-realtime-asr-preview"]
+field = "keytermWeights"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+documented = false
+
+[[claims]]
+models = ["fun-realtime-asr-preview"]
+field = "keytermPronunciations"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+documented = false
+
+[[claims]]
+models = ["fun-realtime-asr-preview"]
+field = "savedVocabulary"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+documented = false
+
+[[claims]]
+models = ["fun-realtime-asr-preview"]
+field = "contextFacts"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+documented = false
+
+[[claims]]
+models = ["fun-realtime-asr-preview"]
+field = "history"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+documented = false
+
+[[claims]]
+models = ["fun-realtime-asr-preview"]
+field = "spellingRules"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+documented = false
+
+[[claims]]
+models = ["fun-realtime-asr-preview"]
+field = "translationTerms"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+documented = false
+
+[[claims]]
+models = ["fun-realtime-asr-preview"]
+field = "strictLanguages"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+documented = false
+
+[[claims]]
+models = ["fun-realtime-asr-preview"]
+field = "profanityFilter"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+documented = false
+
+[[claims]]
+models = ["fun-realtime-asr-preview"]
+field = "captions"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+documented = false
+
+[[claims]]
+models = ["fun-realtime-asr-preview"]
+field = "summary"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+documented = false
+
+[[claims]]
+models = ["fun-realtime-asr-preview"]
+field = "sentiment"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+documented = false
+
+[[claims]]
+models = ["fun-realtime-asr-preview"]
+field = "topics"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+documented = false
+
+[[claims]]
+models = ["fun-realtime-asr-preview"]
+field = "endpointDelay"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+documented = false
+
+[[claims]]
+models = ["fun-realtime-asr-preview"]
+field = "noiseReduction"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+documented = false
+
+[[claims]]
+models = ["fun-realtime-asr-preview"]
+field = "alternatives"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+documented = false
+
+[[claims]]
+models = ["fun-realtime-asr-preview"]
+field = "knownSpeakers"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "noiseReduction"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
+field = "temperature"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus", "qwen-audio-3.1-tts-flash", "qwen-audio-3.1-tts-next", "qwen-audio-3.1-tts-plus"]
+field = "pauses"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus", "qwen-audio-3.1-tts-flash", "qwen-audio-3.1-tts-next", "qwen-audio-3.1-tts-plus"]
+field = "temperature"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash", "qwen-audio-3.0-tts-plus", "qwen-audio-3.1-tts-flash", "qwen-audio-3.1-tts-next", "qwen-audio-3.1-tts-plus"]
+field = "continuity"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "keytermPronunciations"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "contextFacts"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "spellingRules"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "translationTerms"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "strictLanguages"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "punctuation"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "formatting"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "profanityFilter"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "captions"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "summary"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "sentiment"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "topics"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "noiseReduction"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "alternatives"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "knownSpeakers"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "keytermPronunciations"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "contextFacts"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "spellingRules"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "translationTerms"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "strictLanguages"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "punctuation"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "formatting"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "profanityFilter"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "captions"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "summary"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "sentiment"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "topics"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "endpointDelay"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "noiseReduction"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "alternatives"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "knownSpeakers"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-3b", "qwen2.5-omni-7b"]
+field = "keyterms"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-3b", "qwen2.5-omni-7b"]
+field = "noiseReduction"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-3b", "qwen2.5-omni-7b"]
+field = "speed"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+documented = false
+
+[[claims]]
+models = ["qwen2.5-omni-3b", "qwen2.5-omni-7b"]
+field = "temperature"
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "keytermWeights"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "savedVocabulary"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "contextFacts"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "history"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "spellingRules"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "translationTerms"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "strictLanguages"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "punctuation"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "formatting"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "profanityFilter"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "captions"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "summary"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "sentiment"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "topics"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "endpointDelay"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "noiseReduction"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "alternatives"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-0.6b"]
+field = "knownSpeakers"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "keytermWeights"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "savedVocabulary"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "contextFacts"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "history"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "spellingRules"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "translationTerms"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "strictLanguages"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "punctuation"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "formatting"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "profanityFilter"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "captions"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "summary"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "sentiment"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "topics"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "endpointDelay"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "noiseReduction"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "alternatives"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-1.7b"]
+field = "knownSpeakers"
+source = "https://huggingface.co/Qwen/Qwen3-ASR-1.7B"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "keytermWeights"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "keytermPronunciations"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "savedVocabulary"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "contextFacts"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "history"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "spellingRules"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "translationTerms"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "strictLanguages"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "punctuation"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "formatting"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "profanityFilter"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "captions"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "summary"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "sentiment"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "topics"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "noiseReduction"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "alternatives"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "knownSpeakers"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3-omni-30b-a3b-instruct"]
+field = "keyterms"
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+documented = false
+
+[[claims]]
+models = ["qwen3-omni-30b-a3b-instruct"]
+field = "noiseReduction"
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+documented = false
+
+[[claims]]
+models = ["qwen3-omni-30b-a3b-instruct"]
+field = "speed"
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+documented = false
+
+[[claims]]
+models = ["qwen3-omni-30b-a3b-instruct"]
+field = "temperature"
+source = "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-0.6b", "qwen3-tts-1.7b"]
+field = "volume"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-0.6b", "qwen3-tts-1.7b"]
+field = "pitch"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-0.6b", "qwen3-tts-1.7b"]
+field = "pauses"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-0.6b", "qwen3-tts-1.7b"]
+field = "normalization"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-0.6b", "qwen3-tts-1.7b"]
+field = "temperature"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-0.6b", "qwen3-tts-1.7b"]
+field = "continuity"
+source = "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "volume"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "pitch"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "pauses"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "normalization"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "temperature"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+documented = false
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "continuity"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+documented = false
+
+[[claims]]
+models = ["qwen3.5-omni-flash-realtime", "qwen3.5-omni-plus-realtime", "qwen3.8-omni-flash-realtime"]
+field = "keyterms"
+source = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3.5-omni-flash-realtime", "qwen3.5-omni-plus-realtime", "qwen3.8-omni-flash-realtime"]
+field = "noiseReduction"
+source = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+documented = false
+
+[[claims]]
+models = ["qwen3.5-omni-flash-realtime", "qwen3.5-omni-plus-realtime", "qwen3.8-omni-flash-realtime"]
+field = "speed"
+source = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "keytermWeights"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "savedVocabulary"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "contextFacts"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "history"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "spellingRules"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "translationTerms"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "strictLanguages"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "punctuation"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "profanityFilter"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "summary"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "sentiment"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "topics"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "endpointDelay"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "noiseReduction"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "alternatives"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+documented = false
+
+[[claims]]
+models = ["sensevoicesmall"]
+field = "knownSpeakers"
+source = "https://huggingface.co/FunAudioLLM/SenseVoiceSmall"
+documented = false

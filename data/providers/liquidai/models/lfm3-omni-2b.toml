@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Open weights speech to speech model from Liquid AI."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B"
 released = "2026-10-21"
 openWeights = true
@@ -28,6 +28,11 @@ webrtc = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
 sip = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
 sessionResume = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
 price = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+keyterms = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+noiseReduction = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+speed = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+temperature = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+textOutput = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
 
 [features.reasoning]
 supported = false

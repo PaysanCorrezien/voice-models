@@ -1,0 +1,17 @@
+provider = "assemblyai"
+
+[[claims]]
+models = ["universal-2"]
+field = "keyterms"
+source = "https://www.assemblyai.com/pricing"
+quote = "AssemblyAI-STT-3.7 $0.05 /hr Universal-2 Included"
+value = { limits = { terms = 200, wordsPerTerm = 6 } }
+replaces = true
+
+[[claims]]
+models = ["universal-3-6-pro"]
+field = "keyterms"
+source = "https://www.assemblyai.com/docs/llms-full/sync-stt-1.txt"
+quote = "Maximum: **100 terms**, **8000 characters** total across all terms"
+value = { limits = { terms = 100, characters = 8000 } }
+replaces = true

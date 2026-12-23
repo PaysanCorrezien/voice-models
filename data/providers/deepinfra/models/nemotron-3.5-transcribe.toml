@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Open weights speech to text model from DeepInfra."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/nvidia"
 released = "2026-10-28"
 openWeights = true
@@ -18,6 +18,12 @@ source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
 count = 40
 source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
 
+[other.instructions]
+name = "Instructions"
+description = "Tell the model in plain words how to write the transcript."
+field = { path = "instruction" }
+source = "https://docs.deepinfra.com/apis/speech"
+
 [undocumented]
 languages = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
 numSpeakers = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
@@ -30,13 +36,30 @@ useMultiChannel = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-3
 codeSwitching = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
 confidence = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
 onDevice = "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+keytermWeights = "https://docs.deepinfra.com/apis/speech"
+keytermPronunciations = "https://docs.deepinfra.com/apis/speech"
+savedVocabulary = "https://docs.deepinfra.com/apis/speech"
+contextFacts = "https://docs.deepinfra.com/apis/speech"
+history = "https://docs.deepinfra.com/apis/speech"
+spellingRules = "https://docs.deepinfra.com/apis/speech"
+translationTerms = "https://docs.deepinfra.com/apis/speech"
+strictLanguages = "https://docs.deepinfra.com/apis/speech"
+profanityFilter = "https://docs.deepinfra.com/apis/speech"
+captions = "https://docs.deepinfra.com/apis/speech"
+summary = "https://docs.deepinfra.com/apis/speech"
+sentiment = "https://docs.deepinfra.com/apis/speech"
+topics = "https://docs.deepinfra.com/apis/speech"
+endpointDelay = "https://docs.deepinfra.com/apis/speech"
+noiseReduction = "https://docs.deepinfra.com/apis/speech"
+alternatives = "https://docs.deepinfra.com/apis/speech"
+knownSpeakers = "https://docs.deepinfra.com/apis/speech"
 
 [features.language]
 field = { path = "language" }
 source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
 
 [features.keyterms]
-field = { path = "initial_prompt" }
+field = { path = "initial_prompt", separator = ", " }
 source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
 
 [features.prompt]
@@ -71,3 +94,13 @@ source = "https://docs.deepinfra.com/apis/realtime-transcription"
 [features.turnDetection]
 supported = false
 source = "https://docs.deepinfra.com/apis/realtime-transcription"
+
+[features.punctuation]
+field = { path = "instruction" }
+note = "On by default; the instruction can change it."
+source = "https://docs.deepinfra.com/apis/speech"
+
+[features.formatting]
+field = { path = "instruction" }
+example = "Write all numbers with digits."
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"

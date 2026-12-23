@@ -1,0 +1,696 @@
+provider = "mistral"
+
+[[claims]]
+models = ["voxtral-small-transcribe-3-0", "voxtral-small-transcribe-3-1", "voxtral-mini-transcribe-3-0", "voxtral-mini-transcribe-3-1"]
+field = "other.temperature"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+quote = "temperature number"
+value = { name = "Temperature", description = "Set how much the output varies between requests.", field = { path = "temperature" } }
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "summary"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+quote = "Built-in Q&A and summarization"
+value = { supported = true, note = "Ask for it in a chat message with the audio." }
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "summary"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+quote = "Built-in Q&A and summarization"
+value = { supported = true, note = "Ask for it in a chat message with the audio." }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3", "voxtral-mini-transcribe-realtime-3-1"]
+field = "endpointDelay"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/turn-detection"
+quote = "even when the model is confident. Once the pause reaches end_timeout_ms"
+value = { field = { path = "turn_detection.min_silence_ms" } }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3", "voxtral-mini-transcribe-realtime-3-1"]
+field = "other.maxDelay"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/turn-detection"
+quote = "the turn ends even if the model isn't confident"
+value = { name = "Longest wait", description = "Set the longest silence before the turn is closed anyway.", field = { path = "turn_detection.end_timeout_ms" } }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3", "voxtral-mini-transcribe-realtime-3-1"]
+field = "other.eagerTurnEnd"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/turn-detection"
+quote = "Threshold for deciding that the user may have stopped speaking"
+value = { name = "Early end of turn", description = "Get an early signal that the speaker is probably done.", field = { path = "turn_detection.eager_end_threshold" } }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3", "voxtral-mini-transcribe-realtime-3-1"]
+field = "other.manualFinalization"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+quote = "After input_audio.flush_now"
+value = { name = "Finish on demand", description = "Ask for the final text now, without waiting for silence.", field = { syntax = "{\"type\":\"input_audio.flush_now\"}" } }
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3", "voxtral-mini-transcribe-realtime-3-1"]
+field = "other.latencyMode"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+quote = "\"target_streaming_delay_ms\" : 480"
+value = { name = "Speed or accuracy delay", description = "Wait longer for better accuracy, or less for quicker text.", field = { path = "target_streaming_delay_ms" } }
+
+[[claims]]
+models = ["voxtral-mini-tts-3-1", "voxtral-mini-tts-3"]
+field = "pauses"
+source = "https://docs.mistral.ai/studio/audio/text-to-speech"
+quote = "pause tags ( [pause] , [pause=long] )"
+value = { field = { syntax = "[pause]" } }
+
+[[claims]]
+models = ["voxtral-mini-tts-3-1", "voxtral-mini-tts-3"]
+field = "volume"
+source = "https://docs.mistral.ai/api/endpoint/audio/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-3-1", "voxtral-mini-tts-3"]
+field = "pitch"
+source = "https://docs.mistral.ai/api/endpoint/audio/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-3-1", "voxtral-mini-tts-3"]
+field = "normalization"
+source = "https://docs.mistral.ai/api/endpoint/audio/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-3-1", "voxtral-mini-tts-3"]
+field = "temperature"
+source = "https://docs.mistral.ai/api/endpoint/audio/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-3-1", "voxtral-mini-tts-3"]
+field = "continuity"
+source = "https://docs.mistral.ai/api/endpoint/audio/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-3-1", "voxtral-mini-tts-3"]
+field = "other.watermark"
+source = "https://docs.mistral.ai/studio/audio/text-to-speech/generate-speech"
+quote = "Set watermarking to true to mark the audio as AI-generated."
+value = { name = "Audio watermark", description = "Mark generated audio as AI-generated.", field = { path = "watermarking" } }
+
+[[claims]]
+models = ["voxtral-mini-tts-3-1", "voxtral-mini-tts-3"]
+field = "other.expressiveness"
+source = "https://docs.mistral.ai/studio/audio/text-to-speech/generate-speech"
+quote = "expressiveness sets how strongly the generated speech follows what you ask for: the voice, the text, and any emotion tags or style instruction."
+value = { name = "Expressiveness", description = "Set how strongly speech follows the requested voice, text, and emotion.", field = { path = "expressiveness" }, limits = { min = 1, max = 4 } }
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "keytermWeights"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "savedVocabulary"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "contextFacts"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "history"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "spellingRules"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "translationTerms"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "strictLanguages"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "punctuation"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "formatting"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "profanityFilter"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "captions"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "sentiment"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "topics"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "endpointDelay"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "noiseReduction"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "alternatives"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "knownSpeakers"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-3B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "keytermWeights"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "savedVocabulary"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "contextFacts"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "history"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "spellingRules"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "translationTerms"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "strictLanguages"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "punctuation"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "formatting"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "profanityFilter"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "captions"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "summary"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "sentiment"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "topics"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "endpointDelay"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "noiseReduction"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "alternatives"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "knownSpeakers"
+source = "https://huggingface.co/mistralai/Voxtral-Mini-4B-Realtime-2602"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-0", "voxtral-small-transcribe-3-1"]
+field = "keytermWeights"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-0", "voxtral-small-transcribe-3-1"]
+field = "keytermPronunciations"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-0", "voxtral-small-transcribe-3-1"]
+field = "savedVocabulary"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-0", "voxtral-small-transcribe-3-1"]
+field = "contextFacts"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-0", "voxtral-small-transcribe-3-1"]
+field = "history"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-0", "voxtral-small-transcribe-3-1"]
+field = "spellingRules"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-0", "voxtral-small-transcribe-3-1"]
+field = "translationTerms"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-0", "voxtral-small-transcribe-3-1"]
+field = "strictLanguages"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-0", "voxtral-small-transcribe-3-1"]
+field = "punctuation"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-0", "voxtral-small-transcribe-3-1"]
+field = "formatting"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-0", "voxtral-small-transcribe-3-1"]
+field = "profanityFilter"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-0", "voxtral-small-transcribe-3-1"]
+field = "captions"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-0", "voxtral-small-transcribe-3-1"]
+field = "summary"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-0", "voxtral-small-transcribe-3-1"]
+field = "sentiment"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-0", "voxtral-small-transcribe-3-1"]
+field = "topics"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-0", "voxtral-small-transcribe-3-1"]
+field = "endpointDelay"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-0", "voxtral-small-transcribe-3-1"]
+field = "noiseReduction"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-0", "voxtral-small-transcribe-3-1"]
+field = "alternatives"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0", "voxtral-mini-transcribe-3-1", "voxtral-small-transcribe-3-0", "voxtral-small-transcribe-3-1"]
+field = "knownSpeakers"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "keytermWeights"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "keytermPronunciations"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "savedVocabulary"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "contextFacts"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "history"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "spellingRules"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "translationTerms"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "strictLanguages"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "punctuation"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "formatting"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "profanityFilter"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "captions"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "summary"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "sentiment"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "topics"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "noiseReduction"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "alternatives"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1", "voxtral-mini-transcribe-realtime-3"]
+field = "knownSpeakers"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "volume"
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "pitch"
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "pauses"
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "normalization"
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "temperature"
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "continuity"
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "keytermWeights"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "savedVocabulary"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "contextFacts"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "history"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "spellingRules"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "translationTerms"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "strictLanguages"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "punctuation"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "formatting"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "profanityFilter"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "captions"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "sentiment"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "topics"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "endpointDelay"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "noiseReduction"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "alternatives"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "knownSpeakers"
+source = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507/raw/main/README.md"
+documented = false

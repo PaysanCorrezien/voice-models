@@ -1,0 +1,9 @@
+provider = "fermionresearch"
+
+[[claims]]
+models = ["phonon-2"]
+field = "keyterms"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/hotwords.md"
+quote = "Give Phonon-2 up to 25 of them"
+value = { field = { path = "hotwords" }, limits = { terms = 25 } }
+replaces = true

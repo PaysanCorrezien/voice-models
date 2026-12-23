@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Amazon text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2019-07-30"
 openWeights = false
@@ -18,12 +18,20 @@ source = "https://aws.amazon.com/polly/pricing/"
 count = 36
 source = "https://docs.aws.amazon.com/polly/latest/dg/neural-voices.html"
 
+[other.dynamicRange]
+name = "Louder in noisy places"
+description = "Compress the dynamic range so quiet parts stay audible."
+field = { syntax = "<amazon:effect name=\"drc\">" }
+source = "https://docs.aws.amazon.com/polly/latest/dg/supportedtags.html"
+
 [undocumented]
 instructions = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
 seed = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
 voiceDesign = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
 multiSpeaker = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
 voiceCloning = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+temperature = "https://docs.aws.amazon.com/polly/latest/dg/supportedtags.html"
+continuity = "https://docs.aws.amazon.com/polly/latest/dg/supportedtags.html"
 
 [features.voice]
 source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
@@ -66,3 +74,19 @@ source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
 [features.streamInput]
 supported = false
 source = "https://docs.aws.amazon.com/polly/latest/dg/API_StartSpeechSynthesisStream.html"
+
+[features.pauses]
+field = { syntax = "<break time=\"1s\"/>" }
+source = "https://docs.aws.amazon.com/polly/latest/dg/supportedtags.html"
+
+[features.normalization]
+field = { syntax = "<say-as interpret-as=\"digits\">" }
+source = "https://docs.aws.amazon.com/polly/latest/dg/supportedtags.html"
+
+[features.volume]
+field = { syntax = "<prosody volume=\"loud\">" }
+source = "https://docs.aws.amazon.com/polly/latest/dg/supportedtags.html"
+
+[features.pitch]
+supported = false
+source = "https://docs.aws.amazon.com/polly/latest/dg/prosody-tag.html"

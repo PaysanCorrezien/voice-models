@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Gladia speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/gladia-solaria"
 released = "2026-06-10"
 synced = ["model", "released"]
@@ -20,6 +20,18 @@ source = "https://www.gladia.io/pricing"
 count = 29
 source = "https://www.gladia.io/pricing"
 
+[other.audioToLlm]
+name = "Questions about the transcript"
+description = "Send your own prompts to a language model with the transcript."
+field = { path = "audio_to_llm" }
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+
+[other.sentences]
+name = "Sentences"
+description = "Also return the transcript split into sentences."
+field = { path = "sentences" }
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+
 [undocumented]
 prompt = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
 diarizationThreshold = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
@@ -27,6 +39,18 @@ noVerbatim = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
 tagAudioEvents = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
 numbersFormat = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
 interimResults = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+savedVocabulary = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+contextFacts = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+history = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+translationTerms = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+strictLanguages = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+formatting = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+profanityFilter = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+topics = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+endpointDelay = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+noiseReduction = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+alternatives = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+knownSpeakers = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
 
 [features.diarize]
 source = "https://www.gladia.io/pricing"
@@ -55,8 +79,8 @@ field = { path = "language_config.languages", as = "list" }
 source = "https://docs.gladia.io/chapters/introduction/models"
 
 [features.keyterms]
-field = { path = "custom_vocabulary_config.vocabulary", as = "list" }
-source = "https://docs.gladia.io/chapters/audio-intelligence/custom-vocabulary"
+field = { path = "custom_vocabulary_config.vocabulary", as = "list", also = { custom_vocabulary = true } }
+source = "https://docs.gladia.io/chapters/live-stt/recommended-parameters"
 
 [features.numSpeakers]
 field = { path = "diarization_config.number_of_speakers" }
@@ -82,3 +106,36 @@ source = "https://docs.gladia.io/api-reference/v2/pre-recorded/get"
 [features.turnDetection]
 supported = false
 source = "https://www.gladia.io/pricing"
+
+[features.keytermWeights]
+field = { syntax = "custom_vocabulary_config.vocabulary[]: {\"value\": \"Name\", \"intensity\": 0.4}" }
+note = "From 0 to 1."
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+
+[features.keytermPronunciations]
+field = { syntax = "custom_vocabulary_config.vocabulary[]: {\"value\": \"Name\", \"pronunciations\": [\"Sounds like\"]}" }
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+
+[features.spellingRules]
+field = { syntax = "custom_spelling_config.spelling_dictionary: {\"Written\": [\"heard\"]}" }
+note = "Also set custom_spelling to true."
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+
+[features.sentiment]
+field = { path = "sentiment_analysis" }
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+
+[features.summary]
+field = { path = "summarization" }
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+
+[features.captions]
+field = { path = "subtitles_config.formats" }
+values = ["srt", "vtt"]
+note = "Also set subtitles to true."
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+
+[features.punctuation]
+field = { path = "punctuation_enhanced" }
+note = "Always on. This adds a more careful pass."
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"

@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Google text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2025-03-12"
 openWeights = false
@@ -22,6 +22,10 @@ source = "https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd"
 seed = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/text/synthesize"
 voiceDesign = "https://docs.cloud.google.com/text-to-speech/docs/voice-types"
 multiSpeaker = "https://docs.cloud.google.com/text-to-speech/docs/voice-types"
+pitch = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+normalization = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+temperature = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+continuity = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
 
 [features.ssml]
 source = "https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd"
@@ -72,3 +76,11 @@ source = "https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd"
 supported = false
 note = "Instant Custom Voice is closed to new customers."
 source = "https://docs.cloud.google.com/text-to-speech/docs/chirp3-instant-custom-voice"
+
+[features.volume]
+field = { path = "audioConfig.volumeGainDb" }
+source = "https://docs.cloud.google.com/text-to-speech/docs/reference/rest/v1/AudioConfig"
+
+[features.pauses]
+field = { syntax = "<break time=\"1s\"/>" }
+source = "https://docs.cloud.google.com/text-to-speech/docs/chirp3-hd"

@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Open weights speech to text model from MOSS AI."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
 released = "2026-07-09"
 openWeights = true
@@ -34,6 +34,24 @@ translation = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/
 interimResults = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
 turnDetection = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
 onDevice = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
+keytermWeights = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
+keytermPronunciations = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
+savedVocabulary = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
+contextFacts = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
+history = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
+spellingRules = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
+translationTerms = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
+strictLanguages = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
+punctuation = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
+formatting = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
+profanityFilter = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
+summary = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
+sentiment = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
+topics = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
+endpointDelay = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
+noiseReduction = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
+alternatives = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
+knownSpeakers = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
 
 [features.keyterms]
 source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
@@ -52,3 +70,8 @@ source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/
 
 [features.tagAudioEvents]
 source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize/raw/main/README.md"
+
+[features.captions]
+supported = true
+note = "With the subtitle web app in the source package."
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"

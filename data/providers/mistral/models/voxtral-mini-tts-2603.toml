@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "deprecated"
 description = "Open weights text to speech model from Mistral."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2025-11-17"
 openWeights = true
@@ -33,6 +33,12 @@ multiSpeaker = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/s
 streamInput = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
 ssml = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
 onDevice = "https://huggingface.co/mistralai/Voxtral-4B-TTS-2603"
+volume = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+pitch = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+pauses = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+normalization = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+temperature = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+continuity = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
 
 [features.voice]
 source = "https://huggingface.co/mistralai/Voxtral-4B-TTS-2603/raw/main/README.md"

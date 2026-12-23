@@ -3,7 +3,7 @@ type = "stt"
 modes = ["realtime"]
 status = "ga"
 description = "OpenAI speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/openai-gpt-realtime-whisper"
 openWeights = false
 synced = ["model", "openWeights"]
@@ -14,6 +14,13 @@ amount = 0.017
 unit = "minute"
 source = "https://developers.openai.com/api/docs/models/gpt-realtime-whisper.md"
 
+[other.latencyMode]
+name = "Speed or accuracy preset"
+description = "Wait longer for better accuracy, or less for quicker text."
+field = { path = "audio.input.transcription.delay" }
+values = ["minimal", "low", "medium", "high", "xhigh"]
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+
 [undocumented]
 tagAudioEvents = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
 entityDetection = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
@@ -22,6 +29,24 @@ entityRedactionMode = "https://developers.openai.com/api/docs/guides/realtime-tr
 useMultiChannel = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
 numbersFormat = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
 codeSwitching = "https://developers.openai.com/api/docs/guides/realtime-transcription.md"
+keytermWeights = "https://developers.openai.com/api/reference/resources/realtime.md"
+keytermPronunciations = "https://developers.openai.com/api/reference/resources/realtime.md"
+savedVocabulary = "https://developers.openai.com/api/reference/resources/realtime.md"
+contextFacts = "https://developers.openai.com/api/reference/resources/realtime.md"
+history = "https://developers.openai.com/api/reference/resources/realtime.md"
+spellingRules = "https://developers.openai.com/api/reference/resources/realtime.md"
+translationTerms = "https://developers.openai.com/api/reference/resources/realtime.md"
+strictLanguages = "https://developers.openai.com/api/reference/resources/realtime.md"
+punctuation = "https://developers.openai.com/api/reference/resources/realtime.md"
+formatting = "https://developers.openai.com/api/reference/resources/realtime.md"
+profanityFilter = "https://developers.openai.com/api/reference/resources/realtime.md"
+captions = "https://developers.openai.com/api/reference/resources/realtime.md"
+summary = "https://developers.openai.com/api/reference/resources/realtime.md"
+sentiment = "https://developers.openai.com/api/reference/resources/realtime.md"
+topics = "https://developers.openai.com/api/reference/resources/realtime.md"
+endpointDelay = "https://developers.openai.com/api/reference/resources/realtime.md"
+alternatives = "https://developers.openai.com/api/reference/resources/realtime.md"
+knownSpeakers = "https://developers.openai.com/api/reference/resources/realtime.md"
 
 [features.interimResults]
 source = "https://developers.openai.com/api/docs/models/gpt-realtime-whisper.md"
@@ -34,3 +59,8 @@ source = "https://developers.openai.com/api/docs/models/gpt-realtime-whisper.md"
 [features.turnDetection]
 supported = false
 source = "https://developers.openai.com/api/docs/guides/realtime-vad"
+
+[features.noiseReduction]
+field = { path = "audio.input.noise_reduction.type" }
+example = "near_field"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"

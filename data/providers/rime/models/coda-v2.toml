@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Rime text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2026-10-22"
 openWeights = false
@@ -12,12 +12,17 @@ synced = ["model", "released", "openWeights"]
 [price]
 amount = 0.05
 unit = "minute"
-note = "Pay as you go. The Scale plan pays $0.04."
 source = "https://www.rime.ai/pricing"
 
 [languages]
 count = 10
 source = "https://www.rime.ai/pricing"
+
+[other.segmentation]
+name = "Text splitting"
+description = "Choose when incoming text is turned into speech."
+field = { path = "segment" }
+source = "https://docs.rime.ai/api-reference/coda/websockets"
 
 [undocumented]
 instructions = "https://docs.rime.ai/api-reference/coda/http.md"
@@ -26,6 +31,11 @@ seed = "https://docs.rime.ai/api-reference/coda/http.md"
 voiceDesign = "https://docs.rime.ai/api-reference/coda/http.md"
 multiSpeaker = "https://docs.rime.ai/api-reference/coda/http.md"
 ssml = "https://docs.rime.ai/api-reference/coda/http.md"
+volume = "https://docs.rime.ai/api-reference/coda/websocket-v1"
+pitch = "https://docs.rime.ai/api-reference/coda/websocket-v1"
+pauses = "https://docs.rime.ai/api-reference/coda/websocket-v1"
+normalization = "https://docs.rime.ai/api-reference/coda/websocket-v1"
+continuity = "https://docs.rime.ai/api-reference/coda/websocket-v1"
 
 [features.pronunciation]
 source = "https://docs.rime.ai/platform/pronunciation-control.md"
@@ -65,3 +75,7 @@ source = "https://docs.rime.ai/api-reference/coda/http.md"
 [features.timestamps]
 note = "WebSocket only, English and Spanish. Times are estimated."
 source = "https://docs.rime.ai/api-reference/coda/websockets-json.md"
+
+[features.temperature]
+supported = false
+source = "https://docs.rime.ai/api-reference/coda/websocket-v1"

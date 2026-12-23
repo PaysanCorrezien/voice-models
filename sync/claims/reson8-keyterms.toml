@@ -1,0 +1,17 @@
+provider = "reson8"
+
+[[claims]]
+models = ["resonant-1", "rumble-2"]
+field = "keyterms"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+quote = "Comma-separated phrases to bias transcription toward, up to 250"
+value = { field = { path = "phrases", separator = "," }, limits = { terms = 250 } }
+replaces = true
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "keyterms"
+source = "https://docs.reson8.dev/api/speech-to-text/turns/"
+quote = "separated phrases to bias transcription toward, up to 250"
+value = { field = { path = "phrases", separator = "," }, limits = { terms = 250 } }
+replaces = true

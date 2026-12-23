@@ -1,0 +1,249 @@
+provider = "yoob"
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "punctuation"
+source = "https://yoob.com/speech-to-text/"
+quote = "Punctuation and paragraphs, ready to read"
+value = { always = true }
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "captions"
+source = "https://yoob.com/speech-to-text/"
+quote = "Live or file captions in 52 languages"
+value = { supported = true, note = "Built from the word times." }
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "languageCount"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "released"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "language"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "languages"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "keyterms"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "prompt"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "diarize"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "numSpeakers"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "diarizationThreshold"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "timestampGranularities"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "noVerbatim"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "tagAudioEvents"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "entityDetection"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "entityRedaction"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "entityRedactionMode"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "useMultiChannel"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "numbersFormat"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "languageDetection"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "codeSwitching"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "confidence"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "translation"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "turnDetection"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "keytermWeights"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "keytermPronunciations"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "savedVocabulary"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "contextFacts"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "history"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "spellingRules"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "translationTerms"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "strictLanguages"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "formatting"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "profanityFilter"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "summary"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "sentiment"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "topics"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "endpointDelay"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "noiseReduction"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "alternatives"
+source = "https://yoob.com/pricing/"
+documented = false
+
+[[claims]]
+models = ["yoob-asr-turbo-v1-streaming"]
+field = "knownSpeakers"
+source = "https://yoob.com/pricing/"
+documented = false

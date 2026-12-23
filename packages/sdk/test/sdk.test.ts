@@ -45,6 +45,15 @@ test("the client bundles without packages or the snapshot", async () => {
   expect(output.length).toBeLessThan(20_000);
 });
 
+test("writes lists and pairs in each provider's shape", () => {
+  const support = (field: object) => ({ supported: true, always: false, evidence: "documented" as const, source: "", field: { as: "value" as const, path: "terms", ...field } });
+  const send = (field: object, options: object) => mapRequest({ type: "stt", features: { keyterms: support(field), contextFacts: support(field) } }, options).request.terms;
+  expect(send({ item: "value" }, { keyterms: ["a", "b"] })).toEqual([{ value: "a" }, { value: "b" }]);
+  expect(send({ separator: "," }, { keyterms: ["a", "b"] })).toBe("a,b");
+  expect(send({ json: true }, { keyterms: ["a"] })).toBe('["a"]');
+  expect(send({ pair: { key: "key", value: "value" } }, { contextFacts: { domain: "law" } })).toEqual([{ key: "domain", value: "law" }]);
+});
+
 test("the snapshot holds the whole catalogue and maps requests offline", async () => {
   const { providers, features } = await import("../src/snapshot.js");
   expect<unknown>(features).toEqual(catalog.features);

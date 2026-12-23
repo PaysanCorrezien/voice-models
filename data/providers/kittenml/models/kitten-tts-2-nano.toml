@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from KittenML."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/KittenML/kitten-tts-2-nano"
 released = "2026-11-13"
 openWeights = true
@@ -33,6 +33,10 @@ emotion = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
 voiceCloning = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
 stream = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
 seed = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+volume = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+pitch = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+temperature = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+continuity = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
 
 [features.voice]
 field = { path = "voice" }
@@ -50,3 +54,11 @@ source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
 values = ["24000"]
 always = true
 source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+
+[features.pauses]
+field = { syntax = "<pause>" }
+source = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+
+[features.normalization]
+field = { path = "normalize" }
+source = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"

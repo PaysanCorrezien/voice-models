@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Alibaba text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://openrouter.ai/qwen/qwen-audio-3.1-tts-next"
 synced = ["model"]
 
@@ -18,6 +18,18 @@ source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
 count = 2
 source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-tts-next.md"
 
+[other.markdown]
+name = "Markdown clean-up"
+description = "Read Markdown text without saying its symbols."
+field = { path = "enable_markdown_filter" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+
+[other.watermark]
+name = "Watermark"
+description = "Mark the audio as made by AI."
+field = { path = "enable_aigc_tag" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+
 [undocumented]
 streamInput = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
 language = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
@@ -25,6 +37,9 @@ emotion = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-ap
 timestamps = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
 pronunciation = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
 ssml = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+pauses = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+temperature = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+continuity = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
 
 [features.multiSpeaker]
 source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-tts-next.md"
@@ -64,3 +79,17 @@ source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api
 [features.seed]
 field = { path = "input.seed" }
 source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+
+[features.volume]
+field = { path = "volume" }
+note = "From 0 to 100; 50 is the default."
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+
+[features.pitch]
+field = { path = "pitch" }
+note = "From 0.5 to 2."
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+
+[features.normalization]
+field = { path = "enable_llm_tn" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"

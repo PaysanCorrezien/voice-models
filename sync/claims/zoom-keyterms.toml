@@ -1,0 +1,9 @@
+provider = "zoom"
+
+[[claims]]
+models = ["zoom-scribe-live", "zoom-scribe-v2-pro", "zoom-scribe-v2.1-pro", "zoom-scribe-v2.1-pro-live"]
+field = "keyterms"
+source = "https://developers.zoom.us/docs/ai-services/scribe/custom-vocabulary.md"
+quote = "Include up to 100 phrases in `config.vocabulary.phrases`"
+value = { field = { path = "config.vocabulary.phrases", as = "list" }, limits = { terms = 100 } }
+replaces = true

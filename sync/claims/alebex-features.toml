@@ -1,0 +1,241 @@
+provider = "alebex"
+
+[[claims]]
+models = ["alebex-stt"]
+field = "languageCount"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "released"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "language"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "languages"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "keyterms"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "prompt"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "diarize"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "numSpeakers"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "diarizationThreshold"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "timestampGranularities"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "noVerbatim"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "tagAudioEvents"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "entityDetection"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "entityRedaction"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "entityRedactionMode"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "useMultiChannel"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "numbersFormat"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "languageDetection"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "codeSwitching"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "confidence"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "translation"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "keytermWeights"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "keytermPronunciations"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "savedVocabulary"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "contextFacts"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "history"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "spellingRules"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "translationTerms"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "strictLanguages"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "punctuation"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "formatting"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "profanityFilter"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "captions"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "summary"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "sentiment"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "topics"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "endpointDelay"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "noiseReduction"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "alternatives"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false
+
+[[claims]]
+models = ["alebex-stt"]
+field = "knownSpeakers"
+source = "https://www.alebex.ai/media/alebex-ranks-8th-speech-to-text-benchmark"
+documented = false

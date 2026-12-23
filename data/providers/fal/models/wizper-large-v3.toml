@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Open weights speech to text model from fal."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/whisper"
 released = "2023-11-06"
 openWeights = true
@@ -16,6 +16,12 @@ source = "https://artificialanalysis.ai/speech-to-text/models/whisper"
 
 [languages]
 count = 99
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+
+[other.chunking]
+name = "Audio splitting"
+description = "Set how long each part of the audio may be."
+field = { path = "max_segment_len" }
 source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
 
 [undocumented]
@@ -35,6 +41,25 @@ numbersFormat = "https://fal.ai/models/fal-ai/wizper/llms.txt"
 codeSwitching = "https://fal.ai/models/fal-ai/wizper/llms.txt"
 confidence = "https://fal.ai/models/fal-ai/wizper/llms.txt"
 turnDetection = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+keytermWeights = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+keytermPronunciations = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+savedVocabulary = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+contextFacts = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+history = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+spellingRules = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+translationTerms = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+strictLanguages = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+punctuation = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+formatting = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+profanityFilter = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+captions = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+summary = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+sentiment = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+topics = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+endpointDelay = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+noiseReduction = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+alternatives = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+knownSpeakers = "https://fal.ai/models/fal-ai/wizper/llms.txt"
 
 [features.language]
 field = { path = "language" }

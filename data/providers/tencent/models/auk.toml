@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from Tencent."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/tencent/AuK"
 released = "2026-08-18"
 openWeights = true
@@ -25,6 +25,10 @@ multiSpeaker = "https://huggingface.co/tencent/AuK"
 streamInput = "https://huggingface.co/tencent/AuK"
 ssml = "https://huggingface.co/tencent/AuK"
 onDevice = "https://huggingface.co/tencent/AuK"
+pauses = "https://huggingface.co/tencent/AuK"
+normalization = "https://huggingface.co/tencent/AuK"
+temperature = "https://huggingface.co/tencent/AuK"
+continuity = "https://huggingface.co/tencent/AuK"
 
 [features.speed]
 note = "By editing a finished recording."
@@ -41,4 +45,60 @@ source = "https://huggingface.co/tencent/AuK"
 source = "https://huggingface.co/tencent/AuK"
 
 [features.voiceDesign]
+source = "https://huggingface.co/tencent/AuK"
+
+[features.volume]
+field = { syntax = "natural-language instruction, e.g. Raise the volume by 3 decibels." }
+source = "https://huggingface.co/tencent/AuK"
+
+[features.pitch]
+field = { syntax = "natural-language instruction, e.g. Raise the pitch by 2 semitones." }
+source = "https://huggingface.co/tencent/AuK"
+
+[other.contentEditing]
+name = "Speech content editing"
+description = "Replace, insert, or remove words in a recording."
+field = { syntax = "natural-language instruction and input audio" }
+source = "https://huggingface.co/tencent/AuK"
+
+[other.lyricEditing]
+name = "Lyric editing"
+description = "Rewrite lyrics while keeping the melody and voice."
+field = { syntax = "natural-language instruction and input audio" }
+source = "https://huggingface.co/tencent/AuK"
+
+[other.deAccent]
+name = "Accent removal"
+description = "Remove a regional accent while preserving the speaker and words."
+field = { syntax = "natural-language instruction and input audio" }
+source = "https://huggingface.co/tencent/AuK"
+
+[other.whisperConversion]
+name = "Whisper conversion"
+description = "Convert speech to or from a whisper while preserving the speaker and words."
+field = { syntax = "natural-language instruction and input audio" }
+source = "https://huggingface.co/tencent/AuK"
+
+[other.speechEnhancement]
+name = "Speech enhancement"
+description = "Reduce noise or reverberation in speech."
+field = { syntax = "natural-language instruction and input audio" }
+source = "https://huggingface.co/tencent/AuK"
+
+[other.speechSeparation]
+name = "Speech separation"
+description = "Keep a selected speaker and remove the others."
+field = { syntax = "natural-language instruction and input audio" }
+source = "https://huggingface.co/tencent/AuK"
+
+[other.musicSeparation]
+name = "Music separation"
+description = "Extract singing or speech from a mixed recording."
+field = { syntax = "natural-language instruction and input audio" }
+source = "https://huggingface.co/tencent/AuK"
+
+[other.targetSpeakerExtraction]
+name = "Target speaker extraction"
+description = "Keep the speaker identified by their words."
+field = { syntax = "natural-language instruction and input audio" }
 source = "https://huggingface.co/tencent/AuK"

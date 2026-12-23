@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Zoom speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/zoom-scribe"
 openWeights = false
 synced = ["model", "openWeights", "price"]
@@ -18,6 +18,12 @@ count = 1
 codes = ["en"]
 source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
 
+[other.textPolishing]
+name = "Polished text"
+description = "Return a cleaned-up version of the text as well."
+field = { path = "text_polishing.enabled" }
+source = "https://developers.zoom.us/docs/api/ai-services/"
+
 [undocumented]
 prompt = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
 numSpeakers = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
@@ -30,6 +36,21 @@ numbersFormat = "https://developers.zoom.us/docs/ai-services/scribe/speech-confi
 confidence = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
 translation = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
 noVerbatim = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
+keytermWeights = "https://developers.zoom.us/docs/api/ai-services/"
+keytermPronunciations = "https://developers.zoom.us/docs/api/ai-services/"
+contextFacts = "https://developers.zoom.us/docs/api/ai-services/"
+history = "https://developers.zoom.us/docs/api/ai-services/"
+spellingRules = "https://developers.zoom.us/docs/api/ai-services/"
+translationTerms = "https://developers.zoom.us/docs/api/ai-services/"
+strictLanguages = "https://developers.zoom.us/docs/api/ai-services/"
+formatting = "https://developers.zoom.us/docs/api/ai-services/"
+summary = "https://developers.zoom.us/docs/api/ai-services/"
+sentiment = "https://developers.zoom.us/docs/api/ai-services/"
+topics = "https://developers.zoom.us/docs/api/ai-services/"
+endpointDelay = "https://developers.zoom.us/docs/api/ai-services/"
+noiseReduction = "https://developers.zoom.us/docs/api/ai-services/"
+alternatives = "https://developers.zoom.us/docs/api/ai-services/"
+knownSpeakers = "https://developers.zoom.us/docs/api/ai-services/"
 
 [features.language]
 field = { path = "config.language" }
@@ -52,8 +73,8 @@ supported = false
 source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
 
 [features.keyterms]
-field = { path = "config.vocabulary.phrases" }
-limits = { maxItems = 100 }
+field = { path = "config.vocabulary.phrases", as = "list" }
+limits = { terms = 100 }
 source = "https://developers.zoom.us/docs/ai-services/scribe/custom-vocabulary.md"
 
 [features.diarize]
@@ -73,3 +94,20 @@ source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuratio
 supported = false
 note = "Splits recordings at pauses, but there is no turn detection."
 source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
+
+[features.profanityFilter]
+field = { path = "profanity_filter" }
+source = "https://developers.zoom.us/docs/api/ai-services/"
+
+[features.savedVocabulary]
+field = { path = "vocabulary_id" }
+source = "https://developers.zoom.us/docs/api/ai-services/"
+
+[features.punctuation]
+always = true
+source = "https://developers.zoom.us/docs/api/ai-services/"
+
+[features.captions]
+supported = false
+note = "The output format field is reserved for SRT and VTT later."
+source = "https://developers.zoom.us/docs/api/ai-services/"

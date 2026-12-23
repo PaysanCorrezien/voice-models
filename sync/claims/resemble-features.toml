@@ -1,0 +1,208 @@
+provider = "resemble"
+
+[[claims]]
+models = ["chatterbox"]
+field = "other.emotionStrength"
+source = "https://huggingface.co/ResembleAI/chatterbox"
+quote = "default settings ( exaggeration=0.5"
+value = { name = "Emotion strength", description = "Set how strong the feeling in the voice is.", field = { path = "exaggeration" } }
+
+[[claims]]
+models = ["chatterbox"]
+field = "other.guidance"
+source = "https://huggingface.co/ResembleAI/chatterbox"
+quote = "exaggeration=0.5 , cfg=0.5"
+value = { name = "Guidance strength", description = "Set how closely the result follows the text and the voice.", field = { path = "cfg" } }
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "other.emotionStrength"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+quote = "default settings (`exaggeration=0.5"
+value = { name = "Emotion strength", description = "Set how strong the feeling in the voice is.", field = { path = "exaggeration" } }
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "other.guidance"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+quote = "exaggeration=0.5`, `cfg_weight=0.5"
+value = { name = "Guidance strength", description = "Set how closely the result follows the text and the voice.", field = { path = "cfg_weight" } }
+
+[[claims]]
+models = ["chatterbox"]
+field = "other.voiceConversion"
+source = "https://huggingface.co/ResembleAI/chatterbox"
+quote = "Easy voice conversion script"
+value = { name = "Voice conversion", description = "Change the voice in a recording to another voice." }
+
+[[claims]]
+models = ["chatterbox"]
+field = "other.watermark"
+source = "https://huggingface.co/ResembleAI/chatterbox"
+quote = "Watermarked outputs"
+value = { name = "Watermark", description = "Mark the audio as made by AI.", always = true }
+
+[[claims]]
+models = ["chatterbox-turbo"]
+field = "other.watermark"
+source = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+quote = "imperceptible neural watermarks that survive MP3 compression"
+value = { name = "Watermark", description = "Mark the audio as made by AI.", always = true }
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "other.watermark"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+quote = "imperceptible neural watermarks that survive MP3 compression"
+value = { name = "Watermark", description = "Mark the audio as made by AI.", always = true }
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "other.watermark"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+quote = "imperceptible neural watermarks that survive MP3 compression"
+value = { name = "Watermark", description = "Mark the audio as made by AI.", always = true }
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "volume"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "pitch"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "pauses"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "normalization"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "temperature"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-multilingual"]
+field = "continuity"
+source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "volume"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "pitch"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "pauses"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "normalization"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "temperature"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-nano"]
+field = "continuity"
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-turbo"]
+field = "volume"
+source = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-turbo"]
+field = "pitch"
+source = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-turbo"]
+field = "pauses"
+source = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-turbo"]
+field = "normalization"
+source = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-turbo"]
+field = "temperature"
+source = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox-turbo"]
+field = "continuity"
+source = "https://huggingface.co/ResembleAI/chatterbox-turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["chatterbox"]
+field = "volume"
+source = "https://huggingface.co/ResembleAI/chatterbox"
+documented = false
+
+[[claims]]
+models = ["chatterbox"]
+field = "pitch"
+source = "https://huggingface.co/ResembleAI/chatterbox"
+documented = false
+
+[[claims]]
+models = ["chatterbox"]
+field = "pauses"
+source = "https://huggingface.co/ResembleAI/chatterbox"
+documented = false
+
+[[claims]]
+models = ["chatterbox"]
+field = "normalization"
+source = "https://huggingface.co/ResembleAI/chatterbox"
+documented = false
+
+[[claims]]
+models = ["chatterbox"]
+field = "temperature"
+source = "https://huggingface.co/ResembleAI/chatterbox"
+documented = false
+
+[[claims]]
+models = ["chatterbox"]
+field = "continuity"
+source = "https://huggingface.co/ResembleAI/chatterbox"
+documented = false

@@ -1,0 +1,54 @@
+provider = "async"
+
+[[claims]]
+models = ["async-pro-v1.0", "async-flash-v1.5"]
+field = "normalization"
+source = "https://docs.async.com/models-2161359m0"
+quote = "Text normalization: Built-in (dates, currencies, numbers, abbreviations)"
+value = { always = true }
+
+[[claims]]
+models = ["async-flash-v1.0"]
+field = "normalization"
+source = "https://docs.async.com/models-2161359m0"
+quote = "Text normalization: Not available"
+value = { supported = false }
+
+[[claims]]
+models = ["async-pro-v1.0", "async-flash-v1.5", "async-flash-v1.0"]
+field = "pauses"
+source = "https://docs.async.com/models-2161359m0"
+quote = "All TTS models support custom phonemes, digit pronunciation, and silent pauses ( <break> tag)."
+value = { field = { syntax = "<break time=\"500ms\" />" } }
+
+[[claims]]
+models = ["async-flash-v1.0"]
+field = "other.stability"
+source = "https://docs.async.com/models-2161359m0"
+quote = "stability (0 – 100) — Adjusts how stable or expressive the voice sounds"
+value = { name = "Stability", description = "Set how stable or expressive the voice sounds.", field = { path = "stability" }, limits = { max = 100 } }
+
+[[claims]]
+models = ["async-pro-v1.0", "async-flash-v1.5", "async-flash-v1.0"]
+field = "continuity"
+source = "https://docs.async.com/text-to-speech-websocket-3477526w0"
+quote = "This message creates or re-initializes a specific audio generation context within the same WebSocket connection."
+value = { field = { path = "context_id" }, note = "Contexts maintain independent generation state within one WebSocket connection." }
+
+[[claims]]
+models = ["async-pro-v1.0", "async-flash-v1.5", "async-flash-v1.0"]
+field = "volume"
+source = "https://docs.async.com/text-to-speech-18760785e0"
+documented = false
+
+[[claims]]
+models = ["async-pro-v1.0", "async-flash-v1.5", "async-flash-v1.0"]
+field = "pitch"
+source = "https://docs.async.com/text-to-speech-18760785e0"
+documented = false
+
+[[claims]]
+models = ["async-pro-v1.0", "async-flash-v1.5", "async-flash-v1.0"]
+field = "temperature"
+source = "https://docs.async.com/text-to-speech-18760785e0"
+documented = false

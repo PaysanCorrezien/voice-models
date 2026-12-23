@@ -1,0 +1,240 @@
+provider = "cohere"
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "punctuation"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+quote = "Pass punctuation=False to obtain lower-cased output without punctuation marks"
+value = { field = { path = "punctuation" } }
+
+[[claims]]
+models = ["transcribe-2", "transcribe-2-nano"]
+field = "other.temperature"
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+quote = "The sampling temperature, between 0 and 1"
+value = { name = "Temperature", description = "Set how much the output varies between requests.", field = { path = "temperature" } }
+
+[[claims]]
+models = ["transcribe-2", "transcribe-2-nano"]
+field = "keytermWeights"
+source = "https://docs.cohere.com/docs/transcribe"
+quote = "don't support keyword prompting or custom vocabulary lists"
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-2", "transcribe-2-nano"]
+field = "keytermPronunciations"
+source = "https://docs.cohere.com/docs/transcribe"
+quote = "don't support keyword prompting or custom vocabulary lists"
+value = { supported = false }
+
+[[claims]]
+models = ["transcribe-2", "transcribe-2-nano"]
+field = "savedVocabulary"
+source = "https://docs.cohere.com/docs/transcribe"
+quote = "don't support keyword prompting or custom vocabulary lists"
+value = { supported = false }
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "keytermWeights"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "savedVocabulary"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "contextFacts"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "history"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "spellingRules"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "translationTerms"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "strictLanguages"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "formatting"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "profanityFilter"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "captions"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "summary"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "sentiment"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "topics"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "endpointDelay"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "noiseReduction"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "alternatives"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "knownSpeakers"
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano", "transcribe-2"]
+field = "contextFacts"
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano", "transcribe-2"]
+field = "history"
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano", "transcribe-2"]
+field = "spellingRules"
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano", "transcribe-2"]
+field = "translationTerms"
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano", "transcribe-2"]
+field = "strictLanguages"
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano", "transcribe-2"]
+field = "punctuation"
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano", "transcribe-2"]
+field = "formatting"
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano", "transcribe-2"]
+field = "profanityFilter"
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano", "transcribe-2"]
+field = "captions"
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano", "transcribe-2"]
+field = "summary"
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano", "transcribe-2"]
+field = "sentiment"
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano", "transcribe-2"]
+field = "topics"
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano", "transcribe-2"]
+field = "endpointDelay"
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano", "transcribe-2"]
+field = "noiseReduction"
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano", "transcribe-2"]
+field = "alternatives"
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+documented = false
+
+[[claims]]
+models = ["transcribe-2-nano", "transcribe-2"]
+field = "knownSpeakers"
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+documented = false

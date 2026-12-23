@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Microsoft text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2018-09-24"
 openWeights = false
@@ -23,6 +23,8 @@ source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how
 instructions = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech"
 seed = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech"
 voiceDesign = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech"
+temperature = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
+continuity = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
 
 [features.voice]
 field = { syntax = "SpeechSynthesisVoiceName" }
@@ -52,8 +54,8 @@ field = { path = "X-Microsoft-OutputFormat" }
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech"
 
 [features.sampleRate]
-field = { path = "X-Microsoft-OutputFormat" }
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech"
+field = { syntax = "part of X-Microsoft-OutputFormat" }
 
 [features.pronunciation]
 field = { path = "phoneme" }
@@ -72,3 +74,19 @@ source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/res
 [features.emotion]
 field = { path = "mstts:express-as" }
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
+
+[features.volume]
+field = { syntax = "<prosody volume=\"+20%\">" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
+
+[features.pitch]
+field = { syntax = "<prosody pitch=\"+10%\">" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
+
+[features.pauses]
+field = { syntax = "<break time=\"750ms\"/>" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-structure"
+
+[features.normalization]
+field = { syntax = "<say-as interpret-as=\"date\">" }
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-pronunciation"

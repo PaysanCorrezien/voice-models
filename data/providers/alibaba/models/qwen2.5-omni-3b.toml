@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Open weights speech to speech model from Alibaba."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B"
 released = "2025-04-30"
 openWeights = true
@@ -33,6 +33,10 @@ webrtc = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
 sip = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
 sessionResume = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
 price = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+keyterms = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+noiseReduction = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+speed = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
+temperature = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"
 
 [features.voice]
 field = { path = "speaker" }
@@ -48,3 +52,7 @@ source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
 supported = true
 note = "Spoken replies need the fixed default system prompt."
 source = "https://huggingface.co/Qwen/Qwen2.5-Omni-3B/raw/main/README.md"
+
+[features.textOutput]
+field = { path = "return_audio" }
+source = "https://huggingface.co/Qwen/Qwen2.5-Omni-7B"

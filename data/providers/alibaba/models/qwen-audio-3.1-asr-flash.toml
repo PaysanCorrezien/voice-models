@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Alibaba speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://openrouter.ai/qwen/qwen-audio-3.1-asr-flash-filetrans"
 synced = ["model"]
 
@@ -28,6 +28,22 @@ translation = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-sp
 diarizationThreshold = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
 codeSwitching = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
 numSpeakers = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-api-reference"
+keytermPronunciations = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+contextFacts = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+spellingRules = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+translationTerms = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+strictLanguages = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+punctuation = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+formatting = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+profanityFilter = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+captions = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+summary = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+sentiment = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+topics = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+endpointDelay = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+noiseReduction = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+alternatives = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+knownSpeakers = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
 
 [features.noVerbatim]
 source = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
@@ -36,7 +52,9 @@ source = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-
 source = "https://www.alibabacloud.com/help/en/model-studio/asr-model.md"
 
 [features.keyterms]
-field = { path = "parameters.vocabulary" }
+field = { syntax = "parameters.vocabulary = { \"Brassica\": 4 }" }
+limits = { terms = 2000, charactersPerTerm = 15 }
+note = "Each term has a weight from 1 to 5; up to 50 terms can have 50. The length limit is 7 words for plain ASCII terms."
 source = "https://www.alibabacloud.com/help/en/model-studio/improve-asr-accuracy.md"
 
 [features.languages]
@@ -68,3 +86,16 @@ source = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-
 
 [features.languageDetection]
 source = "https://www.alibabacloud.com/help/en/model-studio/non-realtime-speech-recognition-user-guide.md"
+
+[features.keytermWeights]
+field = { path = "vocabulary" }
+note = "From 1 to 5, or 50 for a super term."
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+
+[features.savedVocabulary]
+field = { path = "vocabulary_id" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+
+[features.history]
+field = { path = "messages" }
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"

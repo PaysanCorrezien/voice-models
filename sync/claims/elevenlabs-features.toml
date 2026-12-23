@@ -1,0 +1,423 @@
+provider = "elevenlabs"
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "captions"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+quote = "A list of additional formats to export the transcript to"
+value = { field = { path = "additional_formats" } }
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "knownSpeakers"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+quote = "detected speakers will be matched against registered speakers in the workspace's speaker library"
+value = { field = { path = "use_speaker_library" } }
+
+[[claims]]
+models = ["scribe_v3"]
+field = "formatting"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+quote = "How numbers are formatted in the transcript: 'digits' (e.g. '42') or 'words'"
+value = { field = { path = "numbers_format" }, values = ["digits", "words"] }
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "other.speakerRoles"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+quote = "Whether to detect speaker roles (agent vs customer)"
+value = { name = "Speaker roles", description = "Label speakers as agent or customer.", field = { path = "detect_speaker_roles" } }
+
+[[claims]]
+models = ["scribe_v3"]
+field = "other.speakerNames"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+quote = "Whether to infer the names of diarized speakers from the conversation"
+value = { name = "Speaker names", description = "Work out names from what people say.", field = { path = "infer_speaker_names" } }
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "other.temperature"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+quote = "Controls the randomness of the transcription output"
+value = { name = "Temperature", description = "Set how much the output varies between requests.", field = { path = "temperature" } }
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "other.transcriptEdit"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+quote = "Natural-language instruction applied to the final transcript"
+value = { name = "Edit instructions", description = "Describe in plain words how the final text should be changed.", field = { path = "transcript_edit" } }
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "other.transcriptEdit"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+quote = "transcript_edit: type: string"
+value = { name = "Edit instructions", description = "Describe in plain words how the final text should be changed.", field = { path = "transcript_edit" } }
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "history"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+quote = "Send text context to the model"
+value = { field = { path = "previous_text" }, note = "Only with the first piece of audio." }
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "noiseReduction"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+quote = "filter_background_audio: type: boolean"
+value = { field = { path = "filter_background_audio" } }
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "endpointDelay"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+quote = "end_of_turn_silence_ms: type: integer minimum: 100 maximum: 2500"
+value = { field = { path = "end_of_turn_silence_ms" } }
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "other.turnConfidence"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+quote = "end_of_turn_threshold: type: number format: double minimum: 0.7 maximum: 0.95"
+value = { name = "End-of-turn confidence", description = "Set how sure the model must be before it ends the turn.", field = { path = "end_of_turn_threshold" } }
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "other.eagerTurnEnd"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+quote = "eager_end_of_turn_threshold: type: number format: double minimum: 0.3 maximum: 0.95"
+value = { name = "Early end of turn", description = "Get an early signal that the speaker is probably done.", field = { path = "eager_end_of_turn_threshold" } }
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "other.speechSensitivity"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+quote = "vad_threshold: type: number"
+value = { name = "Speech sensitivity", description = "Set how clear speech must be before it counts.", field = { path = "vad_threshold" } }
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "other.manualFinalization"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+quote = "Whether to commit the transcription after this chunk"
+value = { name = "Finish on demand", description = "Ask for the final text now, without waiting for silence.", field = { path = "commit" } }
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "other.speakerNames"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+quote = "infer_speaker_names: type: boolean"
+value = { name = "Speaker names", description = "Work out names from what people say.", field = { path = "infer_speaker_names" } }
+
+[[claims]]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven_flash_v2_5", "eleven_multilingual_v2", "eleven_v3", "eleven_v3_conversational", "eleven_v4", "eleven_v4_turbo"]
+field = "normalization"
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+quote = "This parameter controls text normalization with three modes: 'auto', 'on', and 'off'"
+value = { field = { path = "apply_text_normalization" }, values = ["auto", "on", "off"] }
+
+[[claims]]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven_flash_v2_5", "eleven_multilingual_v2", "eleven_v3", "eleven_v3_conversational", "eleven_v4", "eleven_v4_turbo"]
+field = "continuity"
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+quote = "The text that came before the text of the current request. Can be used to improve the speech's continuity"
+value = { field = { path = "previous_text" } }
+
+[[claims]]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven_flash_v2_5", "eleven_multilingual_v2"]
+field = "pauses"
+source = "https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices"
+quote = "for natural pauses up to 3 seconds"
+value = { field = { syntax = "<break time=\"1.5s\" />" }, note = "Up to 3 seconds." }
+
+[[claims]]
+models = ["eleven_v3", "eleven_v3_conversational", "eleven_v4", "eleven_v4_turbo"]
+field = "pauses"
+source = "https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices"
+quote = "Eleven v4 and Eleven v3 do not support SSML break tags. Use audio tags, punctuation"
+value = { supported = true, note = "Use audio tags and punctuation; exact lengths are not possible." }
+
+[[claims]]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven_flash_v2_5", "eleven_multilingual_v2", "eleven_v3", "eleven_v3_conversational", "eleven_v4", "eleven_v4_turbo"]
+field = "other.stability"
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+quote = "Determines how stable the voice is and the randomness between each generation"
+value = { name = "Steadiness", description = "Set how even or how varied the voice is.", field = { path = "voice_settings.stability" } }
+
+[[claims]]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven_flash_v2_5", "eleven_multilingual_v2", "eleven_v3", "eleven_v3_conversational", "eleven_v4", "eleven_v4_turbo"]
+field = "other.voiceSimilarity"
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+quote = "Determines how closely the AI should adhere to the original voice"
+value = { name = "Closeness to the voice", description = "Set how closely the result follows the original voice.", field = { path = "voice_settings.similarity_boost" } }
+
+[[claims]]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven_flash_v2_5", "eleven_multilingual_v2", "eleven_v3", "eleven_v3_conversational", "eleven_v4", "eleven_v4_turbo"]
+field = "other.styleStrength"
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+quote = "Determines the style exaggeration of the voice"
+value = { name = "Style strength", description = "Make the speaking style of the voice stronger.", field = { path = "voice_settings.style" } }
+
+[[claims]]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven_flash_v2_5", "eleven_multilingual_v2", "eleven_v3", "eleven_v3_conversational", "eleven_v4", "eleven_v4_turbo"]
+field = "other.speakerBoost"
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+quote = "This setting boosts the similarity to the original speaker"
+value = { name = "Speaker boost", description = "Bring the result closer to the original speaker, a little slower.", field = { path = "voice_settings.use_speaker_boost" } }
+
+[[claims]]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven_flash_v2_5", "eleven_multilingual_v2", "eleven_v3", "eleven_v3_conversational", "eleven_v4", "eleven_v4_turbo"]
+field = "other.soundEffects"
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+quote = "Audio effects applied to the generated audio"
+value = { name = "Sound effect", description = "Add an effect such as an echo to the voice.", field = { path = "audio_effects" } }
+
+[[claims]]
+models = ["eleven-realtime-v1-mini", "eleven-realtime-v1-max"]
+field = "temperature"
+source = "https://elevenlabs.io/docs/eleven-agents/customization/realtime-models"
+quote = "Use the CLI or the API to change temperature on a Realtime agent"
+value = { supported = true }
+
+[[claims]]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven_flash_v2_5", "eleven_multilingual_v2", "eleven_v3", "eleven_v3_conversational", "eleven_v4", "eleven_v4_turbo"]
+field = "volume"
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+documented = false
+
+[[claims]]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven_flash_v2_5", "eleven_multilingual_v2", "eleven_v3", "eleven_v3_conversational", "eleven_v4", "eleven_v4_turbo"]
+field = "pitch"
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+documented = false
+
+[[claims]]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven_flash_v2_5", "eleven_multilingual_v2", "eleven_v3", "eleven_v3_conversational", "eleven_v4", "eleven_v4_turbo"]
+field = "temperature"
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+documented = false
+
+[[claims]]
+models = ["eleven-realtime-v1-max", "eleven-realtime-v1-mini"]
+field = "keyterms"
+source = "https://elevenlabs.io/docs/eleven-agents/customization/realtime-models"
+documented = false
+
+[[claims]]
+models = ["eleven-realtime-v1-max", "eleven-realtime-v1-mini"]
+field = "noiseReduction"
+source = "https://elevenlabs.io/docs/eleven-agents/customization/realtime-models"
+documented = false
+
+[[claims]]
+models = ["eleven-realtime-v1-max", "eleven-realtime-v1-mini"]
+field = "speed"
+source = "https://elevenlabs.io/docs/eleven-agents/customization/realtime-models"
+documented = false
+
+[[claims]]
+models = ["eleven-realtime-v1-max", "eleven-realtime-v1-mini"]
+field = "textOutput"
+source = "https://elevenlabs.io/docs/eleven-agents/customization/realtime-models"
+documented = false
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "keytermWeights"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "keytermPronunciations"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "savedVocabulary"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "contextFacts"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "history"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "spellingRules"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "translationTerms"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "strictLanguages"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "punctuation"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical"]
+field = "formatting"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "profanityFilter"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "summary"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "sentiment"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "topics"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "endpointDelay"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "noiseReduction"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2", "scribe_v2_medical", "scribe_v3"]
+field = "alternatives"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "keytermWeights"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "keytermPronunciations"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "savedVocabulary"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "contextFacts"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "spellingRules"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "translationTerms"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "strictLanguages"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "punctuation"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "formatting"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "profanityFilter"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "captions"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "summary"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "sentiment"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "topics"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "alternatives"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+documented = false
+
+[[claims]]
+models = ["scribe_v2_realtime", "scribe_v3_live"]
+field = "knownSpeakers"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/v-1-speech-to-text-realtime.md"
+documented = false

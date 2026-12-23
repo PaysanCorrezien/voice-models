@@ -1,0 +1,9 @@
+provider = "stepfun"
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "keyterms"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+quote = "Up to 1000 entries; a larger list returns an invalid_value error, and entries of one character or fewer are ignored."
+value = { field = { path = "session.audio.input.transcription.hotwords", as = "list" }, limits = { terms = 1000 }, note = "With more than 30, the 30 most relevant are used when a turn ends." }
+replaces = true

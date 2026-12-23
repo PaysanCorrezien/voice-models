@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Google speech to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
@@ -17,6 +17,11 @@ estimated = true
 
 [undocumented]
 sip = "https://ai.google.dev/gemini-api/docs/models/gemini-live-duplex-1.md.txt"
+keyterms = "https://ai.google.dev/api/live.md.txt"
+noiseReduction = "https://ai.google.dev/api/live.md.txt"
+speed = "https://ai.google.dev/api/live.md.txt"
+temperature = "https://ai.google.dev/api/live.md.txt"
+textOutput = "https://ai.google.dev/api/live.md.txt"
 
 [features.fullDuplex]
 source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
@@ -70,3 +75,26 @@ source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
 supported = false
 note = "Use Gemini 4 Live Translate."
 source = "https://ai.google.dev/gemini-api/docs/live-api.md.txt"
+
+[other.watermark]
+name = "Audio watermark"
+description = "Mark generated audio with SynthID."
+always = true
+source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
+
+[other.contextCompression]
+name = "Context compaction"
+description = "Summarize older audio and video frames during long sessions."
+always = true
+source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
+
+[other.videoInput]
+name = "Video input"
+description = "Send video frames as JPEG or a WebRTC video track."
+field = { path = "video" }
+source = "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
+
+[other.search]
+name = "Google Search"
+description = "Ground answers in current Google Search results."
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-live-duplex-1.md.txt"

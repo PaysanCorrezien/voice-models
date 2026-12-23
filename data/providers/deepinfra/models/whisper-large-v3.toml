@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Open weights speech to text model from DeepInfra."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/whisper"
 released = "2023-11-06"
 openWeights = true
@@ -17,6 +17,18 @@ source = "https://deepinfra.com/openai/whisper-large-v3"
 [onDevice]
 note = "Computers, phones and browsers through whisper.cpp."
 source = "https://raw.githubusercontent.com/ggml-org/whisper.cpp/master/README.md"
+
+[other.temperature]
+name = "Temperature"
+description = "Set how much the output varies between requests."
+field = { path = "temperature" }
+source = "https://deepinfra.com/openai/whisper-large-v3"
+
+[other.chunking]
+name = "Audio splitting"
+description = "Set how long each part of the audio is."
+field = { path = "chunk_length_s" }
+source = "https://deepinfra.com/openai/whisper-large-v3"
 
 [undocumented]
 languages = "https://deepinfra.com/openai/whisper-large-v3"
@@ -33,6 +45,25 @@ keyterms = "https://deepinfra.com/openai/whisper-large-v3"
 diarize = "https://deepinfra.com/openai/whisper-large-v3"
 noVerbatim = "https://deepinfra.com/openai/whisper-large-v3"
 numbersFormat = "https://deepinfra.com/openai/whisper-large-v3"
+keytermWeights = "https://deepinfra.com/openai/whisper-large-v3"
+keytermPronunciations = "https://deepinfra.com/openai/whisper-large-v3"
+savedVocabulary = "https://deepinfra.com/openai/whisper-large-v3"
+contextFacts = "https://deepinfra.com/openai/whisper-large-v3"
+history = "https://deepinfra.com/openai/whisper-large-v3"
+spellingRules = "https://deepinfra.com/openai/whisper-large-v3"
+translationTerms = "https://deepinfra.com/openai/whisper-large-v3"
+strictLanguages = "https://deepinfra.com/openai/whisper-large-v3"
+punctuation = "https://deepinfra.com/openai/whisper-large-v3"
+formatting = "https://deepinfra.com/openai/whisper-large-v3"
+profanityFilter = "https://deepinfra.com/openai/whisper-large-v3"
+captions = "https://deepinfra.com/openai/whisper-large-v3"
+summary = "https://deepinfra.com/openai/whisper-large-v3"
+sentiment = "https://deepinfra.com/openai/whisper-large-v3"
+topics = "https://deepinfra.com/openai/whisper-large-v3"
+endpointDelay = "https://deepinfra.com/openai/whisper-large-v3"
+noiseReduction = "https://deepinfra.com/openai/whisper-large-v3"
+alternatives = "https://deepinfra.com/openai/whisper-large-v3"
+knownSpeakers = "https://deepinfra.com/openai/whisper-large-v3"
 
 [features.language]
 field = { path = "language" }

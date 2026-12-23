@@ -1,0 +1,252 @@
+provider = "modulate"
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "punctuation"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+quote = "automatic capitalization and punctuation"
+value = { always = true }
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "punctuation"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+quote = "both capitalization and punctuation in the final words may be revised"
+value = { always = true }
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "other.medicalDomain"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+quote = "the transcript is refined for medical dictation"
+value = { name = "Medical mode", description = "Correct misheard medicine names and clinical words.", field = { path = "medical_domain" } }
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "other.segmentation"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+quote = "Whether to segment speech into utterances at pauses"
+value = { name = "Split at pauses", description = "Finish a segment at each pause.", field = { path = "endpointing" } }
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "other.eagerTurnEnd"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+quote = "when the speaker has probably finished, sent before the final"
+value = { name = "Early turn ending", description = "Get an early signal that a turn is probably over.", field = { syntax = "eager_end_of_turn event" } }
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "keytermWeights"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "keytermPronunciations"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "savedVocabulary"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "contextFacts"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "history"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "spellingRules"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "translationTerms"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "strictLanguages"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "formatting"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "profanityFilter"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "captions"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "summary"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "sentiment"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "topics"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "endpointDelay"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "noiseReduction"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "alternatives"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-english-vfast"]
+field = "knownSpeakers"
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "keytermWeights"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "keytermPronunciations"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "savedVocabulary"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "contextFacts"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "history"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "spellingRules"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "translationTerms"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "strictLanguages"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "formatting"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "profanityFilter"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "captions"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "summary"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "sentiment"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "topics"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "endpointDelay"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "noiseReduction"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "alternatives"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+documented = false
+
+[[claims]]
+models = ["modulate-stt-streaming-english"]
+field = "knownSpeakers"
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+documented = false

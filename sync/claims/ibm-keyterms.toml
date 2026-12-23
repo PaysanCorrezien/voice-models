@@ -1,0 +1,17 @@
+provider = "ibm"
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "keyterms"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+quote = "transcribe the speech to text. Keywords: <kw1>, <kw2>, ..."
+value = { field = { syntax = "Keywords: <kw1>, <kw2>, ..." } }
+replaces = true
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "keyterms"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+quote = "transcribe the speech to text. Keywords: <kw1>, <kw2>, ..."
+value = { field = { syntax = "Keywords: <kw1>, <kw2>, ..." } }
+replaces = true

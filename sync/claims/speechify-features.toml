@@ -1,0 +1,48 @@
+provider = "speechify"
+
+[[claims]]
+models = ["simba-3.0", "simba-3.2", "simba-3.5"]
+field = "volume"
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
+quote = "SSML sets pauses"
+value = { field = { syntax = "<prosody volume=\"+2dB\">text</prosody>" } }
+
+[[claims]]
+models = ["simba-3.0", "simba-3.2", "simba-3.5"]
+field = "pitch"
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
+quote = "SSML sets pauses"
+value = { field = { syntax = "<prosody pitch=\"+2st\">text</prosody>" } }
+
+[[claims]]
+models = ["simba-3.0", "simba-3.2", "simba-3.5"]
+field = "pauses"
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
+quote = "SSML sets pauses"
+value = { field = { syntax = "<break time=\"500ms\" />" } }
+
+[[claims]]
+models = ["simba-3.0", "simba-3.2", "simba-3.5"]
+field = "normalization"
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
+quote = "Determines whether to normalize the text. If enabled, it will transform numbers, dates, etc. into words."
+value = { field = { path = "text_normalization" } }
+
+[[claims]]
+models = ["simba-3.0", "simba-3.2", "simba-3.5"]
+field = "temperature"
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
+documented = false
+
+[[claims]]
+models = ["simba-3.0", "simba-3.2", "simba-3.5"]
+field = "continuity"
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
+documented = false
+
+[[claims]]
+models = ["simba-3.0", "simba-3.2", "simba-3.5"]
+field = "other.loudnessNormalization"
+source = "https://docs.speechify.ai/build/api-reference/v1/audio/speech"
+quote = "Determines whether to normalize the audio loudness to a standard level."
+value = { name = "Loudness normalization", description = "Normalize the generated audio loudness to a standard level.", field = { path = "loudness_normalization" } }

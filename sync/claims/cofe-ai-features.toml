@@ -1,0 +1,37 @@
+provider = "cofe-ai"
+
+[[claims]]
+models = ["flm-audio"]
+field = "released"
+source = "https://github.com/cofe-ai/flm-audio"
+documented = false
+
+[[claims]]
+models = ["flm-audio"]
+field = "keyterms"
+source = "https://github.com/cofe-ai/flm-audio"
+documented = false
+
+[[claims]]
+models = ["flm-audio"]
+field = "noiseReduction"
+source = "https://github.com/cofe-ai/flm-audio"
+documented = false
+
+[[claims]]
+models = ["flm-audio"]
+field = "speed"
+source = "https://github.com/cofe-ai/flm-audio"
+documented = false
+
+[[claims]]
+models = ["flm-audio"]
+field = "temperature"
+source = "https://github.com/cofe-ai/flm-audio"
+documented = false
+
+[[claims]]
+models = ["flm-audio"]
+field = "textOutput"
+source = "https://github.com/cofe-ai/flm-audio"
+documented = false

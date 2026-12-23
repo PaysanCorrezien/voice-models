@@ -3,7 +3,7 @@ type = "stt"
 modes = ["realtime"]
 status = "deprecated"
 description = "Reson8 speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/reson8"
 openWeights = false
 synced = ["model", "openWeights", "price"]
@@ -17,6 +17,24 @@ source = "https://artificialanalysis.ai/speech-to-text/models/reson8"
 count = 10
 source = "https://docs.reson8.dev/speech-to-text/models/"
 
+[other.termStrength]
+name = "Key term strength"
+description = "Set how strongly all key terms are favoured."
+field = { path = "bias_strength" }
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+
+[other.manualFinalization]
+name = "Finish on demand"
+description = "Ask for the final text now, without waiting for silence."
+field = { syntax = "{\"type\":\"flush_request\"}" }
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+
+[other.eagerTurnEnd]
+name = "Early end of turn"
+description = "Get an early signal that the speaker is probably done."
+field = { path = "eager_turn_probability" }
+source = "https://docs.reson8.dev/api/speech-to-text/turns/"
+
 [undocumented]
 prompt = "https://docs.reson8.dev/api/speech-to-text/realtime/"
 diarizationThreshold = "https://docs.reson8.dev/api/speech-to-text/realtime/"
@@ -26,14 +44,33 @@ entityRedaction = "https://docs.reson8.dev/api/speech-to-text/realtime/"
 entityRedactionMode = "https://docs.reson8.dev/api/speech-to-text/realtime/"
 useMultiChannel = "https://docs.reson8.dev/api/speech-to-text/realtime/"
 translation = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+keytermWeights = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+keytermPronunciations = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+contextFacts = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+history = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+spellingRules = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+translationTerms = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+strictLanguages = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+punctuation = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+formatting = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+profanityFilter = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+captions = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+summary = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+sentiment = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+topics = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+endpointDelay = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+noiseReduction = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+alternatives = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+knownSpeakers = "https://docs.reson8.dev/api/speech-to-text/realtime/"
 
 [features.language]
 field = { path = "language" }
 source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
 
 [features.keyterms]
-field = { path = "phrases" }
-source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+field = { path = "phrases", separator = "," }
+limits = { terms = 250 }
+source = "https://docs.reson8.dev/api/speech-to-text/turns/"
 
 [features.diarize]
 addOn = { perHour = 0.026 }
@@ -82,3 +119,7 @@ source = "https://docs.reson8.dev/speech-to-text/features/languages/"
 [features.numbersFormat]
 supported = false
 source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+
+[features.savedVocabulary]
+field = { path = "custom_model_id" }
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"

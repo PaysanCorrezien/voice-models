@@ -1,0 +1,307 @@
+provider = "smallest"
+
+[[claims]]
+models = ["pulse-pro"]
+field = "keytermWeights"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "Pulse only. Boost recognition of specific words or phrases"
+value = { supported = false }
+
+[[claims]]
+models = ["pulse"]
+field = "sentiment"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "the response adds an `emotions` object"
+value = { field = { path = "emotion_detection" } }
+
+[[claims]]
+models = ["pulse"]
+field = "other.speakerTraits"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "the response adds a `gender` field"
+value = { name = "Speaker traits", description = "Guess the gender of the speaker.", field = { path = "gender_detection" } }
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "punctuation"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+quote = "the `punctuate` and `capitalize` params take effect"
+value = { field = { path = "punctuate" } }
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "formatting"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+quote = "converts numbers to digits whether they are spoken in Hindi or English"
+value = { field = { path = "itn_normalize" } }
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "endpointDelay"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+quote = "eou_timeout_ms=1000"
+value = { field = { path = "eou_timeout_ms" } }
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "other.manualFinalization"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+quote = "Flushes the current audio buffer, emits one"
+value = { name = "Finish on demand", description = "Ask for the final text now, without waiting for silence.", field = { syntax = "{\"type\":\"finalize\"}" } }
+
+[[claims]]
+models = ["lightning-v3.1", "lightning-v3.1-pro"]
+field = "other.profanityFilter"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+quote = "Opt-in profanity filter for the submitted text"
+value = { name = "Profanity filter", description = "Block or rewrite rude words before they are spoken." }
+
+[[claims]]
+models = ["lightning-v3.1", "lightning-v3.1-pro"]
+field = "continuity"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/tts"
+quote = "joined at natural sentence boundaries"
+value = { field = { path = "context_id" } }
+
+[[claims]]
+models = ["pulse", "pulse-realtime"]
+field = "keytermWeights"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "Entry format: KEYWORD or KEYWORD:INTENSIFIER"
+value = { field = { path = "keywords", separator = "," }, limits = { terms = 1000 }, note = "Weights are embedded in each term as term:weight." }
+
+[[claims]]
+models = ["lightning-v3.1"]
+field = "normalization"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+quote = "Language code for synthesis. Influences pronunciation, number/date normalization, and phoneme selection."
+value = { field = { path = "language" } }
+
+[[claims]]
+models = ["lightning-v3.1-pro"]
+field = "normalization"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+quote = "number_pronunciation_language only changes how numeric content is normalized."
+value = { field = { path = "number_pronunciation_language" } }
+
+[[claims]]
+models = ["lightning-v3.1", "lightning-v3.1-pro"]
+field = "volume"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+documented = false
+
+[[claims]]
+models = ["lightning-v3.1", "lightning-v3.1-pro"]
+field = "pitch"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+documented = false
+
+[[claims]]
+models = ["lightning-v3.1", "lightning-v3.1-pro"]
+field = "pauses"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+documented = false
+
+[[claims]]
+models = ["lightning-v3.1", "lightning-v3.1-pro"]
+field = "temperature"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+documented = false
+
+[[claims]]
+models = ["pulse-pro", "pulse"]
+field = "keytermPronunciations"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro", "pulse"]
+field = "savedVocabulary"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro", "pulse"]
+field = "contextFacts"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro", "pulse"]
+field = "history"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro", "pulse"]
+field = "spellingRules"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro", "pulse"]
+field = "translationTerms"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro", "pulse"]
+field = "strictLanguages"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro", "pulse"]
+field = "punctuation"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro", "pulse"]
+field = "formatting"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro", "pulse"]
+field = "profanityFilter"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro", "pulse"]
+field = "captions"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro", "pulse"]
+field = "summary"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro"]
+field = "sentiment"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro", "pulse"]
+field = "topics"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro", "pulse"]
+field = "endpointDelay"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro", "pulse"]
+field = "noiseReduction"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro", "pulse"]
+field = "alternatives"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-pro", "pulse"]
+field = "knownSpeakers"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+documented = false
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "keytermPronunciations"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "savedVocabulary"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "contextFacts"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "history"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "spellingRules"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "translationTerms"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "strictLanguages"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "profanityFilter"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "captions"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "summary"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "sentiment"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "topics"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "noiseReduction"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "alternatives"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "knownSpeakers"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+documented = false

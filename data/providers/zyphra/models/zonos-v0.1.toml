@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from Zyphra."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2025-02-06"
 openWeights = true
@@ -32,6 +32,10 @@ multiSpeaker = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
 streamInput = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
 ssml = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
 onDevice = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+volume = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+pauses = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+temperature = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+continuity = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
 
 [features.emotion]
 note = "Set as a conditioning value, not in the text."
@@ -48,5 +52,14 @@ source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
 source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
 
 [features.sampleRate]
+always = true
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+
+[features.pitch]
+supported = true
+note = "Sets how much the pitch varies."
+source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"
+
+[features.normalization]
 always = true
 source = "https://huggingface.co/Zyphra/Zonos-v0.1-hybrid"

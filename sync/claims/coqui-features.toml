@@ -1,0 +1,59 @@
+provider = "coqui"
+
+[[claims]]
+models = ["xtts-v2"]
+field = "other.topP"
+source = "https://raw.githubusercontent.com/coqui-ai/TTS/dev/docs/source/models/xtts.md"
+quote = "`top_p`: Lower values mean the decoder produces"
+value = { name = "Top P", description = "Limit how wide a choice the model has at each step.", field = { path = "top_p" } }
+
+[[claims]]
+models = ["xtts-v2"]
+field = "other.topK"
+source = "https://raw.githubusercontent.com/coqui-ai/TTS/dev/docs/source/models/xtts.md"
+quote = "`top_k`: Lower values mean the decoder produces"
+value = { name = "Top K", description = "Limit how many choices the model has at each step.", field = { path = "top_k" } }
+
+[[claims]]
+models = ["xtts-v2"]
+field = "other.repetitionPenalty"
+source = "https://raw.githubusercontent.com/coqui-ai/TTS/dev/docs/source/models/xtts.md"
+quote = "A penalty that prevents the autoregressive decoder from repeating"
+value = { name = "Repetition penalty", description = "Reduce repeated sounds.", field = { path = "repetition_penalty" } }
+
+[[claims]]
+models = ["xtts-v2"]
+field = "volume"
+source = "https://huggingface.co/coqui/XTTS-v2"
+documented = false
+
+[[claims]]
+models = ["xtts-v2"]
+field = "pitch"
+source = "https://huggingface.co/coqui/XTTS-v2"
+documented = false
+
+[[claims]]
+models = ["xtts-v2"]
+field = "pauses"
+source = "https://huggingface.co/coqui/XTTS-v2"
+documented = false
+
+[[claims]]
+models = ["xtts-v2"]
+field = "normalization"
+source = "https://huggingface.co/coqui/XTTS-v2"
+documented = false
+
+[[claims]]
+models = ["xtts-v2"]
+field = "temperature"
+source = "https://raw.githubusercontent.com/coqui-ai/TTS/dev/docs/source/models/xtts.md"
+quote = "`temperature`: The softmax temperature of the autoregressive model. Defaults to 0.65."
+value = { field = { path = "temperature" } }
+
+[[claims]]
+models = ["xtts-v2"]
+field = "continuity"
+source = "https://huggingface.co/coqui/XTTS-v2"
+documented = false

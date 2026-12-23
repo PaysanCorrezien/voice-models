@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Rime text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2026-05-19"
 openWeights = false
@@ -20,6 +20,12 @@ source = "https://www.rime.ai/pricing"
 count = 10
 source = "https://docs.rime.ai/docs/models"
 
+[other.segmentation]
+name = "Text splitting"
+description = "Choose when incoming text is turned into speech."
+field = { path = "segment" }
+source = "https://docs.rime.ai/api-reference/coda/websockets"
+
 [undocumented]
 instructions = "https://docs.rime.ai/api-reference/coda/http.md"
 emotion = "https://docs.rime.ai/api-reference/coda/http.md"
@@ -27,6 +33,11 @@ seed = "https://docs.rime.ai/api-reference/coda/http.md"
 voiceDesign = "https://docs.rime.ai/api-reference/coda/http.md"
 multiSpeaker = "https://docs.rime.ai/api-reference/coda/http.md"
 ssml = "https://docs.rime.ai/api-reference/coda/http.md"
+volume = "https://docs.rime.ai/api-reference/coda/websocket-v1"
+pitch = "https://docs.rime.ai/api-reference/coda/websocket-v1"
+pauses = "https://docs.rime.ai/api-reference/coda/websocket-v1"
+normalization = "https://docs.rime.ai/api-reference/coda/websocket-v1"
+continuity = "https://docs.rime.ai/api-reference/coda/websocket-v1"
 
 [features.pronunciation]
 source = "https://docs.rime.ai/platform/pronunciation-control.md"
@@ -66,3 +77,7 @@ source = "https://docs.rime.ai/api-reference/coda/http.md"
 [features.timestamps]
 note = "WebSocket only, English and Spanish. Times are estimated."
 source = "https://docs.rime.ai/api-reference/coda/websockets-json.md"
+
+[features.temperature]
+supported = false
+source = "https://docs.rime.ai/api-reference/coda/websocket-v1"

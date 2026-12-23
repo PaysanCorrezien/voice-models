@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Open weights speech to speech model from FlashLabs."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/FlashLabs/Chroma-4B"
 released = "2025-11-28"
 openWeights = true
@@ -13,6 +13,12 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 [languages]
 count = 1
 codes = ["en"]
+source = "https://huggingface.co/FlashLabs/Chroma-4B"
+
+[other.topP]
+name = "Top P"
+description = "Limit how wide a choice the model has at each step."
+field = { path = "top_p" }
 source = "https://huggingface.co/FlashLabs/Chroma-4B"
 
 [undocumented]
@@ -29,6 +35,10 @@ webrtc = "https://huggingface.co/FlashLabs/Chroma-4B"
 sip = "https://huggingface.co/FlashLabs/Chroma-4B"
 sessionResume = "https://huggingface.co/FlashLabs/Chroma-4B"
 onDevice = "https://huggingface.co/FlashLabs/Chroma-4B"
+keyterms = "https://huggingface.co/FlashLabs/Chroma-4B"
+noiseReduction = "https://huggingface.co/FlashLabs/Chroma-4B"
+speed = "https://huggingface.co/FlashLabs/Chroma-4B"
+textOutput = "https://huggingface.co/FlashLabs/Chroma-4B"
 
 [features.language]
 supported = false
@@ -48,3 +58,7 @@ source = "https://raw.githubusercontent.com/FlashLabs-AI-Corp/FlashLabs-Chroma/m
 
 [features.outputTranscript]
 source = "https://raw.githubusercontent.com/FlashLabs-AI-Corp/FlashLabs-Chroma/main/README.md"
+
+[features.temperature]
+field = { path = "temperature" }
+source = "https://huggingface.co/FlashLabs/Chroma-4B"

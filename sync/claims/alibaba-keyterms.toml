@@ -1,0 +1,17 @@
+provider = "alibaba"
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash", "qwen-audio-3.1-asr-flash-message"]
+field = "keyterms"
+source = "https://www.alibabacloud.com/help/en/model-studio/improve-asr-accuracy.md"
+quote = "Set `parameters.vocabulary` to a JSON object whose keys are hotword strings and whose values are integer weights."
+value = { field = { syntax = "parameters.vocabulary = { \"Brassica\": 4 }" }, limits = { terms = 2000, charactersPerTerm = 15 }, note = "Each term has a weight from 1 to 5; up to 50 terms can have 50. The length limit is 7 words for plain ASCII terms." }
+replaces = true
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "keyterms"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-client-events.md"
+quote = "Context text for"
+value = { field = { path = "input_audio_transcription.corpus.text", separator = ", " }, note = "Terms go in the context text." }
+replaces = true

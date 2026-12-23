@@ -1,0 +1,63 @@
+provider = "kittenml"
+
+[[claims]]
+models = ["kitten-tts-2-nano", "kitten-tts-2"]
+field = "pauses"
+source = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+quote = "`<laugh>` `<pause>` `<scoff>`"
+value = { field = { syntax = "<pause>" } }
+
+[[claims]]
+models = ["kitten-tts-2-nano", "kitten-tts-2"]
+field = "normalization"
+source = "https://huggingface.co/KittenML/kitten-tts-2/raw/main/README.md"
+quote = "voice=\"German\", normalize=False"
+value = { field = { path = "normalize" } }
+
+[[claims]]
+models = ["kitten-tts-2-nano"]
+field = "volume"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2-nano"]
+field = "pitch"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2-nano"]
+field = "temperature"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2-nano"]
+field = "continuity"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "volume"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "pitch"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "temperature"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["kitten-tts-2"]
+field = "continuity"
+source = "https://huggingface.co/KittenML/kitten-tts-2-nano/raw/main/README.md"
+documented = false

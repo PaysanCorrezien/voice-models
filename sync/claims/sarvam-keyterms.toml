@@ -1,0 +1,9 @@
+provider = "sarvam"
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "keyterms"
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+quote = "JSON-encoded array of up to 50 domain-specific terms"
+value = { field = { path = "keyterms", json = true }, limits = { terms = 50, charactersPerTerm = 64 } }
+replaces = true

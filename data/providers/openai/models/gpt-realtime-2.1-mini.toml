@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "OpenAI speech to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
@@ -16,6 +16,28 @@ unit = "million_tokens"
 tokensPerMinute = { input = 600, output = 1200 }
 source = "https://developers.openai.com/api/docs/pricing.md"
 note = "Audio tokens only. Token rates per minute come from https://developers.openai.com/api/docs/guides/realtime-costs.md"
+
+[other.maxTokens]
+name = "Reply length limit"
+description = "Set the most tokens one reply may use."
+field = { path = "max_output_tokens" }
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+
+[other.truncation]
+name = "Long conversation handling"
+description = "Choose how old messages are dropped when the conversation gets long."
+field = { path = "truncation" }
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+
+[other.idleTimeout]
+name = "Silence prompt"
+description = "Let the model speak again after a long silence."
+field = { syntax = "audio.input.turn_detection.idle_timeout_ms" }
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+
+[undocumented]
+keyterms = "https://developers.openai.com/api/reference/resources/realtime.md"
+temperature = "https://developers.openai.com/api/reference/resources/realtime.md"
 
 [features.tools]
 source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini.md"
@@ -66,3 +88,18 @@ source = "https://developers.openai.com/api/docs/guides/realtime-webrtc.md"
 [features.voiceCloning]
 note = "Approved customers only."
 source = "https://developers.openai.com/api/docs/guides/custom-voices.md"
+
+[features.noiseReduction]
+field = { path = "audio.input.noise_reduction.type" }
+example = "near_field"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+
+[features.speed]
+field = { path = "audio.output.speed" }
+note = "From 0.25 to 1.5."
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+
+[features.textOutput]
+field = { path = "output_modalities" }
+example = ["text"]
+source = "https://developers.openai.com/api/reference/resources/realtime.md"

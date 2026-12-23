@@ -1,0 +1,334 @@
+provider = "kyutai"
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "punctuation"
+source = "https://huggingface.co/kyutai/stt-1b-en_fr/raw/main/README.md"
+quote = "transcripts with capitalization and punctuation"
+value = { always = true }
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "punctuation"
+source = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+quote = "transcripts with capitalization and punctuation"
+value = { always = true }
+
+[[claims]]
+models = ["pocket-tts"]
+field = "pauses"
+source = "https://raw.githubusercontent.com/kyutai-labs/pocket-tts/main/README.md"
+quote = "Adding silence in the text input to generate pauses"
+value = { supported = false, note = "The makers list it as something to add." }
+
+[[claims]]
+models = ["moshi"]
+field = "keyterms"
+source = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"
+documented = false
+
+[[claims]]
+models = ["moshi"]
+field = "noiseReduction"
+source = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"
+documented = false
+
+[[claims]]
+models = ["moshi"]
+field = "speed"
+source = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"
+documented = false
+
+[[claims]]
+models = ["moshi"]
+field = "temperature"
+source = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"
+documented = false
+
+[[claims]]
+models = ["moshi"]
+field = "textOutput"
+source = "https://huggingface.co/kyutai/moshiko-pytorch-bf16"
+documented = false
+
+[[claims]]
+models = ["pocket-tts"]
+field = "volume"
+source = "https://huggingface.co/kyutai/pocket-tts"
+documented = false
+
+[[claims]]
+models = ["pocket-tts"]
+field = "pitch"
+source = "https://huggingface.co/kyutai/pocket-tts"
+documented = false
+
+[[claims]]
+models = ["pocket-tts"]
+field = "normalization"
+source = "https://huggingface.co/kyutai/pocket-tts"
+documented = false
+
+[[claims]]
+models = ["pocket-tts"]
+field = "temperature"
+source = "https://huggingface.co/kyutai/pocket-tts"
+documented = false
+
+[[claims]]
+models = ["pocket-tts"]
+field = "continuity"
+source = "https://huggingface.co/kyutai/pocket-tts"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "keytermWeights"
+source = "https://huggingface.co/kyutai/stt-1b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/kyutai/stt-1b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "savedVocabulary"
+source = "https://huggingface.co/kyutai/stt-1b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "contextFacts"
+source = "https://huggingface.co/kyutai/stt-1b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "history"
+source = "https://huggingface.co/kyutai/stt-1b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "spellingRules"
+source = "https://huggingface.co/kyutai/stt-1b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "translationTerms"
+source = "https://huggingface.co/kyutai/stt-1b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "strictLanguages"
+source = "https://huggingface.co/kyutai/stt-1b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "formatting"
+source = "https://huggingface.co/kyutai/stt-1b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "profanityFilter"
+source = "https://huggingface.co/kyutai/stt-1b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "captions"
+source = "https://huggingface.co/kyutai/stt-1b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "summary"
+source = "https://huggingface.co/kyutai/stt-1b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "sentiment"
+source = "https://huggingface.co/kyutai/stt-1b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "topics"
+source = "https://huggingface.co/kyutai/stt-1b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "endpointDelay"
+source = "https://huggingface.co/kyutai/stt-1b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "noiseReduction"
+source = "https://huggingface.co/kyutai/stt-1b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "alternatives"
+source = "https://huggingface.co/kyutai/stt-1b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-1b-en_fr"]
+field = "knownSpeakers"
+source = "https://huggingface.co/kyutai/stt-1b-en_fr/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "keytermWeights"
+source = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "savedVocabulary"
+source = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "contextFacts"
+source = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "history"
+source = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "spellingRules"
+source = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "translationTerms"
+source = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "strictLanguages"
+source = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "formatting"
+source = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "profanityFilter"
+source = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "captions"
+source = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "summary"
+source = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "sentiment"
+source = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "topics"
+source = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "endpointDelay"
+source = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "noiseReduction"
+source = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "alternatives"
+source = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["stt-2.6b-en"]
+field = "knownSpeakers"
+source = "https://huggingface.co/kyutai/stt-2.6b-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["tts-1.6b-en_fr"]
+field = "volume"
+source = "https://huggingface.co/kyutai/tts-1.6b-en_fr"
+documented = false
+
+[[claims]]
+models = ["tts-1.6b-en_fr"]
+field = "pitch"
+source = "https://huggingface.co/kyutai/tts-1.6b-en_fr"
+documented = false
+
+[[claims]]
+models = ["tts-1.6b-en_fr"]
+field = "pauses"
+source = "https://huggingface.co/kyutai/tts-1.6b-en_fr"
+documented = false
+
+[[claims]]
+models = ["tts-1.6b-en_fr"]
+field = "normalization"
+source = "https://huggingface.co/kyutai/tts-1.6b-en_fr"
+documented = false
+
+[[claims]]
+models = ["tts-1.6b-en_fr"]
+field = "temperature"
+source = "https://huggingface.co/kyutai/tts-1.6b-en_fr"
+documented = false
+
+[[claims]]
+models = ["tts-1.6b-en_fr"]
+field = "continuity"
+source = "https://huggingface.co/kyutai/tts-1.6b-en_fr"
+documented = false

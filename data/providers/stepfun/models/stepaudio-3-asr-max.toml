@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "StepFun speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://openrouter.ai/stepfun/stepaudio-3-asr-max"
 synced = ["model"]
 
@@ -33,6 +33,24 @@ languageDetection = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr
 confidence = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 translation = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 turnDetection = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+keytermWeights = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+keytermPronunciations = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+savedVocabulary = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+contextFacts = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+history = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+spellingRules = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+translationTerms = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+strictLanguages = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+punctuation = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+profanityFilter = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+captions = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+summary = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+sentiment = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+topics = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+endpointDelay = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+noiseReduction = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+alternatives = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+knownSpeakers = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 
 [features.language]
 field = { path = "audio.input.transcription.language" }
@@ -51,4 +69,8 @@ source = "https://platform.stepfun.ai/docs/en/guides/models/stepaudio-3-asr"
 
 [features.interimResults]
 supported = false
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+
+[features.formatting]
+field = { syntax = "enable_itn" }
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"

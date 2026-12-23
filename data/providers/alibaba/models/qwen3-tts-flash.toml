@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Alibaba text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2025-09-22"
 openWeights = false
@@ -31,6 +31,12 @@ pronunciation = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
 voiceDesign = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
 ssml = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
 outputFormat = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+volume = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+pitch = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+pauses = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+normalization = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+temperature = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+continuity = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
 
 [features.voice]
 field = { path = "input.voice" }

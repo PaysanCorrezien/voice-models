@@ -3,7 +3,7 @@ type = "stt"
 modes = ["realtime"]
 status = "ga"
 description = "StepFun speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/stepaudio"
 openWeights = false
 synced = ["model", "openWeights"]
@@ -15,6 +15,18 @@ source = "https://platform.stepfun.ai/docs/en/guides/pricing/details"
 
 [languages]
 count = 6
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+
+[other.secondPass]
+name = "Second pass"
+description = "Correct the text once more after the speech ends."
+field = { syntax = "session.audio.input.transcription.full_rerun_on_commit" }
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+
+[other.speechSensitivity]
+name = "Speech sensitivity"
+description = "Set how clear speech must be before it counts."
+field = { syntax = "session.audio.input.turn_detection.threshold" }
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
 
 [undocumented]
@@ -31,6 +43,23 @@ useMultiChannel = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-s
 codeSwitching = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
 confidence = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
 translation = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+keytermWeights = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+keytermPronunciations = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+savedVocabulary = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+contextFacts = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+history = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+spellingRules = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+translationTerms = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+strictLanguages = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+punctuation = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+profanityFilter = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+captions = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+summary = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+sentiment = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+topics = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+noiseReduction = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+alternatives = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+knownSpeakers = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
 
 [features.language]
 field = { path = "session.audio.input.transcription.language" }
@@ -38,7 +67,8 @@ source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
 
 [features.keyterms]
 field = { path = "session.audio.input.transcription.hotwords", as = "list" }
-limits = { hotwords = 1000 }
+limits = { terms = 1000 }
+note = "With more than 30, the 30 most relevant are used when a turn ends."
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
 
 [features.prompt]
@@ -63,4 +93,12 @@ source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
 
 [features.turnDetection]
 field = { path = "session.audio.input.turn_detection" }
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+
+[features.formatting]
+field = { syntax = "enable_itn" }
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+
+[features.endpointDelay]
+field = { syntax = "session.audio.input.turn_detection.silence_duration_ms" }
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"

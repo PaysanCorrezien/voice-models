@@ -1,0 +1,115 @@
+provider = "huggingface"
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "keytermWeights"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "savedVocabulary"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "contextFacts"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "history"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "spellingRules"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "translationTerms"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "strictLanguages"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "punctuation"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "formatting"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "profanityFilter"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "captions"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "summary"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "sentiment"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "topics"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "endpointDelay"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "noiseReduction"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "alternatives"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false
+
+[[claims]]
+models = ["distil-large-v3"]
+field = "knownSpeakers"
+source = "https://huggingface.co/distil-whisper/distil-large-v3"
+documented = false

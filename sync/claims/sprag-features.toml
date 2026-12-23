@@ -1,0 +1,130 @@
+provider = "sprag"
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "captions"
+source = "https://sprag.ai/docs/stt/api/rest"
+quote = "verbose_json , text , srt , or vtt"
+value = { field = { path = "response_format" }, values = ["srt", "vtt"] }
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "endpointDelay"
+source = "https://sprag.ai/docs/realtime"
+quote = "the quiet time that ends a turn"
+value = { field = { path = "turn_detection.silence_duration_ms" } }
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "other.temperature"
+source = "https://sprag.ai/docs/api/audio/transcriptions.md"
+quote = "`temperature` | No"
+value = { name = "Temperature", description = "Set how much the output varies between requests.", field = { path = "temperature" } }
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "released"
+source = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "keytermWeights"
+source = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "keytermPronunciations"
+source = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "savedVocabulary"
+source = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "contextFacts"
+source = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "history"
+source = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "spellingRules"
+source = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "translationTerms"
+source = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "strictLanguages"
+source = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "punctuation"
+source = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "formatting"
+source = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "profanityFilter"
+source = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "summary"
+source = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "sentiment"
+source = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "topics"
+source = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "noiseReduction"
+source = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "alternatives"
+source = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+documented = false
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "knownSpeakers"
+source = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+documented = false

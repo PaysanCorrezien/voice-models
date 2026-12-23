@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Open weights speech to speech model from Fish Audio."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-s2s"
 released = "2026-12-11"
 openWeights = true
@@ -26,6 +26,11 @@ translation = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime
 webrtc = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"
 sip = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"
 onDevice = "https://huggingface.co/fishaudio/realtime1-mini-thinker"
+keyterms = "https://docs.fish.audio/agents/build/realtime-mode"
+noiseReduction = "https://docs.fish.audio/agents/build/realtime-mode"
+speed = "https://docs.fish.audio/agents/build/realtime-mode"
+temperature = "https://docs.fish.audio/agents/build/realtime-mode"
+textOutput = "https://docs.fish.audio/agents/build/realtime-mode"
 
 [features.voice]
 source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime.md"

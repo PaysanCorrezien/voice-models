@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "ByteDance text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://openrouter.ai/bytedance-seed/seed-tts-3-0"
 synced = ["model"]
 
@@ -17,10 +17,30 @@ count = 100
 atLeast = true
 source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-language-support"
 
+[other.similarity]
+name = "Voice similarity"
+description = "Stay closer to the cloned voice."
+field = { path = "similarity_boost" }
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-websocket"
+
+[other.markdown]
+name = "Markdown clean-up"
+description = "Read Markdown text without saying its symbols."
+field = { path = "enable_markdown_filter" }
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-websocket"
+
+[other.trailingSilence]
+name = "Silence at the end"
+description = "Add silence after the last sentence."
+field = { path = "silence_duration" }
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+
 [undocumented]
 seed = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
 voiceDesign = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
 multiSpeaker = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+pauses = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-websocket"
+temperature = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-websocket"
 
 [features.voice]
 field = { path = "voice_id" }
@@ -79,3 +99,21 @@ source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-websocket
 [features.ssml]
 field = { path = "ssml" }
 source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+
+[features.volume]
+field = { path = "volume" }
+note = "From 0.5 to 2."
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-websocket"
+
+[features.pitch]
+field = { path = "pitch" }
+note = "From -12 to 12."
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-websocket"
+
+[features.normalization]
+field = { path = "text_normalization" }
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-websocket"
+
+[features.continuity]
+field = { path = "session_id" }
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-websocket"

@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from NVIDIA."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2026-02-27"
 openWeights = true
@@ -17,6 +17,18 @@ source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/RE
 note = "Through llama.cpp."
 source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m"
 
+[other.topK]
+name = "Top K"
+description = "Limit how many choices the model has at each step."
+field = { path = "topk" }
+source = "https://docs.nvidia.com/nemo/speech/nightly/tts/magpietts.html"
+
+[other.guidance]
+name = "Guidance strength"
+description = "Set how closely the result follows the text and the voice."
+field = { path = "cfg_scale" }
+source = "https://docs.nvidia.com/nemo/speech/nightly/tts/magpietts.html"
+
 [undocumented]
 speed = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
 instructions = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
@@ -29,6 +41,10 @@ multiSpeaker = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/m
 streamInput = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
 ssml = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
 price = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+volume = "https://docs.nvidia.com/nemo/speech/nightly/tts/magpietts.html"
+pitch = "https://docs.nvidia.com/nemo/speech/nightly/tts/magpietts.html"
+pauses = "https://docs.nvidia.com/nemo/speech/nightly/tts/magpietts.html"
+continuity = "https://docs.nvidia.com/nemo/speech/nightly/tts/magpietts.html"
 
 [features.voice]
 field = { path = "speaker_index" }
@@ -55,3 +71,11 @@ source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/RE
 always = true
 values = ["22050"]
 source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m/raw/main/README.md"
+
+[features.temperature]
+field = { path = "temperature" }
+source = "https://docs.nvidia.com/nemo/speech/nightly/tts/magpietts.html"
+
+[features.normalization]
+always = true
+source = "https://huggingface.co/nvidia/magpie_tts_multilingual_357m"

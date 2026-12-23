@@ -1,0 +1,316 @@
+provider = "telnyx"
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "punctuation"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+quote = "punctuate boolean Add punctuation"
+value = { field = { path = "model_config.punctuate" } }
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "formatting"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+quote = "smart_format boolean Capitalization, punctuation, dates, numbers, currency"
+value = { field = { path = "model_config.smart_format" } }
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "other.utterances"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+quote = "split each channel’s segments by utterance and pause"
+value = { name = "Utterances", description = "Split the transcript into meaningful spoken units.", field = { path = "model_config.utterances" } }
+
+[[claims]]
+models = ["amazon-polly-neural", "amazon-polly-standard"]
+field = "pauses"
+source = "https://developers.telnyx.com/docs/voice/tts/providers/aws/ssml-tags"
+quote = "There are 2 ways for defining the length of the pause"
+value = { field = { syntax = "<break time=\"1s\"/>" } }
+
+[[claims]]
+models = ["amazon-polly-neural", "amazon-polly-standard"]
+field = "volume"
+source = "https://developers.telnyx.com/docs/voice/tts/providers/aws/ssml-tags"
+quote = "+ndB, -ndB: changes the volume relative"
+value = { field = { syntax = "<prosody volume=\"+6dB\">" } }
+
+[[claims]]
+models = ["amazon-polly-standard"]
+field = "pitch"
+source = "https://developers.telnyx.com/docs/voice/tts/providers/aws/ssml-tags"
+quote = "rate, and pitch SSML Tag"
+value = { field = { syntax = "<prosody pitch=\"+10%\">" } }
+
+[[claims]]
+models = ["amazon-polly-neural", "amazon-polly-standard"]
+field = "normalization"
+source = "https://developers.telnyx.com/docs/voice/tts/providers/aws/ssml-tags"
+quote = "The say-as tag uses one attribute"
+value = { field = { syntax = "<say-as interpret-as=\"digits\">" } }
+
+[[claims]]
+models = ["minimax-speech-2.8-turbo"]
+field = "volume"
+source = "https://developers.telnyx.com/docs/voice/tts/providers/minimax"
+quote = "fine-grained speed, volume, and pitch controls per request"
+value = { field = { syntax = "voice_settings" } }
+
+[[claims]]
+models = ["minimax-speech-2.8-turbo"]
+field = "pitch"
+source = "https://developers.telnyx.com/docs/voice/tts/providers/minimax"
+quote = "fine-grained speed, volume, and pitch controls per request"
+value = { field = { syntax = "voice_settings" } }
+
+[[claims]]
+models = ["amazon-polly-neural", "kokoro-82m"]
+field = "pitch"
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
+documented = false
+
+[[claims]]
+models = ["amazon-polly-neural", "amazon-polly-standard", "kokoro-82m", "minimax-speech-2.8-turbo"]
+field = "temperature"
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
+documented = false
+
+[[claims]]
+models = ["amazon-polly-neural", "amazon-polly-standard", "kokoro-82m", "minimax-speech-2.8-turbo"]
+field = "continuity"
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "volume"
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m", "minimax-speech-2.8-turbo"]
+field = "pauses"
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
+documented = false
+
+[[claims]]
+models = ["kokoro-82m", "minimax-speech-2.8-turbo"]
+field = "normalization"
+source = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "keytermWeights"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "keytermPronunciations"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "savedVocabulary"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "contextFacts"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "history"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "spellingRules"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "translationTerms"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "strictLanguages"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "profanityFilter"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "captions"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "summary"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "sentiment"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "topics"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "endpointDelay"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "noiseReduction"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "alternatives"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+documented = false
+
+[[claims]]
+models = ["nova-2", "nova-3"]
+field = "knownSpeakers"
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "keytermWeights"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "keytermPronunciations"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "savedVocabulary"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "contextFacts"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "history"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "spellingRules"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "translationTerms"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "strictLanguages"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "punctuation"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "formatting"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "profanityFilter"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "captions"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "summary"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "sentiment"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "topics"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "endpointDelay"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "noiseReduction"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "alternatives"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "knownSpeakers"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+documented = false

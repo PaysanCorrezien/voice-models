@@ -3,28 +3,42 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Cartesia text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2025-10-29"
 openWeights = false
 synced = ["model", "released", "openWeights"]
 
 [price]
-amount = 38
+amount = 65
 unit = "million_characters"
 official = "1 credit per character"
-note = "Scale plan at $38 per 1M credits."
 source = "https://cartesia.ai/pricing"
+note = "Pro plan at $65 per 1M credits."
 
 [languages]
 count = 42
 source = "https://docs.cartesia.ai/build-with-cartesia/tts-models/older-models"
+
+[other.accent]
+name = "Accent"
+description = "Choose the accent a voice speaks with."
+field = { path = "accent" }
+source = "https://docs.cartesia.ai/api-reference/tts/websocket"
+
+[other.chunking]
+name = "Text splitting"
+description = "Set how much text is handled at a time."
+field = { path = "max_buffer_delay_ms" }
+source = "https://docs.cartesia.ai/api-reference/tts/websocket"
 
 [undocumented]
 instructions = "https://docs.cartesia.ai/api-reference/tts/bytes"
 seed = "https://docs.cartesia.ai/api-reference/tts/bytes"
 voiceDesign = "https://docs.cartesia.ai/api-reference/tts/bytes"
 multiSpeaker = "https://docs.cartesia.ai/api-reference/tts/bytes"
+pitch = "https://docs.cartesia.ai/api-reference/tts/bytes"
+temperature = "https://docs.cartesia.ai/api-reference/tts/bytes"
 
 [features.speed]
 source = "https://docs.cartesia.ai/build-with-cartesia/capability-guides/volume-speed-emotion.md"
@@ -72,3 +86,19 @@ field = { path = "language" }
 [features.ssml]
 note = "A small set of tags inside the transcript."
 source = "https://docs.cartesia.ai/build-with-cartesia/capability-guides/ssml-tags.md"
+
+[features.volume]
+field = { path = "generation_config.volume" }
+source = "https://docs.cartesia.ai/api-reference/tts/bytes"
+
+[features.normalization]
+field = { path = "normalization" }
+source = "https://docs.cartesia.ai/api-reference/tts/bytes"
+
+[features.pauses]
+field = { syntax = "<break time=\"1s\"/>" }
+source = "https://docs.cartesia.ai/build-with-cartesia/capability-guides/ssml-tags.md"
+
+[features.continuity]
+field = { path = "continue" }
+source = "https://docs.cartesia.ai/api-reference/tts/websocket"

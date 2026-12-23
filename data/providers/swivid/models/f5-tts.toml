@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from SWivid."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/SWivid/F5-TTS"
 released = "2024-10-07"
 openWeights = true
@@ -13,6 +13,12 @@ synced = ["model", "released", "openWeights", "weights"]
 [onDevice]
 note = "Apple silicon Macs through MLX."
 source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/README.md"
+
+[other.loudness]
+name = "Even loudness"
+description = "Bring the speech to a steady loudness."
+field = { syntax = "--target_rms" }
+source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/src/f5_tts/infer/infer_cli.py"
 
 [undocumented]
 price = "https://huggingface.co/SWivid/F5-TTS"
@@ -27,6 +33,11 @@ pronunciation = "https://huggingface.co/SWivid/F5-TTS"
 voiceDesign = "https://huggingface.co/SWivid/F5-TTS"
 streamInput = "https://huggingface.co/SWivid/F5-TTS"
 ssml = "https://huggingface.co/SWivid/F5-TTS"
+volume = "https://huggingface.co/SWivid/F5-TTS"
+pitch = "https://huggingface.co/SWivid/F5-TTS"
+normalization = "https://huggingface.co/SWivid/F5-TTS"
+temperature = "https://huggingface.co/SWivid/F5-TTS"
+continuity = "https://huggingface.co/SWivid/F5-TTS"
 
 [features.speed]
 field = { path = "speed" }
@@ -51,3 +62,8 @@ source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/README.md"
 [features.voiceCloning]
 field = { path = "ref_audio" }
 source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/README.md"
+
+[features.pauses]
+supported = true
+note = "Add spaces or punctuation in the text."
+source = "https://raw.githubusercontent.com/SWivid/F5-TTS/main/src/f5_tts/infer/README.md"

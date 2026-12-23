@@ -1,4 +1,4 @@
-checked = "2026-12-22"
+checked = "2026-12-23"
 modes = ["realtime"]
 status = "ga"
 type = "s2s"
@@ -21,6 +21,11 @@ source = "https://aistudio.google.com/docs/models/gemini-4-live-translate.md"
 
 [undocumented]
 sip = "https://ai.google.dev/gemini-api/docs/models/gemini-4-live-translate.md.txt"
+keyterms = "https://ai.google.dev/api/live.md.txt"
+noiseReduction = "https://ai.google.dev/api/live.md.txt"
+speed = "https://ai.google.dev/api/live.md.txt"
+temperature = "https://ai.google.dev/api/live.md.txt"
+textOutput = "https://ai.google.dev/api/live.md.txt"
 
 [features.translation]
 always = true

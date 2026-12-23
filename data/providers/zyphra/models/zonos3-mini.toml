@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from Zyphra."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
 released = "2026-11-09"
 openWeights = true
@@ -19,6 +19,12 @@ source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
 note = "Runs in real time on phones, laptops and in the browser."
 source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
 
+[other.guidance]
+name = "Guidance strength"
+description = "Set how closely the result follows the text and the voice."
+field = { path = "guidance_scale" }
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+
 [undocumented]
 price = "https://huggingface.co/Zyphra/ZONOS3-Mini"
 instructions = "https://huggingface.co/Zyphra/ZONOS3-Mini"
@@ -28,6 +34,11 @@ pronunciation = "https://huggingface.co/Zyphra/ZONOS3-Mini"
 multiSpeaker = "https://huggingface.co/Zyphra/ZONOS3-Mini"
 streamInput = "https://huggingface.co/Zyphra/ZONOS3-Mini"
 ssml = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+volume = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+pitch = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+pauses = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+temperature = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+continuity = "https://huggingface.co/Zyphra/ZONOS3-Mini"
 
 [features.voice]
 field = { path = "processor_kwargs.speaker_audio_codes" }
@@ -63,4 +74,9 @@ note = "The cited SGLang-Omni endpoint streams 44.1 kHz audio."
 source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
 
 [features.voiceDesign]
+source = "https://huggingface.co/Zyphra/ZONOS3-Mini"
+
+[features.normalization]
+supported = false
+note = "Write numbers out as words first."
 source = "https://huggingface.co/Zyphra/ZONOS3-Mini"

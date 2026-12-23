@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from fal."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2025-05-28"
 openWeights = true
@@ -12,6 +12,12 @@ synced = ["model", "released", "openWeights"]
 [price]
 amount = 25
 unit = "million_characters"
+source = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
+
+[other.emotionStrength]
+name = "Emotion strength"
+description = "Set how strong the feeling in the voice is."
+field = { path = "exaggeration" }
 source = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
 
 [undocumented]
@@ -29,6 +35,11 @@ multiSpeaker = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
 streamInput = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
 ssml = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
 onDevice = "https://huggingface.co/ResembleAI/chatterbox"
+volume = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
+pitch = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
+pauses = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
+normalization = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
+continuity = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
 
 [features.voice]
 field = { path = "audio_url" }
@@ -44,4 +55,8 @@ source = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
 
 [features.seed]
 field = { path = "seed" }
+source = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
+
+[features.temperature]
+field = { path = "temperature" }
 source = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"

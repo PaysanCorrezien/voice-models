@@ -3,7 +3,7 @@ type = "stt"
 status = "ga"
 modes = ["batch"]
 description = "xAI's transcription model for recorded audio."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "stt"
 released = "2026-09-18"
 openWeights = false
@@ -22,6 +22,12 @@ source = "pricing"
 [limits]
 fileSize = "500 MB"
 
+[other.speechSensitivity]
+name = "Speech sensitivity"
+description = "Set how clear speech must be before it is transcribed."
+field = { path = "vad_threshold" }
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+
 [undocumented]
 prompt = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
 numSpeakers = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
@@ -32,6 +38,24 @@ translation = "https://docs.grok.com/developers/rest-api-reference/inference/voi
 interimResults = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
 turnDetection = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
 languages = "https://docs.x.ai/developers/model-capabilities/audio/speech-to-text.md"
+keytermWeights = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+keytermPronunciations = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+savedVocabulary = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+contextFacts = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+history = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+spellingRules = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+translationTerms = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+strictLanguages = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+punctuation = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+profanityFilter = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+captions = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+summary = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+sentiment = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+topics = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+noiseReduction = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+alternatives = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+knownSpeakers = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
+endpointDelay = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"
 
 [features.language]
 source = "stt"
@@ -75,3 +99,8 @@ source = "https://docs.x.ai/developers/model-capabilities/audio/speech-to-text.m
 [features.codeSwitching]
 always = true
 source = "https://docs.x.ai/developers/model-capabilities/audio/speech-to-text.md"
+
+[features.formatting]
+field = { path = "format" }
+note = "Needs a language."
+source = "https://docs.grok.com/developers/rest-api-reference/inference/voice.md"

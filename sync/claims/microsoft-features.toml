@@ -1,0 +1,893 @@
+provider = "microsoft"
+
+[[claims]]
+models = ["azure-hd-2.5"]
+field = "pauses"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "<break> Overrides the default behavior of breaks or pauses between words. Yes No"
+value = { field = { syntax = "<break time=\"750ms\"/>" } }
+
+[[claims]]
+models = ["azure-dragon-hd-omni"]
+field = "pauses"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "<break> Overrides the default behavior of breaks or pauses between words. Yes No"
+value = { supported = false }
+
+[[claims]]
+models = ["azure-dragon-hd-omni", "azure-hd-2.5"]
+field = "normalization"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "<say-as> Indicates the content type, such as number or date"
+value = { field = { syntax = "<say-as interpret-as=\"date\">" } }
+
+[[claims]]
+models = ["azure-dragon-hd-omni", "azure-hd-2.5"]
+field = "volume"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "<prosody> Adjusts pitch, contour, range, rate, and volume. No No"
+value = { supported = false }
+
+[[claims]]
+models = ["azure-dragon-hd-omni", "azure-hd-2.5"]
+field = "pitch"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "<prosody> Adjusts pitch, contour, range, rate, and volume. No No"
+value = { supported = false }
+
+[[claims]]
+models = ["azure-dragon-hd-omni", "azure-hd-2.5"]
+field = "temperature"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+quote = "The temperature value is a float ranging from 0 to 1, influencing the randomness of the output"
+value = { field = { syntax = "<voice parameters=\"temperature=0.8\">" }, note = "From 0 to 1; 1 is the default." }
+
+[[claims]]
+models = ["azure-neural"]
+field = "volume"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
+quote = "changes to pitch, contour, range, rate, and volume for the text to speech output"
+value = { field = { syntax = "<prosody volume=\"+20%\">" } }
+
+[[claims]]
+models = ["azure-neural"]
+field = "pitch"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
+quote = "changes to pitch, contour, range, rate, and volume for the text to speech output"
+value = { field = { syntax = "<prosody pitch=\"+10%\">" } }
+
+[[claims]]
+models = ["azure-neural"]
+field = "pauses"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-structure"
+quote = "Welcome <break time=\"750ms\" /> to text to speech"
+value = { field = { syntax = "<break time=\"750ms\"/>" } }
+
+[[claims]]
+models = ["azure-neural"]
+field = "normalization"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-pronunciation"
+quote = "The say-as element indicates the content type, such as number or date"
+value = { field = { syntax = "<say-as interpret-as=\"date\">" } }
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "profanityFilter"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+quote = "Profanity filtering ✅"
+value = { field = { path = "profanityFilterMode" }, values = ["None", "Masked", "Removed", "Tags"] }
+
+[[claims]]
+models = ["azure-speech"]
+field = "profanityFilter"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+quote = "Specifies how to handle profanity in recognition results"
+value = { field = { path = "definition.profanityFilterMode" }, values = ["None", "Masked", "Removed", "Tags"] }
+
+[[claims]]
+models = ["azure-speech"]
+field = "keytermWeights"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+quote = "Set biasing_weight between 0.0 and 2.0 to control how strongly the phrases are favored"
+value = { field = { syntax = "definition.phraseList.biasingWeight" }, note = "One weight for the whole list, from 0 to 2." }
+
+[[claims]]
+models = ["azure-speech"]
+field = "punctuation"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription-create"
+quote = "\"punctuationMode\": \"DictatedAndAutomatic\""
+value = { field = { syntax = "punctuationMode" }, note = "The setting is part of the batch API." }
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "profanityFilter"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/display-text-format"
+quote = "speechConfig.SetProfanity(ProfanityOption.Removed)"
+value = { field = { syntax = "speechConfig.SetProfanity(ProfanityOption.Removed)" }, values = ["Masked", "Removed", "Raw"] }
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "endpointDelay"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+quote = "Segmentation silence timeout adjusts how much nonspeech audio is allowed"
+value = { field = { syntax = "Speech_SegmentationSilenceTimeoutMs" } }
+
+[[claims]]
+models = ["azure-speech"]
+field = "formatting"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription-get"
+quote = "The inverse text normalized (ITN) form of the recognized text"
+value = { always = true }
+
+[[claims]]
+models = ["azure-speech"]
+field = "alternatives"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription-get"
+quote = "\"nBest\": ["
+value = { always = true }
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "formatting"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/display-text-format"
+quote = "Inverse Text Normalization"
+value = { always = true }
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "alternatives"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+quote = "confidence scores and NBest lists"
+value = { always = true }
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "punctuation"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/display-text-format"
+quote = "Punctuation"
+value = { always = true }
+
+[[claims]]
+models = ["azure-speech"]
+field = "captions"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/display-text-format"
+quote = "--output vtt file - --output srt file"
+value = { field = { syntax = "spx recognize --output srt file -" }, note = "Through the Speech command line tool." }
+
+[[claims]]
+models = ["azure-dragon-hd-omni", "azure-hd-2.5"]
+field = "continuity"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "keytermWeights"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "keytermPronunciations"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "savedVocabulary"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "contextFacts"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "history"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "spellingRules"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "translationTerms"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "strictLanguages"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "punctuation"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "formatting"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "captions"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "summary"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "sentiment"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "topics"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "endpointDelay"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "noiseReduction"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "alternatives"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "knownSpeakers"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/llm-speech"
+documented = false
+
+[[claims]]
+models = ["azure-neural"]
+field = "temperature"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
+documented = false
+
+[[claims]]
+models = ["azure-neural"]
+field = "continuity"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-synthesis-markup-voice"
+documented = false
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "keytermWeights"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "keytermPronunciations"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "savedVocabulary"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "contextFacts"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "history"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "spellingRules"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "translationTerms"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "strictLanguages"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "captions"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "summary"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "sentiment"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "topics"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "noiseReduction"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "knownSpeakers"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-recognize-speech"
+documented = false
+
+[[claims]]
+models = ["azure-speech"]
+field = "keytermPronunciations"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+documented = false
+
+[[claims]]
+models = ["azure-speech"]
+field = "savedVocabulary"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+documented = false
+
+[[claims]]
+models = ["azure-speech"]
+field = "contextFacts"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+documented = false
+
+[[claims]]
+models = ["azure-speech"]
+field = "history"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+documented = false
+
+[[claims]]
+models = ["azure-speech"]
+field = "spellingRules"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+documented = false
+
+[[claims]]
+models = ["azure-speech"]
+field = "translationTerms"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+documented = false
+
+[[claims]]
+models = ["azure-speech"]
+field = "strictLanguages"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+documented = false
+
+[[claims]]
+models = ["azure-speech"]
+field = "summary"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+documented = false
+
+[[claims]]
+models = ["azure-speech"]
+field = "sentiment"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+documented = false
+
+[[claims]]
+models = ["azure-speech"]
+field = "topics"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+documented = false
+
+[[claims]]
+models = ["azure-speech"]
+field = "endpointDelay"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+documented = false
+
+[[claims]]
+models = ["azure-speech"]
+field = "noiseReduction"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+documented = false
+
+[[claims]]
+models = ["azure-speech"]
+field = "knownSpeakers"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fast-transcription-create"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+field = "keytermWeights"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+field = "keytermPronunciations"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+field = "savedVocabulary"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+field = "contextFacts"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+field = "history"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+field = "spellingRules"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+field = "translationTerms"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+field = "strictLanguages"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+field = "punctuation"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+field = "formatting"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+field = "profanityFilter"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+field = "captions"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+field = "summary"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+field = "sentiment"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+field = "topics"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+field = "endpointDelay"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+field = "noiseReduction"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+field = "alternatives"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+field = "knownSpeakers"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+documented = false
+
+[[claims]]
+models = ["mai-voice-1", "mai-voice-2-flash", "mai-voice-2.1-flash", "mai-voice-2.1", "mai-voice-2"]
+field = "volume"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
+documented = false
+
+[[claims]]
+models = ["mai-voice-1", "mai-voice-2-flash", "mai-voice-2.1-flash", "mai-voice-2.1", "mai-voice-2"]
+field = "pitch"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
+documented = false
+
+[[claims]]
+models = ["mai-voice-1", "mai-voice-2-flash", "mai-voice-2.1-flash", "mai-voice-2.1", "mai-voice-2"]
+field = "pauses"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
+documented = false
+
+[[claims]]
+models = ["mai-voice-1", "mai-voice-2-flash", "mai-voice-2.1-flash", "mai-voice-2.1", "mai-voice-2"]
+field = "normalization"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
+documented = false
+
+[[claims]]
+models = ["mai-voice-1", "mai-voice-2-flash", "mai-voice-2.1-flash", "mai-voice-2.1", "mai-voice-2"]
+field = "temperature"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
+documented = false
+
+[[claims]]
+models = ["mai-voice-1", "mai-voice-2-flash", "mai-voice-2.1-flash", "mai-voice-2.1", "mai-voice-2"]
+field = "continuity"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "volume"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-tts.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "pitch"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-tts.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "pauses"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-tts.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "normalization"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-tts.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "temperature"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-tts.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "continuity"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-tts.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "keytermWeights"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr-streaming.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "keytermPronunciations"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr-streaming.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "savedVocabulary"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr-streaming.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "contextFacts"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr-streaming.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "history"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr-streaming.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "spellingRules"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr-streaming.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "translationTerms"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr-streaming.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "strictLanguages"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr-streaming.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "punctuation"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr-streaming.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "formatting"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr-streaming.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "profanityFilter"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr-streaming.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "captions"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr-streaming.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "summary"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr-streaming.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "sentiment"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr-streaming.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "topics"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr-streaming.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "endpointDelay"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr-streaming.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "noiseReduction"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr-streaming.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "alternatives"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr-streaming.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr-streaming-7b"]
+field = "knownSpeakers"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr-streaming.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "keytermWeights"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "keytermPronunciations"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "savedVocabulary"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "contextFacts"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "history"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "spellingRules"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "translationTerms"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "strictLanguages"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "punctuation"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "formatting"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "profanityFilter"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "captions"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "summary"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "sentiment"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "topics"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "endpointDelay"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "noiseReduction"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "alternatives"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-asr"]
+field = "knownSpeakers"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-asr.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-realtime-0.5b"]
+field = "volume"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-realtime-0.5b.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-realtime-0.5b"]
+field = "pitch"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-realtime-0.5b.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-realtime-0.5b"]
+field = "pauses"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-realtime-0.5b.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-realtime-0.5b"]
+field = "normalization"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-realtime-0.5b.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-realtime-0.5b"]
+field = "temperature"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-realtime-0.5b.md"
+documented = false
+
+[[claims]]
+models = ["vibevoice-realtime-0.5b"]
+field = "continuity"
+source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-realtime-0.5b.md"
+documented = false

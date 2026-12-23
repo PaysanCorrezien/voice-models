@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Open weights speech to text model from IBM."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
 released = "2026-04-16"
 openWeights = true
@@ -39,8 +39,27 @@ codeSwitching = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
 confidence = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
 interimResults = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
 turnDetection = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+keytermWeights = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+keytermPronunciations = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+savedVocabulary = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+contextFacts = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+history = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+spellingRules = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+translationTerms = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+strictLanguages = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+formatting = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+profanityFilter = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+captions = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+summary = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+sentiment = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+topics = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+endpointDelay = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+noiseReduction = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+alternatives = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+knownSpeakers = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
 
 [features.keyterms]
+field = { syntax = "Keywords: <kw1>, <kw2>, ..." }
 source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
 
 [features.prompt]
@@ -48,4 +67,8 @@ field = { path = "messages[].content" }
 source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
 
 [features.translation]
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+
+[features.punctuation]
+note = "Ask for it in the prompt."
 source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"

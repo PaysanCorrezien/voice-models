@@ -4,7 +4,7 @@ modelId = "aura-2-<voice>-<language>"
 status = "ga"
 modes = ["batch", "realtime"]
 description = "Natural voices for business and agents. The voice name is the model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "tts-models"
 
 [languages]
@@ -26,6 +26,11 @@ seed = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
 voiceDesign = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
 multiSpeaker = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
 ssml = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+volume = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+pitch = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+normalization = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+temperature = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+continuity = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
 
 [features.voice]
 source = "tts-models"
@@ -55,3 +60,7 @@ source = "https://developers.deepgram.com/docs/tts-voice-controls"
 [features.streamInput]
 always = true
 source = "https://developers.deepgram.com/reference/text-to-speech/speak-streaming"
+
+[features.pauses]
+supported = false
+source = "https://developers.deepgram.com/docs/tts-voice-controls"

@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Google speech to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
@@ -23,6 +23,10 @@ source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
 
 [undocumented]
 sip = "https://ai.google.dev/gemini-api/docs/models/gemini-4-live.md.txt"
+noiseReduction = "https://ai.google.dev/api/live.md.txt"
+speed = "https://ai.google.dev/api/live.md.txt"
+temperature = "https://ai.google.dev/api/live.md.txt"
+textOutput = "https://ai.google.dev/api/live.md.txt"
 
 [features.interruption]
 source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
@@ -81,3 +85,19 @@ source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
 supported = false
 note = "Use Gemini 4 Live Translate."
 source = "https://ai.google.dev/gemini-api/docs/live-api.md.txt"
+
+[features.keyterms]
+field = { syntax = "input_audio_transcription.custom_vocabulary" }
+note = "Up to 1,000 terms; about 100 works best."
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+
+[other.proactiveVideo]
+name = "Proactive video"
+description = "Process video proactively during a live session."
+field = { path = "proactive_video" }
+source = "https://aistudio.google.com/docs/models/gemini-4-live.md"
+
+[other.search]
+name = "Google Search"
+description = "Ground answers in current Google Search results."
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-4-live.md.txt"

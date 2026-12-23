@@ -1,0 +1,175 @@
+provider = "krafton"
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "keyterms"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "noiseReduction"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "speed"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "temperature"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechchat"]
+field = "textOutput"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "price"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "languageCount"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "voice"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "language"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "speed"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "instructions"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "emotion"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "voiceCloning"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "timestamps"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "stream"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "outputFormat"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "sampleRate"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "seed"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "pronunciation"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "voiceDesign"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "multiSpeaker"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "streamInput"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "ssml"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "volume"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "pitch"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "pauses"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "normalization"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "temperature"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false
+
+[[claims]]
+models = ["raon-speechlm"]
+field = "continuity"
+source = "https://huggingface.co/KRAFTON/Raon-SpeechChat-9B"
+documented = false

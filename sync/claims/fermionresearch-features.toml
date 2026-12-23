@@ -1,0 +1,362 @@
+provider = "fermionresearch"
+
+[[claims]]
+models = ["phonon-2"]
+field = "punctuation"
+source = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+quote = "punctuation, casing, numerals"
+value = { always = true }
+
+[[claims]]
+models = ["phonon-2"]
+field = "other.termStrength"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/hotwords.md"
+quote = "hotword_lambda` sets the strength"
+value = { name = "Key term strength", description = "Set how strongly all key terms are favoured.", field = { path = "hotword_lambda" } }
+
+[[claims]]
+models = ["phonon-2"]
+field = "keytermWeights"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/hotwords.md"
+quote = "gets a fixed bonus"
+value = { supported = false, note = "One strength applies to all terms." }
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "punctuation"
+source = "https://huggingface.co/FermionResearch/Phonon-2.5/raw/main/README.md"
+quote = "punctuation, casing, numerals"
+value = { always = true }
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "other.termStrength"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/hotwords.md"
+quote = "hotword_lambda` sets the strength"
+value = { name = "Key term strength", description = "Set how strongly all key terms are favoured.", field = { path = "hotword_lambda" } }
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "keytermWeights"
+source = "https://raw.githubusercontent.com/fermionresearch/phonon/main/docs/hotwords.md"
+quote = "gets a fixed bonus"
+value = { supported = false, note = "One strength applies to all terms." }
+
+[[claims]]
+models = ["phonon-nano"]
+field = "punctuation"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+quote = "outputs cased, punctuated text"
+value = { always = true }
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/FermionResearch/Phonon-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "savedVocabulary"
+source = "https://huggingface.co/FermionResearch/Phonon-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "contextFacts"
+source = "https://huggingface.co/FermionResearch/Phonon-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "history"
+source = "https://huggingface.co/FermionResearch/Phonon-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "spellingRules"
+source = "https://huggingface.co/FermionResearch/Phonon-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "translationTerms"
+source = "https://huggingface.co/FermionResearch/Phonon-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "strictLanguages"
+source = "https://huggingface.co/FermionResearch/Phonon-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "formatting"
+source = "https://huggingface.co/FermionResearch/Phonon-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "profanityFilter"
+source = "https://huggingface.co/FermionResearch/Phonon-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "captions"
+source = "https://huggingface.co/FermionResearch/Phonon-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "summary"
+source = "https://huggingface.co/FermionResearch/Phonon-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "sentiment"
+source = "https://huggingface.co/FermionResearch/Phonon-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "topics"
+source = "https://huggingface.co/FermionResearch/Phonon-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "endpointDelay"
+source = "https://huggingface.co/FermionResearch/Phonon-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "noiseReduction"
+source = "https://huggingface.co/FermionResearch/Phonon-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "alternatives"
+source = "https://huggingface.co/FermionResearch/Phonon-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2.5"]
+field = "knownSpeakers"
+source = "https://huggingface.co/FermionResearch/Phonon-2.5/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2"]
+field = "savedVocabulary"
+source = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2"]
+field = "contextFacts"
+source = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2"]
+field = "history"
+source = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2"]
+field = "spellingRules"
+source = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2"]
+field = "translationTerms"
+source = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2"]
+field = "strictLanguages"
+source = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2"]
+field = "formatting"
+source = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2"]
+field = "profanityFilter"
+source = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2"]
+field = "captions"
+source = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2"]
+field = "summary"
+source = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2"]
+field = "sentiment"
+source = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2"]
+field = "topics"
+source = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2"]
+field = "endpointDelay"
+source = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2"]
+field = "noiseReduction"
+source = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2"]
+field = "alternatives"
+source = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-2"]
+field = "knownSpeakers"
+source = "https://huggingface.co/FermionResearch/Phonon-2/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "keytermWeights"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "savedVocabulary"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "contextFacts"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "history"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "spellingRules"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "translationTerms"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "strictLanguages"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "formatting"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "profanityFilter"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "captions"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "summary"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "sentiment"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "topics"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "endpointDelay"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "noiseReduction"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "alternatives"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-nano"]
+field = "knownSpeakers"
+source = "https://huggingface.co/FermionResearch/Phonon-Nano/raw/main/README.md"
+documented = false

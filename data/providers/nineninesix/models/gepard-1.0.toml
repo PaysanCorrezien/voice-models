@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from Nineninesix."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/nineninesix/gepard-1.0"
 released = "2026-06-22"
 openWeights = true
@@ -14,6 +14,12 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 4
 codes = ["en", "es", "pt", "nl"]
 source = "https://huggingface.co/nineninesix/gepard-1.0"
+
+[other.guidance]
+name = "Guidance strength"
+description = "Set how closely the result follows the text and the voice."
+field = { syntax = "--cfg-scale 3" }
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-inference/main/README.md"
 
 [undocumented]
 price = "https://huggingface.co/nineninesix/gepard-1.0/raw/main/README.md"
@@ -27,6 +33,11 @@ pronunciation = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/ma
 voiceDesign = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
 multiSpeaker = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
 ssml = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+volume = "https://huggingface.co/nineninesix/gepard-1.0/raw/main/README.md"
+pitch = "https://huggingface.co/nineninesix/gepard-1.0/raw/main/README.md"
+pauses = "https://huggingface.co/nineninesix/gepard-1.0/raw/main/README.md"
+normalization = "https://huggingface.co/nineninesix/gepard-1.0/raw/main/README.md"
+continuity = "https://huggingface.co/nineninesix/gepard-1.0/raw/main/README.md"
 
 [features.voice]
 field = { path = "voice.id" }
@@ -55,3 +66,8 @@ source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/READ
 [features.streamInput]
 field = { path = "transcript" }
 source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-vllm/main/README.md"
+
+[features.temperature]
+supported = true
+note = "Set in config.yaml."
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-inference/main/README.md"

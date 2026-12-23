@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Open weights speech to text model from OpenAI."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/openai/whisper-small"
 released = "2022-09-26"
 openWeights = true
@@ -17,6 +17,18 @@ source = "https://huggingface.co/openai/whisper-small"
 [onDevice]
 note = "Computers, phones and browsers through whisper.cpp."
 source = "https://raw.githubusercontent.com/ggml-org/whisper.cpp/master/README.md"
+
+[other.temperature]
+name = "Temperature"
+description = "Set how much the output varies between requests."
+field = { path = "temperature" }
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+
+[other.previousText]
+name = "Use previous text"
+description = "Feed earlier output back in, so that long audio stays consistent."
+field = { path = "condition_on_previous_text" }
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
 
 [undocumented]
 languages = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
@@ -33,6 +45,24 @@ interimResults = "https://raw.githubusercontent.com/openai/whisper/main/model-ca
 price = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
 noVerbatim = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
 turnDetection = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+keytermWeights = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+keytermPronunciations = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+savedVocabulary = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+contextFacts = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+history = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+spellingRules = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+translationTerms = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+strictLanguages = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+punctuation = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+formatting = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+profanityFilter = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+summary = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+sentiment = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+topics = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+endpointDelay = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+noiseReduction = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+alternatives = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+knownSpeakers = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
 
 [features.translation]
 source = "https://raw.githubusercontent.com/openai/whisper/main/README.md"
@@ -46,7 +76,7 @@ source = "https://raw.githubusercontent.com/openai/whisper/main/README.md"
 field = { path = "language" }
 
 [features.keyterms]
-field = { path = "initial_prompt" }
+field = { path = "initial_prompt", separator = ", " }
 source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
 
 [features.timestampGranularities]
@@ -67,3 +97,7 @@ source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcri
 supported = false
 note = "Not without fine-tuning."
 source = "https://raw.githubusercontent.com/openai/whisper/main/model-card.md"
+
+[features.captions]
+field = { syntax = "--output_format srt" }
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"

@@ -1,0 +1,45 @@
+provider = "k2-fsa"
+
+[[claims]]
+models = ["omnivoice"]
+field = "pitch"
+source = "https://huggingface.co/k2-fsa/OmniVoice"
+quote = "assigned speaker attributes (gender, age, pitch"
+value = { supported = true, note = "Choose it in the voice description." }
+
+[[claims]]
+models = ["omnivoice"]
+field = "other.steps"
+source = "https://raw.githubusercontent.com/k2-fsa/OmniVoice/main/README.md"
+quote = "num_step=32, # diffusion steps"
+value = { name = "Steps", description = "Use fewer steps for speed or more for quality.", field = { path = "num_step" } }
+
+[[claims]]
+models = ["omnivoice"]
+field = "volume"
+source = "https://huggingface.co/k2-fsa/OmniVoice"
+documented = false
+
+[[claims]]
+models = ["omnivoice"]
+field = "pauses"
+source = "https://huggingface.co/k2-fsa/OmniVoice"
+documented = false
+
+[[claims]]
+models = ["omnivoice"]
+field = "normalization"
+source = "https://huggingface.co/k2-fsa/OmniVoice"
+documented = false
+
+[[claims]]
+models = ["omnivoice"]
+field = "temperature"
+source = "https://huggingface.co/k2-fsa/OmniVoice"
+documented = false
+
+[[claims]]
+models = ["omnivoice"]
+field = "continuity"
+source = "https://huggingface.co/k2-fsa/OmniVoice"
+documented = false

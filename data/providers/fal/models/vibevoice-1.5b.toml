@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from fal."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2025-08-26"
 openWeights = true
@@ -12,6 +12,12 @@ synced = ["model", "released", "openWeights"]
 [price]
 amount = 0.04
 unit = "minute"
+source = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+
+[other.guidance]
+name = "Guidance strength"
+description = "Set how closely the result follows the text and the voice."
+field = { path = "cfg_scale" }
 source = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
 
 [undocumented]
@@ -29,6 +35,12 @@ voiceDesign = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
 streamInput = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
 ssml = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
 onDevice = "https://huggingface.co/microsoft/VibeVoice-1.5B"
+volume = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+pitch = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+pauses = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+normalization = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+temperature = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+continuity = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
 
 [features.sampleRate]
 values = ["24000"]

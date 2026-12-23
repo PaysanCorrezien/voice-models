@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Telnyx speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/deepgram"
 released = "2023-09-19"
 openWeights = false
@@ -18,6 +18,12 @@ source = "https://telnyx.com/pricing/speech-to-text"
 count = 33
 atLeast = true
 source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+
+[other.utterances]
+name = "Utterances"
+description = "Split the transcript into meaningful spoken units."
+field = { path = "model_config.utterances" }
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
 
 [undocumented]
 languages = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
@@ -34,6 +40,23 @@ languageDetection = "https://developers.telnyx.com/api-reference/audio/transcrib
 translation = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
 interimResults = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
 turnDetection = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+keytermWeights = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+keytermPronunciations = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+savedVocabulary = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+contextFacts = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+history = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+spellingRules = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+translationTerms = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+strictLanguages = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+profanityFilter = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+captions = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+summary = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+sentiment = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+topics = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+endpointDelay = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+noiseReduction = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+alternatives = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+knownSpeakers = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
 
 [features.language]
 field = { path = "language" }
@@ -59,3 +82,11 @@ source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model
 [features.confidence]
 note = "Per word, with response_format verbose_json."
 source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/response"
+
+[features.punctuation]
+field = { path = "model_config.punctuate" }
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"
+
+[features.formatting]
+field = { path = "model_config.smart_format" }
+source = "https://developers.telnyx.com/docs/voice/stt/rest-api/parameters/model-config"

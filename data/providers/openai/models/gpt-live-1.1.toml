@@ -1,4 +1,4 @@
-checked = "2026-12-22"
+checked = "2026-12-23"
 modes = ["realtime"]
 status = "ga"
 type = "s2s"
@@ -12,6 +12,13 @@ amount = 0.05
 unit = "minute"
 source = "https://developers.openai.com/api/docs/models/gpt-live-1.1.md"
 note = "Active session time. Standby is $0.02 per minute and backend model usage is billed separately."
+
+[undocumented]
+keyterms = "https://developers.openai.com/api/docs/guides/live-conversations"
+noiseReduction = "https://developers.openai.com/api/docs/guides/live-conversations"
+speed = "https://developers.openai.com/api/docs/guides/live-conversations"
+temperature = "https://developers.openai.com/api/docs/guides/live-conversations"
+textOutput = "https://developers.openai.com/api/docs/guides/live-conversations"
 
 [features.fullDuplex]
 source = "https://developers.openai.com/api/docs/models/gpt-live-1.1.md"

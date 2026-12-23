@@ -1,0 +1,31 @@
+provider = "higurashi-ai"
+
+[[claims]]
+models = ["haru-4b"]
+field = "keyterms"
+source = "https://huggingface.co/higurashi-ai/Haru-4B"
+documented = false
+
+[[claims]]
+models = ["haru-4b"]
+field = "noiseReduction"
+source = "https://huggingface.co/higurashi-ai/Haru-4B"
+documented = false
+
+[[claims]]
+models = ["haru-4b"]
+field = "speed"
+source = "https://huggingface.co/higurashi-ai/Haru-4B"
+documented = false
+
+[[claims]]
+models = ["haru-4b"]
+field = "temperature"
+source = "https://huggingface.co/higurashi-ai/Haru-4B"
+documented = false
+
+[[claims]]
+models = ["haru-4b"]
+field = "textOutput"
+source = "https://huggingface.co/higurashi-ai/Haru-4B"
+documented = false

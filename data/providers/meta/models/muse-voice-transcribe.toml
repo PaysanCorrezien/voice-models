@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch", "realtime"]
 status = "ga"
 description = "Meta speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/meta"
 synced = ["model"]
 
@@ -27,6 +27,23 @@ entityRedactionMode = "https://dev.meta.ai/docs/api-reference/voice/schemas"
 useMultiChannel = "https://dev.meta.ai/docs/api-reference/voice/schemas"
 numbersFormat = "https://dev.meta.ai/docs/api-reference/voice/schemas"
 translation = "https://dev.meta.ai/docs/speech-to-text"
+keytermWeights = "https://dev.meta.ai/docs/speech-to-text"
+keytermPronunciations = "https://dev.meta.ai/docs/speech-to-text"
+savedVocabulary = "https://dev.meta.ai/docs/speech-to-text"
+contextFacts = "https://dev.meta.ai/docs/speech-to-text"
+history = "https://dev.meta.ai/docs/speech-to-text"
+spellingRules = "https://dev.meta.ai/docs/speech-to-text"
+translationTerms = "https://dev.meta.ai/docs/speech-to-text"
+strictLanguages = "https://dev.meta.ai/docs/speech-to-text"
+formatting = "https://dev.meta.ai/docs/speech-to-text"
+profanityFilter = "https://dev.meta.ai/docs/speech-to-text"
+captions = "https://dev.meta.ai/docs/speech-to-text"
+summary = "https://dev.meta.ai/docs/speech-to-text"
+topics = "https://dev.meta.ai/docs/speech-to-text"
+endpointDelay = "https://dev.meta.ai/docs/speech-to-text"
+noiseReduction = "https://dev.meta.ai/docs/speech-to-text"
+alternatives = "https://dev.meta.ai/docs/speech-to-text"
+knownSpeakers = "https://dev.meta.ai/docs/speech-to-text"
 
 [features.language]
 field = { path = "languageBias" }
@@ -71,4 +88,12 @@ source = "https://dev.meta.ai/docs/speech-to-text"
 
 [features.turnDetection]
 field = { path = "mode" }
+source = "https://dev.meta.ai/docs/speech-to-text"
+
+[features.punctuation]
+always = true
+source = "https://dev.meta.ai/docs/speech-to-text"
+
+[features.sentiment]
+supported = false
 source = "https://dev.meta.ai/docs/speech-to-text"

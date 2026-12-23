@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "SILMA AI text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2026-10-03"
 openWeights = false
@@ -13,3 +13,31 @@ synced = ["model", "released", "openWeights", "price"]
 amount = 20
 unit = "million_characters"
 source = "artificial-analysis-tts"
+
+[undocumented]
+languageCount = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+voice = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+language = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+speed = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+instructions = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+emotion = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+voiceCloning = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+timestamps = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+stream = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+outputFormat = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+sampleRate = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+seed = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+pronunciation = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+voiceDesign = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+multiSpeaker = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+streamInput = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+ssml = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+volume = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+pitch = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+pauses = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+temperature = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+continuity = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+
+[features.normalization]
+always = true
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"

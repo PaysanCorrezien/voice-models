@@ -25,10 +25,6 @@ export function comparablePrice(type: ModelType, price?: PriceBasis): number | u
   return minute * (type === "tts" ? MINUTES_PER_MILLION_CHARACTERS : 60);
 }
 
-export function priceOn(price: Price, date: string): Price {
-  return price.next && date >= price.next.from ? { ...price, amount: price.next.amount } : price;
-}
-
 export function isEstimate(type: ModelType, price: PriceBasis & { estimated: boolean }): boolean {
   return price.estimated
     || price.unit === "million_tokens"

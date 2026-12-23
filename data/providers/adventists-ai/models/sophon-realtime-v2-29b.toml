@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Open weights speech to speech model from Adventists AI."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
 released = "2026-12-08"
 openWeights = true
@@ -25,6 +25,10 @@ translation = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
 webrtc = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
 sip = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
 sessionResume = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+keyterms = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+noiseReduction = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+speed = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+temperature = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
 
 [features.language]
 field = { path = "session.extra_body.language" }
@@ -71,3 +75,8 @@ source = "https://raw.githubusercontent.com/adventists-ai/sophon-realtime/main/R
 [features.imageInput]
 field = { path = "input_image_buffer.append" }
 source = "https://raw.githubusercontent.com/adventists-ai/sophon-realtime/main/README.md"
+
+[features.textOutput]
+field = { path = "modalities" }
+example = ["text"]
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"

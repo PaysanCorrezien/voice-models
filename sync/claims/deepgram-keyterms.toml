@@ -1,0 +1,9 @@
+provider = "deepgram"
+
+[[claims]]
+models = ["flux-general-en", "flux-general-multi", "nova-3", "nova-3-streaming", "nova-3-multilingual", "nova-3-multilingual-streaming"]
+field = "keyterms"
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+quote = "The 500-token keyterm limit"
+value = { addOn = { perHour = 0.078 }, limits = { tokens = 500 } }
+replaces = true

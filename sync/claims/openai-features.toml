@@ -1,0 +1,534 @@
+provider = "openai"
+
+[[claims]]
+models = ["gpt-realtime-1.5", "gpt-realtime-2.1-mini", "gpt-realtime-2.1", "gpt-realtime-2", "gpt-realtime-mini", "gpt-realtime"]
+field = "noiseReduction"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+quote = "Noise reduction filters audio added to the input audio buffer"
+value = { field = { path = "audio.input.noise_reduction.type" }, example = "near_field" }
+
+[[claims]]
+models = ["gpt-realtime-1.5", "gpt-realtime-2.1-mini", "gpt-realtime-2.1", "gpt-realtime-2", "gpt-realtime-mini", "gpt-realtime"]
+field = "speed"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+quote = "The speed of the model's spoken response as a multiple of the original speed"
+value = { field = { path = "audio.output.speed" }, note = "From 0.25 to 1.5." }
+
+[[claims]]
+models = ["gpt-realtime-1.5", "gpt-realtime-2.1-mini", "gpt-realtime-2.1", "gpt-realtime-2", "gpt-realtime-mini", "gpt-realtime"]
+field = "textOutput"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+quote = "Setting the output to mode `text` will disable audio output from the model"
+value = { field = { path = "output_modalities" }, example = ["text"] }
+
+[[claims]]
+models = ["gpt-realtime-1.5", "gpt-realtime-2.1-mini", "gpt-realtime-2.1", "gpt-realtime-2", "gpt-realtime-mini", "gpt-realtime"]
+field = "other.maxTokens"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+quote = "Maximum number of output tokens for a single assistant response"
+value = { name = "Reply length limit", description = "Set the most tokens one reply may use.", field = { path = "max_output_tokens" } }
+
+[[claims]]
+models = ["gpt-realtime-1.5", "gpt-realtime-2.1-mini", "gpt-realtime-2.1", "gpt-realtime-2", "gpt-realtime-mini", "gpt-realtime"]
+field = "other.truncation"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+quote = "When the number of tokens in a conversation exceeds the model's input token limit, the conversation be truncated"
+value = { name = "Long conversation handling", description = "Choose how old messages are dropped when the conversation gets long.", field = { path = "truncation" } }
+
+[[claims]]
+models = ["gpt-realtime-1.5", "gpt-realtime-2.1-mini", "gpt-realtime-2.1", "gpt-realtime-2", "gpt-realtime-mini", "gpt-realtime"]
+field = "other.idleTimeout"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+quote = "Optional timeout after which a model response will be triggered automatically"
+value = { name = "Silence prompt", description = "Let the model speak again after a long silence.", field = { syntax = "audio.input.turn_detection.idle_timeout_ms" } }
+
+[[claims]]
+models = ["gpt-realtime-whisper"]
+field = "noiseReduction"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+quote = "Noise reduction filters audio added to the input audio buffer"
+value = { field = { path = "audio.input.noise_reduction.type" }, example = "near_field" }
+
+[[claims]]
+models = ["gpt-realtime-whisper"]
+field = "other.latencyMode"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+quote = "Controls how long the model waits before emitting transcription text"
+value = { name = "Speed or accuracy preset", description = "Wait longer for better accuracy, or less for quicker text.", field = { path = "audio.input.transcription.delay" }, values = ["minimal", "low", "medium", "high", "xhigh"] }
+
+[[claims]]
+models = ["gpt-4o-transcribe-diarize"]
+field = "knownSpeakers"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+quote = "Each entry should be a short identifier"
+value = { field = { path = "known_speaker_references" }, note = "Up to 4 speakers, with clips of 2 to 10 seconds. Name them in known_speaker_names." }
+
+[[claims]]
+models = ["whisper-1"]
+field = "captions"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+quote = "Legacy `whisper-1` also supports `text`, `srt`, `verbose_json` and `vtt`"
+value = { field = { path = "response_format" }, values = ["srt", "vtt"] }
+
+[[claims]]
+models = ["gpt-4o-transcribe", "gpt-4o-mini-transcribe"]
+field = "captions"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+quote = "The legacy `gpt-4o-transcribe` and `gpt-4o-mini-transcribe` models support `json`"
+value = { supported = false }
+
+[[claims]]
+models = ["gpt-transcribe"]
+field = "captions"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+quote = "Use `json` with `gpt-transcribe`. This model does not support `verbose_json` or `diarized_json`"
+value = { supported = false }
+
+[[claims]]
+models = ["gpt-4o-mini-transcribe", "gpt-4o-transcribe", "gpt-4o-transcribe-diarize", "gpt-transcribe", "whisper-1"]
+field = "other.temperature"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+quote = "The sampling temperature, between 0 and 1"
+value = { name = "Temperature", description = "Set how much the output varies between requests.", field = { path = "temperature" } }
+
+[[claims]]
+models = ["gpt-4o-mini-transcribe", "gpt-4o-transcribe", "gpt-4o-transcribe-diarize", "gpt-transcribe", "whisper-1"]
+field = "other.chunking"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+quote = "Controls how the audio is cut into chunks"
+value = { name = "Audio splitting", description = "Choose how long audio is cut into parts before transcription.", field = { path = "chunking_strategy" } }
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "captions"
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+quote = "choices=[\"txt\", \"vtt\", \"srt\", \"tsv\", \"json\", \"jsonl\", \"all\"]"
+value = { field = { syntax = "--output_format srt" } }
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "other.temperature"
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+quote = "temperature: Union[float, Tuple[float, ...]]"
+value = { name = "Temperature", description = "Set how much the output varies between requests.", field = { path = "temperature" } }
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "other.previousText"
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+quote = "condition_on_previous_text: bool = True"
+value = { name = "Use previous text", description = "Feed earlier output back in, so that long audio stays consistent.", field = { path = "condition_on_previous_text" } }
+
+[[claims]]
+models = ["gpt-4o-mini-transcribe", "gpt-4o-transcribe-diarize", "gpt-4o-transcribe", "gpt-transcribe", "whisper-1"]
+field = "keytermWeights"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-transcribe", "gpt-4o-transcribe-diarize", "gpt-4o-transcribe", "gpt-transcribe", "whisper-1"]
+field = "keytermPronunciations"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-transcribe", "gpt-4o-transcribe-diarize", "gpt-4o-transcribe", "gpt-transcribe", "whisper-1"]
+field = "savedVocabulary"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-transcribe", "gpt-4o-transcribe-diarize", "gpt-4o-transcribe", "gpt-transcribe", "whisper-1"]
+field = "contextFacts"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-transcribe", "gpt-4o-transcribe-diarize", "gpt-4o-transcribe", "gpt-transcribe", "whisper-1"]
+field = "history"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-transcribe", "gpt-4o-transcribe-diarize", "gpt-4o-transcribe", "gpt-transcribe", "whisper-1"]
+field = "spellingRules"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-transcribe", "gpt-4o-transcribe-diarize", "gpt-4o-transcribe", "gpt-transcribe", "whisper-1"]
+field = "translationTerms"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-transcribe", "gpt-4o-transcribe-diarize", "gpt-4o-transcribe", "gpt-transcribe", "whisper-1"]
+field = "strictLanguages"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-transcribe", "gpt-4o-transcribe-diarize", "gpt-4o-transcribe", "gpt-transcribe", "whisper-1"]
+field = "punctuation"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-transcribe", "gpt-4o-transcribe-diarize", "gpt-4o-transcribe", "gpt-transcribe", "whisper-1"]
+field = "formatting"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-transcribe", "gpt-4o-transcribe-diarize", "gpt-4o-transcribe", "gpt-transcribe", "whisper-1"]
+field = "profanityFilter"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-transcribe", "gpt-4o-transcribe-diarize", "gpt-4o-transcribe", "gpt-transcribe", "whisper-1"]
+field = "summary"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-transcribe", "gpt-4o-transcribe-diarize", "gpt-4o-transcribe", "gpt-transcribe", "whisper-1"]
+field = "sentiment"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-transcribe", "gpt-4o-transcribe-diarize", "gpt-4o-transcribe", "gpt-transcribe", "whisper-1"]
+field = "topics"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-transcribe", "gpt-4o-transcribe-diarize", "gpt-4o-transcribe", "gpt-transcribe", "whisper-1"]
+field = "endpointDelay"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-transcribe", "gpt-4o-transcribe-diarize", "gpt-4o-transcribe", "gpt-transcribe", "whisper-1"]
+field = "noiseReduction"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-transcribe", "gpt-4o-transcribe-diarize", "gpt-4o-transcribe", "gpt-transcribe", "whisper-1"]
+field = "alternatives"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-transcribe", "gpt-4o-transcribe", "gpt-transcribe", "whisper-1"]
+field = "knownSpeakers"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-tts", "tts-1-hd", "tts-1"]
+field = "volume"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-tts", "tts-1-hd", "tts-1"]
+field = "pitch"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-tts", "tts-1-hd", "tts-1"]
+field = "pauses"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-tts", "tts-1-hd", "tts-1"]
+field = "normalization"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-tts", "tts-1-hd", "tts-1"]
+field = "temperature"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-mini-tts", "tts-1-hd", "tts-1"]
+field = "continuity"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create.md"
+documented = false
+
+[[claims]]
+models = ["gpt-4o-transcribe-diarize"]
+field = "captions"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-1.1", "gpt-live-1.2", "gpt-live-1"]
+field = "keyterms"
+source = "https://developers.openai.com/api/docs/guides/live-conversations"
+documented = false
+
+[[claims]]
+models = ["gpt-live-1.1", "gpt-live-1.2", "gpt-live-1"]
+field = "noiseReduction"
+source = "https://developers.openai.com/api/docs/guides/live-conversations"
+documented = false
+
+[[claims]]
+models = ["gpt-live-1.1", "gpt-live-1.2", "gpt-live-1"]
+field = "speed"
+source = "https://developers.openai.com/api/docs/guides/live-conversations"
+documented = false
+
+[[claims]]
+models = ["gpt-live-1.1", "gpt-live-1.2", "gpt-live-1"]
+field = "temperature"
+source = "https://developers.openai.com/api/docs/guides/live-conversations"
+documented = false
+
+[[claims]]
+models = ["gpt-live-1.1", "gpt-live-1.2", "gpt-live-1"]
+field = "textOutput"
+source = "https://developers.openai.com/api/docs/guides/live-conversations"
+documented = false
+
+[[claims]]
+models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+field = "keytermWeights"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+field = "keytermPronunciations"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+field = "savedVocabulary"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+field = "contextFacts"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+field = "history"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+field = "spellingRules"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+field = "translationTerms"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+field = "strictLanguages"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+field = "punctuation"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+field = "formatting"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+field = "profanityFilter"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+field = "captions"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+field = "summary"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+field = "sentiment"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+field = "topics"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+field = "endpointDelay"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-transcribe"]
+field = "noiseReduction"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+field = "alternatives"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+documented = false
+
+[[claims]]
+models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+field = "knownSpeakers"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+documented = false
+
+[[claims]]
+models = ["gpt-realtime-1.5", "gpt-realtime-2.1-mini", "gpt-realtime-2.1", "gpt-realtime-2", "gpt-realtime-mini", "gpt-realtime"]
+field = "keyterms"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+documented = false
+
+[[claims]]
+models = ["gpt-realtime-1.5", "gpt-realtime-2.1-mini", "gpt-realtime-2.1", "gpt-realtime-2", "gpt-realtime-mini", "gpt-realtime"]
+field = "temperature"
+source = "https://developers.openai.com/api/reference/resources/realtime.md"
+documented = false
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "keytermWeights"
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+documented = false
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "keytermPronunciations"
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+documented = false
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "savedVocabulary"
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+documented = false
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "contextFacts"
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+documented = false
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "history"
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+documented = false
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "spellingRules"
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+documented = false
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "translationTerms"
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+documented = false
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "strictLanguages"
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+documented = false
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "punctuation"
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+documented = false
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "formatting"
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+documented = false
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "profanityFilter"
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+documented = false
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "summary"
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+documented = false
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "sentiment"
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+documented = false
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "topics"
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+documented = false
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "endpointDelay"
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+documented = false
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "noiseReduction"
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+documented = false
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "alternatives"
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+documented = false
+
+[[claims]]
+models = ["whisper-base", "whisper-large-v3-turbo", "whisper-large-v3", "whisper-medium", "whisper-small", "whisper-tiny"]
+field = "knownSpeakers"
+source = "https://raw.githubusercontent.com/openai/whisper/main/whisper/transcribe.py"
+documented = false

@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from Nari Labs."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/nari-labs/Dia-1.6B"
 released = "2025-04-20"
 openWeights = true
@@ -14,6 +14,24 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 count = 1
 codes = ["en"]
 source = "https://huggingface.co/nari-labs/Dia-1.6B"
+
+[other.topP]
+name = "Top P"
+description = "Limit how wide a choice the model has at each step."
+field = { path = "top_p" }
+source = "https://raw.githubusercontent.com/nari-labs/dia/main/README.md"
+
+[other.topK]
+name = "Top K"
+description = "Limit how many choices the model has at each step."
+field = { path = "top_k" }
+source = "https://raw.githubusercontent.com/nari-labs/dia/main/README.md"
+
+[other.guidance]
+name = "Guidance strength"
+description = "Set how closely the result follows the text and the voice."
+field = { path = "guidance_scale" }
+source = "https://raw.githubusercontent.com/nari-labs/dia/main/README.md"
 
 [undocumented]
 price = "https://huggingface.co/nari-labs/Dia-1.6B"
@@ -27,6 +45,11 @@ voiceDesign = "https://huggingface.co/nari-labs/Dia-1.6B"
 streamInput = "https://huggingface.co/nari-labs/Dia-1.6B"
 ssml = "https://huggingface.co/nari-labs/Dia-1.6B"
 onDevice = "https://huggingface.co/nari-labs/Dia-1.6B"
+volume = "https://huggingface.co/nari-labs/Dia-1.6B"
+pitch = "https://huggingface.co/nari-labs/Dia-1.6B"
+pauses = "https://huggingface.co/nari-labs/Dia-1.6B"
+normalization = "https://huggingface.co/nari-labs/Dia-1.6B"
+continuity = "https://huggingface.co/nari-labs/Dia-1.6B"
 
 [features.sampleRate]
 values = ["44100"]
@@ -56,3 +79,7 @@ source = "https://huggingface.co/nari-labs/Dia-1.6B"
 [features.multiSpeaker]
 field = { syntax = "alternate [S1] and [S2] tags in the input text" }
 source = "https://huggingface.co/nari-labs/Dia-1.6B"
+
+[features.temperature]
+field = { path = "temperature" }
+source = "https://raw.githubusercontent.com/nari-labs/dia/main/README.md"

@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from Piper."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/rhasspy/piper-voices"
 released = "2023-06-22"
 openWeights = true
@@ -19,6 +19,18 @@ source = "https://huggingface.co/rhasspy/piper-voices"
 note = "Runs locally."
 source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/README.md"
 
+[other.loudness]
+name = "Even loudness"
+description = "Bring the speech to a steady loudness."
+field = { syntax = "--no-normalize" }
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/CLI.md"
+
+[other.variation]
+name = "Speaking variation"
+description = "Vary the length and rhythm of the sounds."
+field = { path = "noise_w_scale" }
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+
 [undocumented]
 sampleRate = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
 price = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/README.md"
@@ -31,6 +43,10 @@ voiceDesign = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/
 multiSpeaker = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
 streamInput = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
 ssml = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+pitch = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/README.md"
+normalization = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/README.md"
+temperature = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/README.md"
+continuity = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/README.md"
 
 [features.timestamps]
 note = "Audio alignments, for the voices that support them."
@@ -54,3 +70,12 @@ source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_P
 [features.speed]
 field = { path = "length_scale" }
 source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+
+[features.volume]
+field = { path = "volume" }
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+
+[features.pauses]
+field = { syntax = "--sentence-silence 0.5" }
+note = "Only between sentences."
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/CLI.md"

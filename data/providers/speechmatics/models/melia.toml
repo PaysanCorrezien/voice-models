@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Speechmatics speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/speechmatics"
 released = "2026-06-16"
 synced = ["model", "released"]
@@ -14,11 +14,26 @@ unit = "hour"
 note = "Pre-recorded self-serve rate"
 source = "https://www.speechmatics.com/pricing"
 
+[other.outputLocale]
+name = "Output spelling"
+description = "Choose the regional spelling, such as British or American English."
+field = { path = "transcription_config.output_locale" }
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+
 [undocumented]
 numSpeakers = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
 prompt = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
 interimResults = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
 turnDetection = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+keytermWeights = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+savedVocabulary = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+contextFacts = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+history = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+translationTerms = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+endpointDelay = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+noiseReduction = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+alternatives = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+keytermPronunciations = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
 
 [features.codeSwitching]
 source = "https://www.speechmatics.com/pricing"
@@ -50,7 +65,9 @@ values = ["word"]
 source = "https://docs.speechmatics.com/speech-to-text/models"
 
 [features.keyterms]
-field = { path = "transcription_config.additional_vocab", as = "list" }
+field = { path = "transcription_config.additional_vocab", as = "list", item = "content" }
+limits = { terms = 20000 }
+note = "Best results with up to 1,000 terms."
 source = "https://docs.speechmatics.com/speech-to-text/features/custom-dictionary"
 
 [features.confidence]
@@ -88,3 +105,43 @@ source = "https://docs.speechmatics.com/speech-to-text/features/entity-detection
 [features.useMultiChannel]
 field = { path = "transcription_config.diarization", whenTrue = "channel" }
 source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+
+[features.captions]
+field = { syntax = "format=srt" }
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+
+[features.strictLanguages]
+field = { path = "transcription_config.language_hints_strict" }
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+
+[features.punctuation]
+always = true
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.spellingRules]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.profanityFilter]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.summary]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.sentiment]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.topics]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.formatting]
+always = true
+source = "https://docs.speechmatics.com/speech-to-text/formatting"
+
+[features.knownSpeakers]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/models"

@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Fish Audio text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2026-10-14"
 openWeights = false
@@ -19,10 +19,43 @@ source = "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rat
 count = 83
 source = "https://docs.fish.audio/developer-guide/models-pricing/models/legacy"
 
+[other.loudness]
+name = "Even loudness"
+description = "Bring the speech to a steady loudness."
+field = { path = "prosody.normalize_loudness" }
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+
+[other.topP]
+name = "Top P"
+description = "Limit how wide a choice the model has at each step."
+field = { path = "top_p" }
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+
+[other.repetitionPenalty]
+name = "Repetition penalty"
+description = "Reduce repeated sounds."
+field = { path = "repetition_penalty" }
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+
+[other.latencyMode]
+name = "Speed or quality preset"
+description = "Trade some quality for a faster start."
+field = { path = "latency" }
+values = ["low", "normal", "balanced"]
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+
+[other.chunking]
+name = "Text splitting"
+description = "Set how much text is handled at a time."
+field = { path = "chunk_length" }
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+
 [undocumented]
 instructions = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
 seed = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
 ssml = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+pitch = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+pauses = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
 
 [features.multiSpeaker]
 source = "https://docs.fish.audio/api-reference/endpoint/websocket/tts-live.md"
@@ -70,3 +103,20 @@ source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-spee
 
 [features.stream]
 source = "https://docs.fish.audio/features/text-to-speech/realtime"
+
+[features.volume]
+field = { path = "prosody.volume" }
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+
+[features.normalization]
+field = { path = "normalize" }
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+
+[features.temperature]
+field = { path = "temperature" }
+note = "From 0 to 1; 0.7 is the default."
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+
+[features.continuity]
+field = { path = "condition_on_previous_chunks" }
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"

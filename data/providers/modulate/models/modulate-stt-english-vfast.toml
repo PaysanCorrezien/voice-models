@@ -4,7 +4,7 @@ modes = ["batch"]
 status = "deprecated"
 shutdown = "2027-05-24"
 description = "Modulate speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/modulate"
 synced = ["model", "price"]
 
@@ -17,6 +17,12 @@ source = "https://artificialanalysis.ai/speech-to-text/models/modulate"
 count = 1
 source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
 
+[other.medicalDomain]
+name = "Medical mode"
+description = "Correct misheard medicine names and clinical words."
+field = { path = "medical_domain" }
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+
 [undocumented]
 numSpeakers = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
 diarizationThreshold = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
@@ -27,6 +33,24 @@ entityDetection = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.
 useMultiChannel = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
 numbersFormat = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
 turnDetection = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+keytermWeights = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+keytermPronunciations = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+savedVocabulary = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+contextFacts = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+history = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+spellingRules = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+translationTerms = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+strictLanguages = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+formatting = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+profanityFilter = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+captions = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+summary = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+sentiment = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+topics = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+endpointDelay = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+noiseReduction = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+alternatives = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
+knownSpeakers = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
 
 [features.diarize]
 source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"
@@ -71,3 +95,7 @@ source = "https://docs.modulate.ai/get-started/stt"
 [features.interimResults]
 supported = false
 source = "https://docs.modulate.ai/get-started/stt"
+
+[features.punctuation]
+always = true
+source = "https://docs.modulate.ai/api/velma_2_stt_batch_english_vfast.yaml"

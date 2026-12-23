@@ -554,6 +554,16 @@ tbody td:first-child {
   border-right: 1px solid var(--color-border);
 }
 
+tbody th.row-heading {
+  position: static;
+  max-width: none;
+  border-right: 0;
+}
+
+tr:has(> .row-heading) + tr > td {
+  border-top: 1px solid var(--color-border);
+}
+
 thead th:first-child {
   z-index: 11;
   background-color: var(--color-alpha-background);

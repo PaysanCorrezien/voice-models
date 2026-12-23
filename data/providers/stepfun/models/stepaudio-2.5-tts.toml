@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "StepFun text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2026-04-30"
 openWeights = false
@@ -18,11 +18,22 @@ source = "https://platform.stepfun.ai/docs/en/guides/pricing/details"
 count = 6
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
 
+[other.markdown]
+name = "Markdown clean-up"
+description = "Read Markdown text without saying its symbols."
+field = { syntax = "markdown_filter" }
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+
 [undocumented]
 timestamps = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
 seed = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
 multiSpeaker = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
 ssml = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+pitch = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+pauses = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+normalization = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+temperature = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+continuity = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
 
 [features.voice]
 field = { path = "voice" }
@@ -71,3 +82,8 @@ source = "https://platform.stepfun.ai/docs/en/guides/pricing/details"
 
 [features.streamInput]
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/ws-audio"
+
+[features.volume]
+field = { path = "volume" }
+note = "From 0.1 to 2."
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"

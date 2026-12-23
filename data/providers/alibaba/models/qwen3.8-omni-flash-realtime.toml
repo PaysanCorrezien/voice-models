@@ -1,4 +1,4 @@
-checked = "2026-12-22"
+checked = "2026-12-23"
 modes = ["realtime"]
 status = "ga"
 type = "s2s"
@@ -18,12 +18,27 @@ note = "Singapore region, audio tokens only."
 count = 36
 source = "https://www.alibabacloud.com/help/en/model-studio/omni-voice-list.md"
 
+[other.webSearch]
+name = "Web search"
+description = "Let the model look things up on the web."
+field = { path = "enable_search" }
+source = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+
+[other.maxOutput]
+name = "Reply length limit"
+description = "Set the most tokens one reply may use."
+field = { path = "max_tokens" }
+source = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+
 [undocumented]
 sip = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
 sessionResume = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
 reasoning = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
 language = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
 translation = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+keyterms = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+noiseReduction = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+speed = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
 
 [features.voice]
 source = "https://www.alibabacloud.com/help/en/model-studio/realtime"
@@ -61,3 +76,12 @@ source = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
 [features.outputTranscript]
 always = true
 source = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
+
+[features.textOutput]
+field = { path = "modalities" }
+example = ["text"]
+source = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+
+[features.temperature]
+field = { path = "temperature" }
+source = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"

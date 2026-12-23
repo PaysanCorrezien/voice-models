@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from AI4Bharat."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/ai4bharat/indic-parler-tts"
 released = "2024-10-28"
 openWeights = true
@@ -27,6 +27,11 @@ multiSpeaker = "https://huggingface.co/ai4bharat/indic-parler-tts"
 streamInput = "https://huggingface.co/ai4bharat/indic-parler-tts"
 ssml = "https://huggingface.co/ai4bharat/indic-parler-tts"
 onDevice = "https://huggingface.co/ai4bharat/indic-parler-tts"
+volume = "https://huggingface.co/ai4bharat/indic-parler-tts"
+pauses = "https://huggingface.co/ai4bharat/indic-parler-tts"
+normalization = "https://huggingface.co/ai4bharat/indic-parler-tts"
+temperature = "https://huggingface.co/ai4bharat/indic-parler-tts"
+continuity = "https://huggingface.co/ai4bharat/indic-parler-tts"
 
 [features.voice]
 note = "Name the speaker in the voice description."
@@ -54,4 +59,9 @@ note = "Written in the voice description."
 source = "https://huggingface.co/ai4bharat/indic-parler-tts"
 
 [features.stream]
+source = "https://huggingface.co/ai4bharat/indic-parler-tts"
+
+[features.pitch]
+supported = true
+note = "Describe it in the voice description."
 source = "https://huggingface.co/ai4bharat/indic-parler-tts"

@@ -1,0 +1,9 @@
+provider = "speechmatics"
+
+[[claims]]
+models = ["enhanced", "standard", "oak-1", "melia", "enhanced-realtime", "standard-realtime", "linden-1"]
+field = "keyterms"
+source = "https://docs.speechmatics.com/speech-to-text/features/custom-dictionary"
+quote = "SaaS on Cloud rejects a job if its custom dictionary ( additional_vocab ) contains more than 20,000 items."
+value = { field = { path = "transcription_config.additional_vocab", as = "list", item = "content" }, limits = { terms = 20000 }, note = "Best results with up to 1,000 terms." }
+replaces = true

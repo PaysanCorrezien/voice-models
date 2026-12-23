@@ -50,6 +50,7 @@ data/logos/                               one logo per provider
 - Every price and feature names its source. If the docs don’t mention something, `[undocumented]` links the page that was read, and the site shows "–". A field that is in neither place has not been researched. See [RESEARCH.md](RESEARCH.md).
 - Use `supported = false` only when the provider says the feature is missing.
 - A model with two prices has two files. `modelId` holds the name to send when it differs from the file name.
+- A feature only one provider offers goes in the model's `[other]` section, with its own name and description. The model page lists it under the shared features, so nothing is left out to fit the shared list.
 - `addOn` is the extra cost of switching a feature on, per hour or as a percentage.
 - For models found on Hugging Face, `released` is the date the repository was created.
 
@@ -60,6 +61,8 @@ The site shows one unit per type, and marks converted prices with `≈`:
 - Speech to text: dollars per hour of audio.
 - Text to speech: dollars per million characters. Prices per minute are converted at 1,000 characters a minute.
 - Speech to speech: dollars per hour of conversation, with the user and the model each speaking half the time.
+
+Every price is the provider's standard rate: pay as you go or, where there are only plans, the cheapest paid plan. Promotions, volume discounts and negotiated rates are left out.
 
 ## Sync
 

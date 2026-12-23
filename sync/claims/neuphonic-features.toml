@@ -1,0 +1,109 @@
+provider = "neuphonic"
+
+[[claims]]
+models = ["neutts-2e"]
+field = "volume"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+documented = false
+
+[[claims]]
+models = ["neutts-2e"]
+field = "pitch"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+documented = false
+
+[[claims]]
+models = ["neutts-2e"]
+field = "pauses"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+documented = false
+
+[[claims]]
+models = ["neutts-2e"]
+field = "normalization"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+documented = false
+
+[[claims]]
+models = ["neutts-2e"]
+field = "temperature"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+documented = false
+
+[[claims]]
+models = ["neutts-2e"]
+field = "continuity"
+source = "https://huggingface.co/neuphonic/neutts-2e"
+documented = false
+
+[[claims]]
+models = ["neutts-air"]
+field = "volume"
+source = "https://huggingface.co/neuphonic/neutts-air"
+documented = false
+
+[[claims]]
+models = ["neutts-air"]
+field = "pitch"
+source = "https://huggingface.co/neuphonic/neutts-air"
+documented = false
+
+[[claims]]
+models = ["neutts-air"]
+field = "pauses"
+source = "https://huggingface.co/neuphonic/neutts-air"
+documented = false
+
+[[claims]]
+models = ["neutts-air"]
+field = "normalization"
+source = "https://huggingface.co/neuphonic/neutts-air"
+documented = false
+
+[[claims]]
+models = ["neutts-air"]
+field = "temperature"
+source = "https://huggingface.co/neuphonic/neutts-air"
+documented = false
+
+[[claims]]
+models = ["neutts-air"]
+field = "continuity"
+source = "https://huggingface.co/neuphonic/neutts-air"
+documented = false
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "volume"
+source = "https://huggingface.co/neuphonic/neutts-mini-1"
+documented = false
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "pitch"
+source = "https://huggingface.co/neuphonic/neutts-mini-1"
+documented = false
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "pauses"
+source = "https://huggingface.co/neuphonic/neutts-mini-1"
+documented = false
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "normalization"
+source = "https://huggingface.co/neuphonic/neutts-mini-1"
+documented = false
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "temperature"
+source = "https://huggingface.co/neuphonic/neutts-mini-1"
+documented = false
+
+[[claims]]
+models = ["neutts-mini-1"]
+field = "continuity"
+source = "https://huggingface.co/neuphonic/neutts-mini-1"
+documented = false

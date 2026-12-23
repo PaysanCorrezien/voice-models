@@ -3,7 +3,7 @@ type = "tts"
 status = "ga"
 modes = ["batch", "realtime"]
 description = "Low-latency voices."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "tts-models"
 released = "2026-08-12"
 openWeights = false
@@ -21,6 +21,12 @@ source = "pricing"
 estimated = true
 official = "$4 per 1M text tokens in, $21.50 per 1M audio tokens out"
 
+[other.reduceSilence]
+name = "Shorter pauses"
+description = "Shorten the pauses between words."
+field = { path = "reduce_silence" }
+source = "https://docs.soniox.com/tts/concepts/reduce-silence.mdx"
+
 [undocumented]
 instructions = "https://docs.soniox.com/api-reference/tts/websocket-api"
 seed = "https://docs.soniox.com/api-reference/tts/websocket-api"
@@ -28,6 +34,10 @@ voiceDesign = "https://docs.soniox.com/api-reference/tts/websocket-api"
 multiSpeaker = "https://docs.soniox.com/api-reference/tts/websocket-api"
 ssml = "https://docs.soniox.com/api-reference/tts/websocket-api"
 pronunciation = "https://docs.soniox.com/api-reference/tts/websocket-api"
+volume = "https://docs.soniox.com/api-reference/tts/websocket-api.mdx"
+pitch = "https://docs.soniox.com/api-reference/tts/websocket-api.mdx"
+temperature = "https://docs.soniox.com/api-reference/tts/websocket-api.mdx"
+continuity = "https://docs.soniox.com/api-reference/tts/websocket-api.mdx"
 
 [features.voice]
 source = "voices"
@@ -63,3 +73,12 @@ source = "formats"
 [features.streamInput]
 always = true
 source = "https://docs.soniox.com/api-reference/tts/websocket-api"
+
+[features.pauses]
+field = { syntax = "[pause]" }
+note = "Also [long pause]."
+source = "https://docs.soniox.com/tts/concepts/emotion-and-tone.mdx"
+
+[features.normalization]
+always = true
+source = "https://docs.soniox.com/tts/models"

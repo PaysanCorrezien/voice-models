@@ -1,0 +1,320 @@
+provider = "cartesia"
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "punctuation"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+quote = "The word with any punctuation attached"
+value = { always = true }
+
+[[claims]]
+models = ["ink-whisper"]
+field = "punctuation"
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+quote = "The word with any punctuation attached"
+value = { always = true }
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "other.eagerTurnEnd"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+quote = "Threshold below which `turn.eager_end` fires"
+value = { name = "Early end of turn", description = "Get an early signal that the speaker is probably done.", field = { path = "turn.eager_end_threshold" } }
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "other.turnConfidence"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+quote = "Threshold below which the turn ends"
+value = { name = "End-of-turn confidence", description = "Set how sure the model must be before it ends the turn.", field = { path = "turn.end_threshold" } }
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "other.speechSensitivity"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+quote = "Threshold above which the turn starts"
+value = { name = "Speech sensitivity", description = "Set how clear speech must be before it counts.", field = { path = "turn.start_threshold" } }
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "other.maxDelay"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+quote = "The longest a turn can go without new transcript text before the model ends it"
+value = { name = "Longest wait", description = "Set the longest silence before the turn is closed anyway.", field = { path = "turn.end_timeout_ms" } }
+
+[[claims]]
+models = ["ink-2", "ink-preview", "ink-whisper"]
+field = "other.manualFinalization"
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+quote = "Send finalize as a text message when the user has finished speaking"
+value = { name = "Finish on demand", description = "Ask for the final text now, without waiting for silence.", field = { syntax = "finalize" } }
+
+[[claims]]
+models = ["sonic-3", "sonic-3.5", "sonic-3.6"]
+field = "volume"
+source = "https://docs.cartesia.ai/api-reference/tts/bytes"
+quote = "Adjust the volume of the generated speech between 0.5x and 2.0x"
+value = { field = { path = "generation_config.volume" } }
+
+[[claims]]
+models = ["sonic-3", "sonic-3.5", "sonic-3.6"]
+field = "normalization"
+source = "https://docs.cartesia.ai/api-reference/tts/bytes"
+quote = "runs the locale-aware normalizer"
+value = { field = { path = "normalization" } }
+
+[[claims]]
+models = ["sonic-3", "sonic-3.5", "sonic-3.6"]
+field = "pauses"
+source = "https://docs.cartesia.ai/build-with-cartesia/capability-guides/ssml-tags.md"
+quote = "Hello, my name is Sonic.<break time=\"1s\"/>Nice to meet you"
+value = { field = { syntax = "<break time=\"1s\"/>" } }
+
+[[claims]]
+models = ["sonic-3", "sonic-3.5", "sonic-3.6"]
+field = "continuity"
+source = "https://docs.cartesia.ai/api-reference/tts/websocket"
+quote = "may be followed by more text"
+value = { field = { path = "continue" } }
+
+[[claims]]
+models = ["sonic-3", "sonic-3.5", "sonic-3.6"]
+field = "other.accent"
+source = "https://docs.cartesia.ai/api-reference/tts/websocket"
+quote = "Cartesia picks the closest accent the voice supports"
+value = { name = "Accent", description = "Choose the accent a voice speaks with.", field = { path = "accent" } }
+
+[[claims]]
+models = ["sonic-3", "sonic-3.5", "sonic-3.6"]
+field = "other.chunking"
+source = "https://docs.cartesia.ai/api-reference/tts/websocket"
+quote = "The maximum time in milliseconds to buffer text before starting generation"
+value = { name = "Text splitting", description = "Set how much text is handled at a time.", field = { path = "max_buffer_delay_ms" } }
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "keytermWeights"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "keytermPronunciations"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "savedVocabulary"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "contextFacts"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "history"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "spellingRules"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "translationTerms"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "strictLanguages"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "formatting"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "profanityFilter"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "captions"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "summary"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "sentiment"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "topics"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "endpointDelay"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "noiseReduction"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "alternatives"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-2", "ink-preview"]
+field = "knownSpeakers"
+source = "https://docs.cartesia.ai/api-reference/stt/turns/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "keytermWeights"
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "keytermPronunciations"
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "savedVocabulary"
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "contextFacts"
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "history"
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "spellingRules"
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "translationTerms"
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "strictLanguages"
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "formatting"
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "profanityFilter"
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "captions"
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "summary"
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "sentiment"
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "topics"
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "endpointDelay"
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "noiseReduction"
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "alternatives"
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+documented = false
+
+[[claims]]
+models = ["ink-whisper"]
+field = "knownSpeakers"
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
+documented = false
+
+[[claims]]
+models = ["sonic-3.5", "sonic-3.6", "sonic-3"]
+field = "pitch"
+source = "https://docs.cartesia.ai/api-reference/tts/bytes"
+documented = false
+
+[[claims]]
+models = ["sonic-3.5", "sonic-3.6", "sonic-3"]
+field = "temperature"
+source = "https://docs.cartesia.ai/api-reference/tts/bytes"
+documented = false

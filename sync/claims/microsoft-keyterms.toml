@@ -1,0 +1,25 @@
+provider = "microsoft"
+
+[[claims]]
+models = ["azure-speech"]
+field = "keyterms"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/improve-accuracy-phrase-list"
+quote = "Fast transcription and LLM Speech transcription requests 140,000 About 20,000 About 10,000"
+value = { field = { path = "definition.phraseList.phrases", as = "list" }, limits = { characters = 140000 }, note = "About 20,000 words or 10,000 phrases." }
+replaces = true
+
+[[claims]]
+models = ["azure-llm-speech"]
+field = "keyterms"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/improve-accuracy-phrase-list"
+quote = "Fast transcription and LLM Speech transcription requests 140,000 About 20,000 About 10,000"
+value = { field = { path = "phraseList.phrases", as = "list" }, limits = { characters = 140000 }, note = "About 20,000 words or 10,000 phrases." }
+replaces = true
+
+[[claims]]
+models = ["azure-speech-realtime"]
+field = "keyterms"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/improve-accuracy-phrase-list"
+quote = "70,000 About 10,000 About 5,000"
+value = { field = { syntax = "Speech SDK PhraseListGrammar" }, limits = { characters = 70000 }, note = "About 10,000 words or 5,000 phrases." }
+replaces = true

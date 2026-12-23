@@ -1,0 +1,67 @@
+provider = "vieneu"
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "temperature"
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+quote = "`temperature`, `top_k`, `top_p`, `repetition_penalty`"
+value = { field = { path = "temperature" }, note = "From 0 to 2; 0.8 is the default." }
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "other.topP"
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+quote = "`top_k`, `top_p`, `repetition_penalty`"
+value = { name = "Top P", description = "Limit how wide a choice the model has at each step.", field = { path = "top_p" } }
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "other.topK"
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+quote = "`temperature`, `top_k`, `top_p`"
+value = { name = "Top K", description = "Limit how many choices the model has at each step.", field = { path = "top_k" } }
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "other.repetitionPenalty"
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+quote = "`top_p`, `repetition_penalty`"
+value = { name = "Repetition penalty", description = "Reduce repeated sounds.", field = { path = "repetition_penalty" } }
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "other.watermark"
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+quote = "Perth audio watermark, per chunk"
+value = { name = "Watermark", description = "Mark the audio as made by AI.", field = { syntax = "VIENEU_WATERMARK=1" } }
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "normalization"
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/README.md"
+quote = "the rest of the text is normalized as usual"
+value = { always = true }
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "volume"
+source = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "pitch"
+source = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "pauses"
+source = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["vieneu-tts-v3-turbo"]
+field = "continuity"
+source = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo/raw/main/README.md"
+documented = false

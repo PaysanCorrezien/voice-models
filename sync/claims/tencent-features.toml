@@ -1,0 +1,126 @@
+provider = "tencent"
+
+[[claims]]
+models = ["auk"]
+field = "volume"
+source = "https://huggingface.co/tencent/AuK"
+quote = "Volume Editing | Raise or lower the volume by decibels."
+value = { field = { syntax = "natural-language instruction, e.g. Raise the volume by 3 decibels." } }
+
+[[claims]]
+models = ["auk"]
+field = "pitch"
+source = "https://huggingface.co/tencent/AuK"
+quote = "Pitch Editing | Raise or lower the pitch by semitones."
+value = { field = { syntax = "natural-language instruction, e.g. Raise the pitch by 2 semitones." } }
+
+[[claims]]
+models = ["auk"]
+field = "pauses"
+documented = false
+source = "https://huggingface.co/tencent/AuK"
+
+[[claims]]
+models = ["auk"]
+field = "normalization"
+documented = false
+source = "https://huggingface.co/tencent/AuK"
+
+[[claims]]
+models = ["auk"]
+field = "temperature"
+documented = false
+source = "https://huggingface.co/tencent/AuK"
+
+[[claims]]
+models = ["auk"]
+field = "continuity"
+documented = false
+source = "https://huggingface.co/tencent/AuK"
+
+[[claims]]
+models = ["auk"]
+field = "other.contentEditing"
+source = "https://huggingface.co/tencent/AuK"
+quote = "Speech Content Editing | Rewrite what is said — replace, insert, or remove text."
+value = { name = "Speech content editing", description = "Replace, insert, or remove words in a recording.", field = { syntax = "natural-language instruction and input audio" } }
+
+[[claims]]
+models = ["auk"]
+field = "other.lyricEditing"
+source = "https://huggingface.co/tencent/AuK"
+quote = "Lyric Editing | Rewrite lyrics in a singing recording while preserving the melody and voice."
+value = { name = "Lyric editing", description = "Rewrite lyrics while keeping the melody and voice.", field = { syntax = "natural-language instruction and input audio" } }
+
+[[claims]]
+models = ["auk"]
+field = "other.deAccent"
+source = "https://huggingface.co/tencent/AuK"
+quote = "De-accent | Remove a regional accent while preserving the speaker's voice and content."
+value = { name = "Accent removal", description = "Remove a regional accent while preserving the speaker and words.", field = { syntax = "natural-language instruction and input audio" } }
+
+[[claims]]
+models = ["auk"]
+field = "other.whisperConversion"
+source = "https://huggingface.co/tencent/AuK"
+quote = "Whisper Conversion | Convert between normal speech and whisper while preserving speaker and content."
+value = { name = "Whisper conversion", description = "Convert speech to or from a whisper while preserving the speaker and words.", field = { syntax = "natural-language instruction and input audio" } }
+
+[[claims]]
+models = ["auk"]
+field = "other.speechEnhancement"
+source = "https://huggingface.co/tencent/AuK"
+quote = "Speech Enhancement | Denoise, dereverberate, or restore natural, clear speech."
+value = { name = "Speech enhancement", description = "Reduce noise or reverberation in speech.", field = { syntax = "natural-language instruction and input audio" } }
+
+[[claims]]
+models = ["auk"]
+field = "other.speechSeparation"
+source = "https://huggingface.co/tencent/AuK"
+quote = "Speech Separation | Keep one speaker by talking order and remove the others."
+value = { name = "Speech separation", description = "Keep a selected speaker and remove the others.", field = { syntax = "natural-language instruction and input audio" } }
+
+[[claims]]
+models = ["auk"]
+field = "other.musicSeparation"
+source = "https://huggingface.co/tencent/AuK"
+quote = "Music Separation | Extract the singing voice from a mix, or keep all human voices."
+value = { name = "Music separation", description = "Extract singing or speech from a mixed recording.", field = { syntax = "natural-language instruction and input audio" } }
+
+[[claims]]
+models = ["auk"]
+field = "other.targetSpeakerExtraction"
+source = "https://huggingface.co/tencent/AuK"
+quote = "Target Speaker Extraction | Keep the target speaker identified by what they say ."
+value = { name = "Target speaker extraction", description = "Keep the speaker identified by their words.", field = { syntax = "natural-language instruction and input audio" } }
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "keyterms"
+documented = false
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "noiseReduction"
+documented = false
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "speed"
+documented = false
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "temperature"
+documented = false
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+
+[[claims]]
+models = ["covo-audio-chat"]
+field = "textOutput"
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+quote = "The Tri-modal aspect integrates continuous acoustic features, discrete speech tokens, and natural language text within a unified sequence"
+value = { field = { syntax = "Use the model's unified speech and text interaction format." } }

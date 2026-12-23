@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from Gradium."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/gradium/phonon-40m-multilingual"
 released = "2026-10-19"
 openWeights = true
@@ -30,6 +30,11 @@ pronunciation = "https://huggingface.co/gradium/phonon-40m-multilingual"
 voiceDesign = "https://huggingface.co/gradium/phonon-40m-multilingual"
 multiSpeaker = "https://huggingface.co/gradium/phonon-40m-multilingual"
 ssml = "https://huggingface.co/gradium/phonon-40m-multilingual"
+volume = "https://huggingface.co/gradium/phonon-40m-multilingual"
+pitch = "https://huggingface.co/gradium/phonon-40m-multilingual"
+pauses = "https://huggingface.co/gradium/phonon-40m-multilingual"
+temperature = "https://huggingface.co/gradium/phonon-40m-multilingual"
+continuity = "https://huggingface.co/gradium/phonon-40m-multilingual"
 
 [features.voiceCloning]
 field = { syntax = "scripts/clone-voice.py" }
@@ -48,10 +53,10 @@ note = "Through the WebSocket server."
 source = "https://raw.githubusercontent.com/gradium-ai/xn-ptts/main/ptts-ws-server/README.md"
 
 [features.sampleRate]
-field = { path = "output_format" }
 values = ["8000", "16000", "22050", "24000", "44100", "48000"]
 note = "Part of the format name, through the WebSocket server. The model itself makes 24 kHz."
 source = "https://raw.githubusercontent.com/gradium-ai/xn-ptts/main/ptts-ws-server/README.md"
+field = { syntax = "part of output_format" }
 
 [features.stream]
 field = { syntax = "tts.stream()" }
@@ -62,5 +67,9 @@ field = { path = "voice" }
 source = "https://huggingface.co/gradium/phonon-40m-multilingual"
 
 [features.language]
+field = { path = "lang" }
+source = "https://huggingface.co/gradium/phonon-40m-multilingual"
+
+[features.normalization]
 field = { path = "lang" }
 source = "https://huggingface.co/gradium/phonon-40m-multilingual"

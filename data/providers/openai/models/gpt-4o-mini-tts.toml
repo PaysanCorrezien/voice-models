@@ -4,7 +4,7 @@ status = "deprecated"
 modes = ["batch", "realtime"]
 description = "Voices that follow style instructions."
 shutdown = "2027-01-06"
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "mini-tts"
 released = "2025-03-20"
 
@@ -33,6 +33,12 @@ pronunciation = "https://developers.openai.com/api/reference/resources/audio/sub
 multiSpeaker = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
 streamInput = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
 ssml = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+volume = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create.md"
+pitch = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create.md"
+pauses = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create.md"
+normalization = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create.md"
+temperature = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create.md"
+continuity = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create.md"
 
 [features.voice]
 source = "tts"

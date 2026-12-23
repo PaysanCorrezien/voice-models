@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Open weights speech to text model from NVIDIA."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/nvidia/canary-1b-flash"
 released = "2025-03-07"
 openWeights = true
@@ -33,6 +33,24 @@ interimResults = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.
 turnDetection = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
 price = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
 onDevice = "https://huggingface.co/nvidia/canary-1b-flash"
+keytermWeights = "https://huggingface.co/nvidia/canary-1b-flash"
+keytermPronunciations = "https://huggingface.co/nvidia/canary-1b-flash"
+savedVocabulary = "https://huggingface.co/nvidia/canary-1b-flash"
+contextFacts = "https://huggingface.co/nvidia/canary-1b-flash"
+history = "https://huggingface.co/nvidia/canary-1b-flash"
+spellingRules = "https://huggingface.co/nvidia/canary-1b-flash"
+translationTerms = "https://huggingface.co/nvidia/canary-1b-flash"
+strictLanguages = "https://huggingface.co/nvidia/canary-1b-flash"
+formatting = "https://huggingface.co/nvidia/canary-1b-flash"
+profanityFilter = "https://huggingface.co/nvidia/canary-1b-flash"
+captions = "https://huggingface.co/nvidia/canary-1b-flash"
+summary = "https://huggingface.co/nvidia/canary-1b-flash"
+sentiment = "https://huggingface.co/nvidia/canary-1b-flash"
+topics = "https://huggingface.co/nvidia/canary-1b-flash"
+endpointDelay = "https://huggingface.co/nvidia/canary-1b-flash"
+noiseReduction = "https://huggingface.co/nvidia/canary-1b-flash"
+alternatives = "https://huggingface.co/nvidia/canary-1b-flash"
+knownSpeakers = "https://huggingface.co/nvidia/canary-1b-flash"
 
 [features.translation]
 source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
@@ -49,3 +67,6 @@ source = "https://huggingface.co/nvidia/canary-1b-flash/raw/main/README.md"
 field = { syntax = "boosting_tree.key_phrases_list" }
 note = "Through the NeMo decoding scripts."
 source = "https://docs.nvidia.com/nemo/speech/nightly/asr/asr_customization/word_boosting.html"
+
+[features.punctuation]
+source = "https://huggingface.co/nvidia/canary-1b-flash"

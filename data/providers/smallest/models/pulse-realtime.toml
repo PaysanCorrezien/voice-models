@@ -3,7 +3,7 @@ type = "stt"
 modes = ["realtime"]
 status = "ga"
 description = "Smallest AI speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/smallestai"
 openWeights = false
 synced = ["model", "openWeights"]
@@ -17,6 +17,12 @@ source = "https://smallest.ai/pricing"
 count = 22
 source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
 
+[other.manualFinalization]
+name = "Finish on demand"
+description = "Ask for the final text now, without waiting for silence."
+field = { syntax = "{\"type\":\"finalize\"}" }
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+
 [undocumented]
 diarizationThreshold = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
 tagAudioEvents = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
@@ -26,9 +32,26 @@ noVerbatim = "https://docs.smallest.ai/api-reference/models/speech-to-text/trans
 entityDetection = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
 useMultiChannel = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
 translation = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+keytermPronunciations = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+savedVocabulary = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+contextFacts = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+history = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+spellingRules = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+translationTerms = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+strictLanguages = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+profanityFilter = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+captions = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+summary = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+sentiment = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+topics = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+noiseReduction = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+alternatives = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+knownSpeakers = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
 
 [features.keyterms]
-field = { path = "keywords" }
+field = { path = "keywords", separator = "," }
+limits = { terms = 100 }
+note = "Case-sensitive. Write a term as term:2 to weigh it."
 source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
 
 [features.entityRedactionMode]
@@ -81,3 +104,21 @@ source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to
 [features.languages]
 supported = false
 source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+
+[features.punctuation]
+field = { path = "punctuate" }
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+
+[features.formatting]
+field = { path = "itn_normalize" }
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+
+[features.endpointDelay]
+field = { path = "eou_timeout_ms" }
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/speech-to-text"
+
+[features.keytermWeights]
+field = { path = "keywords", separator = "," }
+limits = { terms = 1000 }
+note = "Weights are embedded in each term as term:weight."
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"

@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from Kyutai."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/kyutai/tts-1.6b-en_fr"
 released = "2025-06-30"
 openWeights = true
@@ -32,6 +32,12 @@ seed = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
 pronunciation = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
 voiceDesign = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
 ssml = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"
+volume = "https://huggingface.co/kyutai/tts-1.6b-en_fr"
+pitch = "https://huggingface.co/kyutai/tts-1.6b-en_fr"
+pauses = "https://huggingface.co/kyutai/tts-1.6b-en_fr"
+normalization = "https://huggingface.co/kyutai/tts-1.6b-en_fr"
+temperature = "https://huggingface.co/kyutai/tts-1.6b-en_fr"
+continuity = "https://huggingface.co/kyutai/tts-1.6b-en_fr"
 
 [features.voice]
 source = "https://huggingface.co/kyutai/tts-1.6b-en_fr/raw/main/README.md"

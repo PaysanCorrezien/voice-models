@@ -1,0 +1,37 @@
+provider = "myshell"
+
+[[claims]]
+models = ["melotts-english"]
+field = "volume"
+source = "https://huggingface.co/myshell-ai/MeloTTS-English"
+documented = false
+
+[[claims]]
+models = ["melotts-english"]
+field = "pitch"
+source = "https://huggingface.co/myshell-ai/MeloTTS-English"
+documented = false
+
+[[claims]]
+models = ["melotts-english"]
+field = "pauses"
+source = "https://huggingface.co/myshell-ai/MeloTTS-English"
+documented = false
+
+[[claims]]
+models = ["melotts-english"]
+field = "normalization"
+source = "https://huggingface.co/myshell-ai/MeloTTS-English"
+documented = false
+
+[[claims]]
+models = ["melotts-english"]
+field = "temperature"
+source = "https://huggingface.co/myshell-ai/MeloTTS-English"
+documented = false
+
+[[claims]]
+models = ["melotts-english"]
+field = "continuity"
+source = "https://huggingface.co/myshell-ai/MeloTTS-English"
+documented = false

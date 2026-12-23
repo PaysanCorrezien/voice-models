@@ -52,6 +52,9 @@ export async function loadCatalog(dataDir = DATA_DIR): Promise<Catalog> {
         if (!known.has(field) && !(field in FACTS)) throw new Error(`${where}: unknown undocumented field "${field}"`);
         if (resolved[field]) throw new Error(`${where}: "${field}" is both documented and undocumented`);
       }
+      for (const name of Object.keys(data.other)) {
+        if (known.has(name)) throw new Error(`${where}: "${name}" is a shared feature, so it can't be listed under other`);
+      }
       const paths = Object.values(resolved).flatMap(({ field }) => (field && "path" in field ? [field.path] : []));
       for (const parent of paths) {
         const child = paths.find((other) => other.startsWith(`${parent}.`));
@@ -81,6 +84,7 @@ export async function loadCatalog(dataDir = DATA_DIR): Promise<Catalog> {
         undocumented: Object.fromEntries(Object.entries(data.undocumented).map(([field, source]) => [field, url(source)])),
         conflicts: data.conflicts.map((c) => ({ ...c, source: url(c.source) })),
         features: resolved,
+        other: Object.fromEntries(Object.entries(data.other).map(([name, other]) => [name, { ...other, source: url(other.source) }])),
       };
     }
     catalog.providers[id] = { id, ...provider, models };

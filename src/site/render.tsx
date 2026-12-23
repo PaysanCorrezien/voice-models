@@ -4,7 +4,7 @@ import path from "node:path";
 import { DATA_DIR } from "../load.ts";
 import type { RequestOptions } from "../../packages/sdk/src/generated.ts";
 import { mapRequest } from "../../packages/sdk/src/mapping.ts";
-import { CHARACTERS_PER_MINUTE, comparablePrice, formatPrice, isEstimate, priceOn } from "../price.ts";
+import { CHARACTERS_PER_MINUTE, comparablePrice, formatPrice, isEstimate } from "../price.ts";
 import { type AddOn, type Catalog, type CatalogModel, type CatalogProvider, type Feature, type FieldMapping, ModelType, type Price, type Support } from "../schema.ts";
 
 type Section = ModelType | "features" | "providers";
@@ -238,7 +238,6 @@ function officialPrice(price: Price): string {
   return `${amount} per ${PRICE_UNIT[price.unit]}`;
 }
 const modeText = (model: CatalogModel) => (model.type === "s2s" ? "Live conversation" : model.modes.map((mode) => MODE_NAME[mode]).join(", "));
-const today = () => new Date().toISOString().slice(0, 10);
 const languageCount = (model: CatalogModel) =>
   model.languages && `${model.languages.count}${model.languages.atLeast ? "+" : ""}`;
 
@@ -257,7 +256,7 @@ function ModelTable(props: { catalog: Catalog; models: CatalogModel[]; type: Mod
   ];
   const rows = props.models
     .map((model) => {
-      const price = model.price && priceOn(model.price, today());
+      const { price } = model;
       return { model, price, base: comparablePrice(type, price), estimated: !!price && isEstimate(type, price) };
     })
     .sort((a, b) => (a.base ?? Infinity) - (b.base ?? Infinity) || a.model.name.localeCompare(b.model.name));
@@ -457,12 +456,27 @@ export function exampleOptions(catalog: Catalog, model: CatalogModel): RequestOp
   }));
 }
 
+function FeatureRow(props: { support?: Omit<Support, "supported">; status?: Child; about?: string; children: Child }) {
+  const { support } = props;
+  const details = support && [props.about, support.note, support.values && `Accepts ${support.values.join(", ")}.`, support.limits && `Limits: ${limitText(support.limits)}.`].filter(Boolean).join(" ");
+  return (
+    <tr>
+      <th scope="row">{props.children}</th>
+      <td>{props.status ?? <span class="mark yes">{support?.always ? "✓ Always on" : "✓ Yes"}{support?.evidence === "tested" && ", tested"}</span>}</td>
+      <td>{support?.field && <code class="mono">{fieldText(support.field)}</code>}</td>
+      <td>{support?.addOn && `${addOnText(support.addOn)}${"perHour" in support.addOn ? " / hour" : ""}`}</td>
+      <td class="details">{details}</td>
+      <td>{support && <Source url={support.source} />}</td>
+    </tr>
+  );
+}
+
 export function ModelPage(props: { catalog: Catalog; model: CatalogModel }) {
   const { catalog, model } = props;
   const provider = catalog.providers[model.provider]!;
-  const price = model.price && priceOn(model.price, today());
-  const next = model.price?.next;
+  const { price } = model;
   const features = catalog.features.filter((feature) => feature.type === model.type);
+  const others = Object.values(model.other);
   const options = exampleOptions(catalog, model);
   const mapped = mapRequest(model, options);
   const facts: [string, Child][] = [
@@ -481,7 +495,6 @@ export function ModelPage(props: { catalog: Catalog; model: CatalogModel }) {
   const notes = [
     model.shutdown && `The provider shuts this model down on ${model.shutdown}.`,
     price?.note,
-    price && next && price.amount !== next.amount && `From ${next.from} the price is ${formatPrice(comparablePrice(model.type, { ...price, amount: next.amount }), true)} per ${UNIT[model.type]}.`,
     Object.keys(model.limits).length > 0 && `Limits: ${limitText(model.limits)}.`,
     ...model.conflicts.map((conflict) => conflict.note),
   ].filter((note): note is string => !!note);
@@ -496,25 +509,21 @@ export function ModelPage(props: { catalog: Catalog; model: CatalogModel }) {
       <dl class="fact-grid">{facts.map(([label, value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
       {notes.length > 0 && <ul class="notes">{notes.map((note) => <li>{note}</li>)}</ul>}
       <section class="table-section">
-        <div class="section-heading"><h3>Features</h3><span>{Object.values(model.features).filter((s) => s.supported).length}</span></div>
+        <div class="section-heading"><h3>Features</h3><span>{Object.values(model.features).filter((s) => s.supported).length + others.length}</span></div>
         <div class="table-wrap">
           <table class="compact feature-list">
             <thead><tr><th scope="col">Feature</th><th scope="col">Support</th><th scope="col">Provider field</th><th scope="col">Extra cost</th><th scope="col">Details</th><th scope="col">Source</th></tr></thead>
             <tbody>
               {features.map((feature) => {
                 const support = model.features[feature.id];
-                const details = support && [support.note, support.values && `Accepts ${support.values.join(", ")}.`, support.limits && `Limits: ${limitText(support.limits)}.`].filter(Boolean).join(" ");
                 return (
-                  <tr>
-                    <th scope="row"><a class="primary-link" href={`/features/#${feature.type}-${feature.id}`}>{feature.name}</a> <code class="mono subtle">{feature.id}</code></th>
-                    <td>{!support ? <Missing model={model} field={feature.id} long /> : !support.supported ? <span class="mark no">✕ No</span> : <span class="mark yes">{support.always ? "✓ Always on" : "✓ Yes"}{support.evidence === "tested" && ", tested"}</span>}</td>
-                    <td>{support?.field && <code class="mono">{fieldText(support.field)}</code>}</td>
-                    <td>{support?.addOn && `${addOnText(support.addOn)}${"perHour" in support.addOn ? " / hour" : ""}`}</td>
-                    <td class="details">{details}</td>
-                    <td>{support && <Source url={support.source} />}</td>
-                  </tr>
+                  <FeatureRow support={support} status={!support ? <Missing model={model} field={feature.id} long /> : !support.supported ? <span class="mark no">✕ No</span> : undefined}>
+                    <a class="primary-link" href={`/features/#${feature.type}-${feature.id}`}>{feature.name}</a> <code class="mono subtle">{feature.id}</code>
+                  </FeatureRow>
                 );
               })}
+              {others.length > 0 && <tr><th scope="colgroup" colspan={6} class="subtle row-heading">Only described in {provider.name}’s own terms</th></tr>}
+              {others.map((other) => <FeatureRow support={other} about={other.description}>{other.name}</FeatureRow>)}
             </tbody>
           </table>
         </div>

@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "KugelAudio text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2026-06-06"
 openWeights = false
@@ -21,11 +21,27 @@ source = "https://docs.elbic.com/pricing"
 count = 39
 source = "https://docs.elbic.com/models"
 
+[other.guidance]
+name = "Guidance strength"
+description = "Set how closely the result follows the text and the voice."
+field = { path = "cfg_scale" }
+source = "https://docs.elbic.com/api-reference/tts/stream"
+
+[other.watermark]
+name = "Watermark"
+description = "Mark the audio as made by AI."
+always = true
+source = "https://docs.elbic.com/api-reference/tts/audio-formats"
+
 [undocumented]
 seed = "https://docs.elbic.com/api-reference/tts/generate"
 voiceDesign = "https://docs.elbic.com/api-reference/tts/generate"
 instructions = "https://docs.elbic.com/api-reference/tts/generate"
 emotion = "https://docs.elbic.com/api-reference/tts/generate"
+volume = "https://docs.elbic.com/api-reference/tts/audio-formats"
+pitch = "https://docs.elbic.com/api-reference/tts/audio-formats"
+pauses = "https://docs.elbic.com/api-reference/tts/audio-formats"
+continuity = "https://docs.elbic.com/api-reference/tts/audio-formats"
 
 [features.voice]
 field = { path = "voice_id" }
@@ -72,3 +88,12 @@ source = "https://docs.elbic.com/models"
 [features.ssml]
 field = { syntax = "<break>, <spell>, and <prosody rate> tags" }
 source = "https://docs.elbic.com/api-reference/tts/generate"
+
+[features.temperature]
+field = { path = "temperature" }
+note = "From 0 to 1."
+source = "https://docs.elbic.com/api-reference/tts/multi-context"
+
+[features.normalization]
+field = { path = "normalize" }
+source = "https://docs.elbic.com/api-reference/tts/stream"

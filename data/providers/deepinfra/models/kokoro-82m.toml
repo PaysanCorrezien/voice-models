@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from DeepInfra."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2025-01-27"
 openWeights = true
@@ -28,6 +28,12 @@ voiceDesign = "https://deepinfra.com/hexgrad/Kokoro-82M"
 multiSpeaker = "https://deepinfra.com/hexgrad/Kokoro-82M"
 streamInput = "https://deepinfra.com/hexgrad/Kokoro-82M"
 ssml = "https://deepinfra.com/hexgrad/Kokoro-82M"
+volume = "https://deepinfra.com/hexgrad/Kokoro-82M"
+pitch = "https://deepinfra.com/hexgrad/Kokoro-82M"
+pauses = "https://deepinfra.com/hexgrad/Kokoro-82M"
+normalization = "https://deepinfra.com/hexgrad/Kokoro-82M"
+temperature = "https://deepinfra.com/hexgrad/Kokoro-82M"
+continuity = "https://deepinfra.com/hexgrad/Kokoro-82M"
 
 [features.voice]
 field = { path = "voice" }

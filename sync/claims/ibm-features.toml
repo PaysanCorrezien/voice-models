@@ -1,0 +1,460 @@
+provider = "ibm"
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "punctuation"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+quote = "transcribe the speech with proper punctuation and capitalization"
+value = { note = "Ask for it in the prompt." }
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "punctuation"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+quote = "transcribe the speech with proper punctuation and capitalization"
+value = { note = "Ask for it in the prompt." }
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "punctuation"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+quote = "Native punctuation & capitalization"
+value = { always = true }
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "keytermWeights"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "savedVocabulary"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "contextFacts"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "history"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "spellingRules"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "translationTerms"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "strictLanguages"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "punctuation"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "formatting"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "profanityFilter"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "captions"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "summary"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "sentiment"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "topics"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "endpointDelay"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "noiseReduction"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "alternatives"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-4.0-1b-speech"]
+field = "knownSpeakers"
+source = "https://huggingface.co/ibm-granite/granite-4.0-1b-speech"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "keytermWeights"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "savedVocabulary"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "contextFacts"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "history"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "spellingRules"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "translationTerms"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "strictLanguages"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "formatting"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "profanityFilter"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "captions"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "summary"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "sentiment"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "topics"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "endpointDelay"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "noiseReduction"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "alternatives"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-4.1-2b"]
+field = "knownSpeakers"
+source = "https://huggingface.co/ibm-granite/granite-speech-4.1-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "keytermWeights"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "savedVocabulary"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "contextFacts"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "history"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "spellingRules"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "translationTerms"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "strictLanguages"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "formatting"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "profanityFilter"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "captions"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "summary"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "sentiment"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "topics"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "endpointDelay"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "noiseReduction"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "alternatives"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-2b"]
+field = "knownSpeakers"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-2b"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "keytermWeights"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "savedVocabulary"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "contextFacts"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "history"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "spellingRules"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "translationTerms"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "strictLanguages"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "formatting"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "profanityFilter"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "captions"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "summary"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "sentiment"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "topics"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "endpointDelay"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "noiseReduction"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "alternatives"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false
+
+[[claims]]
+models = ["granite-speech-5.0-470m-turboctc"]
+field = "knownSpeakers"
+source = "https://huggingface.co/ibm-granite/granite-speech-5.0-470m-turboctc"
+documented = false

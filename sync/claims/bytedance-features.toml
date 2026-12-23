@@ -1,0 +1,179 @@
+provider = "bytedance"
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "volume"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-websocket"
+quote = "The volume multiplier ranges from"
+value = { field = { path = "volume" }, note = "From 0.5 to 2." }
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "pitch"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-websocket"
+quote = "Pitch adjustment ranges from"
+value = { field = { path = "pitch" }, note = "From -12 to 12." }
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "normalization"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-websocket"
+quote = "to normalize numbers, dates, and similar input"
+value = { field = { path = "text_normalization" } }
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "continuity"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-websocket"
+quote = "links sequential synthesis requests that share the same context"
+value = { field = { path = "session_id" } }
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "other.similarity"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-websocket"
+quote = "to enable similarity boost"
+value = { name = "Voice similarity", description = "Stay closer to the cloned voice.", field = { path = "similarity_boost" } }
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "other.markdown"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-websocket"
+quote = "enable_markdown_filter"
+value = { name = "Markdown clean-up", description = "Read Markdown text without saying its symbols.", field = { path = "enable_markdown_filter" } }
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "other.trailingSilence"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-http-streaming"
+quote = "Silence is appended only after the final sentence"
+value = { name = "Silence at the end", description = "Add silence after the last sentence.", field = { path = "silence_duration" } }
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "volume"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+quote = "means 2.0x volume"
+value = { field = { path = "loudness_rate" }, note = "From -50 to 100." }
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "pitch"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+quote = "Higher values result in a higher pitch"
+value = { field = { path = "pitch_rate" }, note = "From -12 to 12." }
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "other.watermark"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+quote = "Adds an audio rhythm marker at the end of the synthesized audio"
+value = { name = "Watermark", description = "Mark the audio as made by AI.", field = { path = "aigc_watermark" } }
+
+[[claims]]
+models = ["megatts3"]
+field = "volume"
+source = "https://huggingface.co/ByteDance/MegaTTS3"
+documented = false
+
+[[claims]]
+models = ["megatts3"]
+field = "pitch"
+source = "https://huggingface.co/ByteDance/MegaTTS3"
+documented = false
+
+[[claims]]
+models = ["megatts3"]
+field = "pauses"
+source = "https://huggingface.co/ByteDance/MegaTTS3"
+documented = false
+
+[[claims]]
+models = ["megatts3"]
+field = "normalization"
+source = "https://huggingface.co/ByteDance/MegaTTS3"
+documented = false
+
+[[claims]]
+models = ["megatts3"]
+field = "temperature"
+source = "https://huggingface.co/ByteDance/MegaTTS3"
+documented = false
+
+[[claims]]
+models = ["megatts3"]
+field = "continuity"
+source = "https://huggingface.co/ByteDance/MegaTTS3"
+documented = false
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "pauses"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+documented = false
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "normalization"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+documented = false
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "temperature"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+documented = false
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "continuity"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+documented = false
+
+[[claims]]
+models = ["seed-audio-1-5"]
+field = "volume"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio1-5colaunch"
+documented = false
+
+[[claims]]
+models = ["seed-audio-1-5"]
+field = "pitch"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio1-5colaunch"
+documented = false
+
+[[claims]]
+models = ["seed-audio-1-5"]
+field = "pauses"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio1-5colaunch"
+documented = false
+
+[[claims]]
+models = ["seed-audio-1-5"]
+field = "normalization"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio1-5colaunch"
+documented = false
+
+[[claims]]
+models = ["seed-audio-1-5"]
+field = "temperature"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio1-5colaunch"
+documented = false
+
+[[claims]]
+models = ["seed-audio-1-5"]
+field = "continuity"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio1-5colaunch"
+documented = false
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "pauses"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-websocket"
+documented = false
+
+[[claims]]
+models = ["seed-tts-3-0"]
+field = "temperature"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-websocket"
+documented = false

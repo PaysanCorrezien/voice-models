@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Amazon speech to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
@@ -19,6 +19,12 @@ source = "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/
 count = 10
 source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-language-support.html"
 
+[other.textInput]
+name = "Typed messages"
+description = "Send text during a voice conversation."
+field = { path = "interactive" }
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-input-events.html"
+
 [undocumented]
 voiceCloning = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-input-events.html"
 imageInput = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-input-events.html"
@@ -26,6 +32,10 @@ reasoning = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-input
 translation = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-language-support.html"
 webrtc = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-getting-started.html"
 sip = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-getting-started.html"
+keyterms = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-input-events.html"
+noiseReduction = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-input-events.html"
+speed = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-input-events.html"
+textOutput = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-input-events.html"
 
 [features.tools]
 source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/using-conversational-speech.html"
@@ -57,3 +67,7 @@ source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-output-e
 
 [features.sessionResume]
 source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-getting-started.html"
+
+[features.temperature]
+field = { path = "inferenceConfiguration.temperature" }
+source = "https://docs.aws.amazon.com/nova/latest/userguide/input-events.html"

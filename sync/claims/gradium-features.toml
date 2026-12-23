@@ -1,0 +1,250 @@
+provider = "gradium"
+
+[[claims]]
+models = ["gradium-stt", "gradium-stt-realtime"]
+field = "other.temperature"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+quote = "Sampling temperature for text generation"
+value = { name = "Temperature", description = "Set how much the output varies between requests.", field = { path = "json_config.temp" } }
+
+[[claims]]
+models = ["gradium-stt", "gradium-stt-realtime"]
+field = "other.latencyMode"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+quote = "Higher values improve quality at the cost of latency"
+value = { name = "Speed or accuracy delay", description = "Wait longer for better accuracy, or less for quicker text.", field = { path = "json_config.delay_in_frames" } }
+
+[[claims]]
+models = ["gradium-stt-realtime"]
+field = "other.manualFinalization"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+quote = "connection.send_flush(FlushId"
+value = { name = "Finish on demand", description = "Ask for the final text now, without waiting for silence.", field = { syntax = "{\"type\":\"flush\"}" } }
+
+[[claims]]
+models = ["gradium-tts"]
+field = "normalization"
+source = "https://docs.gradium.ai/guides/voice-settings"
+quote = "Text-rewriting rules applied before synthesis"
+value = { field = { path = "json_config.rewrite_rules" } }
+
+[[claims]]
+models = ["gradium-stt", "gradium-stt-realtime"]
+field = "keytermWeights"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+quote = "keywords object { \"words\": string[], \"boost\": -6..6 } Bias transcription toward a custom dictionary of terms."
+value = { field = { path = "json_config.keywords.boost" }, limits = { max = 6 }, note = "The accepted boost range is -6 to 6; one boost applies to the submitted keyword list." }
+
+[[claims]]
+models = ["gradium-tts"]
+field = "pauses"
+source = "https://docs.gradium.ai/guides/voice-settings"
+quote = "The TTS engine recognises the <flush> and <break time=\"...\" />"
+value = { field = { syntax = "<break time=\"500ms\" />" } }
+
+[[claims]]
+models = ["gradium-tts"]
+field = "temperature"
+source = "https://docs.gradium.ai/guides/voice-settings"
+quote = "Sampling temperature. 0.0 is deterministic; higher values produce more diverse output."
+value = { field = { path = "json_config.temp" }, limits = { max = 1.4 } }
+
+[[claims]]
+models = ["phonon-31m-en"]
+field = "normalization"
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+quote = "lang, which selects how text is normalized (numbers, symbols, dates)."
+value = { field = { path = "lang" } }
+
+[[claims]]
+models = ["phonon-40m-multilingual"]
+field = "normalization"
+source = "https://huggingface.co/gradium/phonon-40m-multilingual"
+quote = "takes lang, which selects how text is normalized (numbers, symbols, dates)."
+value = { field = { path = "lang" } }
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "keytermPronunciations"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "savedVocabulary"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "contextFacts"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "history"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "spellingRules"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "translationTerms"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "strictLanguages"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "punctuation"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "formatting"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "profanityFilter"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "captions"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "summary"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "sentiment"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "topics"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "endpointDelay"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "noiseReduction"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "alternatives"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+documented = false
+
+[[claims]]
+models = ["gradium-stt-realtime", "gradium-stt"]
+field = "knownSpeakers"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+documented = false
+
+[[claims]]
+models = ["gradium-tts"]
+field = "volume"
+source = "https://docs.gradium.ai/guides/voice-settings"
+documented = false
+
+[[claims]]
+models = ["gradium-tts"]
+field = "pitch"
+source = "https://docs.gradium.ai/guides/voice-settings"
+documented = false
+
+[[claims]]
+models = ["gradium-tts"]
+field = "continuity"
+source = "https://docs.gradium.ai/guides/voice-settings"
+documented = false
+
+[[claims]]
+models = ["phonon-31m-en"]
+field = "volume"
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-31m-en"]
+field = "pitch"
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-31m-en"]
+field = "pauses"
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-31m-en"]
+field = "temperature"
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-31m-en"]
+field = "continuity"
+source = "https://huggingface.co/gradium/phonon-31m-en/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["phonon-40m-multilingual"]
+field = "volume"
+source = "https://huggingface.co/gradium/phonon-40m-multilingual"
+documented = false
+
+[[claims]]
+models = ["phonon-40m-multilingual"]
+field = "pitch"
+source = "https://huggingface.co/gradium/phonon-40m-multilingual"
+documented = false
+
+[[claims]]
+models = ["phonon-40m-multilingual"]
+field = "pauses"
+source = "https://huggingface.co/gradium/phonon-40m-multilingual"
+documented = false
+
+[[claims]]
+models = ["phonon-40m-multilingual"]
+field = "temperature"
+source = "https://huggingface.co/gradium/phonon-40m-multilingual"
+documented = false
+
+[[claims]]
+models = ["phonon-40m-multilingual"]
+field = "continuity"
+source = "https://huggingface.co/gradium/phonon-40m-multilingual"
+documented = false

@@ -3,7 +3,7 @@ type = "stt"
 modes = ["realtime"]
 status = "ga"
 description = "Sprag speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/sprag"
 openWeights = false
 synced = ["model", "openWeights"]
@@ -16,6 +16,12 @@ source = "https://sprag.ai/pricing"
 [languages]
 count = 30
 source = "https://sprag.ai/models"
+
+[other.temperature]
+name = "Temperature"
+description = "Set how much the output varies between requests."
+field = { path = "temperature" }
+source = "https://sprag.ai/docs/api/audio/transcriptions.md"
 
 [undocumented]
 languages = "https://sprag.ai/docs/stt/api/realtime"
@@ -34,6 +40,24 @@ numbersFormat = "https://sprag.ai/docs/stt/api/realtime"
 codeSwitching = "https://sprag.ai/docs/stt/api/realtime"
 confidence = "https://sprag.ai/docs/stt/api/realtime"
 translation = "https://sprag.ai/docs/stt/api/realtime"
+released = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+keytermWeights = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+keytermPronunciations = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+savedVocabulary = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+contextFacts = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+history = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+spellingRules = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+translationTerms = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+strictLanguages = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+punctuation = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+formatting = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+profanityFilter = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+summary = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+sentiment = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+topics = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+noiseReduction = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+alternatives = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
+knownSpeakers = "https://sprag.ai/docs/api/audio/voices/voice-id.md"
 
 [features.language]
 field = { path = "session.audio.input.transcription.language" }
@@ -54,3 +78,12 @@ source = "https://sprag.ai/docs/stt/api/realtime"
 [features.timestampGranularities]
 supported = false
 source = "https://sprag.ai/docs/stt/api/realtime"
+
+[features.captions]
+field = { path = "response_format" }
+values = ["srt", "vtt"]
+source = "https://sprag.ai/docs/stt/api/rest"
+
+[features.endpointDelay]
+field = { path = "turn_detection.silence_duration_ms" }
+source = "https://sprag.ai/docs/realtime"

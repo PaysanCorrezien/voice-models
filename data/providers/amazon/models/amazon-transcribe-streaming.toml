@@ -3,7 +3,7 @@ type = "stt"
 modes = ["realtime"]
 status = "ga"
 description = "Amazon speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/aws"
 openWeights = false
 synced = ["model", "openWeights"]
@@ -19,6 +19,25 @@ source = "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/transcribe/cur
 count = 98
 source = "https://docs.aws.amazon.com/transcribe/latest/dg/supported-languages.html"
 
+[other.customModel]
+name = "Custom language model"
+description = "Use a model trained on your own text."
+field = { path = "LanguageModelName" }
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+
+[other.partialStability]
+name = "Partial result stability"
+description = "Choose how much partial results may still change."
+field = { path = "PartialResultsStability" }
+values = ["low", "medium", "high"]
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+
+[other.sessionResume]
+name = "Session resume"
+description = "Continue a session after the connection drops."
+field = { path = "SessionResumeWindow" }
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+
 [undocumented]
 prompt = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
 numSpeakers = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
@@ -27,6 +46,20 @@ noVerbatim = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_str
 tagAudioEvents = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
 translation = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
 turnDetection = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+keytermWeights = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+keytermPronunciations = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+contextFacts = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+history = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+spellingRules = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+translationTerms = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+strictLanguages = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+captions = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+summary = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+sentiment = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+topics = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+endpointDelay = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+noiseReduction = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+knownSpeakers = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
 
 [features.language]
 source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
@@ -87,3 +120,25 @@ source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streami
 [features.numbersFormat]
 field = { path = "TranscriptFormat" }
 source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+
+[features.punctuation]
+always = true
+source = "https://docs.aws.amazon.com/transcribe/latest/dg/how-numbers.html"
+
+[features.savedVocabulary]
+field = { path = "VocabularyName" }
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+
+[features.profanityFilter]
+field = { path = "VocabularyFilterMethod" }
+values = ["remove", "mask", "tag"]
+note = "You supply the word list and name it in VocabularyFilterName."
+source = "https://docs.aws.amazon.com/transcribe/latest/APIReference/API_streaming_StartStreamTranscription.html"
+
+[features.formatting]
+always = true
+source = "https://docs.aws.amazon.com/transcribe/latest/dg/how-numbers.html"
+
+[features.alternatives]
+always = true
+source = "https://docs.aws.amazon.com/transcribe/latest/dg/feature-matrix.html"

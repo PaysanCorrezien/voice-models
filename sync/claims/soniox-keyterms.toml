@@ -1,0 +1,9 @@
+provider = "soniox"
+
+[[claims]]
+models = ["stt-async-v6", "stt-rt-v6"]
+field = "keyterms"
+source = "https://docs.soniox.com/stt/concepts/context.mdx"
+quote = "Maximum **8,000 tokens** (about 10,000 characters)."
+value = { limits = { tokens = 8000 }, note = "The limit covers the whole context object: terms, text, key facts and translation terms." }
+replaces = true

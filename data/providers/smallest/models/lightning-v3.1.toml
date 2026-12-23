@@ -4,7 +4,7 @@ modes = ["batch"]
 status = "deprecated"
 shutdown = "2026-11-30"
 description = "Smallest AI text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2026-03-24"
 openWeights = false
@@ -15,6 +15,11 @@ amount = 17.5
 unit = "million_characters"
 source = "https://smallest.ai/pricing"
 
+[other.profanityFilter]
+name = "Profanity filter"
+description = "Block or rewrite rude words before they are spoken."
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+
 [undocumented]
 voiceDesign = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
 ssml = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
@@ -22,6 +27,10 @@ instructions = "https://docs.smallest.ai/api-reference/models/text-to-speech/syn
 emotion = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
 seed = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
 multiSpeaker = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+volume = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+pitch = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+pauses = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+temperature = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
 
 [features.voice]
 field = { path = "voice_id" }
@@ -57,4 +66,12 @@ source = "https://docs.smallest.ai/api-reference/models/text-to-speech/tts"
 
 [features.pronunciation]
 supported = false
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+
+[features.continuity]
+field = { path = "context_id" }
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/tts"
+
+[features.normalization]
+field = { path = "language" }
 source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"

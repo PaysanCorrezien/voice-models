@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Maya Research text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2026-07-19"
 openWeights = false
@@ -21,6 +21,12 @@ timestamps = "https://docs.mayaresearch.ai/api-reference/tts"
 seed = "https://docs.mayaresearch.ai/api-reference/tts"
 pronunciation = "https://docs.mayaresearch.ai/api-reference/tts"
 multiSpeaker = "https://docs.mayaresearch.ai/api-reference/tts"
+price = "https://docs.mayaresearch.ai/reference/models"
+volume = "https://docs.mayaresearch.ai/reference/models"
+pitch = "https://docs.mayaresearch.ai/reference/models"
+pauses = "https://docs.mayaresearch.ai/reference/models"
+normalization = "https://docs.mayaresearch.ai/reference/models"
+temperature = "https://docs.mayaresearch.ai/reference/models"
 
 [features.voice]
 values = ["Ananya", "Arjun"]
@@ -62,3 +68,7 @@ source = "https://docs.mayaresearch.ai/api-reference/stream"
 [features.ssml]
 supported = false
 source = "https://docs.mayaresearch.ai/api-reference/tts"
+
+[features.continuity]
+field = { path = "context_id" }
+source = "https://docs.mayaresearch.ai/api-reference/stream"

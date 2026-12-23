@@ -1,0 +1,259 @@
+provider = "reson8"
+
+[[claims]]
+models = ["resonant-1", "rumble-2", "rumble-2-flash"]
+field = "savedVocabulary"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+quote = "ID of a custom model to bias transcription"
+value = { field = { path = "custom_model_id" } }
+
+[[claims]]
+models = ["resonant-1", "rumble-2", "rumble-2-flash"]
+field = "other.termStrength"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+quote = "Strength of contextual biasing"
+value = { name = "Key term strength", description = "Set how strongly all key terms are favoured.", field = { path = "bias_strength" } }
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "savedVocabulary"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+quote = "ID of a custom model to bias transcription"
+value = { field = { path = "custom_model_id" } }
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "other.termStrength"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+quote = "Strength of contextual biasing"
+value = { name = "Key term strength", description = "Set how strongly all key terms are favoured.", field = { path = "bias_strength" } }
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "other.manualFinalization"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+quote = "flush_request"
+value = { name = "Finish on demand", description = "Ask for the final text now, without waiting for silence.", field = { syntax = "{\"type\":\"flush_request\"}" } }
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "other.eagerTurnEnd"
+source = "https://docs.reson8.dev/api/speech-to-text/turns/"
+quote = "Emit an interim turn_end_candidate when the turn-end probability exceeds this threshold"
+value = { name = "Early end of turn", description = "Get an early signal that the speaker is probably done.", field = { path = "eager_turn_probability" } }
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "keytermWeights"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "keytermPronunciations"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "contextFacts"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "history"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "spellingRules"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "translationTerms"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "strictLanguages"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "punctuation"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "formatting"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "profanityFilter"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "captions"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "summary"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "sentiment"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "topics"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "endpointDelay"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "noiseReduction"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "alternatives"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1-realtime", "rumble-2-realtime"]
+field = "knownSpeakers"
+source = "https://docs.reson8.dev/api/speech-to-text/realtime/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2-flash", "rumble-2"]
+field = "keytermWeights"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2-flash", "rumble-2"]
+field = "keytermPronunciations"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2-flash", "rumble-2"]
+field = "contextFacts"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2-flash", "rumble-2"]
+field = "history"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2-flash", "rumble-2"]
+field = "spellingRules"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2-flash", "rumble-2"]
+field = "translationTerms"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2-flash", "rumble-2"]
+field = "strictLanguages"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2-flash", "rumble-2"]
+field = "punctuation"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2-flash", "rumble-2"]
+field = "formatting"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2-flash", "rumble-2"]
+field = "profanityFilter"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2-flash", "rumble-2"]
+field = "captions"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2-flash", "rumble-2"]
+field = "summary"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2-flash", "rumble-2"]
+field = "sentiment"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2-flash", "rumble-2"]
+field = "topics"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2-flash", "rumble-2"]
+field = "endpointDelay"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2-flash", "rumble-2"]
+field = "noiseReduction"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2-flash", "rumble-2"]
+field = "alternatives"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false
+
+[[claims]]
+models = ["resonant-1", "rumble-2-flash", "rumble-2"]
+field = "knownSpeakers"
+source = "https://docs.reson8.dev/api/speech-to-text/prerecorded/"
+documented = false

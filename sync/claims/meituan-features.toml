@@ -1,0 +1,31 @@
+provider = "meituan"
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "keyterms"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+documented = false
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "noiseReduction"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+documented = false
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "speed"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+documented = false
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "temperature"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+documented = false
+
+[[claims]]
+models = ["longcat-flash-omni"]
+field = "textOutput"
+source = "https://huggingface.co/meituan-longcat/LongCat-Flash-Omni"
+documented = false

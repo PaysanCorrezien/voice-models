@@ -1,0 +1,53 @@
+provider = "piper"
+
+[[claims]]
+models = ["piper"]
+field = "volume"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+quote = "volume=0.5, # half as loud"
+value = { field = { path = "volume" } }
+
+[[claims]]
+models = ["piper"]
+field = "other.loudness"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/CLI.md"
+quote = "disable automatic volume normalization"
+value = { name = "Even loudness", description = "Bring the speech to a steady loudness.", field = { syntax = "--no-normalize" } }
+
+[[claims]]
+models = ["piper"]
+field = "pauses"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/CLI.md"
+quote = "add seconds of silence to all but the last sentence"
+value = { field = { syntax = "--sentence-silence 0.5" }, note = "Only between sentences." }
+
+[[claims]]
+models = ["piper"]
+field = "other.variation"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/docs/API_PYTHON.md"
+quote = "noise_w_scale=1.0, # more speaking variation"
+value = { name = "Speaking variation", description = "Vary the length and rhythm of the sounds.", field = { path = "noise_w_scale" } }
+
+[[claims]]
+models = ["piper"]
+field = "pitch"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/README.md"
+documented = false
+
+[[claims]]
+models = ["piper"]
+field = "normalization"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/README.md"
+documented = false
+
+[[claims]]
+models = ["piper"]
+field = "temperature"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/README.md"
+documented = false
+
+[[claims]]
+models = ["piper"]
+field = "continuity"
+source = "https://raw.githubusercontent.com/OHF-Voice/piper1-gpl/main/README.md"
+documented = false

@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Open weights speech to speech model from Liquid AI."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
 released = "2026-09-08"
 openWeights = true
@@ -29,6 +29,9 @@ imageInput = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
 webrtc = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
 sip = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
 sessionResume = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+keyterms = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+noiseReduction = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+speed = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
 
 [features.inputTranscript]
 note = "As a separate transcription task."
@@ -60,3 +63,11 @@ source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
 [features.translation]
 note = "The examples translate to text, and the same model supports speech synthesis."
 source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+
+[features.textOutput]
+supported = true
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+
+[features.temperature]
+field = { path = "temperature" }
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B/raw/main/README.md"

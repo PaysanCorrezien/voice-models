@@ -3,7 +3,7 @@ type = "tts"
 status = "ga"
 modes = ["batch", "realtime"]
 description = "Eleven v3 for conversations."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "models"
 released = "2026-08-19"
 openWeights = false
@@ -19,8 +19,41 @@ amount = 40
 unit = "million_characters"
 source = "pricing"
 
+[other.stability]
+name = "Steadiness"
+description = "Set how even or how varied the voice is."
+field = { path = "voice_settings.stability" }
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+
+[other.voiceSimilarity]
+name = "Closeness to the voice"
+description = "Set how closely the result follows the original voice."
+field = { path = "voice_settings.similarity_boost" }
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+
+[other.styleStrength]
+name = "Style strength"
+description = "Make the speaking style of the voice stronger."
+field = { path = "voice_settings.style" }
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+
+[other.speakerBoost]
+name = "Speaker boost"
+description = "Bring the result closer to the original speaker, a little slower."
+field = { path = "voice_settings.use_speaker_boost" }
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+
+[other.soundEffects]
+name = "Sound effect"
+description = "Add an effect such as an echo to the voice."
+field = { path = "audio_effects" }
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+
 [undocumented]
 instructions = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+volume = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+pitch = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+temperature = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
 
 [features.voice]
 source = "tts-api"
@@ -57,8 +90,8 @@ source = "tts-api"
 note = "Through pronunciation dictionaries."
 
 [features.sampleRate]
-field = { path = "output_format" }
 source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+field = { syntax = "part of output_format" }
 
 [features.voiceDesign]
 source = "https://elevenlabs.io/docs/changelog"
@@ -78,3 +111,17 @@ source = "https://elevenlabs.io/docs/overview/models"
 [features.streamInput]
 note = "Text to Dialogue WebSocket."
 source = "https://elevenlabs.io/docs/overview/models"
+
+[features.normalization]
+field = { path = "apply_text_normalization" }
+values = ["auto", "on", "off"]
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+
+[features.continuity]
+field = { path = "previous_text" }
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+
+[features.pauses]
+supported = true
+note = "Use audio tags and punctuation; exact lengths are not possible."
+source = "https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices"

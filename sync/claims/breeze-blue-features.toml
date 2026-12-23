@@ -1,0 +1,52 @@
+provider = "breeze-blue"
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "volume"
+source = "https://docs.breezeblue.ai/api-reference/text-to-speech/stream-text-to-speech"
+quote = "Values above 1.0 may clip peaks"
+value = { field = { path = "voice_settings.volume" } }
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "other.guidance"
+source = "https://docs.breezeblue.ai/api-reference/text-to-speech/stream-text-to-speech"
+quote = "\"guidance_scale\": 4.0"
+value = { name = "Guidance strength", description = "Set how closely the result follows the text and the voice.", field = { path = "voice_settings.guidance_scale" } }
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "other.similarity"
+source = "https://docs.breezeblue.ai/api-reference/text-to-speech/stream-text-to-speech"
+quote = "Improve similarity to the reference voice"
+value = { name = "Voice similarity", description = "Stay closer to the cloned voice.", field = { path = "voice_settings.use_speaker_boost" } }
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "pitch"
+source = "https://huggingface.co/BreezeBlue/Breeze-TTS-2"
+documented = false
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "pauses"
+source = "https://huggingface.co/BreezeBlue/Breeze-TTS-2"
+documented = false
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "normalization"
+source = "https://huggingface.co/BreezeBlue/Breeze-TTS-2"
+documented = false
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "temperature"
+source = "https://huggingface.co/BreezeBlue/Breeze-TTS-2"
+documented = false
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "continuity"
+source = "https://huggingface.co/BreezeBlue/Breeze-TTS-2"
+documented = false

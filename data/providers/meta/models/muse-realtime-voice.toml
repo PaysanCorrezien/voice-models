@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Meta speech to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
@@ -20,6 +20,10 @@ source = "https://dev.meta.ai/docs/muse-realtime-voice"
 [undocumented]
 voiceCloning = "https://dev.meta.ai/docs/muse-realtime-voice"
 translation = "https://dev.meta.ai/docs/muse-realtime-voice"
+keyterms = "https://dev.meta.ai/docs/muse-realtime-voice"
+noiseReduction = "https://dev.meta.ai/docs/muse-realtime-voice"
+speed = "https://dev.meta.ai/docs/muse-realtime-voice"
+temperature = "https://dev.meta.ai/docs/muse-realtime-voice"
 
 [features.tools]
 field = { path = "session.delegation" }
@@ -74,5 +78,9 @@ supported = false
 source = "https://dev.meta.ai/docs/muse-realtime-voice"
 
 [features.sessionResume]
+supported = false
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+
+[features.textOutput]
 supported = false
 source = "https://dev.meta.ai/docs/muse-realtime-voice"

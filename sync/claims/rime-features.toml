@@ -1,0 +1,128 @@
+provider = "rime"
+
+[[claims]]
+models = ["coda", "coda-v2"]
+field = "temperature"
+source = "https://docs.rime.ai/api-reference/coda/websocket-v1"
+quote = "does not accept temperature"
+value = { supported = false }
+
+[[claims]]
+models = ["mist-v3"]
+field = "pauses"
+source = "https://docs.rime.ai/api-reference/mistv3/websockets.md"
+quote = "adds pauses between words enclosed in angle brackets"
+value = { field = { path = "pauseBetweenBrackets" }, note = "The number in the brackets is the pause in milliseconds." }
+
+[[claims]]
+models = ["mist-v3"]
+field = "normalization"
+source = "https://docs.rime.ai/api-reference/mistv3/websocket-v1"
+quote = "after text normalization, so numbers appear spelled out"
+value = { always = true }
+
+[[claims]]
+models = ["mist-v3"]
+field = "other.segmentation"
+source = "https://docs.rime.ai/api-reference/mistv3/websockets.md"
+quote = "Controls how text is segmented for synthesis"
+value = { name = "Text splitting", description = "Choose when incoming text is turned into speech.", field = { path = "segment" } }
+
+[[claims]]
+models = ["coda", "coda-v2"]
+field = "other.segmentation"
+source = "https://docs.rime.ai/api-reference/coda/websockets"
+quote = "Controls how text is segmented for synthesis"
+value = { name = "Text splitting", description = "Choose when incoming text is turned into speech.", field = { path = "segment" } }
+
+[[claims]]
+models = ["prism"]
+field = "speed"
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+quote = "How fast replies are spoken"
+value = { field = { path = "speed" }, note = "From 0.85 to 1.3." }
+
+[[claims]]
+models = ["prism"]
+field = "other.interruptMinWords"
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+quote = "How many words the caller must say over a reply’s audio to interrupt it"
+value = { name = "Words needed to interrupt", description = "Set how many words the caller must say before the reply stops.", field = { path = "turn_detection.interrupt_min_words" } }
+
+[[claims]]
+models = ["coda-v2", "coda"]
+field = "volume"
+source = "https://docs.rime.ai/api-reference/coda/websocket-v1"
+documented = false
+
+[[claims]]
+models = ["coda-v2", "coda"]
+field = "pitch"
+source = "https://docs.rime.ai/api-reference/coda/websocket-v1"
+documented = false
+
+[[claims]]
+models = ["coda-v2", "coda"]
+field = "pauses"
+source = "https://docs.rime.ai/api-reference/coda/websocket-v1"
+documented = false
+
+[[claims]]
+models = ["coda-v2", "coda"]
+field = "normalization"
+source = "https://docs.rime.ai/api-reference/coda/websocket-v1"
+documented = false
+
+[[claims]]
+models = ["coda-v2", "coda"]
+field = "continuity"
+source = "https://docs.rime.ai/api-reference/coda/websocket-v1"
+documented = false
+
+[[claims]]
+models = ["mist-v3"]
+field = "volume"
+source = "https://docs.rime.ai/api-reference/mistv3/websockets.md"
+documented = false
+
+[[claims]]
+models = ["mist-v3"]
+field = "pitch"
+source = "https://docs.rime.ai/api-reference/mistv3/websockets.md"
+documented = false
+
+[[claims]]
+models = ["mist-v3"]
+field = "temperature"
+source = "https://docs.rime.ai/api-reference/mistv3/websockets.md"
+documented = false
+
+[[claims]]
+models = ["mist-v3"]
+field = "continuity"
+source = "https://docs.rime.ai/api-reference/mistv3/websockets.md"
+documented = false
+
+[[claims]]
+models = ["prism"]
+field = "keyterms"
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+documented = false
+
+[[claims]]
+models = ["prism"]
+field = "noiseReduction"
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+documented = false
+
+[[claims]]
+models = ["prism"]
+field = "temperature"
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+documented = false
+
+[[claims]]
+models = ["prism"]
+field = "textOutput"
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+documented = false

@@ -3,7 +3,7 @@ type = "stt"
 status = "ga"
 modes = ["batch"]
 description = "Faster and cheaper Whisper."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "stt"
 released = "2024-10-01"
 openWeights = true
@@ -26,6 +26,12 @@ source = "https://console.groq.com/docs/model/whisper-large-v3-turbo"
 note = "Computers, phones and browsers through whisper.cpp."
 source = "https://raw.githubusercontent.com/ggml-org/whisper.cpp/master/README.md"
 
+[other.temperature]
+name = "Temperature"
+description = "Set how much the output varies between requests."
+field = { path = "temperature" }
+source = "https://console.groq.com/docs/speech-to-text"
+
 [undocumented]
 diarize = "https://console.groq.com/docs/speech-to-text"
 numSpeakers = "https://console.groq.com/docs/speech-to-text"
@@ -41,6 +47,25 @@ codeSwitching = "https://console.groq.com/docs/speech-to-text"
 interimResults = "https://console.groq.com/docs/speech-to-text"
 turnDetection = "https://console.groq.com/docs/speech-to-text"
 languages = "https://console.groq.com/docs/speech-to-text"
+keytermWeights = "https://console.groq.com/docs/speech-to-text"
+keytermPronunciations = "https://console.groq.com/docs/speech-to-text"
+savedVocabulary = "https://console.groq.com/docs/speech-to-text"
+contextFacts = "https://console.groq.com/docs/speech-to-text"
+history = "https://console.groq.com/docs/speech-to-text"
+spellingRules = "https://console.groq.com/docs/speech-to-text"
+translationTerms = "https://console.groq.com/docs/speech-to-text"
+strictLanguages = "https://console.groq.com/docs/speech-to-text"
+punctuation = "https://console.groq.com/docs/speech-to-text"
+formatting = "https://console.groq.com/docs/speech-to-text"
+profanityFilter = "https://console.groq.com/docs/speech-to-text"
+captions = "https://console.groq.com/docs/speech-to-text"
+summary = "https://console.groq.com/docs/speech-to-text"
+sentiment = "https://console.groq.com/docs/speech-to-text"
+topics = "https://console.groq.com/docs/speech-to-text"
+endpointDelay = "https://console.groq.com/docs/speech-to-text"
+noiseReduction = "https://console.groq.com/docs/speech-to-text"
+alternatives = "https://console.groq.com/docs/speech-to-text"
+knownSpeakers = "https://console.groq.com/docs/speech-to-text"
 
 [features.language]
 source = "stt"
@@ -54,7 +79,7 @@ source = "stt"
 values = ["word", "segment"]
 
 [features.keyterms]
-field = { path = "prompt" }
+field = { path = "prompt", separator = ", " }
 source = "https://console.groq.com/docs/speech-to-text"
 
 [features.useMultiChannel]

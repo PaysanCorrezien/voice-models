@@ -3,7 +3,7 @@ type = "stt"
 status = "ga"
 modes = ["realtime"]
 description = "Live model with built-in turn detection, for voice agents."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "models"
 openWeights = false
 synced = ["openWeights"]
@@ -14,10 +14,27 @@ codes = ["en"]
 source = "models"
 
 [price]
-amount = 0.0065
+amount = 0.0077
 unit = "minute"
 source = "pricing"
-note = "Promotional price; the list price is $0.0077 per minute."
+
+[other.endpointSensitivity]
+name = "End-of-turn confidence"
+description = "Set how sure the model must be before it ends a turn."
+field = { path = "eot_threshold" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+
+[other.eagerTurnEnd]
+name = "Early turn ending"
+description = "Get an early signal that a turn is probably over."
+field = { path = "eager_eot_threshold" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+
+[other.manualFinalization]
+name = "Manual turn ending"
+description = "End the current turn at a moment you choose."
+field = { syntax = "{\"type\": \"ForceEndTurn\"}" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
 
 [undocumented]
 prompt = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
@@ -31,11 +48,28 @@ entityRedactionMode = "https://developers.deepgram.com/reference/speech-to-text/
 useMultiChannel = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
 languageDetection = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
 translation = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+keytermWeights = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+keytermPronunciations = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+savedVocabulary = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+contextFacts = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+history = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+spellingRules = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+translationTerms = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+strictLanguages = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+punctuation = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+formatting = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+captions = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+summary = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+sentiment = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+topics = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+noiseReduction = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+alternatives = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+knownSpeakers = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
 
 [features.keyterms]
-source = "keyterm"
 addOn = { perHour = 0.078 }
-limits = { terms = 100, tokens = 500 }
+limits = { tokens = 500 }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
 
 [features.timestampGranularities]
 always = true
@@ -74,4 +108,14 @@ source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
 [features.language]
 supported = false
 note = "English only."
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+
+[features.profanityFilter]
+field = { path = "profanity_filter" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"
+
+[features.endpointDelay]
+field = { path = "eot_timeout_ms" }
+example = 5000
+note = "From 500 to 60,000 ms. A turn normally ends sooner, on confidence."
 source = "https://developers.deepgram.com/reference/speech-to-text/listen-flux"

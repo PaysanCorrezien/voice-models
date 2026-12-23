@@ -1,0 +1,46 @@
+provider = "vita"
+
+[[claims]]
+models = ["freeze-omni"]
+field = "other.topP"
+source = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
+quote = "--top_p 0.8"
+value = { name = "Top P", description = "Limit how wide a choice the model has at each step.", field = { syntax = "--top_p 0.8" } }
+
+[[claims]]
+models = ["freeze-omni"]
+field = "other.topK"
+source = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
+quote = "--top_k 20"
+value = { name = "Top K", description = "Limit how many choices the model has at each step.", field = { syntax = "--top_k 20" } }
+
+[[claims]]
+models = ["freeze-omni"]
+field = "keyterms"
+source = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["freeze-omni"]
+field = "noiseReduction"
+source = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["freeze-omni"]
+field = "speed"
+source = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["freeze-omni"]
+field = "temperature"
+source = "https://raw.githubusercontent.com/VITA-MLLM/Freeze-Omni/main/README.md"
+quote = "--temperature 0.8"
+value = { field = { path = "temperature" } }
+
+[[claims]]
+models = ["freeze-omni"]
+field = "textOutput"
+source = "https://huggingface.co/VITA-MLLM/Freeze-Omni/raw/main/README.md"
+documented = false

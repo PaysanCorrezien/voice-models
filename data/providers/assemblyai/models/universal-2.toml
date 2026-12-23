@@ -3,7 +3,7 @@ type = "stt"
 status = "ga"
 modes = ["batch"]
 description = "Lower-cost model with the widest language coverage at AssemblyAI."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "models"
 
 [languages]
@@ -15,11 +15,64 @@ amount = 0.15
 unit = "hour"
 source = "pricing"
 
+[other.chapters]
+name = "Chapters"
+description = "Split the recording into chapters with a summary each. Marked as deprecated."
+field = { path = "auto_chapters" }
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+
+[other.keyPhrases]
+name = "Key phrases"
+description = "Pick out the most important phrases."
+field = { path = "auto_highlights" }
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+
+[other.contentModeration]
+name = "Content moderation"
+description = "Flag sensitive or unsafe topics."
+field = { path = "content_safety" }
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+
+[other.audioRedaction]
+name = "Beeped audio"
+description = "Get a copy of the audio with personal data beeped out."
+field = { path = "redact_pii_audio" }
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+
+[other.speechThreshold]
+name = "Minimum speech"
+description = "Reject audio that holds less than this share of speech."
+field = { path = "speech_threshold" }
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+
+[other.medicalDomain]
+name = "Medical and veterinary mode"
+description = "Recognise medicine names and clinical words better."
+field = { path = "domain" }
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+
+[other.speechUnderstanding]
+name = "Speaker names and custom formatting"
+description = "Name the speakers and format dates, phone numbers and emails your way."
+field = { syntax = "speech_understanding.request" }
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+
 [undocumented]
 diarizationThreshold = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
 numbersFormat = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
 interimResults = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
 turnDetection = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+keytermWeights = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+keytermPronunciations = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+savedVocabulary = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+contextFacts = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+history = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+translationTerms = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+strictLanguages = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+endpointDelay = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+noiseReduction = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+alternatives = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+knownSpeakers = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
 
 [features.language]
 source = "api"
@@ -28,9 +81,8 @@ source = "api"
 source = "api"
 
 [features.keyterms]
-source = "prompting"
-addOn = { perHour = 0.05 }
 limits = { terms = 200, wordsPerTerm = 6 }
+source = "https://www.assemblyai.com/pricing"
 
 [features.diarize]
 source = "speakers"
@@ -89,3 +141,39 @@ source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/trans
 [features.translation]
 field = { path = "speech_understanding.request.translation" }
 source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+
+[features.spellingRules]
+field = { syntax = "custom_spelling: [{\"from\": [\"heard\"], \"to\": \"Written\"}]" }
+note = "Up to 5 words are replaced by one word."
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+
+[features.punctuation]
+field = { path = "punctuate" }
+note = "On by default."
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+
+[features.formatting]
+field = { path = "format_text" }
+note = "On by default."
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+
+[features.profanityFilter]
+field = { path = "filter_profanity" }
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+
+[features.sentiment]
+field = { path = "sentiment_analysis" }
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+
+[features.topics]
+field = { path = "iab_categories" }
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+
+[features.summary]
+field = { path = "summarization" }
+note = "Marked as deprecated by the provider."
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+
+[features.captions]
+field = { syntax = "GET /v2/transcript/{id}/srt or /vtt" }
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/get-subtitles"

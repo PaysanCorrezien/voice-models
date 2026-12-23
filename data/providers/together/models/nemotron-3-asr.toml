@@ -3,7 +3,7 @@ type = "stt"
 modes = ["realtime"]
 status = "ga"
 description = "Open weights speech to text model from Together AI."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/nvidia-nemotron-asr-streaming"
 openWeights = true
 synced = ["model", "openWeights"]
@@ -33,6 +33,24 @@ numbersFormat = "https://docs.together.ai/reference/audio-transcriptions-realtim
 languageDetection = "https://docs.together.ai/reference/audio-transcriptions-realtime"
 codeSwitching = "https://docs.together.ai/reference/audio-transcriptions-realtime"
 translation = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+keytermWeights = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+keytermPronunciations = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+savedVocabulary = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+contextFacts = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+history = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+spellingRules = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+translationTerms = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+strictLanguages = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+punctuation = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+formatting = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+profanityFilter = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+captions = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+summary = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+sentiment = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+topics = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+noiseReduction = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+alternatives = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+knownSpeakers = "https://docs.together.ai/reference/audio-transcriptions-realtime"
 
 [features.interimResults]
 always = true
@@ -45,3 +63,7 @@ source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
 [features.confidence]
 note = "Log probabilities, when the server sends them."
 source = "https://docs.together.ai/docs/inference/transcription/streaming"
+
+[features.endpointDelay]
+field = { syntax = "turn_detection: {\"min_silence_duration_ms\": 500}" }
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"

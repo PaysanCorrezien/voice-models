@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "xAI speech to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
@@ -18,9 +18,24 @@ count = 20
 atLeast = true
 source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
 
+[other.idleTimeout]
+name = "Silence prompt"
+description = "Let the model speak again after a long silence."
+field = { path = "turn_detection.idle_timeout_ms" }
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+
+[other.pronunciation]
+name = "Pronunciation"
+description = "Replace words with the way they should be said."
+field = { path = "replace" }
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+
 [undocumented]
 imageInput = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
 translation = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+noiseReduction = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+temperature = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+textOutput = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
 
 [features.voice]
 source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
@@ -68,4 +83,14 @@ source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-sp
 [features.reasoning]
 field = { path = "reasoning.effort" }
 values = ["high", "none"]
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+
+[features.keyterms]
+field = { path = "audio.input.transcription.keyterms" }
+note = "Up to 100 terms of 50 characters."
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+
+[features.speed]
+field = { path = "audio.output.speed" }
+note = "From 0.7 to 1.5."
 source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"

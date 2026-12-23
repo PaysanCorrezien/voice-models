@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Open weights speech to text model from Replicate."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/whisper"
 released = "2023-11-06"
 openWeights = true
@@ -17,6 +17,30 @@ source = "https://artificialanalysis.ai/speech-to-text/models/whisper"
 [onDevice]
 note = "Computers, phones and browsers through whisper.cpp."
 source = "https://raw.githubusercontent.com/ggml-org/whisper.cpp/master/README.md"
+
+[other.temperature]
+name = "Temperature"
+description = "Set how much the output varies between requests."
+field = { path = "temperature" }
+source = "https://replicate.com/openai/whisper/llms.txt"
+
+[other.previousText]
+name = "Use previous text"
+description = "Feed earlier output back in, so that long audio stays consistent."
+field = { path = "condition_on_previous_text" }
+source = "https://replicate.com/openai/whisper/llms.txt"
+
+[other.silenceThreshold]
+name = "Silence threshold"
+description = "Set when a part counts as having no speech."
+field = { path = "no_speech_threshold" }
+source = "https://replicate.com/openai/whisper/llms.txt"
+
+[other.suppressTokens]
+name = "Blocked tokens"
+description = "List pieces of text the model must not write."
+field = { path = "suppress_tokens" }
+source = "https://replicate.com/openai/whisper/llms.txt"
 
 [undocumented]
 languages = "https://replicate.com/openai/whisper/llms.txt"
@@ -36,6 +60,24 @@ interimResults = "https://replicate.com/openai/whisper/llms.txt"
 turnDetection = "https://replicate.com/openai/whisper/llms.txt"
 languageCount = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
 confidence = "https://replicate.com/openai/whisper/llms.txt"
+keytermWeights = "https://replicate.com/openai/whisper/llms.txt"
+keytermPronunciations = "https://replicate.com/openai/whisper/llms.txt"
+savedVocabulary = "https://replicate.com/openai/whisper/llms.txt"
+contextFacts = "https://replicate.com/openai/whisper/llms.txt"
+history = "https://replicate.com/openai/whisper/llms.txt"
+spellingRules = "https://replicate.com/openai/whisper/llms.txt"
+translationTerms = "https://replicate.com/openai/whisper/llms.txt"
+strictLanguages = "https://replicate.com/openai/whisper/llms.txt"
+punctuation = "https://replicate.com/openai/whisper/llms.txt"
+formatting = "https://replicate.com/openai/whisper/llms.txt"
+profanityFilter = "https://replicate.com/openai/whisper/llms.txt"
+summary = "https://replicate.com/openai/whisper/llms.txt"
+sentiment = "https://replicate.com/openai/whisper/llms.txt"
+topics = "https://replicate.com/openai/whisper/llms.txt"
+endpointDelay = "https://replicate.com/openai/whisper/llms.txt"
+noiseReduction = "https://replicate.com/openai/whisper/llms.txt"
+alternatives = "https://replicate.com/openai/whisper/llms.txt"
+knownSpeakers = "https://replicate.com/openai/whisper/llms.txt"
 
 [features.language]
 field = { path = "language" }
@@ -55,4 +97,9 @@ source = "https://replicate.com/openai/whisper/llms.txt"
 
 [features.translation]
 field = { path = "translate" }
+source = "https://replicate.com/openai/whisper/llms.txt"
+
+[features.captions]
+supported = true
+note = "The reply holds an SRT file."
 source = "https://replicate.com/openai/whisper/llms.txt"

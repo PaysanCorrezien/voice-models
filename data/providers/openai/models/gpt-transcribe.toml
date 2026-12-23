@@ -3,7 +3,7 @@ type = "stt"
 status = "ga"
 modes = ["batch"]
 description = "OpenAI's recommended model for recorded audio."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "stt"
 openWeights = false
 synced = ["openWeights"]
@@ -17,6 +17,18 @@ source = "pricing"
 [limits]
 fileSize = "25 MB"
 
+[other.temperature]
+name = "Temperature"
+description = "Set how much the output varies between requests."
+field = { path = "temperature" }
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+
+[other.chunking]
+name = "Audio splitting"
+description = "Choose how long audio is cut into parts before transcription."
+field = { path = "chunking_strategy" }
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+
 [undocumented]
 numSpeakers = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
 diarizationThreshold = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
@@ -27,6 +39,24 @@ entityRedactionMode = "https://developers.openai.com/api/reference/resources/aud
 useMultiChannel = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
 numbersFormat = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
 codeSwitching = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+keytermWeights = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+keytermPronunciations = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+savedVocabulary = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+contextFacts = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+history = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+spellingRules = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+translationTerms = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+strictLanguages = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+punctuation = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+formatting = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+profanityFilter = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+summary = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+sentiment = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+topics = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+endpointDelay = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+noiseReduction = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+alternatives = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+knownSpeakers = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
 
 [features.languages]
 source = "stt"
@@ -65,3 +95,7 @@ source = "https://developers.openai.com/api/reference/resources/audio/subresourc
 supported = false
 note = "Can stream the transcript of a finished recording."
 source = "https://developers.openai.com/api/docs/changelog.md"
+
+[features.captions]
+supported = false
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"

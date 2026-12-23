@@ -3,7 +3,7 @@ type = "stt"
 modes = ["realtime"]
 status = "ga"
 description = "Zoom speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/zoom-scribe"
 openWeights = false
 synced = ["model", "openWeights", "price"]
@@ -18,6 +18,12 @@ count = 1
 codes = ["en"]
 source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
 
+[other.textPolishing]
+name = "Polished text"
+description = "Return a cleaned-up version of the text as well."
+field = { syntax = "outputs.text_polishing" }
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+
 [undocumented]
 prompt = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
 numSpeakers = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
@@ -30,6 +36,23 @@ numbersFormat = "https://developers.zoom.us/docs/ai-services/scribe/speech-confi
 confidence = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
 translation = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration/"
 noVerbatim = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
+keytermWeights = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+keytermPronunciations = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+contextFacts = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+history = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+spellingRules = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+translationTerms = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+strictLanguages = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+punctuation = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+formatting = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+captions = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+summary = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+sentiment = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+topics = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+endpointDelay = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+noiseReduction = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+alternatives = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+knownSpeakers = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
 
 [features.language]
 field = { path = "config.language" }
@@ -56,8 +79,8 @@ supported = false
 source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuration.md"
 
 [features.keyterms]
-field = { path = "config.vocabulary.phrases" }
-limits = { maxItems = 100 }
+field = { path = "config.vocabulary.phrases", as = "list" }
+limits = { terms = 100 }
 source = "https://developers.zoom.us/docs/ai-services/scribe/custom-vocabulary.md"
 
 [features.diarize]
@@ -71,4 +94,12 @@ source = "https://developers.zoom.us/docs/ai-services/scribe/speech-configuratio
 
 [features.turnDetection]
 always = true
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+
+[features.profanityFilter]
+field = { path = "config.profanity_filter" }
+source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"
+
+[features.savedVocabulary]
+field = { path = "config.vocabulary_id" }
 source = "https://developers.zoom.us/docs/ai-services/scribe/live-mode.md"

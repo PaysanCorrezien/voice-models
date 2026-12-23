@@ -1,0 +1,152 @@
+provider = "ai4bharat"
+
+[[claims]]
+models = ["indic-parler-tts"]
+field = "pitch"
+source = "https://huggingface.co/ai4bharat/indic-parler-tts"
+quote = "Modify the pitch of the speech"
+value = { supported = true, note = "Describe it in the voice description." }
+
+[[claims]]
+models = ["indic-conformer-600m-multilingual"]
+field = "keytermWeights"
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+documented = false
+
+[[claims]]
+models = ["indic-conformer-600m-multilingual"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+documented = false
+
+[[claims]]
+models = ["indic-conformer-600m-multilingual"]
+field = "savedVocabulary"
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+documented = false
+
+[[claims]]
+models = ["indic-conformer-600m-multilingual"]
+field = "contextFacts"
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+documented = false
+
+[[claims]]
+models = ["indic-conformer-600m-multilingual"]
+field = "history"
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+documented = false
+
+[[claims]]
+models = ["indic-conformer-600m-multilingual"]
+field = "spellingRules"
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+documented = false
+
+[[claims]]
+models = ["indic-conformer-600m-multilingual"]
+field = "translationTerms"
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+documented = false
+
+[[claims]]
+models = ["indic-conformer-600m-multilingual"]
+field = "strictLanguages"
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+documented = false
+
+[[claims]]
+models = ["indic-conformer-600m-multilingual"]
+field = "punctuation"
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+documented = false
+
+[[claims]]
+models = ["indic-conformer-600m-multilingual"]
+field = "formatting"
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+documented = false
+
+[[claims]]
+models = ["indic-conformer-600m-multilingual"]
+field = "profanityFilter"
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+documented = false
+
+[[claims]]
+models = ["indic-conformer-600m-multilingual"]
+field = "captions"
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+documented = false
+
+[[claims]]
+models = ["indic-conformer-600m-multilingual"]
+field = "summary"
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+documented = false
+
+[[claims]]
+models = ["indic-conformer-600m-multilingual"]
+field = "sentiment"
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+documented = false
+
+[[claims]]
+models = ["indic-conformer-600m-multilingual"]
+field = "topics"
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+documented = false
+
+[[claims]]
+models = ["indic-conformer-600m-multilingual"]
+field = "endpointDelay"
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+documented = false
+
+[[claims]]
+models = ["indic-conformer-600m-multilingual"]
+field = "noiseReduction"
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+documented = false
+
+[[claims]]
+models = ["indic-conformer-600m-multilingual"]
+field = "alternatives"
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+documented = false
+
+[[claims]]
+models = ["indic-conformer-600m-multilingual"]
+field = "knownSpeakers"
+source = "https://huggingface.co/ai4bharat/indic-conformer-600m-multilingual"
+documented = false
+
+[[claims]]
+models = ["indic-parler-tts"]
+field = "volume"
+source = "https://huggingface.co/ai4bharat/indic-parler-tts"
+documented = false
+
+[[claims]]
+models = ["indic-parler-tts"]
+field = "pauses"
+source = "https://huggingface.co/ai4bharat/indic-parler-tts"
+documented = false
+
+[[claims]]
+models = ["indic-parler-tts"]
+field = "normalization"
+source = "https://huggingface.co/ai4bharat/indic-parler-tts"
+documented = false
+
+[[claims]]
+models = ["indic-parler-tts"]
+field = "temperature"
+source = "https://huggingface.co/ai4bharat/indic-parler-tts"
+documented = false
+
+[[claims]]
+models = ["indic-parler-tts"]
+field = "continuity"
+source = "https://huggingface.co/ai4bharat/indic-parler-tts"
+documented = false

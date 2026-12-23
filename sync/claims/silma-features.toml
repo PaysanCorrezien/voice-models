@@ -1,0 +1,140 @@
+provider = "silma"
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "normalization"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+quote = "to handle text normalization"
+value = { always = true }
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "languageCount"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "voice"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "language"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "speed"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "instructions"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "emotion"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "voiceCloning"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "timestamps"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "stream"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "outputFormat"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "sampleRate"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "seed"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "pronunciation"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "voiceDesign"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "multiSpeaker"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "streamInput"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "ssml"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "volume"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "pitch"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "pauses"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "temperature"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["silma-tts-v2"]
+field = "continuity"
+source = "https://huggingface.co/silma-ai/silma-tts/raw/main/README.md"
+documented = false

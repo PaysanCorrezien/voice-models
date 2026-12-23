@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Telnyx text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2019-07-30"
 openWeights = false
@@ -22,6 +22,9 @@ timestamps = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-referenc
 seed = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
 voiceDesign = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
 multiSpeaker = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+pitch = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
+temperature = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
+continuity = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
 
 [features.voice]
 field = { path = "voice" }
@@ -57,3 +60,15 @@ source = "https://developers.telnyx.com/docs/voice/tts/websocket-streaming/messa
 [features.ssml]
 field = { path = "text_type", whenTrue = "ssml" }
 source = "https://developers.telnyx.com/docs/voice/tts/providers/aws"
+
+[features.pauses]
+field = { syntax = "<break time=\"1s\"/>" }
+source = "https://developers.telnyx.com/docs/voice/tts/providers/aws/ssml-tags"
+
+[features.volume]
+field = { syntax = "<prosody volume=\"+6dB\">" }
+source = "https://developers.telnyx.com/docs/voice/tts/providers/aws/ssml-tags"
+
+[features.normalization]
+field = { syntax = "<say-as interpret-as=\"digits\">" }
+source = "https://developers.telnyx.com/docs/voice/tts/providers/aws/ssml-tags"

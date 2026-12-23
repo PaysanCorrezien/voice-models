@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Smallest AI text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2026-10-28"
 openWeights = false
@@ -18,6 +18,11 @@ source = "https://smallest.ai/pricing"
 count = 31
 source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
 
+[other.profanityFilter]
+name = "Profanity filter"
+description = "Block or rewrite rude words before they are spoken."
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+
 [undocumented]
 voiceDesign = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
 ssml = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
@@ -25,6 +30,10 @@ instructions = "https://docs.smallest.ai/api-reference/models/text-to-speech/syn
 emotion = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
 seed = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
 multiSpeaker = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+volume = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+pitch = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+pauses = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+temperature = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
 
 [features.voice]
 field = { path = "voice_id" }
@@ -64,3 +73,11 @@ source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesiz
 [features.streamInput]
 note = "WebSocket endpoint."
 source = "https://docs.smallest.ai/api-reference/models/text-to-speech/tts"
+
+[features.continuity]
+field = { path = "context_id" }
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/tts"
+
+[features.normalization]
+field = { path = "number_pronunciation_language" }
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"

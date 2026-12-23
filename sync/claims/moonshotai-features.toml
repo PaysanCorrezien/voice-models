@@ -1,0 +1,33 @@
+provider = "moonshotai"
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "keyterms"
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+documented = false
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "noiseReduction"
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+documented = false
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "speed"
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+documented = false
+
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "temperature"
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+
+quote = "\"audio_temperature\": 0.8,"
+value = { field = { path = "audio_temperature" } }
+[[claims]]
+models = ["kimi-audio-7b-instruct"]
+field = "textOutput"
+source = "https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct"
+quote = "# Generate only text output"
+value = { note = "The model supports generating text without audio." }

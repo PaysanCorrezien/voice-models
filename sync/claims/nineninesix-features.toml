@@ -1,0 +1,45 @@
+provider = "nineninesix"
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "temperature"
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-inference/main/README.md"
+quote = "default voice, temperature, CFG"
+value = { supported = true, note = "Set in config.yaml." }
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "other.guidance"
+source = "https://raw.githubusercontent.com/nineninesix-ai/gepard-inference/main/README.md"
+quote = "--reference ref_audio/audio_en.wav --cfg-scale 3"
+value = { name = "Guidance strength", description = "Set how closely the result follows the text and the voice.", field = { syntax = "--cfg-scale 3" } }
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "volume"
+source = "https://huggingface.co/nineninesix/gepard-1.0/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "pitch"
+source = "https://huggingface.co/nineninesix/gepard-1.0/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "pauses"
+source = "https://huggingface.co/nineninesix/gepard-1.0/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "normalization"
+source = "https://huggingface.co/nineninesix/gepard-1.0/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["gepard-1.0"]
+field = "continuity"
+source = "https://huggingface.co/nineninesix/gepard-1.0/raw/main/README.md"
+documented = false

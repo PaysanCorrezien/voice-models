@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Open weights speech to text model from DeepInfra."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/mistral"
 released = "2025-07-15"
 openWeights = true
@@ -17,6 +17,18 @@ source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
 [languages]
 count = 8
 source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+
+[other.temperature]
+name = "Temperature"
+description = "Set how much the output varies between requests."
+field = { path = "temperature" }
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+
+[other.chunking]
+name = "Audio splitting"
+description = "Set how long each part of the audio is."
+field = { path = "chunk_length_s" }
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
 
 [undocumented]
 languages = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
@@ -34,6 +46,25 @@ diarize = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
 noVerbatim = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
 numbersFormat = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
 onDevice = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507"
+keytermWeights = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+keytermPronunciations = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+savedVocabulary = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+contextFacts = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+history = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+spellingRules = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+translationTerms = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+strictLanguages = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+punctuation = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+formatting = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+profanityFilter = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+captions = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+summary = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+sentiment = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+topics = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+endpointDelay = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+noiseReduction = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+alternatives = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+knownSpeakers = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
 
 [features.language]
 field = { path = "language" }

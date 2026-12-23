@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from Telnyx."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2025-01-27"
 openWeights = true
@@ -31,6 +31,12 @@ sampleRate = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-referenc
 seed = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
 voiceDesign = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
 multiSpeaker = "https://developers.telnyx.com/docs/voice/tts/rest-api/api-reference"
+pitch = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
+temperature = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
+continuity = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
+volume = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
+pauses = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
+normalization = "https://developers.telnyx.com/docs/voice/tts/rest-api/request"
 
 [features.voice]
 field = { path = "voice" }

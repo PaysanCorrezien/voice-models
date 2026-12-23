@@ -19,7 +19,7 @@ models = ["transcribe-2-pro"]
 field = "price"
 source = "https://docs.fish.audio/developer-guide/models-pricing/pricing-and-rate-limits"
 quote = "transcribe-2-pro (recommended) $0.06 / audio hour (launch price) $0.16 / audio hour"
-value = { amount = 0.06, unit = "hour", next = { from = "2027-01-01", amount = 0.16 } }
+value = { amount = 0.16, unit = "hour" }
 
 [[claims]]
 models = ["transcribe-2-pro"]

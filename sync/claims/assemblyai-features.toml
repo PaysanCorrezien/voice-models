@@ -1,0 +1,384 @@
+provider = "assemblyai"
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-3-6-pro", "universal-2"]
+field = "spellingRules"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "custom_spelling object[] Customize how words are spelled and formatted using to and from values. Each to value must be a single word, and each from phrase can contain at most 5 words."
+value = { field = { syntax = "custom_spelling: [{\"from\": [\"heard\"], \"to\": \"Written\"}]" }, note = "Up to 5 words are replaced by one word." }
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-3-6-pro", "universal-2"]
+field = "punctuation"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "punctuate boolean default: true Enable Automatic Punctuation"
+value = { field = { path = "punctuate" }, note = "On by default." }
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-3-6-pro", "universal-2"]
+field = "formatting"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "format_text boolean default: true Enable Text Formatting"
+value = { field = { path = "format_text" }, note = "On by default." }
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-3-6-pro", "universal-2"]
+field = "profanityFilter"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "filter_profanity boolean default: false Filter profanity from the transcribed text"
+value = { field = { path = "filter_profanity" } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-3-6-pro", "universal-2"]
+field = "sentiment"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "sentiment_analysis boolean default: false Enable Sentiment Analysis"
+value = { field = { path = "sentiment_analysis" } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-3-6-pro", "universal-2"]
+field = "topics"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "iab_categories boolean default: false Enable Topic Detection"
+value = { field = { path = "iab_categories" } }
+
+[[claims]]
+models = ["universal-2"]
+field = "summary"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "summarization boolean default: false deprecated Enable Summarization , can be true or false. Requires both punctuate and format_text to be true , and cannot be enabled together with auto_chapters"
+value = { field = { path = "summarization" }, note = "Marked as deprecated by the provider." }
+
+[[claims]]
+models = ["universal-2"]
+field = "other.chapters"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "auto_chapters boolean default: false deprecated Enable Auto Chapters"
+value = { name = "Chapters", description = "Split the recording into chapters with a summary each. Marked as deprecated.", field = { path = "auto_chapters" } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-3-6-pro", "universal-2"]
+field = "captions"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/get-subtitles"
+quote = "srt = transcript.export_subtitles_srt"
+value = { field = { syntax = "GET /v2/transcript/{id}/srt or /vtt" } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-3-6-pro", "universal-2"]
+field = "other.keyPhrases"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "auto_highlights boolean default: false Enable Key Phrases"
+value = { name = "Key phrases", description = "Pick out the most important phrases.", field = { path = "auto_highlights" } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-3-6-pro", "universal-2"]
+field = "other.contentModeration"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "content_safety boolean default: false Enable Content Moderation"
+value = { name = "Content moderation", description = "Flag sensitive or unsafe topics.", field = { path = "content_safety" } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-3-6-pro", "universal-2"]
+field = "other.audioRedaction"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "redact_pii_audio boolean default: false Generate a copy of the original media file with spoken PII \"beeped\" out"
+value = { name = "Beeped audio", description = "Get a copy of the audio with personal data beeped out.", field = { path = "redact_pii_audio" } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-3-6-pro", "universal-2"]
+field = "other.speechThreshold"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "Reject audio files that contain less than this fraction of speech"
+value = { name = "Minimum speech", description = "Reject audio that holds less than this share of speech.", field = { path = "speech_threshold" } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-3-6-pro", "universal-2"]
+field = "other.medicalDomain"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "Set to \"medical-v1\" to enable Medical Mode"
+value = { name = "Medical and veterinary mode", description = "Recognise medicine names and clinical words better.", field = { path = "domain" } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-3-6-pro", "universal-2"]
+field = "other.speechUnderstanding"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "Enable speech understanding tasks like Translation , Speaker Identification , and Custom Formatting"
+value = { name = "Speaker names and custom formatting", description = "Name the speakers and format dates, phone numbers and emails your way.", field = { syntax = "speech_understanding.request" } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7"]
+field = "other.temperature"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "Control the amount of randomness injected into the model"
+value = { name = "Temperature", description = "Set how much the output varies between requests.", field = { path = "temperature" } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7"]
+field = "other.removeAudioTags"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "Set to \"all\" to remove all inline annotations"
+value = { name = "Audio tags", description = "Keep or remove inline notes about sounds and speakers.", field = { path = "remove_audio_tags" } }
+
+[[claims]]
+models = ["universal-3-6-pro"]
+field = "history"
+source = "https://www.assemblyai.com/docs/api-reference/specs/sync-api.yaml"
+quote = "Prior turns from the same conversation, in chronological order"
+value = { field = { syntax = "conversation_context" }, note = "Only on the synchronous API." }
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "history"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "Your voice agent's spoken text (TTS reply). The model uses this as context for the next user turn"
+value = { field = { path = "agent_context" } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "profanityFilter"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "Filter profanity from the transcribed text, can be true or false"
+value = { field = { path = "filter_profanity" } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "noiseReduction"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "isolate the primary voice and suppress background noise before transcription"
+value = { field = { path = "voice_focus" }, example = "near-field" }
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "endpointDelay"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "max_turn_silence: description: Maximum silence in milliseconds before the turn is forced to end, regardless of punctuation."
+value = { field = { path = "max_turn_silence" }, example = 1000, note = "In milliseconds." }
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "other.latencyMode"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "Latency and accuracy preset that controls the model's turn-detection and partial-emission defaults"
+value = { name = "Speed or accuracy preset", description = "Favour a quick answer or the best accuracy.", field = { path = "mode" } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "other.speechSensitivity"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "The confidence threshold (0.0 to 1.0) for classifying audio frames as silence"
+value = { name = "Speech sensitivity", description = "Set what counts as silence.", field = { path = "vad_threshold" } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "other.manualFinalization"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "you end each turn by sending `ForceEndpoint`"
+value = { name = "Manual turn ending", description = "End the current turn at a moment you choose.", field = { syntax = "{\"type\": \"ForceEndpoint\"}" } }
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "other.medicalDomain"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "enum: [\"medical-v1\", \"veterinary-v1\"]"
+value = { name = "Medical and veterinary mode", description = "Recognise medicine names and clinical words better.", field = { path = "domain" } }
+
+[[claims]]
+models = ["assemblyai-tts-1", "assemblyai-tts-1-1"]
+field = "normalization"
+source = "https://www.assemblyai.com/docs/llms-full/text-to-speech-2.txt"
+quote = "AssemblyAI TTS natively handles pacing, tone and normalization from the input text"
+value = { always = true }
+
+[[claims]]
+models = ["assemblyai-tts-1", "assemblyai-tts-1-1"]
+field = "volume"
+source = "https://www.assemblyai.com/docs/llms-full/text-to-speech-3.txt"
+quote = "There is no speed, pitch, volume, emotion, style, or stability parameter on the WebSocket API"
+value = { supported = false }
+
+[[claims]]
+models = ["assemblyai-tts-1", "assemblyai-tts-1-1"]
+field = "pitch"
+source = "https://www.assemblyai.com/docs/llms-full/text-to-speech-3.txt"
+quote = "There is no speed, pitch, volume, emotion, style, or stability parameter on the WebSocket API"
+value = { supported = false }
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "keytermWeights"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "keytermPronunciations"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "savedVocabulary"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "contextFacts"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "spellingRules"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "translationTerms"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "strictLanguages"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "punctuation"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "formatting"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "captions"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "summary"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "sentiment"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "topics"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "alternatives"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent", "assemblyai-stt-3-7-realtime", "universal-3.6-pro-realtime"]
+field = "knownSpeakers"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-2", "universal-3-6-pro"]
+field = "keytermWeights"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-2", "universal-3-6-pro"]
+field = "keytermPronunciations"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-2", "universal-3-6-pro"]
+field = "savedVocabulary"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-2", "universal-3-6-pro"]
+field = "contextFacts"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-2"]
+field = "history"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-2", "universal-3-6-pro"]
+field = "translationTerms"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-2", "universal-3-6-pro"]
+field = "strictLanguages"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-3-6-pro"]
+field = "summary"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-2", "universal-3-6-pro"]
+field = "endpointDelay"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-2", "universal-3-6-pro"]
+field = "noiseReduction"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-2", "universal-3-6-pro"]
+field = "alternatives"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+documented = false
+
+[[claims]]
+models = ["assemblyai-stt-3-7", "universal-2", "universal-3-6-pro"]
+field = "knownSpeakers"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+documented = false
+
+[[claims]]
+models = ["assemblyai-tts-1-1", "assemblyai-tts-1"]
+field = "pauses"
+source = "https://www.assemblyai.com/docs/llms-full/text-to-speech-3.txt"
+documented = false
+
+[[claims]]
+models = ["assemblyai-tts-1-1", "assemblyai-tts-1"]
+field = "temperature"
+source = "https://www.assemblyai.com/docs/llms-full/text-to-speech-3.txt"
+documented = false
+
+[[claims]]
+models = ["assemblyai-tts-1-1", "assemblyai-tts-1"]
+field = "continuity"
+source = "https://www.assemblyai.com/docs/llms-full/text-to-speech-3.txt"
+documented = false

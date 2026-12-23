@@ -4,7 +4,7 @@ status = "preview"
 modes = ["batch", "realtime"]
 description = "Mistral's voice model with 43 preset voices."
 released = "2026-12-21"
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "tts-model"
 openWeights = false
 synced = ["openWeights"]
@@ -24,6 +24,11 @@ seed = "https://docs.mistral.ai/api/endpoint/audio/speech"
 voiceDesign = "https://docs.mistral.ai/api/endpoint/audio/speech"
 multiSpeaker = "https://docs.mistral.ai/api/endpoint/audio/speech"
 ssml = "https://docs.mistral.ai/api/endpoint/audio/speech"
+volume = "https://docs.mistral.ai/api/endpoint/audio/speech"
+pitch = "https://docs.mistral.ai/api/endpoint/audio/speech"
+normalization = "https://docs.mistral.ai/api/endpoint/audio/speech"
+temperature = "https://docs.mistral.ai/api/endpoint/audio/speech"
+continuity = "https://docs.mistral.ai/api/endpoint/audio/speech"
 
 [features.voice]
 source = "tts-api"
@@ -65,3 +70,20 @@ source = "https://docs.mistral.ai/studio/audio/text-to-speech/emotion-tags"
 [features.sampleRate]
 supported = false
 source = "https://docs.mistral.ai/studio/audio/specs-and-limits/audio-formats"
+
+[features.pauses]
+field = { syntax = "[pause]" }
+source = "https://docs.mistral.ai/studio/audio/text-to-speech"
+
+[other.watermark]
+name = "Audio watermark"
+description = "Mark generated audio as AI-generated."
+field = { path = "watermarking" }
+source = "https://docs.mistral.ai/studio/audio/text-to-speech/generate-speech"
+
+[other.expressiveness]
+name = "Expressiveness"
+description = "Set how strongly speech follows the requested voice, text, and emotion."
+field = { path = "expressiveness" }
+limits = { min = 1, max = 4 }
+source = "https://docs.mistral.ai/studio/audio/text-to-speech/generate-speech"

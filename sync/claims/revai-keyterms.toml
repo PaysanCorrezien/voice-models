@@ -1,0 +1,9 @@
+provider = "revai"
+
+[[claims]]
+models = ["rev-ai-reverb"]
+field = "keyterms"
+source = "https://docs.rev.ai/api/features.md"
+quote = "\"custom_vocabularies\": [{ \"phrases\": [\"sparkletini\"] }]"
+value = { field = { path = "custom_vocabularies.0.phrases", as = "list" } }
+replaces = true

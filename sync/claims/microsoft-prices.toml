@@ -24,9 +24,9 @@ value = { amount = 1, unit = "hour" }
 [[claims]]
 models = ["mai-transcribe-2"]
 field = "price"
-source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
-quote = "MAI Transcribe-2: $0.1 per hour"
-value = { amount = 0.1, unit = "hour", note = "Promotional price until 31 December 2026." }
+source = "https://prices.azure.com/api/retail/prices?$filter=contains(meterName,'MAI')"
+quote = "\"retailPrice\":0.54"
+value = { amount = 0.54, unit = "hour" }
 
 [[claims]]
 models = ["mai-transcribe-1.5"]

@@ -1,0 +1,56 @@
+provider = "ultravox"
+
+[[claims]]
+models = ["ultravox-v0.7"]
+field = "temperature"
+source = "https://docs.ultravox.ai/api-reference/calls/calls-post.md"
+quote = "The model temperature, between 0 and 1"
+value = { field = { path = "temperature" } }
+
+[[claims]]
+models = ["ultravox-v0.7"]
+field = "textOutput"
+source = "https://docs.ultravox.ai/api-reference/calls/calls-post.md"
+quote = "The medium to use for the call initially"
+value = { field = { path = "initialOutputMedium" }, example = "MESSAGE_MEDIUM_TEXT" }
+
+[[claims]]
+models = ["ultravox-v0.7"]
+field = "noiseReduction"
+source = "https://docs.ultravox.ai/noise/handling-background-noise.md"
+quote = "built-in support for handling background noise"
+value = { always = true }
+
+[[claims]]
+models = ["ultravox-v0.7"]
+field = "keyterms"
+source = "https://docs.ultravox.ai/api-reference/calls/calls-post.md"
+quote = "They bias speech recognition towards these terms"
+value = { field = { path = "transcriptionSettings.prompts" }, note = "Up to 100 words or phrases." }
+
+[[claims]]
+models = ["ultravox-v0.7"]
+field = "other.idleTimeout"
+source = "https://docs.ultravox.ai/api-reference/calls/calls-post.md"
+quote = "Messages spoken by the agent when the user is inactive"
+value = { name = "Silence prompt", description = "Say something after the user has been quiet for a while.", field = { path = "inactivityMessages" } }
+
+[[claims]]
+models = ["ultravox-v0.7"]
+field = "other.recording"
+source = "https://docs.ultravox.ai/api-reference/calls/calls-post.md"
+quote = "Whether the call should be recorded"
+value = { name = "Call recording", description = "Keep a recording of the call.", field = { path = "recordingEnabled" } }
+
+[[claims]]
+models = ["ultravox-v0.7"]
+field = "other.maxDuration"
+source = "https://docs.ultravox.ai/api-reference/calls/calls-post.md"
+quote = "The maximum duration of the call"
+value = { name = "Call length limit", description = "End the call after a set time.", field = { path = "maxDuration" } }
+
+[[claims]]
+models = ["ultravox-v0.7"]
+field = "speed"
+source = "https://docs.ultravox.ai/api-reference/calls/calls-post.md"
+documented = false

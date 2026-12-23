@@ -1,0 +1,213 @@
+provider = "ant-group"
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "keyterms"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "noiseReduction"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "speed"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "temperature"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-flash"]
+field = "textOutput"
+source = "https://raw.githubusercontent.com/inclusionAI/Ming-3.0-audio-flash/main/README.md"
+
+quote = "Use `modalities=[\"text\"]` for text output or `modalities=[\"text\", \"audio\"]` for text and synthesized speech."
+value = { field = { path = "modalities" } }
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "keyterms"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "noiseReduction"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "speed"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "temperature"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-audio-tiny"]
+field = "textOutput"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny/raw/main/README.md"
+
+quote = "Text output or ASR uses the Tiny Thinker on one GPU:"
+value = { note = "The model can return text without synthesized speech." }
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "price"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "languageCount"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "onDevice"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "voice"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "language"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "speed"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "instructions"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "emotion"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "voiceCloning"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "timestamps"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "stream"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "outputFormat"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "sampleRate"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "seed"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "pronunciation"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "voiceDesign"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "multiSpeaker"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "streamInput"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "ssml"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "volume"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "pitch"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "pauses"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "normalization"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "temperature"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["ming-3.0-tts"]
+field = "continuity"
+source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash/raw/main/README.md"
+documented = false

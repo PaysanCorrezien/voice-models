@@ -1,0 +1,56 @@
+provider = "heygen"
+
+[[claims]]
+models = ["heygen-voice-1", "heygen-voice-1-turbo"]
+field = "volume"
+source = "https://developers.heygen.com/docs/voices/heygen-voice-audio-tags"
+quote = "Delivery Changes how the words are spoken: volume, pace, pitch, voice quality, articulation, or pauses."
+value = { field = { syntax = "[shouts]" } }
+
+[[claims]]
+models = ["heygen-voice-1", "heygen-voice-1-turbo"]
+field = "pitch"
+source = "https://developers.heygen.com/docs/reference/generate-model-speech"
+quote = "seed, speed, pitch_shift, and pitch_variance apply to instant and professional clones."
+value = { field = { path = "pitch_shift" } }
+
+[[claims]]
+models = ["heygen-voice-1", "heygen-voice-1-turbo"]
+field = "pauses"
+source = "https://developers.heygen.com/docs/reference/generate-model-speech"
+quote = "Professional voices accept pauses"
+value = { field = { syntax = "[pause 1s]" }, limits = { max = 5 } }
+
+[[claims]]
+models = ["heygen-voice-1", "heygen-voice-1-turbo"]
+field = "normalization"
+source = "https://developers.heygen.com/docs/voices/heygen-voice-speech"
+quote = "normalized_characters follows the text spoken after normalization."
+value = { always = true }
+
+[[claims]]
+models = ["heygen-voice-1", "heygen-voice-1-turbo"]
+field = "temperature"
+source = "https://developers.heygen.com/docs/reference/generate-model-speech"
+documented = false
+
+[[claims]]
+models = ["heygen-voice-1", "heygen-voice-1-turbo"]
+field = "continuity"
+source = "https://developers.heygen.com/docs/reference/generate-model-speech"
+quote = "Pass completed IDs in previous_request_ids or next_request_ids to keep continuity."
+value = { field = { path = "previous_request_ids", as = "list" }, note = "The API also accepts next_request_ids, with up to three IDs in either field." }
+
+[[claims]]
+models = ["heygen-voice-1", "heygen-voice-1-turbo"]
+field = "other.pitchVariance"
+source = "https://developers.heygen.com/docs/reference/generate-model-speech"
+quote = "seed, speed, pitch_shift, and pitch_variance apply to instant and professional clones."
+value = { name = "Pitch variation", description = "Set how much the pitch varies between takes.", field = { path = "pitch_variance" } }
+
+[[claims]]
+models = ["heygen-voice-1", "heygen-voice-1-turbo"]
+field = "other.expressivenessBoost"
+source = "https://developers.heygen.com/docs/voices/heygen-voice-expressiveness-boost"
+quote = "expressiveness_boost sets how much emphasis, pitch movement, and rhythm a voice puts into the words."
+value = { name = "Expressiveness", description = "Set the amount of emphasis, pitch movement, and rhythm.", field = { path = "expressiveness_boost" }, limits = { max = 1 } }

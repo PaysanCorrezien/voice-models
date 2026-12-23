@@ -1,0 +1,95 @@
+provider = "boson-ai"
+
+[[claims]]
+models = ["higgs-audio-v3-tts"]
+field = "normalization"
+source = "https://docs.boson.ai/api-reference/audio/create-a-speech"
+quote = "\"normalize\": true"
+value = { field = { path = "normalize" } }
+
+[[claims]]
+models = ["higgs-audio-v3-tts"]
+field = "pitch"
+source = "https://docs.boson.ai/models/higgs-tts/tags"
+quote = "including speed, pause, pitch, and expressiveness"
+value = { supported = true, note = "Set with prosody tags in the text." }
+
+[[claims]]
+models = ["higgs-audio-v3-tts"]
+field = "pauses"
+source = "https://docs.boson.ai/models/higgs-tts/tags"
+quote = "including speed, pause, pitch, and expressiveness"
+value = { field = { syntax = "<|prosody:pause|>" } }
+
+[[claims]]
+models = ["higgs-audio-v3-tts"]
+field = "temperature"
+source = "https://huggingface.co/bosonai/higgs-tts-3-4b"
+quote = "\"temperature\" : 0.8"
+value = { field = { path = "temperature" }, note = "When you run the open model." }
+
+[[claims]]
+models = ["higgs-audio-v3-tts"]
+field = "other.topK"
+source = "https://huggingface.co/bosonai/higgs-tts-3-4b"
+quote = "\"temperature\" : 0.8 , \"top_k\" : 50"
+value = { name = "Top K", description = "Limit how many choices the model has at each step.", field = { path = "top_k" } }
+
+[[claims]]
+models = ["higgs-realtime"]
+field = "keyterms"
+source = "https://docs.boson.ai/api-reference/realtime/client-events"
+quote = "keywords is an optional list of words to bias the transcript toward"
+value = { field = { syntax = "audio.input.transcription.keywords" }, note = "Up to 100 terms of 50 characters." }
+
+[[claims]]
+models = ["higgs-realtime"]
+field = "noiseReduction"
+source = "https://docs.boson.ai/models/higgs-realtime/guides/connections-and-sessions"
+quote = "to denoise input audio before the model hears it"
+value = { field = { path = "audio.input.noise_reduction.type" }, example = "near_field" }
+
+[[claims]]
+models = ["higgs-realtime"]
+field = "temperature"
+source = "https://docs.boson.ai/models/higgs-realtime/guides/connections-and-sessions"
+quote = "Sampling temperature (default 0.3 )"
+value = { field = { path = "temperature" } }
+
+[[claims]]
+models = ["higgs-realtime"]
+field = "textOutput"
+source = "https://docs.boson.ai/api-reference/realtime/client-events"
+quote = "output_modalities must be exactly"
+value = { field = { path = "output_modalities" }, example = ["text"] }
+
+[[claims]]
+models = ["higgs-realtime"]
+field = "other.maxOutput"
+source = "https://docs.boson.ai/api-reference/realtime/client-events"
+quote = "Output token cap for this response only"
+value = { name = "Reply length limit", description = "Set the most tokens one reply may use.", field = { path = "max_output_tokens" } }
+
+[[claims]]
+models = ["higgs-audio-v3-tts"]
+field = "volume"
+source = "https://docs.boson.ai/api-reference/audio/create-a-speech.md"
+documented = false
+
+[[claims]]
+models = ["higgs-audio-v3-tts"]
+field = "continuity"
+source = "https://docs.boson.ai/api-reference/audio/create-a-speech.md"
+documented = false
+
+[[claims]]
+models = ["higgs-realtime"]
+field = "released"
+source = "https://docs.boson.ai/models/higgs-realtime/guides/audio-and-voices"
+documented = false
+
+[[claims]]
+models = ["higgs-realtime"]
+field = "speed"
+source = "https://docs.boson.ai/models/higgs-realtime/guides/audio-and-voices"
+documented = false

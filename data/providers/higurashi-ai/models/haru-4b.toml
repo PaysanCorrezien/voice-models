@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Open weights speech to speech model from Higurashi AI."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/higurashi-ai/Haru-4B"
 released = "2026-11-13"
 openWeights = true
@@ -32,6 +32,11 @@ translation = "https://huggingface.co/higurashi-ai/Haru-4B"
 webrtc = "https://huggingface.co/higurashi-ai/Haru-4B"
 sip = "https://huggingface.co/higurashi-ai/Haru-4B"
 sessionResume = "https://huggingface.co/higurashi-ai/Haru-4B"
+keyterms = "https://huggingface.co/higurashi-ai/Haru-4B"
+noiseReduction = "https://huggingface.co/higurashi-ai/Haru-4B"
+speed = "https://huggingface.co/higurashi-ai/Haru-4B"
+temperature = "https://huggingface.co/higurashi-ai/Haru-4B"
+textOutput = "https://huggingface.co/higurashi-ai/Haru-4B"
 
 [features.fullDuplex]
 source = "https://raw.githubusercontent.com/higurashi-ai/Haru/main/README.md"

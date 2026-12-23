@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Open weights speech to speech model from Tencent."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/tencent/Covo-Audio-Chat"
 released = "2026-03-16"
 openWeights = true
@@ -33,8 +33,16 @@ webrtc = "https://huggingface.co/tencent/Covo-Audio-Chat"
 sip = "https://huggingface.co/tencent/Covo-Audio-Chat"
 sessionResume = "https://huggingface.co/tencent/Covo-Audio-Chat"
 onDevice = "https://huggingface.co/tencent/Covo-Audio-Chat"
+keyterms = "https://huggingface.co/tencent/Covo-Audio-Chat"
+noiseReduction = "https://huggingface.co/tencent/Covo-Audio-Chat"
+speed = "https://huggingface.co/tencent/Covo-Audio-Chat"
+temperature = "https://huggingface.co/tencent/Covo-Audio-Chat"
 
 [features.fullDuplex]
 supported = false
 note = "Only in the separate FD variant."
+source = "https://huggingface.co/tencent/Covo-Audio-Chat"
+
+[features.textOutput]
+field = { syntax = "Use the model's unified speech and text interaction format." }
 source = "https://huggingface.co/tencent/Covo-Audio-Chat"

@@ -2,7 +2,7 @@ import { z } from "zod";
 
 const Id = z.string().regex(/^[a-z0-9][a-z0-9.-]*$/);
 const DateString = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
-const Json = z.union([z.string(), z.number(), z.boolean(), z.array(z.string())]);
+const Json = z.union([z.string(), z.number(), z.boolean(), z.array(z.string()), z.record(z.string(), z.string())]);
 
 export const ModelType = z.enum(["stt", "tts", "s2s"]).meta({ id: "ModelType" });
 export const Mode = z.enum(["batch", "realtime"]).meta({ id: "Mode" });
@@ -11,6 +11,10 @@ export const Status = z.enum(["ga", "preview", "deprecated"]).meta({ id: "Status
 const RequestField = z.strictObject({
   path: z.string().min(1),
   as: z.enum(["value", "inverted", "list", "first"]).default("value"),
+  item: z.string().optional(),
+  pair: z.strictObject({ key: z.string(), value: z.string() }).optional(),
+  separator: z.string().optional(),
+  json: z.boolean().optional(),
   whenTrue: Json.optional(),
   also: z.record(z.string(), Json).optional(),
   whenUnset: z.record(z.string(), Json).optional(),
@@ -23,7 +27,7 @@ export const Feature = z.strictObject({
   name: z.string(),
   type: ModelType,
   description: z.string(),
-  value: z.enum(["boolean", "string", "number", "list", "capability"]),
+  value: z.enum(["boolean", "string", "number", "list", "pairs", "capability"]),
   example: Json.optional(),
   filter: z.strictObject({ label: z.string(), value: z.string().optional() }).optional(),
 });
@@ -46,6 +50,11 @@ export const Support = z.strictObject({
   field: FieldMapping.optional(),
 }).meta({ id: "Support" });
 
+export const OtherFeature = Support.omit({ supported: true }).extend({
+  name: z.string(),
+  description: z.string(),
+}).strict().meta({ id: "OtherFeature" });
+
 const TokensPerMinute = z.strictObject({ input: z.number().positive(), output: z.number().positive() });
 
 const Price = z.strictObject({
@@ -57,7 +66,6 @@ const Price = z.strictObject({
   official: z.string().optional(),
   note: z.string().optional(),
   source: z.string(),
-  next: z.strictObject({ from: DateString, amount: z.number().positive() }).optional(),
 }).meta({ id: "Price" });
 
 export const Model = z.strictObject({
@@ -90,6 +98,7 @@ export const Model = z.strictObject({
     .default([]),
   undocumented: z.record(z.string(), z.string()).default({}),
   features: z.record(z.string(), Support).default({}),
+  other: z.record(z.string().regex(/^[a-z][a-zA-Z]*$/), OtherFeature).default({}),
 });
 
 export const Provider = z.strictObject({

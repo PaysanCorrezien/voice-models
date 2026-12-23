@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Smallest AI speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/smallestai"
 released = "2026-02-18"
 synced = ["model", "released"]
@@ -17,6 +17,12 @@ source = "https://smallest.ai/pricing"
 count = 34
 source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
 
+[other.speakerTraits]
+name = "Speaker traits"
+description = "Guess the gender of the speaker."
+field = { path = "gender_detection" }
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
 [undocumented]
 diarizationThreshold = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
 tagAudioEvents = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
@@ -28,9 +34,29 @@ useMultiChannel = "https://docs.smallest.ai/api-reference/models/speech-to-text/
 numbersFormat = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
 translation = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
 turnDetection = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+keytermPronunciations = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+savedVocabulary = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+contextFacts = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+history = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+spellingRules = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+translationTerms = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+strictLanguages = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+punctuation = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+formatting = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+profanityFilter = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+captions = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+summary = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+topics = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+endpointDelay = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+noiseReduction = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+alternatives = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+knownSpeakers = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
 
 [features.keyterms]
-source = "https://docs.smallest.ai/changelog/pulse-stt/llms.txt"
+field = { path = "keywords", separator = "," }
+limits = { terms = 1000 }
+note = "Case-sensitive. Write a term as term:2 to weigh it."
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
 
 [features.diarize]
 source = "https://docs.smallest.ai/changelog/pulse-stt/llms.txt"
@@ -70,4 +96,14 @@ source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcrib
 
 [features.languages]
 supported = false
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
+[features.sentiment]
+field = { path = "emotion_detection" }
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
+[features.keytermWeights]
+field = { path = "keywords", separator = "," }
+limits = { terms = 1000 }
+note = "Weights are embedded in each term as term:weight."
 source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"

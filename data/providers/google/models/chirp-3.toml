@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Google speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/google"
 released = "2025-03-17"
 openWeights = false
@@ -18,6 +18,12 @@ source = "https://cloud.google.com/speech-to-text/pricing"
 count = 83
 source = "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages"
 
+[other.noiseGate]
+name = "Skip quiet or noisy parts"
+description = "Leave out audio where speech is hard to tell from noise."
+field = { path = "denoiser_config.snr_threshold" }
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+
 [undocumented]
 diarizationThreshold = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
 noVerbatim = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
@@ -30,6 +36,23 @@ codeSwitching = "https://docs.cloud.google.com/speech-to-text/docs/reference/res
 translation = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
 turnDetection = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
 interimResults = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+keytermWeights = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+keytermPronunciations = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+savedVocabulary = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+contextFacts = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+history = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+spellingRules = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+translationTerms = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+strictLanguages = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+formatting = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+profanityFilter = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+captions = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+summary = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+sentiment = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+topics = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+endpointDelay = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+alternatives = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
+knownSpeakers = "https://docs.cloud.google.com/speech-to-text/docs/reference/rest/v2/projects.locations.recognizers"
 
 [features.diarize]
 source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
@@ -43,6 +66,8 @@ values = ["word"]
 note = "Audio up to 20 minutes; may slightly reduce accuracy."
 
 [features.keyterms]
+field = { syntax = "config.adaptation.phraseSets[].inlinePhraseSet.phrases[].value" }
+limits = { terms = 1000 }
 source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
 
 [features.prompt]
@@ -63,4 +88,12 @@ source = "https://docs.cloud.google.com/speech-to-text/docs/multi-channel"
 
 [features.languages]
 field = { path = "languageCodes", as = "list" }
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+
+[features.noiseReduction]
+field = { path = "denoiser_config.denoise_audio" }
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+
+[features.punctuation]
+field = { path = "features.enableAutomaticPunctuation" }
 source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"

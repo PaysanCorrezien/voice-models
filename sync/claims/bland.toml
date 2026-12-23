@@ -4,8 +4,8 @@ provider = "bland"
 models = ["bland-speech-v3"]
 field = "price"
 source = "https://docs.bland.ai/api-v2/post/tts"
-quote = "Text-to-speech is currently billed at $0.015 per 1,000 characters"
-value = { amount = 15, unit = "million_characters", official = "$0.015 per 1,000 characters", note = "Limited-time launch price; the standard price is $0.04 per 1,000 characters." }
+quote = "discounted from the standard $0.04 per 1,000 characters"
+value = { amount = 40, unit = "million_characters", official = "$0.04 per 1,000 characters" }
 
 [[claims]]
 models = ["bland-speech-v3"]

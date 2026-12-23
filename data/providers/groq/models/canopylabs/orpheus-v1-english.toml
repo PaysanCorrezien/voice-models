@@ -3,7 +3,7 @@ type = "tts"
 status = "ga"
 modes = ["batch"]
 description = "Canopy Labs' expressive English voices."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "orpheus"
 
 [languages]
@@ -31,6 +31,12 @@ voiceDesign = "https://console.groq.com/docs/text-to-speech/orpheus"
 multiSpeaker = "https://console.groq.com/docs/text-to-speech/orpheus"
 streamInput = "https://console.groq.com/docs/text-to-speech/orpheus"
 ssml = "https://console.groq.com/docs/text-to-speech/orpheus"
+volume = "https://console.groq.com/docs/text-to-speech/orpheus"
+pitch = "https://console.groq.com/docs/text-to-speech/orpheus"
+pauses = "https://console.groq.com/docs/text-to-speech/orpheus"
+normalization = "https://console.groq.com/docs/text-to-speech/orpheus"
+temperature = "https://console.groq.com/docs/text-to-speech/orpheus"
+continuity = "https://console.groq.com/docs/text-to-speech/orpheus"
 
 [features.voice]
 source = "orpheus"

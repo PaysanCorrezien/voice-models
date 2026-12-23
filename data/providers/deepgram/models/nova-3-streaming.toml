@@ -4,7 +4,7 @@ modelId = "nova-3"
 status = "ga"
 modes = ["realtime"]
 description = "Deepgram's general-purpose model, one language at a time."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "models"
 openWeights = false
 synced = ["openWeights"]
@@ -15,10 +15,21 @@ codes = ["ab", "ady", "af", "ak", "sq", "am", "ar", "hy", "as", "az", "eu", "be"
 source = "models"
 
 [price]
-amount = 0.0048
+amount = 0.0077
 unit = "minute"
 source = "pricing"
-note = "Promotional price; the list price is $0.0077 per minute."
+
+[other.search]
+name = "Word search"
+description = "Find terms or phrases in the audio."
+field = { path = "search" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+
+[other.dictation]
+name = "Dictation"
+description = "Turn spoken commands such as \"comma\" into punctuation."
+field = { path = "dictation" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
 
 [undocumented]
 prompt = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
@@ -27,14 +38,25 @@ diarizationThreshold = "https://developers.deepgram.com/reference/speech-to-text
 tagAudioEvents = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
 entityRedactionMode = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
 translation = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+keytermWeights = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+keytermPronunciations = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+savedVocabulary = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+contextFacts = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+history = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+translationTerms = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+strictLanguages = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+captions = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+noiseReduction = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+alternatives = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+knownSpeakers = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
 
 [features.language]
 source = "models"
 
 [features.keyterms]
-source = "keyterm"
 addOn = { perHour = 0.078 }
-limits = { terms = 100, tokens = 500 }
+limits = { tokens = 500 }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
 
 [features.diarize]
 source = "diarization"
@@ -83,3 +105,36 @@ source = "https://developers.deepgram.com/reference/speech-to-text/listen-stream
 [features.languageDetection]
 supported = false
 source = "https://developers.deepgram.com/docs/language-detection"
+
+[features.punctuation]
+field = { path = "punctuate" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+
+[features.formatting]
+field = { path = "smart_format" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+
+[features.spellingRules]
+field = { syntax = "replace=<from>:<to>" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+
+[features.profanityFilter]
+field = { path = "profanity_filter" }
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"
+
+[features.summary]
+supported = false
+source = "https://developers.deepgram.com/developer-tools/cli/speech-to-text"
+
+[features.sentiment]
+supported = false
+source = "https://developers.deepgram.com/developer-tools/cli/speech-to-text"
+
+[features.topics]
+supported = false
+source = "https://developers.deepgram.com/developer-tools/cli/speech-to-text"
+
+[features.endpointDelay]
+field = { path = "endpointing" }
+example = 300
+source = "https://developers.deepgram.com/reference/speech-to-text/listen-streaming"

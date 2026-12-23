@@ -1,0 +1,47 @@
+provider = "murf"
+
+[[claims]]
+models = ["falcon-2.1"]
+field = "other.chunking"
+source = "https://murf.ai/api/docs/text-to-speech/web-sockets/advanced-settings"
+quote = "Sends the text once this many characters have built up"
+value = { name = "Text splitting", description = "Set how much text is handled at a time.", field = { path = "min_buffer_size" } }
+
+[[claims]]
+models = ["falcon-2.1"]
+field = "volume"
+source = "https://murf.ai/api/docs/api-reference/text-to-speech/stream"
+quote = "Adjusts loudness relative to the model’s default output, from -50 to 50."
+value = { field = { path = "volumeOffset" }, limits = { max = 50 } }
+
+[[claims]]
+models = ["falcon-2.1"]
+field = "pitch"
+source = "https://murf.ai/api/docs/api-reference/text-to-speech/stream"
+quote = "Pitch of the voiceover"
+value = { field = { path = "pitch" }, limits = { max = 50 }, note = "The documented range is -50 to 50." }
+
+[[claims]]
+models = ["falcon-2.1"]
+field = "pauses"
+source = "https://murf.ai/api/docs/api-reference/text-to-speech/stream"
+documented = false
+
+[[claims]]
+models = ["falcon-2.1"]
+field = "normalization"
+source = "https://murf.ai/api/docs/voice-agents/prompting-falcon"
+quote = "In most cases no preprocessing is needed: Falcon handles text normalization, pacing and natural pauses on its own."
+value = { always = true }
+
+[[claims]]
+models = ["falcon-2.1"]
+field = "temperature"
+source = "https://murf.ai/api/docs/api-reference/text-to-speech/stream"
+documented = false
+
+[[claims]]
+models = ["falcon-2.1"]
+field = "continuity"
+source = "https://murf.ai/api/docs/api-reference/text-to-speech/stream"
+documented = false

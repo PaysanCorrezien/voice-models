@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from Coqui."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/coqui/XTTS-v2"
 released = "2023-10-31"
 openWeights = true
@@ -13,6 +13,24 @@ synced = ["model", "released", "openWeights", "weights"]
 [languages]
 count = 17
 source = "https://huggingface.co/coqui/XTTS-v2"
+
+[other.topP]
+name = "Top P"
+description = "Limit how wide a choice the model has at each step."
+field = { path = "top_p" }
+source = "https://raw.githubusercontent.com/coqui-ai/TTS/dev/docs/source/models/xtts.md"
+
+[other.topK]
+name = "Top K"
+description = "Limit how many choices the model has at each step."
+field = { path = "top_k" }
+source = "https://raw.githubusercontent.com/coqui-ai/TTS/dev/docs/source/models/xtts.md"
+
+[other.repetitionPenalty]
+name = "Repetition penalty"
+description = "Reduce repeated sounds."
+field = { path = "repetition_penalty" }
+source = "https://raw.githubusercontent.com/coqui-ai/TTS/dev/docs/source/models/xtts.md"
 
 [undocumented]
 multiSpeaker = "https://raw.githubusercontent.com/coqui-ai/TTS/dev/docs/source/models/xtts.md"
@@ -27,6 +45,11 @@ voiceDesign = "https://huggingface.co/coqui/XTTS-v2"
 streamInput = "https://huggingface.co/coqui/XTTS-v2"
 ssml = "https://huggingface.co/coqui/XTTS-v2"
 onDevice = "https://huggingface.co/coqui/XTTS-v2"
+volume = "https://huggingface.co/coqui/XTTS-v2"
+pitch = "https://huggingface.co/coqui/XTTS-v2"
+pauses = "https://huggingface.co/coqui/XTTS-v2"
+normalization = "https://huggingface.co/coqui/XTTS-v2"
+continuity = "https://huggingface.co/coqui/XTTS-v2"
 
 [features.stream]
 source = "https://raw.githubusercontent.com/coqui-ai/TTS/dev/docs/source/models/xtts.md"
@@ -52,3 +75,7 @@ source = "https://huggingface.co/coqui/XTTS-v2"
 [features.voiceCloning]
 field = { path = "speaker_wav" }
 source = "https://huggingface.co/coqui/XTTS-v2"
+
+[features.temperature]
+field = { path = "temperature" }
+source = "https://raw.githubusercontent.com/coqui-ai/TTS/dev/docs/source/models/xtts.md"

@@ -1,0 +1,388 @@
+provider = "fal"
+
+[[claims]]
+models = ["chatterbox"]
+field = "temperature"
+source = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
+quote = "Temperature for generation"
+value = { field = { path = "temperature" } }
+
+[[claims]]
+models = ["chatterbox-hd"]
+field = "temperature"
+source = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
+quote = "Controls the randomness of generation"
+value = { field = { path = "temperature" } }
+
+[[claims]]
+models = ["chatterbox"]
+field = "other.emotionStrength"
+source = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
+quote = "Exaggeration factor for the generated speech"
+value = { name = "Emotion strength", description = "Set how strong the feeling in the voice is.", field = { path = "exaggeration" } }
+
+[[claims]]
+models = ["chatterbox-hd"]
+field = "other.emotionStrength"
+source = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
+quote = "Controls emotion exaggeration"
+value = { name = "Emotion strength", description = "Set how strong the feeling in the voice is.", field = { path = "exaggeration" } }
+
+[[claims]]
+models = ["chatterbox-hd"]
+field = "other.guidance"
+source = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
+quote = "Classifier-free guidance scale"
+value = { name = "Guidance strength", description = "Set how closely the result follows the text and the voice.", field = { path = "cfg" } }
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "other.guidance"
+source = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+quote = "Higher values increase adherence to text"
+value = { name = "Guidance strength", description = "Set how closely the result follows the text and the voice.", field = { path = "cfg_scale" } }
+
+[[claims]]
+models = ["chatterbox-hd"]
+field = "other.watermark"
+source = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
+quote = "built-in watermarking"
+value = { name = "Watermark", description = "Mark the audio as made by AI.", always = true }
+
+[[claims]]
+models = ["chatterbox-hd"]
+field = "other.upscale"
+source = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
+quote = "the generated audio will be upscaled to 48kHz"
+value = { name = "48 kHz audio", description = "Raise the sound quality after the speech is made.", field = { path = "high_quality_audio" } }
+
+[[claims]]
+models = ["wizper-large-v3"]
+field = "other.chunking"
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+quote = "Maximum speech segment duration in seconds before splitting"
+value = { name = "Audio splitting", description = "Set how long each part of the audio may be.", field = { path = "max_segment_len" } }
+
+[[claims]]
+models = ["chatterbox-hd"]
+field = "volume"
+source = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
+documented = false
+
+[[claims]]
+models = ["chatterbox-hd"]
+field = "pitch"
+source = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
+documented = false
+
+[[claims]]
+models = ["chatterbox-hd"]
+field = "pauses"
+source = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
+documented = false
+
+[[claims]]
+models = ["chatterbox-hd"]
+field = "normalization"
+source = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
+documented = false
+
+[[claims]]
+models = ["chatterbox-hd"]
+field = "continuity"
+source = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
+documented = false
+
+[[claims]]
+models = ["chatterbox"]
+field = "volume"
+source = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
+documented = false
+
+[[claims]]
+models = ["chatterbox"]
+field = "pitch"
+source = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
+documented = false
+
+[[claims]]
+models = ["chatterbox"]
+field = "pauses"
+source = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
+documented = false
+
+[[claims]]
+models = ["chatterbox"]
+field = "normalization"
+source = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
+documented = false
+
+[[claims]]
+models = ["chatterbox"]
+field = "continuity"
+source = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "volume"
+source = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "pitch"
+source = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "pauses"
+source = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "normalization"
+source = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "temperature"
+source = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+documented = false
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "continuity"
+source = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "keytermWeights"
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "keytermPronunciations"
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "savedVocabulary"
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "contextFacts"
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "history"
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "spellingRules"
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "translationTerms"
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "strictLanguages"
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "punctuation"
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "formatting"
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "profanityFilter"
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "captions"
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "summary"
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "sentiment"
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "topics"
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "endpointDelay"
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "noiseReduction"
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "alternatives"
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "knownSpeakers"
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["wizper-large-v3"]
+field = "keytermWeights"
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["wizper-large-v3"]
+field = "keytermPronunciations"
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["wizper-large-v3"]
+field = "savedVocabulary"
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["wizper-large-v3"]
+field = "contextFacts"
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["wizper-large-v3"]
+field = "history"
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["wizper-large-v3"]
+field = "spellingRules"
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["wizper-large-v3"]
+field = "translationTerms"
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["wizper-large-v3"]
+field = "strictLanguages"
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["wizper-large-v3"]
+field = "punctuation"
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["wizper-large-v3"]
+field = "formatting"
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["wizper-large-v3"]
+field = "profanityFilter"
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["wizper-large-v3"]
+field = "captions"
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["wizper-large-v3"]
+field = "summary"
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["wizper-large-v3"]
+field = "sentiment"
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["wizper-large-v3"]
+field = "topics"
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["wizper-large-v3"]
+field = "endpointDelay"
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["wizper-large-v3"]
+field = "noiseReduction"
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["wizper-large-v3"]
+field = "alternatives"
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+documented = false
+
+[[claims]]
+models = ["wizper-large-v3"]
+field = "knownSpeakers"
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+documented = false

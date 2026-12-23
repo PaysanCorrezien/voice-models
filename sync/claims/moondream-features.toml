@@ -1,0 +1,245 @@
+provider = "moondream"
+
+[[claims]]
+models = ["parakeet-redux"]
+field = "punctuation"
+source = "https://huggingface.co/moondream/parakeet-redux"
+quote = "output conventions (punctuation, casing, numerals) are the original"
+value = { always = true }
+
+[[claims]]
+models = ["parakeet-redux"]
+field = "formatting"
+source = "https://huggingface.co/moondream/parakeet-redux"
+quote = "output conventions (punctuation, casing, numerals) are the original"
+value = { always = true }
+
+[[claims]]
+models = ["parakeet-ultra"]
+field = "punctuation"
+source = "https://huggingface.co/moondream/parakeet-ultra"
+quote = "output conventions (punctuation, casing, numerals) are the original"
+value = { always = true }
+
+[[claims]]
+models = ["parakeet-ultra"]
+field = "formatting"
+source = "https://huggingface.co/moondream/parakeet-ultra"
+quote = "output conventions (punctuation, casing, numerals) are the original"
+value = { always = true }
+
+[[claims]]
+models = ["parakeet-redux"]
+field = "confidence"
+source = "https://huggingface.co/moondream/parakeet-redux"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux"]
+field = "keytermWeights"
+source = "https://huggingface.co/moondream/parakeet-redux"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/moondream/parakeet-redux"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux"]
+field = "savedVocabulary"
+source = "https://huggingface.co/moondream/parakeet-redux"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux"]
+field = "contextFacts"
+source = "https://huggingface.co/moondream/parakeet-redux"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux"]
+field = "history"
+source = "https://huggingface.co/moondream/parakeet-redux"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux"]
+field = "spellingRules"
+source = "https://huggingface.co/moondream/parakeet-redux"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux"]
+field = "translationTerms"
+source = "https://huggingface.co/moondream/parakeet-redux"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux"]
+field = "strictLanguages"
+source = "https://huggingface.co/moondream/parakeet-redux"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux"]
+field = "profanityFilter"
+source = "https://huggingface.co/moondream/parakeet-redux"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux"]
+field = "captions"
+source = "https://huggingface.co/moondream/parakeet-redux"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux"]
+field = "summary"
+source = "https://huggingface.co/moondream/parakeet-redux"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux"]
+field = "sentiment"
+source = "https://huggingface.co/moondream/parakeet-redux"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux"]
+field = "topics"
+source = "https://huggingface.co/moondream/parakeet-redux"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux"]
+field = "endpointDelay"
+source = "https://huggingface.co/moondream/parakeet-redux"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux"]
+field = "noiseReduction"
+source = "https://huggingface.co/moondream/parakeet-redux"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux"]
+field = "alternatives"
+source = "https://huggingface.co/moondream/parakeet-redux"
+documented = false
+
+[[claims]]
+models = ["parakeet-redux"]
+field = "knownSpeakers"
+source = "https://huggingface.co/moondream/parakeet-redux"
+documented = false
+
+[[claims]]
+models = ["parakeet-ultra"]
+field = "confidence"
+source = "https://huggingface.co/moondream/parakeet-ultra"
+documented = false
+
+[[claims]]
+models = ["parakeet-ultra"]
+field = "keytermWeights"
+source = "https://huggingface.co/moondream/parakeet-ultra"
+documented = false
+
+[[claims]]
+models = ["parakeet-ultra"]
+field = "keytermPronunciations"
+source = "https://huggingface.co/moondream/parakeet-ultra"
+documented = false
+
+[[claims]]
+models = ["parakeet-ultra"]
+field = "savedVocabulary"
+source = "https://huggingface.co/moondream/parakeet-ultra"
+documented = false
+
+[[claims]]
+models = ["parakeet-ultra"]
+field = "contextFacts"
+source = "https://huggingface.co/moondream/parakeet-ultra"
+documented = false
+
+[[claims]]
+models = ["parakeet-ultra"]
+field = "history"
+source = "https://huggingface.co/moondream/parakeet-ultra"
+documented = false
+
+[[claims]]
+models = ["parakeet-ultra"]
+field = "spellingRules"
+source = "https://huggingface.co/moondream/parakeet-ultra"
+documented = false
+
+[[claims]]
+models = ["parakeet-ultra"]
+field = "translationTerms"
+source = "https://huggingface.co/moondream/parakeet-ultra"
+documented = false
+
+[[claims]]
+models = ["parakeet-ultra"]
+field = "strictLanguages"
+source = "https://huggingface.co/moondream/parakeet-ultra"
+documented = false
+
+[[claims]]
+models = ["parakeet-ultra"]
+field = "profanityFilter"
+source = "https://huggingface.co/moondream/parakeet-ultra"
+documented = false
+
+[[claims]]
+models = ["parakeet-ultra"]
+field = "captions"
+source = "https://huggingface.co/moondream/parakeet-ultra"
+documented = false
+
+[[claims]]
+models = ["parakeet-ultra"]
+field = "summary"
+source = "https://huggingface.co/moondream/parakeet-ultra"
+documented = false
+
+[[claims]]
+models = ["parakeet-ultra"]
+field = "sentiment"
+source = "https://huggingface.co/moondream/parakeet-ultra"
+documented = false
+
+[[claims]]
+models = ["parakeet-ultra"]
+field = "topics"
+source = "https://huggingface.co/moondream/parakeet-ultra"
+documented = false
+
+[[claims]]
+models = ["parakeet-ultra"]
+field = "endpointDelay"
+source = "https://huggingface.co/moondream/parakeet-ultra"
+documented = false
+
+[[claims]]
+models = ["parakeet-ultra"]
+field = "noiseReduction"
+source = "https://huggingface.co/moondream/parakeet-ultra"
+documented = false
+
+[[claims]]
+models = ["parakeet-ultra"]
+field = "alternatives"
+source = "https://huggingface.co/moondream/parakeet-ultra"
+documented = false
+
+[[claims]]
+models = ["parakeet-ultra"]
+field = "knownSpeakers"
+source = "https://huggingface.co/moondream/parakeet-ultra"
+documented = false

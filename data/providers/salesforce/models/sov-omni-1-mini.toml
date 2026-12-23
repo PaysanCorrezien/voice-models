@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Open weights speech to speech model from Salesforce."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-s2s"
 released = "2026-11-30"
 openWeights = true
@@ -23,6 +23,10 @@ webrtc = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mi
 sip = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
 sessionResume = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
 onDevice = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+keyterms = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+noiseReduction = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+speed = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+textOutput = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
 
 [features.turnDetection]
 supported = false
@@ -68,3 +72,7 @@ source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mi
 [features.reasoning]
 field = { path = "chat_template_kwargs.enable_thinking" }
 source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini/raw/main/README.md"
+
+[features.temperature]
+field = { path = "temperature" }
+source = "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"

@@ -1,0 +1,38 @@
+provider = "sparkaudio"
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "pitch"
+source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+quote = "by adjusting parameters such as gender, pitch, and speaking rate"
+value = { field = { path = "pitch" } }
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "volume"
+source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+documented = false
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "pauses"
+source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+documented = false
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "normalization"
+source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+documented = false
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "temperature"
+source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+documented = false
+
+[[claims]]
+models = ["spark-tts-0.5b"]
+field = "continuity"
+source = "https://huggingface.co/SparkAudio/Spark-TTS-0.5B"
+documented = false

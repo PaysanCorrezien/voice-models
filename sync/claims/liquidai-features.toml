@@ -1,0 +1,94 @@
+provider = "liquidai"
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "textOutput"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+quote = "For text-only responses, the model can reason before answering"
+value = { supported = true }
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "temperature"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B/raw/main/README.md"
+quote = "do_sample=True, temperature=0.1"
+value = { field = { path = "temperature" } }
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "keyterms"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+documented = false
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "noiseReduction"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+documented = false
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "speed"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+documented = false
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "temperature"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B/raw/main/README.md"
+quote = "for t in model.generate_interleaved(**chat, max_new_tokens=512, audio_temperature=1.0, audio_top_k=4):"
+value = { field = { path = "audio_temperature" } }
+
+[[claims]]
+models = ["lfm2.5-audio-1.5b"]
+field = "textOutput"
+source = "https://huggingface.co/LiquidAI/LFM2.5-Audio-1.5B"
+documented = false
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "keyterms"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+documented = false
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "noiseReduction"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+documented = false
+
+[[claims]]
+models = ["lfm3-audio-2b"]
+field = "speed"
+source = "https://huggingface.co/LiquidAI/LFM3-Audio-2B"
+documented = false
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "keyterms"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "noiseReduction"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "speed"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "temperature"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+documented = false
+
+[[claims]]
+models = ["lfm3-omni-2b"]
+field = "textOutput"
+source = "https://huggingface.co/LiquidAI/LFM3-Omni-2B/raw/main/README.md"
+documented = false

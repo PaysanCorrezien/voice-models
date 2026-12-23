@@ -1,0 +1,9 @@
+provider = "lokutor"
+
+[[claims]]
+models = ["conv-2.0-streaming"]
+field = "keyterms"
+source = "https://docs.lokutor.com/guides/custom-vocabulary"
+quote = "Up to 100 terms of up to 40 characters each"
+value = { field = { path = "keyterms" }, limits = { terms = 100, charactersPerTerm = 40 } }
+replaces = true

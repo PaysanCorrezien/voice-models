@@ -1,0 +1,249 @@
+provider = "inworld"
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "sentiment"
+source = "https://docs.inworld.ai/stt/voice-profiles"
+quote = "Emotion , Vocal Style , and Accent , each with confidence scores"
+value = { field = { path = "voiceProfileConfig.enableVoiceProfile" }, note = "Paid add-on." }
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "other.speakerTraits"
+source = "https://docs.inworld.ai/stt/voice-profiles"
+quote = "is available with every STT model on the Inworld STT API"
+value = { name = "Speaker traits", description = "Guess age group, gender, accent and speaking style.", note = "Paid add-on." }
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime"]
+field = "endpointDelay"
+source = "https://docs.inworld.ai/stt/turn-detection"
+quote = "inworldSttV1Config.minEndOfTurnSilenceWhenConfident"
+value = { field = { path = "inworldSttV1Config.minEndOfTurnSilenceWhenConfident" } }
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime"]
+field = "other.maxDelay"
+source = "https://docs.inworld.ai/stt/turn-detection"
+quote = "Trailing silence that ends the turn even if confidence is insufficient"
+value = { name = "Longest wait", description = "Set the longest silence before the turn is closed anyway.", field = { path = "inworldSttV1Config.maxTurnSilence" } }
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime"]
+field = "other.turnConfidence"
+source = "https://docs.inworld.ai/stt/turn-detection"
+quote = "Confidence required to declare end-of-turn"
+value = { name = "End-of-turn confidence", description = "Set how sure the model must be before it ends the turn.", field = { path = "endOfTurnConfidenceThreshold" } }
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime"]
+field = "other.speechSensitivity"
+source = "https://docs.inworld.ai/stt/turn-detection"
+quote = "Voice activity detection threshold"
+value = { name = "Speech sensitivity", description = "Set how clear speech must be before it counts.", field = { path = "inworldSttV1Config.vadThreshold" } }
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime"]
+field = "other.manualFinalization"
+source = "https://docs.inworld.ai/stt/turn-detection"
+quote = "Send an endTurn message at the end of each speaker turn to finalize the transcript"
+value = { name = "Finish on demand", description = "Ask for the final text now, without waiting for silence.", field = { syntax = "{\"endTurn\":{}}" } }
+
+[[claims]]
+models = ["inworld-tts-2", "inworld-tts-2-flash"]
+field = "normalization"
+source = "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech"
+quote = "text normalization automatically expands and standardizes things like numbers"
+value = { field = { path = "applyTextNormalization" } }
+
+[[claims]]
+models = ["inworld-tts-2", "inworld-tts-2-flash"]
+field = "continuity"
+source = "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech"
+quote = "Supplying the text of earlier requests from the same session or conversation"
+value = { field = { path = "synthesisContext.previousRequests" } }
+
+[[claims]]
+models = ["inworld-tts-2", "inworld-tts-2-flash"]
+field = "pauses"
+source = "https://docs.inworld.ai/tts/capabilities/pause-controls"
+quote = "You can insert silences at specific points in the generated speech"
+value = { field = { syntax = "<break time=\"1s\" />" } }
+
+[[claims]]
+models = ["inworld-tts-2-flash"]
+field = "temperature"
+source = "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech"
+quote = "Determines the degree of randomness when sampling audio tokens"
+value = { field = { path = "temperature" } }
+
+[[claims]]
+models = ["inworld-tts-2"]
+field = "temperature"
+source = "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech"
+quote = "Ignored on `inworld-tts-2`"
+value = { supported = false }
+
+[[claims]]
+models = ["inworld-tts-2"]
+field = "other.outputVariety"
+source = "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech"
+quote = "Controls how varied the output is"
+value = { name = "Steadiness", description = "Set how even or how varied the voice is.", field = { path = "deliveryMode" } }
+
+[[claims]]
+models = ["inworld-tts-2-flash"]
+field = "multiSpeaker"
+source = "https://docs.inworld.ai/tts/capabilities/script-synthesis"
+quote = "Use modelId: \"inworld-tts-2\""
+value = { supported = false }
+
+[[claims]]
+models = ["inworld-tts-2"]
+field = "volume"
+source = "https://docs.inworld.ai/tts/capabilities/steering"
+quote = "Control articulation, pitch, speed, volume, and other aspects of delivery"
+value = { supported = true, note = "Describe it in square brackets, for example [very quiet]." }
+
+[[claims]]
+models = ["inworld-tts-2-flash"]
+field = "volume"
+source = "https://docs.inworld.ai/tts/capabilities/steering"
+quote = "On inworld-tts-2-flash , steering is not supported"
+value = { supported = false }
+
+[[claims]]
+models = ["inworld-tts-2"]
+field = "pitch"
+source = "https://docs.inworld.ai/tts/capabilities/steering"
+quote = "Control articulation, pitch, speed, volume, and other aspects of delivery"
+value = { supported = true, note = "Describe it in square brackets, for example [say in a high pitch]." }
+
+[[claims]]
+models = ["inworld-tts-2-flash"]
+field = "pitch"
+source = "https://docs.inworld.ai/tts/capabilities/steering"
+quote = "On inworld-tts-2-flash , steering is not supported"
+value = { supported = false }
+
+[[claims]]
+models = ["inworld-tts-2", "inworld-tts-2-flash"]
+field = "other.noiseCleanup"
+source = "https://docs.inworld.ai/api-reference/ttsAPI/texttospeech/synthesize-speech"
+quote = "applies denoising to the synthesized audio"
+value = { name = "Clean-up", description = "Remove noise from the generated voice.", field = { path = "enhanceGeneration" } }
+
+[[claims]]
+models = ["inworld-tts-2", "inworld-tts-2-flash"]
+field = "other.soundEffects"
+source = "https://docs.inworld.ai/tts/capabilities/audio-effects"
+quote = "Make speech sound like a phone call, a bad connection"
+value = { name = "Sound effect", description = "Make the voice sound like a phone call, a busy street and more.", field = { path = "audioConfig.effect" } }
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "keytermWeights"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "keytermPronunciations"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "savedVocabulary"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "contextFacts"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "history"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "spellingRules"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "translationTerms"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "strictLanguages"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "punctuation"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "formatting"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "profanityFilter"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "captions"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "summary"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "topics"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "noiseReduction"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "alternatives"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+documented = false
+
+[[claims]]
+models = ["inworld-stt-1.5", "stt-1-realtime", "stt-1"]
+field = "knownSpeakers"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+documented = false
+
+[[claims]]
+models = ["stt-1"]
+field = "endpointDelay"
+source = "https://docs.inworld.ai/api-reference/sttAPI/speechtotext/transcribe-stream-websocket"
+documented = false

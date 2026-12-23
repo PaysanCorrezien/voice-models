@@ -1,4 +1,4 @@
-checked = "2026-12-22"
+checked = "2026-12-23"
 type = "stt"
 modes = ["realtime"]
 status = "ga"
@@ -14,6 +14,19 @@ source = "https://www.speechmatics.com/pricing"
 
 [undocumented]
 prompt = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+keytermWeights = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+savedVocabulary = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+contextFacts = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+history = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+translationTerms = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+captions = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+summary = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+sentiment = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+topics = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+noiseReduction = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+alternatives = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+spellingRules = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+punctuation = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
 
 [features.codeSwitching]
 source = "https://www.speechmatics.com/pricing"
@@ -95,3 +108,28 @@ source = "https://docs.speechmatics.com/speech-to-text/features/pii-redaction"
 [features.entityDetection]
 supported = false
 source = "https://docs.speechmatics.com/speech-to-text/features/entity-detection"
+
+[features.formatting]
+always = true
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.strictLanguages]
+always = true
+note = "The language hints themselves limit the languages."
+source = "https://docs.speechmatics.com/api-ref/realtime-transcription-websocket"
+
+[features.profanityFilter]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.keytermPronunciations]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.endpointDelay]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/models"
+
+[features.knownSpeakers]
+supported = false
+source = "https://docs.speechmatics.com/speech-to-text/models"

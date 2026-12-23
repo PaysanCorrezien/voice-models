@@ -3,7 +3,7 @@ type = "stt"
 status = "ga"
 modes = ["batch"]
 description = "Recorded audio, with every feature included in the price."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "models"
 released = "2026-11-03"
 openWeights = false
@@ -36,6 +36,21 @@ useMultiChannel = "https://docs.soniox.com/api-reference/stt/transcriptions/crea
 numbersFormat = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
 interimResults = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
 turnDetection = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+keytermWeights = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+keytermPronunciations = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+savedVocabulary = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+history = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+spellingRules = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+punctuation = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+profanityFilter = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+captions = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+summary = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+sentiment = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+topics = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+endpointDelay = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+noiseReduction = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+alternatives = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+knownSpeakers = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
 
 [features.language]
 source = "languages"
@@ -45,9 +60,9 @@ note = "A hint; other languages are still recognised."
 source = "languages"
 
 [features.keyterms]
-source = "context"
 limits = { tokens = 8000 }
-note = "The limit covers terms and context text together."
+note = "The limit covers the whole context object: terms, text, key facts and translation terms."
+source = "https://docs.soniox.com/stt/concepts/context.mdx"
 
 [features.prompt]
 source = "context"
@@ -78,3 +93,24 @@ source = "https://docs.soniox.com/api-reference/stt/transcriptions/get_transcrip
 [features.translation]
 field = { path = "translation" }
 source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+
+[features.contextFacts]
+field = { path = "context.general", pair = { key = "key", value = "value" } }
+limits = { tokens = 8000 }
+note = "Best with 2 to 8 pairs. The limit covers the whole context object."
+source = "https://docs.soniox.com/stt/concepts/context.mdx"
+
+[features.translationTerms]
+field = { path = "context.translation_terms", pair = { key = "source", value = "target" } }
+limits = { tokens = 8000 }
+note = "Map a name to itself to keep it unchanged."
+source = "https://docs.soniox.com/stt/concepts/context.mdx"
+
+[features.strictLanguages]
+field = { path = "language_hints_strict" }
+note = "Strongly preferred, not guaranteed."
+source = "https://docs.soniox.com/stt/concepts/language-restrictions.mdx"
+
+[features.formatting]
+always = true
+source = "https://docs.soniox.com/stt/models.mdx"

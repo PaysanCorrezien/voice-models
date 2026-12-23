@@ -1,0 +1,277 @@
+provider = "soniox"
+
+[[claims]]
+models = ["stt-async-v6", "stt-rt-v6"]
+field = "contextFacts"
+source = "https://docs.soniox.com/stt/concepts/context.mdx"
+quote = "A few short facts that tell the model what the audio is about"
+value = { field = { path = "context.general", pair = { key = "key", value = "value" } }, limits = { tokens = 8000 }, note = "Best with 2 to 8 pairs. The limit covers the whole context object." }
+
+[[claims]]
+models = ["stt-async-v6", "stt-rt-v6"]
+field = "translationTerms"
+source = "https://docs.soniox.com/stt/concepts/context.mdx"
+quote = "Tell the model how specific words should be translated."
+value = { field = { path = "context.translation_terms", pair = { key = "source", value = "target" } }, limits = { tokens = 8000 }, note = "Map a name to itself to keep it unchanged." }
+
+[[claims]]
+models = ["stt-async-v6", "stt-rt-v6"]
+field = "strictLanguages"
+source = "https://docs.soniox.com/stt/concepts/language-restrictions.mdx"
+quote = "Language restriction is **best-effort, not a hard guarantee**"
+value = { field = { path = "language_hints_strict" }, note = "Strongly preferred, not guaranteed." }
+
+[[claims]]
+models = ["stt-async-v6", "stt-rt-v6"]
+field = "formatting"
+source = "https://docs.soniox.com/stt/models.mdx"
+quote = "Better normalization of dates, numbers, phone/email addresses, and other structured content"
+value = { always = true }
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "endpointDelay"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+quote = "Must be between 500 and 3000. Default value is 2000."
+value = { field = { path = "max_endpoint_delay_ms" }, example = 1500, note = "The longest wait after speech ends, from 500 to 3000 ms." }
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "history"
+source = "https://docs.soniox.com/stt/rt/agent-text-input.mdx"
+quote = "Agent text input is available on `stt-rt-v6`"
+value = { field = { path = "enable_agent_text_input" }, note = "Takes the voice agent's own words during the session." }
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "other.endpointSensitivity"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+quote = "Must be between -1.0 and 1.0. Default value is 0.0."
+value = { name = "End-of-speech sensitivity", description = "Set how readily a pause counts as the end of a turn.", field = { path = "endpoint_sensitivity" } }
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "other.latencyMode"
+source = "https://docs.soniox.com/stt/rt/endpoint-detection.mdx"
+quote = "`endpoint_latency_adjustment_level` reduces endpoint latency compared to the default endpointing behavior."
+value = { name = "Faster turn ending", description = "Trade some accuracy for a quicker end of turn, from 0 to 3.", field = { path = "endpoint_latency_adjustment_level" } }
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "other.manualFinalization"
+source = "https://docs.soniox.com/stt/rt/manual-finalization.mdx"
+quote = "Manual finalization gives you precise control over when audio should be finalized"
+value = { name = "Manual finalization", description = "Ask for the final text at a moment you choose, for example in push-to-talk.", field = { syntax = "{\"type\": \"finalize\"}" } }
+
+[[claims]]
+models = ["tts-rt-v2"]
+field = "pauses"
+source = "https://docs.soniox.com/tts/concepts/emotion-and-tone.mdx"
+quote = "Use tags to insert deliberate silence"
+value = { field = { syntax = "[pause]" }, note = "Also [long pause]." }
+
+[[claims]]
+models = ["tts-rt-v2"]
+field = "normalization"
+source = "https://docs.soniox.com/tts/models"
+quote = "Even more precise pronunciation of names, terminology, numbers, codes, addresses, and identifiers"
+value = { always = true }
+
+[[claims]]
+models = ["tts-rt-v2"]
+field = "other.reduceSilence"
+source = "https://docs.soniox.com/tts/concepts/reduce-silence.mdx"
+quote = "The `reduce_silence` parameter shortens the pauses between words in the generated speech."
+value = { name = "Shorter pauses", description = "Shorten the pauses between words.", field = { path = "reduce_silence" } }
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "keytermWeights"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "keytermPronunciations"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "savedVocabulary"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "history"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "spellingRules"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "punctuation"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "profanityFilter"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "captions"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "summary"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "sentiment"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "topics"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "endpointDelay"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "noiseReduction"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "alternatives"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "knownSpeakers"
+source = "https://docs.soniox.com/api-reference/stt/transcriptions/create_transcription"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "keytermWeights"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "keytermPronunciations"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "savedVocabulary"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "spellingRules"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "punctuation"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "profanityFilter"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "captions"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "summary"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "sentiment"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "topics"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "noiseReduction"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "alternatives"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+documented = false
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "knownSpeakers"
+source = "https://docs.soniox.com/api-reference/stt/websocket-api.mdx"
+documented = false
+
+[[claims]]
+models = ["tts-rt-v2"]
+field = "volume"
+source = "https://docs.soniox.com/api-reference/tts/websocket-api.mdx"
+documented = false
+
+[[claims]]
+models = ["tts-rt-v2"]
+field = "pitch"
+source = "https://docs.soniox.com/api-reference/tts/websocket-api.mdx"
+documented = false
+
+[[claims]]
+models = ["tts-rt-v2"]
+field = "temperature"
+source = "https://docs.soniox.com/api-reference/tts/websocket-api.mdx"
+documented = false
+
+[[claims]]
+models = ["tts-rt-v2"]
+field = "continuity"
+source = "https://docs.soniox.com/api-reference/tts/websocket-api.mdx"
+documented = false

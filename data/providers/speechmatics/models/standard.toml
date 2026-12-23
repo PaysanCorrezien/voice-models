@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Speechmatics speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/speechmatics"
 released = "2023-03-07"
 openWeights = false
@@ -20,19 +20,47 @@ count = 55
 atLeast = true
 source = "https://www.speechmatics.com/pricing"
 
+[other.volumeFilter]
+name = "Quiet sound filter"
+description = "Ignore sound below a chosen volume."
+field = { path = "transcription_config.audio_filtering_config.volume_threshold" }
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+
+[other.chapters]
+name = "Chapters"
+description = "Split the recording into chapters with a summary each."
+field = { syntax = "auto_chapters_config" }
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+
+[other.outputLocale]
+name = "Output spelling"
+description = "Choose the regional spelling, such as British or American English."
+field = { path = "transcription_config.output_locale" }
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+
 [undocumented]
 interimResults = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
 turnDetection = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
 numSpeakers = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
 prompt = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+keytermWeights = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+savedVocabulary = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+contextFacts = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+history = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+translationTerms = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+endpointDelay = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+noiseReduction = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+alternatives = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
 
 [features.language]
 source = "https://docs.speechmatics.com/openapi/batch.yaml"
 field = { path = "transcription_config.language" }
 
 [features.keyterms]
-source = "https://docs.speechmatics.com/openapi/batch.yaml"
-field = { path = "transcription_config.additional_vocab", as = "list" }
+field = { path = "transcription_config.additional_vocab", as = "list", item = "content" }
+limits = { terms = 20000 }
+note = "Best results with up to 1,000 terms."
+source = "https://docs.speechmatics.com/speech-to-text/features/custom-dictionary"
 
 [features.diarize]
 source = "https://docs.speechmatics.com/openapi/batch.yaml"
@@ -90,3 +118,50 @@ source = "https://docs.speechmatics.com/speech-to-text/formatting"
 [features.entityRedactionMode]
 note = "Replacements are fixed labels based on the entity class."
 source = "https://docs.speechmatics.com/speech-to-text/features/pii-redaction"
+
+[features.keytermPronunciations]
+field = { syntax = "transcription_config.additional_vocab[].sounds_like" }
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+
+[features.knownSpeakers]
+field = { syntax = "transcription_config.speaker_diarization_config.speakers" }
+note = "Uses speaker identifiers from an earlier transcript."
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+
+[features.punctuation]
+field = { syntax = "transcription_config.punctuation_overrides" }
+note = "Always on. Choose the marks and how often they appear."
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+
+[features.spellingRules]
+field = { syntax = "transcription_config.transcript_filtering_config.replacements: [{\"from\": \"heard\", \"to\": \"Written\"}]" }
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+
+[features.captions]
+field = { syntax = "format=srt" }
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+
+[features.strictLanguages]
+field = { path = "transcription_config.language_hints_strict" }
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+
+[features.summary]
+field = { syntax = "summarization_config" }
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+
+[features.sentiment]
+field = { syntax = "sentiment_analysis_config" }
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+
+[features.topics]
+field = { path = "topic_detection_config.topics" }
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+
+[features.formatting]
+field = { path = "transcription_config.enable_entities" }
+source = "https://docs.speechmatics.com/api-ref/batch/create-a-new-job"
+
+[features.profanityFilter]
+supported = false
+note = "Profanity is tagged in the output, not removed."
+source = "https://docs.speechmatics.com/speech-to-text/formatting"

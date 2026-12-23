@@ -3,7 +3,7 @@ type = "stt"
 modes = ["realtime"]
 status = "ga"
 description = "Sarvam speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/saaras"
 openWeights = false
 synced = ["model", "openWeights"]
@@ -20,6 +20,12 @@ source = "https://docs.sarvam.ai/api/getting-started/pricing.md"
 count = 23
 source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
 
+[other.speechSensitivity]
+name = "Speech sensitivity"
+description = "Set how clear speech must be before it counts."
+field = { path = "threshold" }
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+
 [undocumented]
 languages = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
 numSpeakers = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
@@ -30,9 +36,29 @@ tagAudioEvents = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe
 entityDetection = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
 entityRedaction = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
 entityRedactionMode = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+keytermWeights = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+keytermPronunciations = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+savedVocabulary = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+contextFacts = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+history = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+spellingRules = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+translationTerms = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+strictLanguages = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+punctuation = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+formatting = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+profanityFilter = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+captions = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+summary = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+sentiment = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+topics = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+noiseReduction = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+alternatives = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+knownSpeakers = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
 
 [features.keyterms]
-source = "https://docs.sarvam.ai/api/api-guides-tutorials/models/saaras"
+field = { path = "keyterms", json = true }
+limits = { terms = 50, charactersPerTerm = 64 }
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
 
 [features.timestampGranularities]
 source = "https://docs.sarvam.ai/api/api-guides-tutorials/models/saaras"
@@ -75,4 +101,9 @@ source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtim
 
 [features.turnDetection]
 field = { path = "endpointing" }
+source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"
+
+[features.endpointDelay]
+field = { path = "silence_duration_ms" }
+note = "1000 ms is the default."
 source = "https://docs.sarvam.ai/api-reference/speech-to-text/transcribe/realtime/ws"

@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Open weights speech to speech model from OpenBMB."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
 released = "2025-01-12"
 openWeights = true
@@ -29,6 +29,10 @@ reasoning = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
 webrtc = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
 sip = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
 sessionResume = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+keyterms = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+noiseReduction = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+speed = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+textOutput = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
 
 [features.inputTranscript]
 note = "As a separate transcription task."
@@ -57,4 +61,8 @@ field = { path = "language" }
 source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
 
 [features.imageInput]
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+
+[features.temperature]
+field = { path = "temperature" }
 source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"

@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from Resemble AI."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/ResembleAI/chatterbox-nano"
 released = "2026-04-14"
 openWeights = true
@@ -17,6 +17,12 @@ source = "https://huggingface.co/ResembleAI/chatterbox-nano"
 
 [onDevice]
 note = "Runs on CPU."
+source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+
+[other.watermark]
+name = "Watermark"
+description = "Mark the audio as made by AI."
+always = true
 source = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
 
 [undocumented]
@@ -34,6 +40,12 @@ multiSpeaker = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/READM
 streamInput = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
 ssml = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
 price = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+volume = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+pitch = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+pauses = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+normalization = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+temperature = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
+continuity = "https://huggingface.co/ResembleAI/chatterbox-nano/raw/main/README.md"
 
 [features.voice]
 field = { path = "audio_prompt_path" }

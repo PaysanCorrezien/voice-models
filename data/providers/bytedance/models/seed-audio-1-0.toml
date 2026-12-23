@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "ByteDance text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://openrouter.ai/bytedance-seed/seed-audio-1-0"
 synced = ["model"]
 
@@ -16,6 +16,12 @@ amount = 0.15
 unit = "minute"
 source = "https://docs.byteplus.com/en/docs/byteplusvoice/audiopricing"
 
+[other.watermark]
+name = "Watermark"
+description = "Mark the audio as made by AI."
+field = { path = "aigc_watermark" }
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+
 [undocumented]
 language = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
 seed = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
@@ -23,6 +29,10 @@ multiSpeaker = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
 ssml = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
 emotion = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
 pronunciation = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+pauses = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+normalization = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+temperature = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+continuity = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
 
 [features.voiceDesign]
 field = { path = "text_prompt" }
@@ -67,4 +77,14 @@ source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
 
 [features.streamInput]
 supported = false
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+
+[features.volume]
+field = { path = "loudness_rate" }
+note = "From -50 to 100."
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+
+[features.pitch]
+field = { path = "pitch_rate" }
+note = "From -12 to 12."
 source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"

@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Rev AI speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/revai"
 released = "2022-01-14"
 openWeights = false
@@ -18,6 +18,12 @@ source = "https://www.rev.ai/pricing"
 count = 1
 source = "https://docs.rev.ai/api/asynchronous/transcribers.md"
 
+[other.exactVocabulary]
+name = "Exact phrases"
+description = "Match whole vocabulary phrases, not their separate words."
+field = { path = "strict_custom_vocabulary" }
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+
 [undocumented]
 prompt = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
 diarizationThreshold = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
@@ -25,6 +31,19 @@ languages = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscrip
 entityDetection = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
 entityRedaction = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
 entityRedactionMode = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+keytermWeights = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+keytermPronunciations = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+contextFacts = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+history = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+spellingRules = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+translationTerms = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+strictLanguages = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+sentiment = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+topics = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+endpointDelay = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+noiseReduction = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+alternatives = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+knownSpeakers = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
 
 [features.diarize]
 source = "https://docs.rev.ai/api/features.md"
@@ -55,8 +74,8 @@ field = { path = "language" }
 source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
 
 [features.keyterms]
-field = { path = "custom_vocabularies.phrases", as = "list" }
-source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+field = { path = "custom_vocabularies.0.phrases", as = "list" }
+source = "https://docs.rev.ai/api/features.md"
 
 [features.numSpeakers]
 field = { path = "speakers_count" }
@@ -79,3 +98,31 @@ source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptio
 [features.numbersFormat]
 field = { path = "skip_postprocessing", as = "inverted" }
 source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+
+[features.punctuation]
+field = { syntax = "skip_punctuation: false" }
+note = "On by default. Set skip_punctuation to true to turn it off."
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+
+[features.formatting]
+field = { syntax = "skip_postprocessing: false" }
+note = "On by default for English and Spanish. Set skip_postprocessing to true to turn it off."
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+
+[features.profanityFilter]
+field = { path = "filter_profanity" }
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+
+[features.savedVocabulary]
+field = { path = "custom_vocabulary_id" }
+note = "In beta."
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+
+[features.summary]
+field = { path = "summarization_config.type" }
+values = ["paragraph", "bullets"]
+source = "https://docs.rev.ai/api/asynchronous/reference/jobs/submittranscriptionjob.md"
+
+[features.captions]
+field = { syntax = "GET /jobs/{id}/captions" }
+source = "https://docs.rev.ai/api/asynchronous/reference.md"

@@ -1,0 +1,69 @@
+provider = "deepslate"
+
+[[claims]]
+models = ["deepslate-opal"]
+field = "keyterms"
+documented = false
+source = "https://docs.deepslate.eu/api-reference/realtime"
+
+[[claims]]
+models = ["deepslate-opal"]
+field = "noiseReduction"
+documented = false
+source = "https://docs.deepslate.eu/api-reference/realtime"
+
+[[claims]]
+models = ["deepslate-opal"]
+field = "speed"
+source = "https://docs.deepslate.eu/api-reference/realtime"
+quote = "speed double Speed setting for the voice"
+value = { field = { path = "initializeSessionRequest.ttsConfiguration.hosted.speed" } }
+
+[[claims]]
+models = ["deepslate-opal"]
+field = "temperature"
+source = "https://docs.deepslate.eu/api-reference/realtime"
+quote = "temperature double Controls output randomness. Higher values produce more random output, lower values more deterministic output."
+value = { field = { path = "initializeSessionRequest.inferenceConfiguration.temperature" } }
+
+[[claims]]
+models = ["deepslate-opal"]
+field = "textOutput"
+source = "https://docs.deepslate.eu/api-reference/realtime"
+quote = "ModelTextFragment is emitted for every assistant turn, whether or not TTS is configured"
+value = { always = true }
+
+[[claims]]
+models = ["deepslate-opal"]
+field = "other.latencyMode"
+source = "https://docs.deepslate.eu/api-reference/realtime"
+quote = "LOW_LATENCY Fastest generation mode that takes next to no time to complete. Output quality may be significantly reduced."
+value = { name = "Speech latency mode", description = "Choose higher quality or faster hosted speech generation.", field = { path = "initializeSessionRequest.ttsConfiguration.hosted.mode" }, values = ["HIGH_QUALITY", "LOW_LATENCY"] }
+
+[[claims]]
+models = ["deepslate-opal"]
+field = "other.vadTelemetry"
+source = "https://docs.deepslate.eu/api-reference/realtime"
+quote = "When true, the server emits per-frame VadAnalysisFrame messages (~50 Hz). Off by default for cost and bandwidth reasons."
+value = { name = "VAD frame telemetry", description = "Stream voice activity analysis frames at about 50 Hz.", field = { path = "initializeSessionRequest.enableVadFrameTelemetry" } }
+
+[[claims]]
+models = ["deepslate-opal"]
+field = "other.playbackReporting"
+source = "https://docs.deepslate.eu/api-reference/realtime"
+quote = "The server uses this to truncate the LLM context to exactly what the caller heard when they interrupt, and to pace ModelSpeechProgress."
+value = { name = "Playback reporting", description = "Report played audio so interruptions match what the caller heard.", field = { path = "initializeSessionRequest.supportsPlaybackReporting" } }
+
+[[claims]]
+models = ["deepslate-opal"]
+field = "other.directSpeech"
+source = "https://docs.deepslate.eu/api-reference/realtime"
+quote = "Instructs the service to speak the given text via TTS immediately, bypassing the LLM."
+value = { name = "Direct speech", description = "Speak supplied text immediately without asking the language model to generate it.", field = { path = "directSpeech.text" } }
+
+[[claims]]
+models = ["deepslate-opal"]
+field = "other.contextCompression"
+source = "https://docs.deepslate.eu/api-reference/realtime"
+quote = "Runs a one-shot LLM inference over the current conversation history without modifying it. Useful for side tasks like summarization or classification."
+value = { name = "Conversation query", description = "Run a one-off query over the conversation history for a side task.", field = { path = "conversationQuery.prompt" } }

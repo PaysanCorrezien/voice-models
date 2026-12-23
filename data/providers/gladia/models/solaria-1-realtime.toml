@@ -3,7 +3,7 @@ type = "stt"
 modes = ["realtime"]
 status = "ga"
 description = "Gladia speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/gladia-solaria"
 openWeights = false
 synced = ["model", "openWeights"]
@@ -21,16 +21,34 @@ count = 100
 atLeast = true
 source = "https://docs.gladia.io/chapters/introduction/models"
 
+[other.speechSensitivity]
+name = "Speech sensitivity"
+description = "Set how sure the model must be that a sound is speech."
+field = { path = "pre_processing.speech_threshold" }
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+
 [undocumented]
 prompt = "https://docs.gladia.io/api-reference/v2/live/init"
 diarizationThreshold = "https://docs.gladia.io/api-reference/v2/live/init"
 noVerbatim = "https://docs.gladia.io/api-reference/v2/live/init"
 tagAudioEvents = "https://docs.gladia.io/api-reference/v2/live/init"
 numbersFormat = "https://docs.gladia.io/api-reference/v2/live/init"
+savedVocabulary = "https://docs.gladia.io/api-reference/v2/live/init"
+contextFacts = "https://docs.gladia.io/api-reference/v2/live/init"
+history = "https://docs.gladia.io/api-reference/v2/live/init"
+translationTerms = "https://docs.gladia.io/api-reference/v2/live/init"
+strictLanguages = "https://docs.gladia.io/api-reference/v2/live/init"
+punctuation = "https://docs.gladia.io/api-reference/v2/live/init"
+formatting = "https://docs.gladia.io/api-reference/v2/live/init"
+profanityFilter = "https://docs.gladia.io/api-reference/v2/live/init"
+captions = "https://docs.gladia.io/api-reference/v2/live/init"
+topics = "https://docs.gladia.io/api-reference/v2/live/init"
+alternatives = "https://docs.gladia.io/api-reference/v2/live/init"
+knownSpeakers = "https://docs.gladia.io/api-reference/v2/live/init"
 
 [features.keyterms]
-source = "https://docs.gladia.io/chapters/audio-intelligence/custom-vocabulary.md"
-field = { path = "realtime_processing.custom_vocabulary_config.vocabulary", as = "list" }
+field = { path = "realtime_processing.custom_vocabulary_config.vocabulary", as = "list", also = { "realtime_processing.custom_vocabulary" = true } }
+source = "https://docs.gladia.io/chapters/live-stt/recommended-parameters"
 
 [features.interimResults]
 source = "https://docs.gladia.io/chapters/live-stt/features/partial-transcripts.md"
@@ -81,3 +99,35 @@ source = "https://www.gladia.io/pricing"
 [features.entityRedaction]
 note = "Pro plan only."
 source = "https://www.gladia.io/pricing"
+
+[features.keytermWeights]
+field = { syntax = "realtime_processing.custom_vocabulary_config.vocabulary[]: {\"value\": \"Name\", \"intensity\": 0.4}" }
+note = "From 0 to 1."
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+
+[features.keytermPronunciations]
+field = { syntax = "realtime_processing.custom_vocabulary_config.vocabulary[]: {\"value\": \"Name\", \"pronunciations\": [\"Sounds like\"]}" }
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+
+[features.spellingRules]
+field = { syntax = "realtime_processing.custom_spelling_config.spelling_dictionary: {\"Written\": [\"heard\"]}" }
+note = "Also set custom_spelling to true."
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+
+[features.sentiment]
+field = { path = "realtime_processing.sentiment_analysis" }
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+
+[features.summary]
+field = { path = "post_processing.summarization" }
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+
+[features.endpointDelay]
+field = { path = "endpointing" }
+example = 0.3
+note = "In seconds, from 0.01 to 10."
+source = "https://docs.gladia.io/chapters/live-stt/features/endpointing"
+
+[features.noiseReduction]
+field = { path = "pre_processing.audio_enhancer" }
+source = "https://docs.gladia.io/api-reference/v2/live/init"

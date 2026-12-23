@@ -1,0 +1,73 @@
+provider = "indexteam"
+
+[[claims]]
+models = ["indextts-2.5"]
+field = "volume"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2.5"
+documented = false
+
+[[claims]]
+models = ["indextts-2.5"]
+field = "pitch"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2.5"
+documented = false
+
+[[claims]]
+models = ["indextts-2.5"]
+field = "pauses"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2.5"
+documented = false
+
+[[claims]]
+models = ["indextts-2.5"]
+field = "normalization"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2.5"
+documented = false
+
+[[claims]]
+models = ["indextts-2.5"]
+field = "temperature"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2.5"
+documented = false
+
+[[claims]]
+models = ["indextts-2.5"]
+field = "continuity"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2.5"
+documented = false
+
+[[claims]]
+models = ["indextts-2"]
+field = "volume"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2"
+documented = false
+
+[[claims]]
+models = ["indextts-2"]
+field = "pitch"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2"
+documented = false
+
+[[claims]]
+models = ["indextts-2"]
+field = "pauses"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2"
+documented = false
+
+[[claims]]
+models = ["indextts-2"]
+field = "normalization"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2"
+documented = false
+
+[[claims]]
+models = ["indextts-2"]
+field = "temperature"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2"
+documented = false
+
+[[claims]]
+models = ["indextts-2"]
+field = "continuity"
+source = "https://huggingface.co/IndexTeam/IndexTTS-2"
+documented = false

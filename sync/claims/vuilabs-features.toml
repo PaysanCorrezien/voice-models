@@ -1,0 +1,141 @@
+provider = "vuilabs"
+
+[[claims]]
+models = ["luna-tts"]
+field = "volume"
+source = "https://www.vuilabs.ai/hub/how-does-text-to-speech-work"
+quote = "start at speed 1, volume 0 dB"
+value = { supported = true, note = "In the web editor, in decibels." }
+
+[[claims]]
+models = ["luna-tts"]
+field = "normalization"
+source = "https://www.vuilabs.ai/hub/how-does-text-to-speech-work"
+quote = "Standard expressiveness, and text normalizatio"
+value = { supported = true, note = "A switch in the web editor." }
+
+[[claims]]
+models = ["luna-tts"]
+field = "languageCount"
+source = "https://www.vuilabs.ai/creator/clone-voice"
+documented = false
+
+[[claims]]
+models = ["luna-tts"]
+field = "voice"
+source = "https://www.vuilabs.ai/creator/clone-voice"
+documented = false
+
+[[claims]]
+models = ["luna-tts"]
+field = "language"
+source = "https://www.vuilabs.ai/creator/clone-voice"
+documented = false
+
+[[claims]]
+models = ["luna-tts"]
+field = "speed"
+source = "https://www.vuilabs.ai/creator/clone-voice"
+documented = false
+
+[[claims]]
+models = ["luna-tts"]
+field = "instructions"
+source = "https://www.vuilabs.ai/creator/clone-voice"
+documented = false
+
+[[claims]]
+models = ["luna-tts"]
+field = "emotion"
+source = "https://www.vuilabs.ai/creator/clone-voice"
+documented = false
+
+[[claims]]
+models = ["luna-tts"]
+field = "voiceCloning"
+source = "https://www.vuilabs.ai/creator/clone-voice"
+documented = false
+
+[[claims]]
+models = ["luna-tts"]
+field = "timestamps"
+source = "https://www.vuilabs.ai/creator/clone-voice"
+documented = false
+
+[[claims]]
+models = ["luna-tts"]
+field = "stream"
+source = "https://www.vuilabs.ai/creator/clone-voice"
+documented = false
+
+[[claims]]
+models = ["luna-tts"]
+field = "outputFormat"
+source = "https://www.vuilabs.ai/creator/clone-voice"
+documented = false
+
+[[claims]]
+models = ["luna-tts"]
+field = "sampleRate"
+source = "https://www.vuilabs.ai/creator/clone-voice"
+documented = false
+
+[[claims]]
+models = ["luna-tts"]
+field = "seed"
+source = "https://www.vuilabs.ai/creator/clone-voice"
+documented = false
+
+[[claims]]
+models = ["luna-tts"]
+field = "pronunciation"
+source = "https://www.vuilabs.ai/creator/clone-voice"
+documented = false
+
+[[claims]]
+models = ["luna-tts"]
+field = "voiceDesign"
+source = "https://www.vuilabs.ai/creator/clone-voice"
+documented = false
+
+[[claims]]
+models = ["luna-tts"]
+field = "multiSpeaker"
+source = "https://www.vuilabs.ai/creator/clone-voice"
+documented = false
+
+[[claims]]
+models = ["luna-tts"]
+field = "streamInput"
+source = "https://www.vuilabs.ai/creator/clone-voice"
+documented = false
+
+[[claims]]
+models = ["luna-tts"]
+field = "ssml"
+source = "https://www.vuilabs.ai/creator/clone-voice"
+documented = false
+
+[[claims]]
+models = ["luna-tts"]
+field = "pitch"
+source = "https://www.vuilabs.ai/creator/clone-voice"
+documented = false
+
+[[claims]]
+models = ["luna-tts"]
+field = "pauses"
+source = "https://www.vuilabs.ai/creator/clone-voice"
+documented = false
+
+[[claims]]
+models = ["luna-tts"]
+field = "temperature"
+source = "https://www.vuilabs.ai/creator/clone-voice"
+documented = false
+
+[[claims]]
+models = ["luna-tts"]
+field = "continuity"
+source = "https://www.vuilabs.ai/creator/clone-voice"
+documented = false

@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "deprecated"
 description = "Open weights text to speech model from Resemble AI."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/ResembleAI/chatterbox"
 released = "2025-04-24"
 openWeights = true
@@ -13,6 +13,29 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 [languages]
 count = 23
 codes = ["ar", "da", "de", "el", "en", "es", "fi", "fr", "he", "hi", "it", "ja", "ko", "ms", "nl", "no", "pl", "pt", "ru", "sv", "sw", "tr", "zh"]
+source = "https://huggingface.co/ResembleAI/chatterbox"
+
+[other.emotionStrength]
+name = "Emotion strength"
+description = "Set how strong the feeling in the voice is."
+field = { path = "exaggeration" }
+source = "https://huggingface.co/ResembleAI/chatterbox"
+
+[other.guidance]
+name = "Guidance strength"
+description = "Set how closely the result follows the text and the voice."
+field = { path = "cfg" }
+source = "https://huggingface.co/ResembleAI/chatterbox"
+
+[other.voiceConversion]
+name = "Voice conversion"
+description = "Change the voice in a recording to another voice."
+source = "https://huggingface.co/ResembleAI/chatterbox"
+
+[other.watermark]
+name = "Watermark"
+description = "Mark the audio as made by AI."
+always = true
 source = "https://huggingface.co/ResembleAI/chatterbox"
 
 [undocumented]
@@ -31,6 +54,12 @@ multiSpeaker = "https://huggingface.co/ResembleAI/chatterbox"
 streamInput = "https://huggingface.co/ResembleAI/chatterbox"
 ssml = "https://huggingface.co/ResembleAI/chatterbox"
 onDevice = "https://huggingface.co/ResembleAI/chatterbox"
+volume = "https://huggingface.co/ResembleAI/chatterbox"
+pitch = "https://huggingface.co/ResembleAI/chatterbox"
+pauses = "https://huggingface.co/ResembleAI/chatterbox"
+normalization = "https://huggingface.co/ResembleAI/chatterbox"
+temperature = "https://huggingface.co/ResembleAI/chatterbox"
+continuity = "https://huggingface.co/ResembleAI/chatterbox"
 
 [features.voiceCloning]
 source = "https://raw.githubusercontent.com/resemble-ai/chatterbox/master/README.md"

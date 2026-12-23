@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "Open weights speech to speech model from Ant Group."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-s2s"
 released = "2026-09-03"
 openWeights = true
@@ -27,6 +27,10 @@ webrtc = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
 sip = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
 sessionResume = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
 onDevice = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+keyterms = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+noiseReduction = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+speed = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+temperature = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
 
 [features.inputTranscript]
 note = "As a separate transcription task."
@@ -53,3 +57,7 @@ source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
 field = { path = "enable_thinking" }
 note = "The model card chat template exposes enable_thinking to turn detailed thinking on or off."
 source = "https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"
+
+[features.textOutput]
+field = { path = "modalities" }
+source = "https://raw.githubusercontent.com/inclusionAI/Ming-3.0-audio-flash/main/README.md"

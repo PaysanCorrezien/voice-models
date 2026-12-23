@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from Supertone."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/Supertone/supertonic-3"
 released = "2026-05-06"
 openWeights = true
@@ -31,6 +31,12 @@ voiceDesign = "https://huggingface.co/Supertone/supertonic-3"
 multiSpeaker = "https://huggingface.co/Supertone/supertonic-3"
 streamInput = "https://huggingface.co/Supertone/supertonic-3"
 ssml = "https://huggingface.co/Supertone/supertonic-3"
+volume = "https://huggingface.co/Supertone/supertonic-3"
+pitch = "https://huggingface.co/Supertone/supertonic-3"
+pauses = "https://huggingface.co/Supertone/supertonic-3"
+normalization = "https://huggingface.co/Supertone/supertonic-3"
+temperature = "https://huggingface.co/Supertone/supertonic-3"
+continuity = "https://huggingface.co/Supertone/supertonic-3"
 
 [features.voiceCloning]
 supported = false

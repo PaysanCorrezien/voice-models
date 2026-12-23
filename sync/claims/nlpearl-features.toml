@@ -1,0 +1,145 @@
+provider = "nlpearl"
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "price"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "languageCount"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "voice"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "language"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "speed"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "instructions"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "emotion"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "voiceCloning"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "timestamps"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "stream"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "outputFormat"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "sampleRate"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "seed"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "pronunciation"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "voiceDesign"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "multiSpeaker"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "streamInput"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "ssml"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "volume"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "pitch"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "pauses"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "normalization"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "temperature"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false
+
+[[claims]]
+models = ["pearl-tts-v2-flash"]
+field = "continuity"
+source = "https://developers.nlpearl.ai/api-reference/v2/pearlSettings/get-voices"
+documented = false

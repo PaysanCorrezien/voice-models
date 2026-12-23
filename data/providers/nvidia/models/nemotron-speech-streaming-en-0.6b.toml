@@ -3,7 +3,7 @@ type = "stt"
 modes = ["realtime"]
 status = "ga"
 description = "Open weights speech to text model from NVIDIA."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
 released = "2025-12-17"
 openWeights = true
@@ -32,6 +32,24 @@ timestampGranularities = "https://huggingface.co/nvidia/nemotron-speech-streamin
 translation = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
 languageCount = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
 price = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/raw/main/README.md"
+keytermWeights = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+keytermPronunciations = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+savedVocabulary = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+contextFacts = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+history = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+spellingRules = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+translationTerms = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+strictLanguages = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+formatting = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+profanityFilter = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+captions = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+summary = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+sentiment = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+topics = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+endpointDelay = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+noiseReduction = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+alternatives = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
+knownSpeakers = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"
 
 [features.languageDetection]
 supported = false
@@ -46,3 +64,7 @@ note = "Chunk sizes from 80 ms to 1,120 ms."
 field = { syntax = "boosting_tree.key_phrases_list" }
 note = "Through the NeMo decoding scripts."
 source = "https://docs.nvidia.com/nemo/speech/nightly/asr/asr_customization/word_boosting.html"
+
+[features.punctuation]
+always = true
+source = "https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b"

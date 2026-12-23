@@ -1,0 +1,121 @@
+provider = "openbmb"
+
+[[claims]]
+models = ["voxcpm2"]
+field = "normalization"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+quote = "normalize=True, # enable external TN tool"
+value = { field = { path = "normalize" } }
+
+[[claims]]
+models = ["voxcpm2"]
+field = "other.guidance"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+quote = "higher for better adherence to the prompt"
+value = { name = "Guidance strength", description = "Set how closely the result follows the text and the voice.", field = { path = "cfg_value" } }
+
+[[claims]]
+models = ["voxcpm2"]
+field = "other.steps"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+quote = "LocDiT inference timesteps"
+value = { name = "Steps", description = "Use fewer steps for speed or more for quality.", field = { path = "inference_timesteps" } }
+
+[[claims]]
+models = ["voxcpm2"]
+field = "other.cleanVoice"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+quote = "denoise=True, # enable external Denoise tool"
+value = { name = "Clean the voice sample", description = "Remove noise from the recording used to copy a voice.", field = { path = "denoise" } }
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "temperature"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+quote = "sampling= True , temperature= 0.5"
+value = { field = { path = "temperature" } }
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "temperature"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+quote = "do_sample= True , temperature= 0.7"
+value = { field = { path = "temperature" } }
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "keyterms"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+documented = false
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "noiseReduction"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+documented = false
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "speed"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+documented = false
+
+[[claims]]
+models = ["minicpm-o-2_6"]
+field = "textOutput"
+source = "https://huggingface.co/openbmb/MiniCPM-o-2_6"
+documented = false
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "keyterms"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+documented = false
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "noiseReduction"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+documented = false
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "speed"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+documented = false
+
+[[claims]]
+models = ["minicpm-o-4_5"]
+field = "textOutput"
+source = "https://huggingface.co/openbmb/MiniCPM-o-4_5"
+documented = false
+
+[[claims]]
+models = ["voxcpm2"]
+field = "volume"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+documented = false
+
+[[claims]]
+models = ["voxcpm2"]
+field = "pitch"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+documented = false
+
+[[claims]]
+models = ["voxcpm2"]
+field = "pauses"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+documented = false
+
+[[claims]]
+models = ["voxcpm2"]
+field = "temperature"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+documented = false
+
+[[claims]]
+models = ["voxcpm2"]
+field = "continuity"
+source = "https://huggingface.co/openbmb/VoxCPM2"
+documented = false

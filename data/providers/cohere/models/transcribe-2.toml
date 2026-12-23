@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Open weights speech to text model from Cohere."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://openrouter.ai/cohere/transcribe-2"
 released = "2026-12-04"
 openWeights = true
@@ -24,6 +24,12 @@ source = "https://openrouter.ai/cohere/transcribe-2"
 note = "Through llama.cpp, or MLX on Apple silicon."
 source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
 
+[other.temperature]
+name = "Temperature"
+description = "Set how much the output varies between requests."
+field = { path = "temperature" }
+source = "https://docs.cohere.com/reference/create-audio-transcription"
+
 [undocumented]
 numSpeakers = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
 diarizationThreshold = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
@@ -34,6 +40,22 @@ entityRedactionMode = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
 numbersFormat = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
 confidence = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
 languages = "https://docs.cohere.com/reference/create-audio-transcription"
+contextFacts = "https://docs.cohere.com/reference/create-audio-transcription"
+history = "https://docs.cohere.com/reference/create-audio-transcription"
+spellingRules = "https://docs.cohere.com/reference/create-audio-transcription"
+translationTerms = "https://docs.cohere.com/reference/create-audio-transcription"
+strictLanguages = "https://docs.cohere.com/reference/create-audio-transcription"
+punctuation = "https://docs.cohere.com/reference/create-audio-transcription"
+formatting = "https://docs.cohere.com/reference/create-audio-transcription"
+profanityFilter = "https://docs.cohere.com/reference/create-audio-transcription"
+captions = "https://docs.cohere.com/reference/create-audio-transcription"
+summary = "https://docs.cohere.com/reference/create-audio-transcription"
+sentiment = "https://docs.cohere.com/reference/create-audio-transcription"
+topics = "https://docs.cohere.com/reference/create-audio-transcription"
+endpointDelay = "https://docs.cohere.com/reference/create-audio-transcription"
+noiseReduction = "https://docs.cohere.com/reference/create-audio-transcription"
+alternatives = "https://docs.cohere.com/reference/create-audio-transcription"
+knownSpeakers = "https://docs.cohere.com/reference/create-audio-transcription"
 
 [features.language]
 source = "https://docs.cohere.com/v2/changelog.md"
@@ -79,3 +101,15 @@ source = "https://docs.cohere.com/docs/transcribe"
 [features.interimResults]
 supported = false
 source = "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+
+[features.keytermWeights]
+supported = false
+source = "https://docs.cohere.com/docs/transcribe"
+
+[features.keytermPronunciations]
+supported = false
+source = "https://docs.cohere.com/docs/transcribe"
+
+[features.savedVocabulary]
+supported = false
+source = "https://docs.cohere.com/docs/transcribe"

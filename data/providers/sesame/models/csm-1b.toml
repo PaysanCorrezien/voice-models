@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from Sesame."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://openrouter.ai/sesame/csm-1b"
 released = "2025-03-06"
 openWeights = true
@@ -36,6 +36,11 @@ voiceDesign = "https://huggingface.co/sesame/csm-1b"
 streamInput = "https://huggingface.co/sesame/csm-1b"
 ssml = "https://huggingface.co/sesame/csm-1b"
 onDevice = "https://huggingface.co/sesame/csm-1b"
+volume = "https://huggingface.co/sesame/csm-1b"
+pitch = "https://huggingface.co/sesame/csm-1b"
+pauses = "https://huggingface.co/sesame/csm-1b"
+normalization = "https://huggingface.co/sesame/csm-1b"
+continuity = "https://huggingface.co/sesame/csm-1b"
 
 [features.language]
 supported = false
@@ -47,3 +52,7 @@ source = "https://raw.githubusercontent.com/SesameAILabs/csm/main/README.md"
 
 [features.multiSpeaker]
 source = "https://raw.githubusercontent.com/SesameAILabs/csm/main/README.md"
+
+[features.temperature]
+field = { path = "temperature" }
+source = "https://huggingface.co/sesame/csm-1b"

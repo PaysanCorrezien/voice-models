@@ -3,7 +3,7 @@ type = "stt"
 modes = ["realtime"]
 status = "deprecated"
 description = "Modulate speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/modulate"
 openWeights = false
 synced = ["model", "openWeights", "price"]
@@ -18,6 +18,18 @@ source = "https://artificialanalysis.ai/speech-to-text/models/modulate"
 count = 1
 source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
 
+[other.segmentation]
+name = "Split at pauses"
+description = "Finish a segment at each pause."
+field = { path = "endpointing" }
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+
+[other.eagerTurnEnd]
+name = "Early turn ending"
+description = "Get an early signal that a turn is probably over."
+field = { syntax = "eager_end_of_turn event" }
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+
 [undocumented]
 numSpeakers = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
 diarizationThreshold = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
@@ -27,6 +39,24 @@ tagAudioEvents = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
 entityDetection = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
 useMultiChannel = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
 numbersFormat = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
+keytermWeights = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+keytermPronunciations = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+savedVocabulary = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+contextFacts = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+history = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+spellingRules = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+translationTerms = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+strictLanguages = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+formatting = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+profanityFilter = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+captions = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+summary = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+sentiment = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+topics = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+endpointDelay = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+noiseReduction = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+alternatives = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
+knownSpeakers = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"
 
 [features.diarize]
 source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast.md"
@@ -70,3 +100,7 @@ source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
 [features.entityRedactionMode]
 supported = false
 source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
+
+[features.punctuation]
+always = true
+source = "https://docs.modulate.ai/api/velma_2_stt_streaming_english_v2.yaml"

@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from MOSS AI."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS"
 released = "2026-02-06"
 openWeights = true
@@ -19,6 +19,18 @@ source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS"
 note = "Through llama.cpp and ONNX Runtime."
 source = "https://raw.githubusercontent.com/OpenMOSS/MOSS-TTS/main/README.md"
 
+[other.topP]
+name = "Top P"
+description = "Limit how wide a choice the model has at each step."
+field = { path = "audio_top_p" }
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS"
+
+[other.topK]
+name = "Top K"
+description = "Limit how many choices the model has at each step."
+field = { path = "audio_top_k" }
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS"
+
 [undocumented]
 price = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
 voice = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
@@ -33,6 +45,10 @@ voiceDesign = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
 multiSpeaker = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
 streamInput = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
 ssml = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+volume = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS"
+pitch = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS"
+normalization = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS"
+continuity = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS"
 
 [features.stream]
 note = "Streaming is available through the SGLang-Omni or vLLM-Omni serving backend."
@@ -50,3 +66,12 @@ source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
 [features.pronunciation]
 field = { syntax = "Put Pinyin or IPA pronunciation forms in the text." }
 source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS/raw/main/README.md"
+
+[features.pauses]
+supported = true
+note = "Only by setting the length of the audio."
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS"
+
+[features.temperature]
+field = { path = "audio_temperature" }
+source = "https://huggingface.co/OpenMOSS-Team/MOSS-TTS"

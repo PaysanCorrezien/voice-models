@@ -1,4 +1,4 @@
-checked = "2026-12-22"
+checked = "2026-12-23"
 modes = ["realtime"]
 status = "ga"
 type = "s2s"
@@ -8,19 +8,28 @@ source = "https://docs.rime.ai/docs/prism/overview.md"
 released = "2026-10-28"
 
 [price]
-amount = 0.064
+amount = 0.08
 unit = "minute"
 source = "https://rime.ai/pricing"
-note = "Scale plan."
 
 [languages]
 count = 3
 source = "https://docs.rime.ai/docs/prism/overview.md"
 
+[other.interruptMinWords]
+name = "Words needed to interrupt"
+description = "Set how many words the caller must say before the reply stops."
+field = { path = "turn_detection.interrupt_min_words" }
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+
 [undocumented]
 imageInput = "https://docs.rime.ai/api-reference/prism/websocket"
 translation = "https://docs.rime.ai/api-reference/prism/websocket"
 voiceCloning = "https://docs.rime.ai/platform/voice-cloning"
+keyterms = "https://docs.rime.ai/api-reference/prism/websocket"
+noiseReduction = "https://docs.rime.ai/api-reference/prism/websocket"
+temperature = "https://docs.rime.ai/api-reference/prism/websocket"
+textOutput = "https://docs.rime.ai/api-reference/prism/websocket"
 
 [features.voice]
 source = "https://docs.rime.ai/api-reference/prism/websocket.md"
@@ -71,3 +80,8 @@ source = "https://docs.rime.ai/api-reference/prism/websocket"
 [features.sessionResume]
 supported = false
 source = "https://docs.rime.ai/docs/prism/overview.md"
+
+[features.speed]
+field = { path = "speed" }
+note = "From 0.85 to 1.3."
+source = "https://docs.rime.ai/api-reference/prism/websocket"

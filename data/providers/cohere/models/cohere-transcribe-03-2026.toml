@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Open weights speech to text model from Cohere."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/cohere-transcribe"
 released = "2026-03-01"
 openWeights = true
@@ -34,6 +34,24 @@ translation = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
 interimResults = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
 turnDetection = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
 languages = "https://docs.cohere.com/reference/create-audio-transcription"
+keytermWeights = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+keytermPronunciations = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+savedVocabulary = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+contextFacts = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+history = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+spellingRules = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+translationTerms = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+strictLanguages = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+formatting = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+profanityFilter = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+captions = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+summary = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+sentiment = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+topics = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+endpointDelay = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+noiseReduction = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+alternatives = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
+knownSpeakers = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
 
 [features.noVerbatim]
 supported = false
@@ -58,3 +76,7 @@ source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
 [features.languageDetection]
 supported = false
 source = "https://docs.cohere.com/docs/transcribe"
+
+[features.punctuation]
+field = { path = "punctuation" }
+source = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"

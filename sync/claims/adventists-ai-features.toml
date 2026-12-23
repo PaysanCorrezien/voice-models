@@ -1,0 +1,32 @@
+provider = "adventists-ai"
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "textOutput"
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+quote = "modalities is [\"text\", \"audio\"] (default) or [\"text\"]"
+value = { field = { path = "modalities" }, example = ["text"] }
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "keyterms"
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+documented = false
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "noiseReduction"
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+documented = false
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "speed"
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+documented = false
+
+[[claims]]
+models = ["sophon-realtime-v2-29b"]
+field = "temperature"
+source = "https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B"
+documented = false

@@ -2,7 +2,7 @@ import { TOML } from "bun";
 import path from "node:path";
 import { z } from "zod";
 import { DATA_DIR, FACTS, loadCatalog, parse } from "../src/load.ts";
-import { Model, type ModelInput, Support } from "../src/schema.ts";
+import { Model, type ModelInput, type OtherFeature, Support } from "../src/schema.ts";
 import { modelToml } from "../src/toml.ts";
 
 const CACHE = path.join(import.meta.dir, "..", ".cache");
@@ -34,7 +34,9 @@ const unwrap = (page: string): string => {
 const plain = (html: string) => letters(strip(html));
 
 const factKey = (field: string) => (field in FACTS ? FACTS[field as keyof typeof FACTS] : undefined);
-const answered = (model: Pick<ModelInput, "features" | (typeof FACTS)[keyof typeof FACTS]>, field: string) => {
+const OTHER = "other.";
+const answered = (model: Pick<ModelInput, "features" | "other" | (typeof FACTS)[keyof typeof FACTS]>, field: string) => {
+  if (field.startsWith(OTHER)) return !!model.other?.[field.slice(OTHER.length)];
   const fact = factKey(field);
   return !!(fact ? model[fact] : model.features?.[field]);
 };
@@ -60,6 +62,7 @@ async function reject(claim: z.infer<typeof Claim>): Promise<string | undefined>
   const text = await page(claim.source).catch((error: Error) => error);
   if (text instanceof Error) return `cannot read the source: ${text.message}`;
   if (!claim.documented) {
+    if (claim.field.startsWith(OTHER)) return "leave out a provider-only feature the docs don't mention";
     if (claim.quote || claim.value !== undefined) return "an undocumented field has no quote or value";
     return text.length < 500 ? "the source page has almost no text; it is probably rendered in the browser" : undefined;
   }
@@ -71,6 +74,10 @@ async function reject(claim: z.infer<typeof Claim>): Promise<string | undefined>
 }
 
 function write(model: ModelInput, claim: z.infer<typeof Claim>): ModelInput {
+  if (claim.field.startsWith(OTHER)) {
+    const value = { ...(claim.value as object), source: claim.source } as z.input<typeof OtherFeature>;
+    return { ...model, other: { ...model.other, [claim.field.slice(OTHER.length)]: value } };
+  }
   const { [claim.field]: _, ...undocumented } = model.undocumented ?? {};
   const { features = {}, undocumented: __, ...head } = model;
   const rest = { ...undocumented, ...(!claim.documented && { [claim.field]: claim.source }) };

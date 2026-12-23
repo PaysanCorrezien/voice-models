@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from VieNeu-TTS."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo"
 released = "2026-06-05"
 openWeights = true
@@ -19,6 +19,30 @@ source = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo"
 note = "Runs on CPU using ONNX Runtime."
 source = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo/raw/main/README.md"
 
+[other.topP]
+name = "Top P"
+description = "Limit how wide a choice the model has at each step."
+field = { path = "top_p" }
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+
+[other.topK]
+name = "Top K"
+description = "Limit how many choices the model has at each step."
+field = { path = "top_k" }
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+
+[other.repetitionPenalty]
+name = "Repetition penalty"
+description = "Reduce repeated sounds."
+field = { path = "repetition_penalty" }
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+
+[other.watermark]
+name = "Watermark"
+description = "Mark the audio as made by AI."
+field = { syntax = "VIENEU_WATERMARK=1" }
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+
 [undocumented]
 price = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo/raw/main/README.md"
 language = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
@@ -27,6 +51,10 @@ seed = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streamin
 voiceDesign = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
 streamInput = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
 ssml = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+volume = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo/raw/main/README.md"
+pitch = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo/raw/main/README.md"
+pauses = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo/raw/main/README.md"
+continuity = "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo/raw/main/README.md"
 
 [features.voiceCloning]
 field = { syntax = "POST /v1/voices" }
@@ -66,4 +94,13 @@ source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/stream
 
 [features.pronunciation]
 field = { path = "phoneme_dict" }
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/README.md"
+
+[features.temperature]
+field = { path = "temperature" }
+note = "From 0 to 2; 0.8 is the default."
+source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/docs/streaming.md"
+
+[features.normalization]
+always = true
 source = "https://raw.githubusercontent.com/pnnbao97/VieNeu-TTS/main/README.md"

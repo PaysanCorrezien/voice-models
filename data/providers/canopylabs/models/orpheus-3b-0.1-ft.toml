@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Canopy Labs text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://openrouter.ai/canopylabs/orpheus-3b-0.1-ft"
 synced = ["model", "released", "openWeights", "weights", "languages"]
 released = "2025-03-17"
@@ -20,6 +20,18 @@ amount = 7
 unit = "million_characters"
 source = "https://openrouter.ai/canopylabs/orpheus-3b-0.1-ft"
 
+[other.topP]
+name = "Top P"
+description = "Limit how wide a choice the model has at each step."
+field = { path = "top_p" }
+source = "https://github.com/canopyai/Orpheus-TTS"
+
+[other.repetitionPenalty]
+name = "Repetition penalty"
+description = "Reduce repeated sounds."
+field = { path = "repetition_penalty" }
+source = "https://github.com/canopyai/Orpheus-TTS"
+
 [undocumented]
 price = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
 language = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
@@ -32,6 +44,11 @@ voiceDesign = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
 multiSpeaker = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
 ssml = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
 onDevice = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+volume = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+pitch = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+pauses = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+normalization = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+continuity = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
 
 [features.speed]
 supported = false
@@ -59,3 +76,7 @@ source = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
 
 [features.streamInput]
 source = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+
+[features.temperature]
+field = { path = "temperature" }
+source = "https://raw.githubusercontent.com/canopyai/Orpheus-TTS/main/README.md"

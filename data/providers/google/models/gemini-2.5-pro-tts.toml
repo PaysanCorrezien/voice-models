@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Google text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2025-12-10"
 openWeights = false
@@ -24,6 +24,9 @@ source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
 [undocumented]
 timestamps = "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-pro-preview-tts.md.txt"
 seed = "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-pro-preview-tts.md.txt"
+volume = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+pitch = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+continuity = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
 
 [features.instructions]
 field = { syntax = "natural-language prompt" }
@@ -76,3 +79,21 @@ source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
 [features.ssml]
 supported = false
 source = "https://docs.cloud.google.com/text-to-speech/docs/ssml"
+
+[features.pauses]
+field = { syntax = "[short pause]" }
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.normalization]
+field = { syntax = "advancedVoiceOptions.enableTextNormalization: true" }
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[features.temperature]
+supported = false
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+
+[other.contentModeration]
+name = "Safety thresholds"
+description = "Adjust supported safety thresholds for harmful content categories."
+field = { syntax = "advancedVoiceOptions.safetySettings.settings[]" }
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"

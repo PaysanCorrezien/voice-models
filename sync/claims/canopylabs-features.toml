@@ -1,0 +1,52 @@
+provider = "canopylabs"
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "other.topP"
+source = "https://github.com/canopyai/Orpheus-TTS"
+quote = "use regular LLM generation args like temperature , top_p"
+value = { name = "Top P", description = "Limit how wide a choice the model has at each step.", field = { path = "top_p" } }
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "other.repetitionPenalty"
+source = "https://github.com/canopyai/Orpheus-TTS"
+quote = "1.1 is required for stable generations"
+value = { name = "Repetition penalty", description = "Reduce repeated sounds.", field = { path = "repetition_penalty" } }
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "volume"
+source = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+documented = false
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "pitch"
+source = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+documented = false
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "pauses"
+source = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+documented = false
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "normalization"
+source = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+documented = false
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "temperature"
+source = "https://raw.githubusercontent.com/canopyai/Orpheus-TTS/main/README.md"
+quote = "Additionally, use regular LLM generation args like `temperature`, `top_p`, etc. as you expect for a regular LLM."
+value = { field = { path = "temperature" } }
+
+[[claims]]
+models = ["orpheus-3b-0.1-ft"]
+field = "continuity"
+source = "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft"
+documented = false

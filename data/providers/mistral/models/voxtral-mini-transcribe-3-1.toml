@@ -4,7 +4,7 @@ status = "preview"
 modes = ["batch"]
 description = "Mistral's lower-cost model for recorded audio."
 released = "2026-12-21"
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "mini"
 openWeights = false
 synced = ["openWeights"]
@@ -27,6 +27,12 @@ features = ["language", "languages"]
 note = "Send one language or a list of candidates, not both."
 source = "files"
 
+[other.temperature]
+name = "Temperature"
+description = "Set how much the output varies between requests."
+field = { path = "temperature" }
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+
 [undocumented]
 numSpeakers = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
 diarizationThreshold = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
@@ -41,6 +47,25 @@ codeSwitching = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
 confidence = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
 translation = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
 turnDetection = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+keytermWeights = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+keytermPronunciations = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+savedVocabulary = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+contextFacts = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+history = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+spellingRules = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+translationTerms = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+strictLanguages = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+punctuation = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+formatting = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+profanityFilter = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+captions = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+summary = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+sentiment = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+topics = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+endpointDelay = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+noiseReduction = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+alternatives = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+knownSpeakers = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
 
 [features.language]
 source = "files"

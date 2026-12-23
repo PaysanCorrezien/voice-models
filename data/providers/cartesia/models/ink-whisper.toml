@@ -3,21 +3,27 @@ type = "stt"
 status = "ga"
 modes = ["batch", "realtime"]
 description = "Whisper adapted for live use; also takes recorded files."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "ink-older"
 released = "2025-06-04"
 
 [price]
-amount = 0.41
+amount = 0.7
 unit = "hour"
 source = "pricing"
 estimated = true
 official = "3 credits per second"
-note = "Converted at the Scale plan's $38 per 1M credits."
+note = "Pro plan at $65 per 1M credits."
 
 [languages]
 count = 100
 source = "https://docs.cartesia.ai/build-with-cartesia/stt/older-models"
+
+[other.manualFinalization]
+name = "Finish on demand"
+description = "Ask for the final text now, without waiting for silence."
+field = { syntax = "finalize" }
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"
 
 [undocumented]
 prompt = "https://docs.cartesia.ai/api-reference/stt/transcribe"
@@ -36,6 +42,24 @@ confidence = "https://docs.cartesia.ai/api-reference/stt/transcribe"
 translation = "https://docs.cartesia.ai/api-reference/stt/transcribe"
 languageDetection = "https://docs.cartesia.ai/api-reference/stt/transcribe"
 turnDetection = "https://docs.cartesia.ai/api-reference/stt/websocket"
+keytermWeights = "https://docs.cartesia.ai/api-reference/stt/websocket"
+keytermPronunciations = "https://docs.cartesia.ai/api-reference/stt/websocket"
+savedVocabulary = "https://docs.cartesia.ai/api-reference/stt/websocket"
+contextFacts = "https://docs.cartesia.ai/api-reference/stt/websocket"
+history = "https://docs.cartesia.ai/api-reference/stt/websocket"
+spellingRules = "https://docs.cartesia.ai/api-reference/stt/websocket"
+translationTerms = "https://docs.cartesia.ai/api-reference/stt/websocket"
+strictLanguages = "https://docs.cartesia.ai/api-reference/stt/websocket"
+formatting = "https://docs.cartesia.ai/api-reference/stt/websocket"
+profanityFilter = "https://docs.cartesia.ai/api-reference/stt/websocket"
+captions = "https://docs.cartesia.ai/api-reference/stt/websocket"
+summary = "https://docs.cartesia.ai/api-reference/stt/websocket"
+sentiment = "https://docs.cartesia.ai/api-reference/stt/websocket"
+topics = "https://docs.cartesia.ai/api-reference/stt/websocket"
+endpointDelay = "https://docs.cartesia.ai/api-reference/stt/websocket"
+noiseReduction = "https://docs.cartesia.ai/api-reference/stt/websocket"
+alternatives = "https://docs.cartesia.ai/api-reference/stt/websocket"
+knownSpeakers = "https://docs.cartesia.ai/api-reference/stt/websocket"
 
 [features.language]
 source = "ink-older"
@@ -52,3 +76,7 @@ source = "https://docs.cartesia.ai/api-reference/stt/websocket"
 [features.languages]
 supported = false
 source = "https://docs.cartesia.ai/use-the-api/stt/languages"
+
+[features.punctuation]
+always = true
+source = "https://docs.cartesia.ai/api-reference/stt/websocket"

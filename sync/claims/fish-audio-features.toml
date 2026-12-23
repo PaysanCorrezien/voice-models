@@ -1,0 +1,398 @@
+provider = "fish-audio"
+
+[[claims]]
+models = ["s1", "s2-pro", "s2.1-pro", "s3-pro"]
+field = "volume"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+quote = "Speed and volume adjustments for the output"
+value = { field = { path = "prosody.volume" } }
+
+[[claims]]
+models = ["s1", "s2-pro", "s2.1-pro", "s3-pro"]
+field = "other.loudness"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+quote = "normalize_loudness"
+value = { name = "Even loudness", description = "Bring the speech to a steady loudness.", field = { path = "prosody.normalize_loudness" } }
+
+[[claims]]
+models = ["s1", "s2-pro", "s2.1-pro", "s3-pro"]
+field = "normalization"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+quote = "Rewrites numbers, dates, units and symbols as spoken words before synthesis"
+value = { field = { path = "normalize" } }
+
+[[claims]]
+models = ["s1", "s2-pro", "s2.1-pro"]
+field = "temperature"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+quote = "Controls expressiveness. Higher is more varied, lower is more consistent"
+value = { field = { path = "temperature" }, note = "From 0 to 1; 0.7 is the default." }
+
+[[claims]]
+models = ["s3-pro"]
+field = "temperature"
+source = "https://docs.fish.audio/features/text-to-speech"
+quote = "On s3-pro , sampling and ch"
+value = { supported = false, note = "The API accepts it, but it changes nothing." }
+
+[[claims]]
+models = ["s1", "s2-pro", "s2.1-pro"]
+field = "other.topP"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+quote = "Controls diversity via nucleus sampling"
+value = { name = "Top P", description = "Limit how wide a choice the model has at each step.", field = { path = "top_p" } }
+
+[[claims]]
+models = ["s1", "s2-pro", "s2.1-pro"]
+field = "other.repetitionPenalty"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+quote = "Penalty for repeating audio patterns"
+value = { name = "Repetition penalty", description = "Reduce repeated sounds.", field = { path = "repetition_penalty" } }
+
+[[claims]]
+models = ["s1", "s2-pro", "s2.1-pro", "s3-pro"]
+field = "other.latencyMode"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+quote = "Latency-quality trade-off"
+value = { name = "Speed or quality preset", description = "Trade some quality for a faster start.", field = { path = "latency" }, values = ["low", "normal", "balanced"] }
+
+[[claims]]
+models = ["s1", "s2-pro", "s2.1-pro", "s3-pro"]
+field = "other.chunking"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+quote = "Text segment size for processing"
+value = { name = "Text splitting", description = "Set how much text is handled at a time.", field = { path = "chunk_length" } }
+
+[[claims]]
+models = ["s1", "s2-pro", "s2.1-pro"]
+field = "continuity"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+quote = "Use previous audio as context for voice consistency"
+value = { field = { path = "condition_on_previous_chunks" } }
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "history"
+source = "https://docs.fish.audio/developer-guide/models-pricing/models/transcribe-2"
+quote = "send context.history and context.terms to guide the transcript"
+value = { field = { path = "context.history" } }
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "other.eagerTurnEnd"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+quote = "you receive eager_end_of_turn as soon as the turn has probably ended"
+value = { name = "Early end of turn", description = "Get an early signal that the speaker is probably done.", field = { path = "turn_detection.eager" } }
+
+[[claims]]
+models = ["transcribe-stream-2"]
+field = "other.primarySpeaker"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+quote = "transcribes the person speaking to your agent and leaves out background voices"
+value = { name = "Main speaker only", description = "Keep the main speaker and leave out voices in the background.", field = { path = "results.primary_speaker" } }
+
+[[claims]]
+models = ["drama-3"]
+field = "volume"
+source = "https://docs.fish.audio/features/text-to-speech/drama-3"
+documented = false
+
+[[claims]]
+models = ["drama-3"]
+field = "pitch"
+source = "https://docs.fish.audio/features/text-to-speech/drama-3"
+documented = false
+
+[[claims]]
+models = ["drama-3"]
+field = "pauses"
+source = "https://docs.fish.audio/features/text-to-speech/drama-3"
+documented = false
+
+[[claims]]
+models = ["drama-3"]
+field = "normalization"
+source = "https://docs.fish.audio/features/text-to-speech/drama-3"
+documented = false
+
+[[claims]]
+models = ["drama-3"]
+field = "temperature"
+source = "https://docs.fish.audio/features/text-to-speech/drama-3"
+documented = false
+
+[[claims]]
+models = ["drama-3"]
+field = "continuity"
+source = "https://docs.fish.audio/features/text-to-speech/drama-3"
+documented = false
+
+[[claims]]
+models = ["realtime1-mini"]
+field = "keyterms"
+source = "https://docs.fish.audio/agents/build/realtime-mode"
+documented = false
+
+[[claims]]
+models = ["realtime1-mini"]
+field = "noiseReduction"
+source = "https://docs.fish.audio/agents/build/realtime-mode"
+documented = false
+
+[[claims]]
+models = ["realtime1-mini"]
+field = "speed"
+source = "https://docs.fish.audio/agents/build/realtime-mode"
+documented = false
+
+[[claims]]
+models = ["realtime1-mini"]
+field = "temperature"
+source = "https://docs.fish.audio/agents/build/realtime-mode"
+documented = false
+
+[[claims]]
+models = ["realtime1-mini"]
+field = "textOutput"
+source = "https://docs.fish.audio/agents/build/realtime-mode"
+documented = false
+
+[[claims]]
+models = ["s1", "s2-pro", "s2.1-pro", "s3-pro"]
+field = "pitch"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+documented = false
+
+[[claims]]
+models = ["s1", "s2-pro", "s2.1-pro", "s3-pro"]
+field = "pauses"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+documented = false
+
+[[claims]]
+models = ["s3-pro"]
+field = "continuity"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "keytermWeights"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "keytermPronunciations"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "savedVocabulary"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "contextFacts"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "history"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "spellingRules"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "translationTerms"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "strictLanguages"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "punctuation"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "formatting"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "profanityFilter"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "captions"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "summary"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "sentiment"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "topics"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "endpointDelay"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "noiseReduction"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "alternatives"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-1-pro", "transcribe-1", "transcribe-2-pro"]
+field = "knownSpeakers"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "keytermWeights"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "keytermPronunciations"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "savedVocabulary"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "contextFacts"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "spellingRules"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "translationTerms"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "strictLanguages"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "punctuation"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "formatting"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "profanityFilter"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "captions"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "summary"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "sentiment"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "topics"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "endpointDelay"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "noiseReduction"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "alternatives"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+documented = false
+
+[[claims]]
+models = ["transcribe-stream-1", "transcribe-stream-2"]
+field = "knownSpeakers"
+source = "https://docs.fish.audio/features/speech-to-text/realtime"
+documented = false

@@ -4,7 +4,7 @@ modelId = "flux-<voice>-<language>"
 status = "ga"
 modes = ["batch", "realtime"]
 description = "Deepgram's newest voices. The voice name is the model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "flux-voices"
 released = "2026-08-12"
 openWeights = false
@@ -20,6 +20,18 @@ amount = 45
 unit = "million_characters"
 source = "pricing"
 
+[other.expressivity]
+name = "Expressivity"
+description = "Set the delivery from calm (-2) to animated (2)."
+field = { path = "expressivity" }
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-flux"
+
+[other.volumeNormalization]
+name = "Even loudness"
+description = "Keep the same loudness across voices and turns."
+field = { path = "normalize_volume" }
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-flux"
+
 [undocumented]
 instructions = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
 voiceCloning = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
@@ -27,6 +39,10 @@ timestamps = "https://developers.deepgram.com/reference/text-to-speech/speak-req
 seed = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
 voiceDesign = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
 multiSpeaker = "https://developers.deepgram.com/reference/text-to-speech/speak-request"
+volume = "https://developers.deepgram.com/reference/text-to-speech/speak-flux"
+pitch = "https://developers.deepgram.com/reference/text-to-speech/speak-flux"
+temperature = "https://developers.deepgram.com/reference/text-to-speech/speak-flux"
+continuity = "https://developers.deepgram.com/reference/text-to-speech/speak-flux"
 
 [features.voice]
 source = "flux-voices"
@@ -64,3 +80,13 @@ source = "https://developers.deepgram.com/reference/text-to-speech/speak-flux"
 [features.streamInput]
 always = true
 source = "https://developers.deepgram.com/reference/text-to-speech/speak-flux"
+
+[features.normalization]
+always = true
+note = "In ten languages; write numbers out in words in the others."
+source = "https://developers.deepgram.com/reference/text-to-speech/speak-flux"
+
+[features.pauses]
+field = { syntax = "\\{pause:1s\\}" }
+note = "From 0.5 to 3 seconds, in English, and not on the streaming connection."
+source = "https://developers.deepgram.com/docs/tts-voice-controls"

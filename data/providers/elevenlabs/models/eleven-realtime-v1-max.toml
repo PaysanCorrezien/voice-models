@@ -3,7 +3,7 @@ type = "s2s"
 modes = ["realtime"]
 status = "ga"
 description = "ElevenLabs speech to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
@@ -26,6 +26,10 @@ imageInput = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
 translation = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
 webrtc = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
 sessionResume = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+keyterms = "https://elevenlabs.io/docs/eleven-agents/customization/realtime-models"
+noiseReduction = "https://elevenlabs.io/docs/eleven-agents/customization/realtime-models"
+speed = "https://elevenlabs.io/docs/eleven-agents/customization/realtime-models"
+textOutput = "https://elevenlabs.io/docs/eleven-agents/customization/realtime-models"
 
 [features.interruption]
 source = "https://elevenlabs.io/docs/overview/models.md"
@@ -61,3 +65,7 @@ source = "https://elevenlabs.io/docs/eleven-agents/customization/realtime-models
 [features.sip]
 note = "Phone calls through ElevenAgents."
 source = "https://elevenlabs.io/docs/overview/capabilities/eleven-realtime"
+
+[features.temperature]
+supported = true
+source = "https://elevenlabs.io/docs/eleven-agents/customization/realtime-models"

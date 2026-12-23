@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "Open weights text to speech model from OpenBMB."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://huggingface.co/openbmb/VoxCPM2"
 released = "2026-04-03"
 openWeights = true
@@ -13,6 +13,24 @@ synced = ["model", "released", "openWeights", "weights", "languages"]
 [languages]
 count = 30
 codes = ["zh", "en", "ar", "my", "da", "nl", "fi", "fr", "de", "el", "he", "hi", "id", "it", "ja", "km", "ko", "lo", "ms", "no", "pl", "pt", "ru", "es", "sw", "sv", "tl", "th", "tr", "vi"]
+source = "https://huggingface.co/openbmb/VoxCPM2"
+
+[other.guidance]
+name = "Guidance strength"
+description = "Set how closely the result follows the text and the voice."
+field = { path = "cfg_value" }
+source = "https://huggingface.co/openbmb/VoxCPM2"
+
+[other.steps]
+name = "Steps"
+description = "Use fewer steps for speed or more for quality."
+field = { path = "inference_timesteps" }
+source = "https://huggingface.co/openbmb/VoxCPM2"
+
+[other.cleanVoice]
+name = "Clean the voice sample"
+description = "Remove noise from the recording used to copy a voice."
+field = { path = "denoise" }
 source = "https://huggingface.co/openbmb/VoxCPM2"
 
 [undocumented]
@@ -26,6 +44,11 @@ multiSpeaker = "https://huggingface.co/openbmb/VoxCPM2"
 streamInput = "https://huggingface.co/openbmb/VoxCPM2"
 ssml = "https://huggingface.co/openbmb/VoxCPM2"
 onDevice = "https://huggingface.co/openbmb/VoxCPM2"
+volume = "https://huggingface.co/openbmb/VoxCPM2"
+pitch = "https://huggingface.co/openbmb/VoxCPM2"
+pauses = "https://huggingface.co/openbmb/VoxCPM2"
+temperature = "https://huggingface.co/openbmb/VoxCPM2"
+continuity = "https://huggingface.co/openbmb/VoxCPM2"
 
 [features.language]
 supported = false
@@ -60,4 +83,8 @@ source = "https://huggingface.co/openbmb/VoxCPM2"
 [features.voiceDesign]
 field = { path = "text" }
 note = "Voice description is placed in parentheses at the start of the text."
+source = "https://huggingface.co/openbmb/VoxCPM2"
+
+[features.normalization]
+field = { path = "normalize" }
 source = "https://huggingface.co/openbmb/VoxCPM2"

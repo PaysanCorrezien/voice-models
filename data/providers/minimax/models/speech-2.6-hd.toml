@@ -3,7 +3,7 @@ type = "tts"
 modes = ["batch"]
 status = "ga"
 description = "MiniMax text to speech model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "artificial-analysis-tts"
 released = "2025-10-30"
 openWeights = false
@@ -18,11 +18,31 @@ source = "https://platform.minimax.io/docs/pricing/overview"
 count = 40
 source = "https://platform.minimax.io/docs/guides/speech-t2a-async"
 
+[other.watermark]
+name = "Watermark"
+description = "Mark the audio as made by AI."
+field = { path = "aigc_watermark" }
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-async-create"
+
+[other.soundEffects]
+name = "Sound effect"
+description = "Add an effect such as an echo to the voice."
+field = { path = "voice_modify.sound_effects" }
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-async-create"
+
+[other.voiceChange]
+name = "Tone of the voice"
+description = "Make the voice brighter, softer or stronger."
+field = { path = "voice_modify.timbre" }
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-async-create"
+
 [undocumented]
 instructions = "https://platform.minimax.io/docs/api-reference/speech-t2a-http"
 seed = "https://platform.minimax.io/docs/api-reference/speech-t2a-http"
 multiSpeaker = "https://platform.minimax.io/docs/api-reference/speech-t2a-http"
 ssml = "https://platform.minimax.io/docs/api-reference/speech-t2a-http"
+temperature = "https://platform.minimax.io/docs/api-reference/speech-t2a-websocket"
+continuity = "https://platform.minimax.io/docs/api-reference/speech-t2a-websocket"
 
 [features.voice]
 source = "https://platform.minimax.io/docs/api-reference/speech-t2a-http.md"
@@ -70,3 +90,23 @@ source = "https://platform.minimax.io/docs/guides/speech-t2a-async"
 [features.voiceDesign]
 note = "Create with the voice design API, then use its voice_id."
 source = "https://platform.minimax.io/docs/api-reference/speech/t2a/api/openapi.json"
+
+[features.volume]
+field = { path = "voice_setting.vol" }
+limits = { max = 10 }
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-websocket"
+
+[features.pitch]
+field = { path = "voice_setting.pitch" }
+limits = { max = 12 }
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-websocket"
+
+[features.pauses]
+field = { syntax = "<#0.5#>" }
+limits = { min = 0.01, max = 99.99 }
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-websocket"
+
+[features.normalization]
+field = { path = "text_normalization_mode" }
+note = "quality is available only for non-streaming requests on these four models; otherwise it falls back to basic."
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-http"

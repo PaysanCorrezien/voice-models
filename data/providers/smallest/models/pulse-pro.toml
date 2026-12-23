@@ -3,7 +3,7 @@ type = "stt"
 modes = ["batch"]
 status = "ga"
 description = "Smallest AI speech to text model."
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/pulse-pro"
 released = "2026-01-01"
 openWeights = false
@@ -29,6 +29,24 @@ useMultiChannel = "https://docs.smallest.ai/api-reference/models/speech-to-text/
 numbersFormat = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
 translation = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
 turnDetection = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+keytermPronunciations = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+savedVocabulary = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+contextFacts = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+history = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+spellingRules = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+translationTerms = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+strictLanguages = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+punctuation = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+formatting = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+profanityFilter = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+captions = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+summary = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+sentiment = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+topics = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+endpointDelay = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+noiseReduction = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+alternatives = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+knownSpeakers = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
 
 [features.entityRedaction]
 source = "https://docs.smallest.ai/changelog/pulse-stt/llms.txt"
@@ -71,5 +89,9 @@ supported = false
 source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
 
 [features.interimResults]
+supported = false
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+
+[features.keytermWeights]
 supported = false
 source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"

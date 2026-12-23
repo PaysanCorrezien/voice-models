@@ -4,7 +4,7 @@ status = "preview"
 modes = ["realtime"]
 description = "Live transcription."
 released = "2026-12-21"
-checked = "2026-12-22"
+checked = "2026-12-23"
 source = "realtime"
 
 [languages]
@@ -15,6 +15,30 @@ source = "languages"
 amount = 0.008
 unit = "minute"
 source = "pricing"
+
+[other.maxDelay]
+name = "Longest wait"
+description = "Set the longest silence before the turn is closed anyway."
+field = { path = "turn_detection.end_timeout_ms" }
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/turn-detection"
+
+[other.eagerTurnEnd]
+name = "Early end of turn"
+description = "Get an early signal that the speaker is probably done."
+field = { path = "turn_detection.eager_end_threshold" }
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/turn-detection"
+
+[other.manualFinalization]
+name = "Finish on demand"
+description = "Ask for the final text now, without waiting for silence."
+field = { syntax = "{\"type\":\"input_audio.flush_now\"}" }
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+
+[other.latencyMode]
+name = "Speed or accuracy delay"
+description = "Wait longer for better accuracy, or less for quicker text."
+field = { path = "target_streaming_delay_ms" }
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
 
 [undocumented]
 diarizationThreshold = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
@@ -28,6 +52,24 @@ numbersFormat = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
 codeSwitching = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
 confidence = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
 translation = "https://docs.mistral.ai/api/endpoint/realtime/sessions"
+keytermWeights = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+keytermPronunciations = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+savedVocabulary = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+contextFacts = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+history = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+spellingRules = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+translationTerms = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+strictLanguages = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+punctuation = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+formatting = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+profanityFilter = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+captions = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+summary = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+sentiment = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+topics = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+noiseReduction = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+alternatives = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
+knownSpeakers = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
 
 [features.language]
 source = "realtime"
@@ -64,3 +106,7 @@ source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-real
 field = { path = "session.context_bias", as = "list" }
 note = "Sent as one more context_bias entry."
 source = "https://docs.mistral.ai/studio/audio/speech-to-text/bias-context-and-vocabulary"
+
+[features.endpointDelay]
+field = { path = "turn_detection.min_silence_ms" }
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/turn-detection"

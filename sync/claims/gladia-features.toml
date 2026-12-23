@@ -1,0 +1,264 @@
+provider = "gladia"
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "keytermWeights"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+quote = "\"pronunciations\":[\"Nightz Watch\"],\"intensity\":0.4"
+value = { field = { syntax = "custom_vocabulary_config.vocabulary[]: {\"value\": \"Name\", \"intensity\": 0.4}" }, note = "From 0 to 1." }
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "keytermPronunciations"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+quote = "\"pronunciations\":[\"Nightz Watch\"]"
+value = { field = { syntax = "custom_vocabulary_config.vocabulary[]: {\"value\": \"Name\", \"pronunciations\": [\"Sounds like\"]}" } }
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "spellingRules"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+quote = "The list of spelling applied on the audio transcription"
+value = { field = { syntax = "custom_spelling_config.spelling_dictionary: {\"Written\": [\"heard\"]}" }, note = "Also set custom_spelling to true." }
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "sentiment"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+quote = "\"sentiment_analysis\": false"
+value = { field = { path = "sentiment_analysis" } }
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "keytermWeights"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+quote = "\"pronunciations\":[\"Nightz Watch\"],\"intensity\":0.4"
+value = { field = { syntax = "realtime_processing.custom_vocabulary_config.vocabulary[]: {\"value\": \"Name\", \"intensity\": 0.4}" }, note = "From 0 to 1." }
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "keytermPronunciations"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+quote = "\"pronunciations\":[\"Nightz Watch\"]"
+value = { field = { syntax = "realtime_processing.custom_vocabulary_config.vocabulary[]: {\"value\": \"Name\", \"pronunciations\": [\"Sounds like\"]}" } }
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "spellingRules"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+quote = "The list of spelling applied on the audio transcription"
+value = { field = { syntax = "realtime_processing.custom_spelling_config.spelling_dictionary: {\"Written\": [\"heard\"]}" }, note = "Also set custom_spelling to true." }
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "sentiment"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+quote = "\"sentiment_analysis\": false"
+value = { field = { path = "realtime_processing.sentiment_analysis" } }
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "summary"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+quote = "\"summarization\": false"
+value = { field = { path = "summarization" } }
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "summary"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+quote = "\"post_processing\": { \"summarization\": false"
+value = { field = { path = "post_processing.summarization" } }
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "captions"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+quote = "\"subtitles_config\": { \"formats\": [ \"srt\" ]"
+value = { field = { path = "subtitles_config.formats" }, values = ["srt", "vtt"], note = "Also set subtitles to true." }
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "punctuation"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+quote = "\"punctuation_enhanced\": false"
+value = { field = { path = "punctuation_enhanced" }, note = "Always on. This adds a more careful pass." }
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "other.audioToLlm"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+quote = "\"audio_to_llm\": false"
+value = { name = "Questions about the transcript", description = "Send your own prompts to a language model with the transcript.", field = { path = "audio_to_llm" } }
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "other.sentences"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+quote = "\"sentences\": false"
+value = { name = "Sentences", description = "Also return the transcript split into sentences.", field = { path = "sentences" } }
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "endpointDelay"
+source = "https://docs.gladia.io/chapters/live-stt/features/endpointing"
+quote = "Definition: the duration of silence that closes the current utterance. Default: 0.05 Range: 0.01 to 10"
+value = { field = { path = "endpointing" }, example = 0.3, note = "In seconds, from 0.01 to 10." }
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "noiseReduction"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+quote = "If true, apply pre-processing to the audio stream to enhance the quality"
+value = { field = { path = "pre_processing.audio_enhancer" } }
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "other.speechSensitivity"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+quote = "\"speech_threshold\": 0.6"
+value = { name = "Speech sensitivity", description = "Set how sure the model must be that a sound is speech.", field = { path = "pre_processing.speech_threshold" } }
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "savedVocabulary"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "contextFacts"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "history"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "translationTerms"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "strictLanguages"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "punctuation"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "formatting"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "profanityFilter"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "captions"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "topics"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "alternatives"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "knownSpeakers"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "savedVocabulary"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "contextFacts"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "history"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "translationTerms"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "strictLanguages"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "formatting"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "profanityFilter"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "topics"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "endpointDelay"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "noiseReduction"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "alternatives"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "knownSpeakers"
+source = "https://docs.gladia.io/api-reference/v2/pre-recorded/init"
+documented = false

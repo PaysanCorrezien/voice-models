@@ -1,0 +1,17 @@
+provider = "gladia"
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "keyterms"
+source = "https://docs.gladia.io/chapters/live-stt/recommended-parameters"
+quote = "Always provide both the custom_vocabulary flag and a custom_vocabulary_config"
+value = { field = { path = "realtime_processing.custom_vocabulary_config.vocabulary", as = "list", also = { "realtime_processing.custom_vocabulary" = true } } }
+replaces = true
+
+[[claims]]
+models = ["solaria-1", "solaria-3"]
+field = "keyterms"
+source = "https://docs.gladia.io/chapters/live-stt/recommended-parameters"
+quote = "Always provide both the custom_vocabulary flag and a custom_vocabulary_config"
+value = { field = { path = "custom_vocabulary_config.vocabulary", as = "list", also = { custom_vocabulary = true } } }
+replaces = true
