@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2026-04-30"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "stepaudio-2.5-tts"
 
 [price]
 amount = 85

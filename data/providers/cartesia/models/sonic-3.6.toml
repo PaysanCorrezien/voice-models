@@ -8,6 +8,7 @@ source = "sonic"
 released = "2026-08-17"
 openWeights = false
 synced = ["released", "openWeights"]
+modelId = "sonic-3.6"
 
 [languages]
 codes = ["ar", "bg", "bn", "cs", "da", "de", "el", "en", "es", "fi", "fil", "fr", "gu", "he", "hi", "hr", "hu", "id", "it", "ja", "ka", "kn", "ko", "ml", "mr", "ms", "nl", "no", "or", "pa", "pl", "pt", "ro", "ru", "sk", "sv", "ta", "te", "th", "tr", "uk", "ur", "vi", "zh"]

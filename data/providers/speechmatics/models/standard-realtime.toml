@@ -5,6 +5,7 @@ status = "ga"
 name = "Standard (Realtime)"
 description = "Speechmatics lower-cost real-time model."
 source = "https://www.speechmatics.com/pricing"
+modelId = "standard"
 
 [price]
 amount = 0.3

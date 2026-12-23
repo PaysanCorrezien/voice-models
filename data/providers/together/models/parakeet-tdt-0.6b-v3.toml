@@ -8,6 +8,7 @@ source = "https://artificialanalysis.ai/speech-to-text/models/nvidia"
 released = "2025-08-14"
 openWeights = true
 synced = ["model", "released", "openWeights"]
+modelId = "nvidia/parakeet-tdt-0.6b-v3"
 
 [price]
 amount = 0.09

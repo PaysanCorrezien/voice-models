@@ -1,0 +1,15 @@
+provider = "replicate"
+
+[[claims]]
+models = ["canary-qwen-2.5b"]
+field = "modelId"
+source = "https://replicate.com/nvidia/canary-qwen-2.5b/llms.txt"
+quote = "sic model info Model name: nvidia/canary-qwen-2.5b Mod"
+value = "nvidia/canary-qwen-2.5b"
+
+[[claims]]
+models = ["xtts-v2"]
+field = "modelId"
+source = "https://replicate.com/lucataco/xtts-v2"
+quote = "blic\", \"_extras\": {\"name\": \"lucataco/xtts-v2\", \""
+value = "lucataco/xtts-v2"

@@ -1,0 +1,8 @@
+provider = "kugelaudio"
+
+[[claims]]
+models = ["kugel-3"]
+field = "modelId"
+source = "https://docs.elbic.com/pricing"
+quote = "ce looks like\\\",\\\"model\\\":\\\"kugel-3\\\",\\"
+value = "kugel-3"

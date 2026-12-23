@@ -1,6 +1,6 @@
 {
   "name": "@voice-models/sdk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Typed client, offline snapshot and request mapping for the voice-models catalogue",
   "license": "MIT",

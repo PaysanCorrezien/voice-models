@@ -1,0 +1,29 @@
+provider = "groq"
+
+[[claims]]
+models = ["canopylabs/orpheus-arabic-saudi"]
+field = "modelId"
+source = "https://console.groq.com/docs/text-to-speech/orpheus"
+quote = "ic.wav\" model = \"canopylabs/orpheus-arabic-saudi\""
+value = "canopylabs/orpheus-arabic-saudi"
+
+[[claims]]
+models = ["canopylabs/orpheus-v1-english"]
+field = "modelId"
+source = "https://console.groq.com/docs/text-to-speech/orpheus"
+quote = "sh.wav\" model = \"canopylabs/orpheus-v1-english\""
+value = "canopylabs/orpheus-v1-english"
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "modelId"
+source = "https://console.groq.com/docs/speech-to-text"
+quote = "o file model = \"whisper-large-v3-turbo\" ,"
+value = "whisper-large-v3-turbo"
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "modelId"
+source = "https://console.groq.com/docs/model/whisper-large-v3-turbo"
+quote = "a\\\\\\\" \\\\\\\\\\\\n -F model=\\\\\\\"whisper-large-v3\\\\\\\""
+value = "whisper-large-v3"

@@ -8,6 +8,7 @@ source = "transcribe"
 released = "2026-12-10"
 openWeights = false
 synced = ["released", "openWeights"]
+modelId = "gemini-transcribe-1"
 
 [languages]
 codes = ["af", "am", "ar", "as", "az", "be", "bg", "bn", "bs", "ca", "ceb", "cs", "da", "de", "el", "en", "es", "et", "fa", "fi", "fil", "fr", "gl", "gu", "ha", "he", "hi", "hr", "hu", "hy", "id", "is", "it", "ja", "jv", "ka", "kea", "kk", "km", "kn", "ko", "ky", "ln", "lt", "lv", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "or", "pa", "pl", "pt", "ro", "ru", "rup", "sd", "sk", "sl", "sr", "sv", "sw", "te", "tg", "th", "tr", "uk", "uz", "vi", "yue", "zh"]

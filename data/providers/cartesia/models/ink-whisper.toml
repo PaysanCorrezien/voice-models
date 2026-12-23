@@ -6,6 +6,7 @@ description = "Whisper adapted for live use; also takes recorded files."
 checked = "2026-12-23"
 source = "ink-older"
 released = "2025-06-04"
+modelId = "ink-whisper"
 
 [price]
 amount = 0.7

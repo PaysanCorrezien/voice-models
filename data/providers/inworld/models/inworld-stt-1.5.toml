@@ -7,6 +7,7 @@ checked = "2026-12-23"
 source = "https://openrouter.ai/inworld/inworld-stt-1.5"
 synced = ["model", "price"]
 released = "2026-12-17"
+modelId = "inworld/inworld-stt-1.5"
 
 [price]
 amount = 0.1

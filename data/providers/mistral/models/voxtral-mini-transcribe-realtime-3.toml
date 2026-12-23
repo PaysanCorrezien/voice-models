@@ -8,6 +8,7 @@ source = "https://artificialanalysis.ai/speech-to-text/models/mistral"
 released = "2026-10-20"
 openWeights = false
 synced = ["model", "openWeights"]
+modelId = "voxtral-mini-transcribe-realtime-3-0"
 
 [price]
 amount = 0.008

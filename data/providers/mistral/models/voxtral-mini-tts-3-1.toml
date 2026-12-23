@@ -8,6 +8,7 @@ checked = "2026-12-23"
 source = "tts-model"
 openWeights = false
 synced = ["openWeights"]
+modelId = "voxtral-mini-tts-3-1"
 
 [languages]
 codes = ["ar", "bg", "ca", "cs", "da", "de", "el", "en", "es", "fi", "fil", "fr", "hi", "hr", "hu", "id", "is", "it", "ja", "ko", "lb", "lv", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "ta", "th", "tr", "uk", "ur", "vi", "yue", "zh"]

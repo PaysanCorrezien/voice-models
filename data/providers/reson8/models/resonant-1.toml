@@ -6,6 +6,7 @@ description = "Reson8 speech to text model."
 checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/reson8"
 synced = ["model", "price"]
+modelId = "resonant-1"
 
 [price]
 amount = 1.34

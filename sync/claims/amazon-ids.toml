@@ -1,0 +1,36 @@
+provider = "amazon"
+
+[[claims]]
+models = ["nova-2-sonic"]
+field = "modelId"
+source = "https://docs.aws.amazon.com/nova/latest/nova2-userguide/sonic-getting-started.html"
+quote = "ef __init__(self, model_id='amazon.nova-2-sonic-v1:0', r"
+value = "amazon.nova-2-sonic-v1:0"
+
+[[claims]]
+models = ["polly-generative"]
+field = "modelId"
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+quote = "Valid Values: standard | neural | long-form | generative"
+value = "generative"
+
+[[claims]]
+models = ["polly-long-form"]
+field = "modelId"
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+quote = "String Valid Values: standard | neural | long-form | g"
+value = "long-form"
+
+[[claims]]
+models = ["polly-neural"]
+field = "modelId"
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+quote = "Type: String Valid Values: standard | neural | l"
+value = "neural"
+
+[[claims]]
+models = ["polly-standard"]
+field = "modelId"
+source = "https://docs.aws.amazon.com/polly/latest/dg/API_SynthesizeSpeech.html"
+quote = "Type: String Valid Values: standard | n"
+value = "standard"

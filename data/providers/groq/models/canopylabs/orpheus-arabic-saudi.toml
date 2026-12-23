@@ -5,6 +5,7 @@ modes = ["batch"]
 description = "Canopy Labs' Saudi Arabic voices."
 checked = "2026-12-23"
 source = "orpheus"
+modelId = "canopylabs/orpheus-arabic-saudi"
 
 [languages]
 codes = ["ar"]

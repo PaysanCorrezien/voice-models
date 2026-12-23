@@ -8,6 +8,7 @@ source = "https://artificialanalysis.ai/speech-to-text/models/whisper"
 released = "2024-10-01"
 openWeights = true
 synced = ["model", "released", "openWeights", "price"]
+modelId = "openai/whisper-large-v3-turbo"
 
 [price]
 amount = 0.9

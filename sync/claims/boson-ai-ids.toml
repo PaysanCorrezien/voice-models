@@ -1,0 +1,8 @@
+provider = "boson-ai"
+
+[[claims]]
+models = ["higgs-realtime"]
+field = "modelId"
+source = "https://www.boson.ai/blog/higgs-realtime"
+quote = "ent.realtime.connect(model=\"higgs-realtime\") a"
+value = "higgs-realtime"

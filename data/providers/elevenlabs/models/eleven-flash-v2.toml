@@ -6,6 +6,7 @@ description = "ElevenLabs text to speech model."
 checked = "2026-12-23"
 source = "https://openrouter.ai/elevenlabs/eleven-flash-v2"
 synced = ["model"]
+modelId = "eleven_flash_v2"
 
 [price]
 amount = 40

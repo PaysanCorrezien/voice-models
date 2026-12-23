@@ -9,6 +9,7 @@ openWeights = false
 synced = ["model", "openWeights"]
 shutdown = "2027-06-01"
 released = "2026-09-10"
+modelId = "gpt-live-1"
 
 [price]
 amount = 0.05

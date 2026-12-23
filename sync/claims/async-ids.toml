@@ -1,0 +1,22 @@
+provider = "async"
+
+[[claims]]
+models = ["async-flash-v1.0"]
+field = "modelId"
+source = "https://docs.async.com/text-to-speech-websocket-3477526w0"
+quote = "onnection — {\"model_id\": \"async_flash_v1.0\",.."
+value = "async_flash_v1.0"
+
+[[claims]]
+models = ["async-flash-v1.5"]
+field = "modelId"
+source = "https://docs.async.com/models-2161359m0"
+quote = "oduction, audiobooks |\\\\n| `async_flash_v1.5` |"
+value = "async_flash_v1.5"
+
+[[claims]]
+models = ["async-pro-v1.0"]
+field = "modelId"
+source = "https://docs.async.com/models-2161359m0"
+quote = "|---------|----------|\\\\n| `async_pro_v1.0` |"
+value = "async_pro_v1.0"

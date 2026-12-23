@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2023-11-08"
 openWeights = true
 synced = ["model", "released", "openWeights", "price"]
+modelId = "lucataco/xtts-v2"
 
 [price]
 amount = 40.44

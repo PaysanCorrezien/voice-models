@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2025-10-30"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "speech-2.6-turbo"
 
 [price]
 amount = 60

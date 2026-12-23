@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2026-10-28"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "falcon-2.1"
 
 [price]
 amount = 10

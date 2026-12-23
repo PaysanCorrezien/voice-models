@@ -7,6 +7,7 @@ checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/gladia-solaria"
 released = "2026-06-10"
 synced = ["model", "released"]
+modelId = "solaria-3"
 
 [price]
 amount = 0.182

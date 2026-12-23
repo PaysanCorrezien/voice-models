@@ -1,0 +1,15 @@
+provider = "heygen"
+
+[[claims]]
+models = ["heygen-voice-1-turbo"]
+field = "modelId"
+source = "https://developers.heygen.com/docs/voices/heygen-voice-speech"
+quote = "&#x27;{ \"model\": \"heygen-voice-1-turbo\","
+value = "heygen-voice-1-turbo"
+
+[[claims]]
+models = ["heygen-voice-1"]
+field = "modelId"
+source = "https://developers.heygen.com/docs/voices/heygen-voice-speech"
+quote = "new request with \"model\": \"heygen-voice-1\" o"
+value = "heygen-voice-1"

@@ -7,6 +7,7 @@ checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/gladia-solaria"
 openWeights = false
 synced = ["model", "openWeights"]
+modelId = "solaria-1"
 
 [price]
 amount = 0.46

@@ -1,0 +1,43 @@
+provider = "stepfun"
+
+[[claims]]
+models = ["stepaudio-2.5-asr-stream"]
+field = "modelId"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
+quote = "\"model\" : \"stepaudio-2.5-asr-stream\" ,"
+value = "stepaudio-2.5-asr-stream"
+
+[[claims]]
+models = ["stepaudio-2.5-asr"]
+field = "modelId"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+quote = "_components.code,{children:`stepaudio-2.5-asr`}),"
+value = "stepaudio-2.5-asr"
+
+[[claims]]
+models = ["stepaudio-2.5-tts"]
+field = "modelId"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+quote = "_components.code,{children:`stepaudio-2.5-tts`}),"
+value = "stepaudio-2.5-tts"
+
+[[claims]]
+models = ["stepaudio-3-asr-max"]
+field = "modelId"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
+quote = ", \"model\" : \"stepaudio-3-asr-max\" ,"
+value = "stepaudio-3-asr-max"
+
+[[claims]]
+models = ["stepaudio-3-realtime"]
+field = "modelId"
+source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
+quote = "tepfun.ai/v1/realtime?model=stepaudio-3-realtime ."
+value = "stepaudio-3-realtime"
+
+[[claims]]
+models = ["stepaudio-3-tts"]
+field = "modelId"
+source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
+quote = ".create( model = \"stepaudio-3-tts\" ,"
+value = "stepaudio-3-tts"

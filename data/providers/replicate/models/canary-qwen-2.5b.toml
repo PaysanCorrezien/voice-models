@@ -8,6 +8,7 @@ source = "https://artificialanalysis.ai/speech-to-text/models/nvidia"
 released = "2025-07-17"
 openWeights = true
 synced = ["model", "released", "openWeights", "price"]
+modelId = "nvidia/canary-qwen-2.5b"
 
 [price]
 amount = 0.321

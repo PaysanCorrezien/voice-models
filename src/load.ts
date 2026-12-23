@@ -5,7 +5,8 @@ import { type Catalog, type CatalogModel, Feature, Model, Provider, type Support
 
 export const DATA_DIR = path.join(import.meta.dir, "..", "data");
 
-export const FACTS = { price: "price", languageCount: "languages", released: "released", onDevice: "onDevice" } as const;
+const HUGGING_FACE = "https://huggingface.co/";
+export const FACTS = { modelId: "modelId", price: "price", languageCount: "languages", released: "released", onDevice: "onDevice" } as const;
 
 export async function parse<T extends z.ZodType>(file: string, schema: T): Promise<z.output<T>> {
   try {
@@ -78,6 +79,7 @@ export async function loadCatalog(dataDir = DATA_DIR): Promise<Catalog> {
       }
       models[modelId] = {
         ...data,
+        ...(!data.modelId && data.weights?.startsWith(HUGGING_FACE) && { modelId: data.weights.slice(HUGGING_FACE.length) }),
         id: modelId,
         provider: id,
         source: url(data.source),

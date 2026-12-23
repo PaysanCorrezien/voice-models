@@ -9,6 +9,7 @@ released = "2026-12-11"
 openWeights = true
 weights = "https://huggingface.co/fishaudio/realtime1-mini-thinker"
 synced = ["model", "released", "openWeights", "weights", "languages"]
+modelId = "realtime-1-mini"
 
 [languages]
 codes = ["en", "zh"]

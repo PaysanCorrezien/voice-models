@@ -7,6 +7,7 @@ checked = "2026-12-23"
 source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
+modelId = "qwen3.5-omni-plus-realtime"
 
 [price]
 amount = 16.5

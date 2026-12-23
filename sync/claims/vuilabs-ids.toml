@@ -1,0 +1,8 @@
+provider = "vuilabs"
+
+[[claims]]
+models = ["luna-tts"]
+field = "modelId"
+source = "https://www.vuilabs.ai"
+quote = "ringify ( { model_id : \"luna-tts-1.5\" ,"
+value = "luna-tts-1.5"

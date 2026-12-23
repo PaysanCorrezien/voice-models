@@ -1,0 +1,99 @@
+provider = "alibaba"
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-flash"]
+field = "modelId"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+quote = "-audio-3.0-realtime-plus`, `qwen-audio-3.0-realtime-flash`."
+value = "qwen-audio-3.0-realtime-flash"
+
+[[claims]]
+models = ["qwen-audio-3.0-realtime-plus"]
+field = "modelId"
+source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
+quote = "audio-3.1-realtime-flash`, `qwen-audio-3.0-realtime-plus`, `"
+value = "qwen-audio-3.0-realtime-plus"
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-flash"]
+field = "modelId"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+quote = "qwen-audio-3.0-tts-plus and qwen-audio-3.0-tts-flash: bi"
+value = "qwen-audio-3.0-tts-flash"
+
+[[claims]]
+models = ["qwen-audio-3.0-tts-plus"]
+field = "modelId"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+quote = "listed above. - qwen-audio-3.0-tts-plus and"
+value = "qwen-audio-3.0-tts-plus"
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash-message"]
+field = "modelId"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-message-client-events.md"
+quote = "n\", \"model\": \"qwen-audio-3.1-asr-flash-message\","
+value = "qwen-audio-3.1-asr-flash-message"
+
+[[claims]]
+models = ["qwen-audio-3.1-asr-flash"]
+field = "modelId"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-asr-http-api.md"
+quote = "ta '{ \"model\": \"qwen-audio-3.1-asr-flash\","
+value = "qwen-audio-3.1-asr-flash"
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-flash"]
+field = "modelId"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+quote = "ta '{ \"model\": \"qwen-audio-3.1-tts-flash\","
+value = "qwen-audio-3.1-tts-flash"
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-next"]
+field = "modelId"
+source = "https://www.alibabacloud.com/help/en/model-studio/audio-generation-api"
+quote = "-data &#x27;{ \"model\": \"qwen-audio-3.1-tts-next\","
+value = "qwen-audio-3.1-tts-next"
+
+[[claims]]
+models = ["qwen-audio-3.1-tts-plus"]
+field = "modelId"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-audio-tts-http-api.md"
+quote = "otal_tokens`. - qwen-audio-3.1-tts-plus: bi"
+value = "qwen-audio-3.1-tts-plus"
+
+[[claims]]
+models = ["qwen3-asr-flash-realtime"]
+field = "modelId"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-asr-realtime-server-events.md"
+quote = ", \"model\": \"qwen3-asr-flash-realtime\","
+value = "qwen3-asr-flash-realtime"
+
+[[claims]]
+models = ["qwen3-tts-flash"]
+field = "modelId"
+source = "https://www.alibabacloud.com/help/en/model-studio/qwen-tts-api"
+quote = "esize( text, model=\"qwen3-tts-flash\","
+value = "qwen3-tts-flash"
+
+[[claims]]
+models = ["qwen3.5-omni-flash-realtime"]
+field = "modelId"
+source = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
+quote = ".5-omni-plus-realtime` and `qwen3.5-omni-flash-realtime`: `"
+value = "qwen3.5-omni-flash-realtime"
+
+[[claims]]
+models = ["qwen3.5-omni-plus-realtime"]
+field = "modelId"
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
+quote = "model='qwen3.5-omni-plus-realtime',"
+value = "qwen3.5-omni-plus-realtime"
+
+[[claims]]
+models = ["qwen3.8-omni-flash-realtime"]
+field = "modelId"
+source = "https://www.alibabacloud.com/help/en/model-studio/realtime.md"
+quote = "el model = 'qwen3.8-omni-flash-realtime'"
+value = "qwen3.8-omni-flash-realtime"

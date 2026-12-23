@@ -1,0 +1,15 @@
+provider = "microsoft"
+
+[[claims]]
+models = ["mai-transcribe-2.5"]
+field = "modelId"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+quote = "abled\": true, \"model\": \"MAI-Transcribe-2.5\""
+value = "MAI-Transcribe-2.5"
+
+[[claims]]
+models = ["mai-transcribe-2"]
+field = "modelId"
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
+quote = "t enhancedMode.model to \"MAI-Transcribe-2\" ."
+value = "MAI-Transcribe-2"

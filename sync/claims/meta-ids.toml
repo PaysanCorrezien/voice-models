@@ -1,0 +1,15 @@
+provider = "meta"
+
+[[claims]]
+models = ["muse-realtime-voice"]
+field = "modelId"
+source = "https://dev.meta.ai/docs/muse-realtime-voice"
+quote = "n19:[[\\\"children\\\",{\\\"s\\\":\\\"muse-realtime-voice\\\",\\"
+value = "muse-realtime-voice"
+
+[[claims]]
+models = ["muse-voice-transcribe"]
+field = "modelId"
+source = "https://dev.meta.ai/models/muse-voice-transcribe"
+quote = "ll,\\\"c\\\":[\\\"\\\",\\\"models\\\",\\\"muse-voice-transcribe\\\"],"
+value = "muse-voice-transcribe"

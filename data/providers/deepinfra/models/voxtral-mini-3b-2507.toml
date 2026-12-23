@@ -8,6 +8,7 @@ source = "https://artificialanalysis.ai/speech-to-text/models/mistral"
 released = "2025-07-15"
 openWeights = true
 synced = ["model", "released", "openWeights"]
+modelId = "mistralai/Voxtral-Mini-3B-2507"
 
 [price]
 amount = 0.001

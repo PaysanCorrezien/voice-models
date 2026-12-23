@@ -5,6 +5,7 @@ modes = ["realtime"]
 description = "Multilingual Flux. The model name still serves version 1.0; version 1.5 covers 55 languages."
 checked = "2026-12-23"
 source = "models"
+modelId = "flux-general-multi"
 
 [languages]
 codes = ["de", "en", "es", "fr", "hi", "it", "ja", "nl", "pt", "ru"]

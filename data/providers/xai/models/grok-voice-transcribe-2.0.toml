@@ -8,6 +8,7 @@ source = "stt"
 released = "2026-09-18"
 openWeights = false
 synced = ["released", "openWeights"]
+modelId = "grok-voice-transcribe-2.0"
 
 [languages]
 codes = ["ar", "bg", "bs", "ca", "cs", "da", "de", "el", "en", "es", "fa", "fi", "fil", "fr", "hi", "hr", "hu", "id", "it", "ja", "ko", "mk", "ms", "nl", "no", "pl", "pt", "ro", "ru", "sk", "sv", "th", "tr", "uk", "ur", "vi", "yue", "zh"]

@@ -6,6 +6,7 @@ description = "ByteDance text to speech model."
 checked = "2026-12-23"
 source = "https://openrouter.ai/bytedance-seed/seed-audio-1-0"
 synced = ["model"]
+modelId = "seed-audio-1.0"
 
 [languages]
 codes = ["de", "en", "es", "fil", "fr", "id", "it", "ja", "ko", "ms", "nl", "pl", "pt", "ru", "sv", "th", "tr", "vi", "zh"]

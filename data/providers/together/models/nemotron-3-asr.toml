@@ -7,6 +7,7 @@ checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/nvidia-nemotron-asr-streaming"
 openWeights = true
 synced = ["model", "openWeights"]
+modelId = "nvidia/nemotron-3-asr-streaming-0.6b"
 
 [price]
 amount = 0.27

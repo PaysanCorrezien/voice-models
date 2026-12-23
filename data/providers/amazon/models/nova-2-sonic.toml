@@ -7,6 +7,7 @@ checked = "2026-12-23"
 source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
+modelId = "amazon.nova-2-sonic-v1:0"
 
 [price]
 amount = 3

@@ -7,6 +7,7 @@ shutdown = "2027-01-06"
 checked = "2026-12-23"
 source = "mini-tts"
 released = "2025-03-20"
+modelId = "gpt-4o-mini-tts"
 
 [price]
 amount = 0.015

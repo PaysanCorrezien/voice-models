@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2026-09-15"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "qwen-audio-3.0-tts-plus"
 
 [price]
 amount = 20

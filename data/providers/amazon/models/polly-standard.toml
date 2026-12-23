@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2016-11-30"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "standard"
 
 [price]
 amount = 4

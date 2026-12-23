@@ -5,6 +5,7 @@ status = "ga"
 name = "Oak 1"
 description = "Speechmatics medical transcription model."
 source = "https://www.speechmatics.com/pricing"
+modelId = "oak-1"
 
 [price]
 amount = 0.2

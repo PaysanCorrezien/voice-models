@@ -1,0 +1,8 @@
+provider = "openmoss"
+
+[[claims]]
+models = ["moss-tts-2.0-pro-preview"]
+field = "modelId"
+source = "https://platform.moss.cn/en/docs/reference/speech"
+quote = "x27;{ \"model\" : \"moss-tts-2.0-pro-preview\" ,"
+value = "moss-tts-2.0-pro-preview"

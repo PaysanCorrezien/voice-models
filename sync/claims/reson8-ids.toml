@@ -1,0 +1,29 @@
+provider = "reson8"
+
+[[claims]]
+models = ["resonant-1-realtime"]
+field = "modelId"
+source = "https://docs.reson8.dev/speech-to-text/models/"
+quote = "omitted, the request uses resonant-1 . W"
+value = "resonant-1"
+
+[[claims]]
+models = ["resonant-1"]
+field = "modelId"
+source = "https://docs.reson8.dev/speech-to-text/models/"
+quote = "omitted, the request uses resonant-1 . W"
+value = "resonant-1"
+
+[[claims]]
+models = ["rumble-2-realtime"]
+field = "modelId"
+source = "https://docs.reson8.dev/speech-to-text/models/"
+quote = "cases: ?model=rumble-2"
+value = "rumble-2"
+
+[[claims]]
+models = ["rumble-2"]
+field = "modelId"
+source = "https://docs.reson8.dev/speech-to-text/models/"
+quote = "cases: ?model=rumble-2"
+value = "rumble-2"

@@ -8,6 +8,7 @@ source = "stt"
 released = "2024-10-01"
 openWeights = true
 synced = ["released", "openWeights"]
+modelId = "whisper-large-v3-turbo"
 
 [price]
 amount = 0.04

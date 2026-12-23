@@ -7,6 +7,7 @@ shutdown = "2027-02-26"
 checked = "2026-12-23"
 source = "stt"
 released = "2025-03-20"
+modelId = "gpt-4o-transcribe"
 
 [price]
 amount = 0.006

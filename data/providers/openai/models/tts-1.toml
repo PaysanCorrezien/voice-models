@@ -9,6 +9,7 @@ source = "tts"
 released = "2023-11-06"
 openWeights = false
 synced = ["released", "openWeights"]
+modelId = "tts-1"
 
 [price]
 amount = 15

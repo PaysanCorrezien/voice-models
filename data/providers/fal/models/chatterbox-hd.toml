@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2025-05-28"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "resemble-ai/chatterboxhd/text-to-speech"
 
 [price]
 amount = 40

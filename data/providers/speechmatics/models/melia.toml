@@ -7,6 +7,7 @@ checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/speechmatics"
 released = "2026-06-16"
 synced = ["model", "released"]
+modelId = "melia-1"
 
 [price]
 amount = 0.16

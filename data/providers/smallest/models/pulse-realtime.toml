@@ -7,6 +7,7 @@ checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/smallestai"
 openWeights = false
 synced = ["model", "openWeights"]
+modelId = "pulse"
 
 [price]
 amount = 0.24

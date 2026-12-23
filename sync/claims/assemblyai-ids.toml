@@ -1,0 +1,57 @@
+provider = "assemblyai"
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime-agent"]
+field = "modelId"
+source = "https://www.assemblyai.com/docs/api-reference/specs/streaming.yaml"
+quote = "the default speech model (`assemblyai-stt-3-7-realtime-agent`) a"
+value = "assemblyai-stt-3-7-realtime-agent"
+
+[[claims]]
+models = ["assemblyai-stt-3-7-realtime"]
+field = "modelId"
+source = "https://www.assemblyai.com/docs/streaming/label-speakers-and-separate-channels.md"
+quote = "000, > \"speech_model\": \"assemblyai-stt-3-7-realtime\", >"
+value = "assemblyai-stt-3-7-realtime"
+
+[[claims]]
+models = ["assemblyai-stt-3-7"]
+field = "modelId"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit.md"
+quote = "models: - assemblyai-stt-3-7"
+value = "assemblyai-stt-3-7"
+
+[[claims]]
+models = ["assemblyai-tts-1-1"]
+field = "modelId"
+source = "https://www.assemblyai.com/docs/tts/api-reference/http-api/create-speech-openai"
+quote = "a ' { \"model\": \"assemblyai-tts-1-1\","
+value = "assemblyai-tts-1-1"
+
+[[claims]]
+models = ["assemblyai-tts-1"]
+field = "modelId"
+source = "https://www.assemblyai.com/docs/llms-full/text-to-speech-2.txt"
+quote = "ai-tts-1` only, set `model=\"assemblyai-tts-1\"`."
+value = "assemblyai-tts-1"
+
+[[claims]]
+models = ["universal-2"]
+field = "modelId"
+source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
+quote = "num\":[\"assemblyai-stt-3-7\",\"universal-2\"],\""
+value = "universal-2"
+
+[[claims]]
+models = ["universal-3-6-pro"]
+field = "modelId"
+source = "https://www.assemblyai.com/docs/api-reference/specs/sync-api.yaml"
+quote = "cTranscriptionConfig(model=\"universal-3-6-pro\")"
+value = "universal-3-6-pro"
+
+[[claims]]
+models = ["universal-3.6-pro-realtime"]
+field = "modelId"
+source = "https://www.assemblyai.com/docs/api-reference/specs/sync-api.yaml"
+quote = "cTranscriptionConfig(model=\"universal-3-6-pro\")"
+value = "universal-3-6-pro"

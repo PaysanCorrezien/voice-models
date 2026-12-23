@@ -9,6 +9,7 @@ released = "2025-07-01"
 openWeights = true
 weights = "https://huggingface.co/mistralai/Voxtral-Small-24B-2507"
 synced = ["model", "released", "openWeights", "weights", "languages"]
+modelId = "voxtral-small-2507"
 
 [languages]
 codes = ["de", "en", "es", "fr", "hi", "it", "nl", "pt"]

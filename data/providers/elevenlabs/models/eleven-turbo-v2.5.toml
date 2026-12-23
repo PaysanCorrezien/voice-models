@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2024-07-19"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "eleven_turbo_v2_5"
 
 [price]
 amount = 40

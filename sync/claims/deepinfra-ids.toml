@@ -1,0 +1,43 @@
+provider = "deepinfra"
+
+[[claims]]
+models = ["kokoro-82m"]
+field = "modelId"
+source = "https://deepinfra.com/hexgrad/Kokoro-82M"
+quote = "per\":\"qwen\"}],\"model_name\":\"hexgrad/Kokoro-82M\",\"t"
+value = "hexgrad/Kokoro-82M"
+
+[[claims]]
+models = ["nemotron-3.5-transcribe"]
+field = "modelId"
+source = "https://deepinfra.com/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+quote = "per\":\"qwen\"}],\"model_name\":\"nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B\",\"t"
+value = "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
+
+[[claims]]
+models = ["qwen3-tts"]
+field = "modelId"
+source = "https://deepinfra.com/Qwen/Qwen3-TTS"
+quote = "per\":\"qwen\"}],\"model_name\":\"Qwen/Qwen3-TTS\",\"t"
+value = "Qwen/Qwen3-TTS"
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "modelId"
+source = "https://deepinfra.com/mistralai/Voxtral-Mini-3B-2507"
+quote = "per\":\"qwen\"}],\"model_name\":\"mistralai/Voxtral-Mini-3B-2507\",\"t"
+value = "mistralai/Voxtral-Mini-3B-2507"
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "modelId"
+source = "https://deepinfra.com/mistralai/Voxtral-Small-24B-2507"
+quote = "per\":\"qwen\"}],\"model_name\":\"mistralai/Voxtral-Small-24B-2507\",\"t"
+value = "mistralai/Voxtral-Small-24B-2507"
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "modelId"
+source = "https://deepinfra.com/openai/whisper-large-v3"
+quote = "per\":\"qwen\"}],\"model_name\":\"openai/whisper-large-v3\",\"t"
+value = "openai/whisper-large-v3"

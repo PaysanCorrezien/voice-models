@@ -9,6 +9,7 @@ source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
 released = "2026-05-07"
+modelId = "gpt-realtime-2"
 
 [price]
 amount = 32

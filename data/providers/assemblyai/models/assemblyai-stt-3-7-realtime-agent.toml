@@ -8,6 +8,7 @@ source = "models"
 released = "2026-11-18"
 openWeights = false
 synced = ["released", "openWeights"]
+modelId = "assemblyai-stt-3-7-realtime-agent"
 
 [languages]
 codes = ["af", "ar", "ca", "da", "de", "en", "es", "et", "fa", "fi", "fr", "gl", "he", "hi", "it", "ja", "ko", "mr", "nl", "no", "pt", "ro", "ru", "sv", "tr", "ur", "vi", "xh", "yue", "zh", "zu"]

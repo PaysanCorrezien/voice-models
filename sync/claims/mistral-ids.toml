@@ -1,0 +1,85 @@
+provider = "mistral"
+
+[[claims]]
+models = ["voxtral-mini-3b-2507"]
+field = "modelId"
+source = "https://docs.mistral.ai/api/endpoint/audio/transcriptions"
+quote = "{ \"model\" : \"voxtral-mini-2507\" ,"
+value = "voxtral-mini-2507"
+
+[[claims]]
+models = ["voxtral-mini-4b-realtime-2602"]
+field = "modelId"
+source = "https://docs.mistral.ai/studio/audio/deprecated/speech-to-text/realtime-transcription"
+quote = "model = \"voxtral-mini-transcribe-realtime-2602\" ,"
+value = "voxtral-mini-transcribe-realtime-2602"
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-0"]
+field = "modelId"
+source = "https://docs.mistral.ai/inference/pricing"
+quote = "lity\\\":null,\\\"modelIds\\\":[\\\"voxtral-mini-transcribe-3-0\\\",\\"
+value = "voxtral-mini-transcribe-3-0"
+
+[[claims]]
+models = ["voxtral-mini-transcribe-3-1"]
+field = "modelId"
+source = "https://docs.mistral.ai/inference/pricing"
+quote = "lity\\\":null,\\\"modelIds\\\":[\\\"voxtral-mini-transcribe-3-1\\\"],"
+value = "voxtral-mini-transcribe-3-1"
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3-1"]
+field = "modelId"
+source = "https://docs.mistral.ai/inference/pricing"
+quote = "lity\\\":null,\\\"modelIds\\\":[\\\"voxtral-mini-transcribe-realtime-3-1\\\"],"
+value = "voxtral-mini-transcribe-realtime-3-1"
+
+[[claims]]
+models = ["voxtral-mini-transcribe-realtime-3"]
+field = "modelId"
+source = "https://docs.mistral.ai/inference/pricing"
+quote = "lity\\\":null,\\\"modelIds\\\":[\\\"voxtral-mini-transcribe-realtime-3-0\\\",\\"
+value = "voxtral-mini-transcribe-realtime-3-0"
+
+[[claims]]
+models = ["voxtral-mini-tts-2603"]
+field = "modelId"
+source = "https://docs.mistral.ai/studio/audio/deprecated/text-to-speech/speech"
+quote = "plete ( model = \"voxtral-mini-tts-2603\" ,"
+value = "voxtral-mini-tts-2603"
+
+[[claims]]
+models = ["voxtral-mini-tts-3-1"]
+field = "modelId"
+source = "https://docs.mistral.ai/inference/pricing"
+quote = "lity\\\":null,\\\"modelIds\\\":[\\\"voxtral-mini-tts-3-1\\\"],"
+value = "voxtral-mini-tts-3-1"
+
+[[claims]]
+models = ["voxtral-mini-tts-3"]
+field = "modelId"
+source = "https://docs.mistral.ai/studio/audio/text-to-speech/generate-speech"
+quote = "-d '{ \"model\": \"voxtral-mini-tts-3-0\","
+value = "voxtral-mini-tts-3-0"
+
+[[claims]]
+models = ["voxtral-small-24b-2507"]
+field = "modelId"
+source = "https://docs.mistral.ai/inference/pricing"
+quote = "mpletions\\\",\\\"modelIds\\\":[\\\"voxtral-small-2507\\\",\\"
+value = "voxtral-small-2507"
+
+[[claims]]
+models = ["voxtral-small-transcribe-3-0"]
+field = "modelId"
+source = "https://docs.mistral.ai/inference/pricing"
+quote = "lity\\\":null,\\\"modelIds\\\":[\\\"voxtral-small-transcribe-3-0\\\",\\"
+value = "voxtral-small-transcribe-3-0"
+
+[[claims]]
+models = ["voxtral-small-transcribe-3-1"]
+field = "modelId"
+source = "https://docs.mistral.ai/inference/pricing"
+quote = "lity\\\":null,\\\"modelIds\\\":[\\\"voxtral-small-transcribe-3-1\\\"],"
+value = "voxtral-small-transcribe-3-1"

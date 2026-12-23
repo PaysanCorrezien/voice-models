@@ -6,6 +6,7 @@ description = "StepFun speech to text model."
 checked = "2026-12-23"
 source = "https://openrouter.ai/stepfun/stepaudio-3-asr-max"
 synced = ["model"]
+modelId = "stepaudio-3-asr-max"
 
 [price]
 amount = 0.6

@@ -6,6 +6,7 @@ description = "Alibaba text to speech model."
 checked = "2026-12-23"
 source = "https://openrouter.ai/qwen/qwen-audio-3.1-tts-next"
 synced = ["model"]
+modelId = "qwen-audio-3.1-tts-next"
 
 [price]
 amount = 0.93

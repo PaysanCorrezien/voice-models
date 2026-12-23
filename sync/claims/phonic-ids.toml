@@ -1,0 +1,15 @@
+provider = "phonic"
+
+[[claims]]
+models = ["phonic-1.1"]
+field = "modelId"
+source = "https://docs.phonic.co"
+quote = "uilder, using the model ID `phonic-1.1`.\\n"
+value = "phonic-1.1"
+
+[[claims]]
+models = ["phonic-1"]
+field = "modelId"
+source = "https://docs.phonic.co/changelog"
+quote = "\": \\\"config\\\", \\\"model\\\": \\\"phonic-1\\\" }"
+value = "phonic-1"

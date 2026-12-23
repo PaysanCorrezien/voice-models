@@ -1,0 +1,8 @@
+provider = "sarvam"
+
+[[claims]]
+models = ["saaras-v4-realtime"]
+field = "modelId"
+source = "https://docs.sarvam.ai/api/api-guides-tutorials/models/saaras"
+quote = "n| **Model ID** | `saaras:v4` (d"
+value = "saaras:v4"

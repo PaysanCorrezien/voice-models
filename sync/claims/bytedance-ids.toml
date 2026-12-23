@@ -1,0 +1,8 @@
+provider = "bytedance"
+
+[[claims]]
+models = ["seed-audio-1-0"]
+field = "modelId"
+source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
+quote = "seed-audio-1.0"
+value = "seed-audio-1.0"

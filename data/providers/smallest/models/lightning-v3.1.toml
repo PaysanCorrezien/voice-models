@@ -9,6 +9,7 @@ source = "artificial-analysis-tts"
 released = "2026-03-24"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "lightning-v3.1"
 
 [price]
 amount = 17.5

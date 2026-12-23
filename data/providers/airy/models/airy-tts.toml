@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2026-08-09"
 openWeights = false
 synced = ["model", "released", "openWeights", "price"]
+modelId = "airy-tts-v1"
 
 [price]
 amount = 3.67
@@ -16,6 +17,12 @@ source = "artificial-analysis-tts"
 
 [languages]
 codes = ["ar", "en", "hi", "ja", "ko", "th", "vi", "yue", "zh"]
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+
+[other.speakingStyle]
+name = "Speaking style"
+description = "Choose a normal, bright, calm or whispered delivery."
+field = { path = "style" }
 source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
 
 [undocumented]
@@ -58,10 +65,4 @@ source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
 [features.sampleRate]
 field = { path = "sample_rate" }
 note = "Only with PCM output."
-source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
-
-[other.speakingStyle]
-name = "Speaking style"
-description = "Choose a normal, bright, calm or whispered delivery."
-field = { path = "style" }
 source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"

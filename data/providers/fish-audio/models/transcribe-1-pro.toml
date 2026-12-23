@@ -6,6 +6,7 @@ description = "Fish Audio speech to text model."
 checked = "2026-12-23"
 source = "https://openrouter.ai/fish-audio/transcribe-1-pro"
 synced = ["model"]
+modelId = "transcribe-1-pro"
 
 [price]
 amount = 0.36

@@ -6,6 +6,7 @@ description = "Rime text to speech model."
 checked = "2026-12-23"
 source = "https://docs.rime.ai/docs/models"
 openWeights = false
+modelId = "mistv3"
 
 [languages]
 codes = ["de", "en", "es", "fr"]

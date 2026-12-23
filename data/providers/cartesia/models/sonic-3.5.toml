@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2026-05-04"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "sonic-3.5"
 
 [price]
 amount = 65

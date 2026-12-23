@@ -8,6 +8,7 @@ source = "https://artificialanalysis.ai/speech-to-text/models/nvidia"
 released = "2026-10-28"
 openWeights = true
 synced = ["model", "released", "openWeights"]
+modelId = "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B"
 
 [price]
 amount = 0.002

@@ -1,0 +1,36 @@
+provider = "fal"
+
+[[claims]]
+models = ["chatterbox-hd"]
+field = "modelId"
+source = "https://fal.ai/models/resemble-ai/chatterboxhd/text-to-speech/llms.txt"
+quote = "to-speech` - **Model ID**: `resemble-ai/chatterboxhd/text-to-speech` -"
+value = "resemble-ai/chatterboxhd/text-to-speech"
+
+[[claims]]
+models = ["chatterbox"]
+field = "modelId"
+source = "https://fal.ai/models/fal-ai/chatterbox/text-to-speech/llms.txt"
+quote = "to-speech` - **Model ID**: `fal-ai/chatterbox/text-to-speech` -"
+value = "fal-ai/chatterbox/text-to-speech"
+
+[[claims]]
+models = ["vibevoice-1.5b"]
+field = "modelId"
+source = "https://fal.ai/models/fal-ai/vibevoice/llms.txt"
+quote = "vibevoice` - **Model ID**: `fal-ai/vibevoice` -"
+value = "fal-ai/vibevoice"
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "modelId"
+source = "https://fal.ai/models/fal-ai/whisper/llms.txt"
+quote = "i/whisper` - **Model ID**: `fal-ai/whisper` -"
+value = "fal-ai/whisper"
+
+[[claims]]
+models = ["wizper-large-v3"]
+field = "modelId"
+source = "https://fal.ai/models/fal-ai/wizper/llms.txt"
+quote = "ai/wizper` - **Model ID**: `fal-ai/wizper` -"
+value = "fal-ai/wizper"

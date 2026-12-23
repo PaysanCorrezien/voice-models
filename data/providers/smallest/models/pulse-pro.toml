@@ -8,6 +8,7 @@ source = "https://artificialanalysis.ai/speech-to-text/models/pulse-pro"
 released = "2026-01-01"
 openWeights = false
 synced = ["model", "released", "openWeights", "price"]
+modelId = "pulse-pro"
 
 [price]
 amount = 0.24

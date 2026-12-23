@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2019-07-30"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "neural"
 
 [price]
 amount = 16

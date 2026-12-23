@@ -1,0 +1,127 @@
+provider = "openai"
+
+[[claims]]
+models = ["gpt-4o-mini-transcribe"]
+field = "modelId"
+source = "https://web.archive.org/web/20260110012357/https://platform.openai.com/docs/guides/speech-to-text"
+quote = "p3\" ), model : \"gpt-4o-mini-transcribe\" ,"
+value = "gpt-4o-mini-transcribe"
+
+[[claims]]
+models = ["gpt-4o-mini-tts"]
+field = "modelId"
+source = "https://developers.openai.com/api/docs/models/gpt-4o-mini-tts.md"
+quote = "by GPT-4o mini Model ID: `gpt-4o-mini-tts` S"
+value = "gpt-4o-mini-tts"
+
+[[claims]]
+models = ["gpt-4o-transcribe-diarize"]
+field = "modelId"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+quote = "/meeting.wav\" \\ -F model=\"gpt-4o-transcribe-diarize\" \\"
+value = "gpt-4o-transcribe-diarize"
+
+[[claims]]
+models = ["gpt-4o-transcribe"]
+field = "modelId"
+source = "https://web.archive.org/web/20260110012357/https://platform.openai.com/docs/guides/speech-to-text"
+quote = "p3\" ), model : \"gpt-4o-transcribe\" ,"
+value = "gpt-4o-transcribe"
+
+[[claims]]
+models = ["gpt-live-1.1"]
+field = "modelId"
+source = "https://developers.openai.com/api/docs/models/gpt-live-1.1.md"
+quote = "conversations. Model ID: `gpt-live-1.1` G"
+value = "gpt-live-1.1"
+
+[[claims]]
+models = ["gpt-live-1.2"]
+field = "modelId"
+source = "https://developers.openai.com/api/docs/models/gpt-live-1.2.md"
+quote = "ve video input. Model ID: `gpt-live-1.2` G"
+value = "gpt-live-1.2"
+
+[[claims]]
+models = ["gpt-live-1"]
+field = "modelId"
+source = "https://developers.openai.com/api/docs/models/gpt-live-1.md"
+quote = "ption handling. Model ID: `gpt-live-1` S"
+value = "gpt-live-1"
+
+[[claims]]
+models = ["gpt-live-transcribe"]
+field = "modelId"
+source = "https://developers.openai.com/api/docs/models/gpt-live-transcribe.md"
+quote = "e transcription Model ID: `gpt-live-transcribe` G"
+value = "gpt-live-transcribe"
+
+[[claims]]
+models = ["gpt-realtime-1.5"]
+field = "modelId"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-1.5.md"
+quote = "o in, audio out Model ID: `gpt-realtime-1.5` G"
+value = "gpt-realtime-1.5"
+
+[[claims]]
+models = ["gpt-realtime-2.1-mini"]
+field = "modelId"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini.md"
+quote = "l with tool use Model ID: `gpt-realtime-2.1-mini` G"
+value = "gpt-realtime-2.1-mini"
+
+[[claims]]
+models = ["gpt-realtime-2.1"]
+field = "modelId"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.1.md"
+quote = "l with tool use Model ID: `gpt-realtime-2.1` G"
+value = "gpt-realtime-2.1"
+
+[[claims]]
+models = ["gpt-realtime-2"]
+field = "modelId"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-2.md"
+quote = "l with tool use Model ID: `gpt-realtime-2` S"
+value = "gpt-realtime-2"
+
+[[claims]]
+models = ["gpt-realtime-mini"]
+field = "modelId"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime-mini.md"
+quote = "of GPT-Realtime Model ID: `gpt-realtime-mini` S"
+value = "gpt-realtime-mini"
+
+[[claims]]
+models = ["gpt-realtime"]
+field = "modelId"
+source = "https://developers.openai.com/api/docs/models/gpt-realtime.md"
+quote = "uts and outputs Model ID: `gpt-realtime` S"
+value = "gpt-realtime"
+
+[[claims]]
+models = ["gpt-transcribe"]
+field = "modelId"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+quote = "string` - `AudioModel = \"gpt-transcribe\"`"
+value = "gpt-transcribe"
+
+[[claims]]
+models = ["tts-1-hd"]
+field = "modelId"
+source = "https://developers.openai.com/api/docs/guides/text-to-speech.md"
+quote = "he page URL. The `tts-1`, `tts-1-hd`, a"
+value = "tts-1-hd"
+
+[[claims]]
+models = ["tts-1"]
+field = "modelId"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/speech/methods/create"
+quote = "SpeechModel = \"tts-1\""
+value = "tts-1"
+
+[[claims]]
+models = ["whisper-1"]
+field = "modelId"
+source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
+quote = "es[]=segment\" \\ -F model=\"whisper-1\" \\"
+value = "whisper-1"

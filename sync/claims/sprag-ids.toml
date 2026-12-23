@@ -1,0 +1,8 @@
+provider = "sprag"
+
+[[claims]]
+models = ["rhythm-realtime"]
+field = "modelId"
+source = "https://sprag.ai/docs/stt/api/realtime"
+quote = "transcription\": { \"model\": \"rhythm\" },"
+value = "rhythm"

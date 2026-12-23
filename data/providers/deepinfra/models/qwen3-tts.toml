@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2026-01-22"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "Qwen/Qwen3-TTS"
 
 [price]
 amount = 20

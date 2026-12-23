@@ -1,0 +1,36 @@
+provider = "smallest"
+
+[[claims]]
+models = ["lightning-v3.1-pro"]
+field = "modelId"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+quote = "\"meher\\\",\\n \\\"model\\\": \\\"lightning_v3.1_pro\\\",\\"
+value = "lightning_v3.1_pro"
+
+[[claims]]
+models = ["lightning-v3.1"]
+field = "modelId"
+source = "https://docs.smallest.ai/api-reference/models/text-to-speech/synthesize-speech"
+quote = "ning API still defaults to `lightning-v3.1` wh"
+value = "lightning-v3.1"
+
+[[claims]]
+models = ["pulse-pro"]
+field = "modelId"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = ",\\n params={\\\"model\\\": \\\"pulse-pro\\\","
+value = "pulse-pro"
+
+[[claims]]
+models = ["pulse-realtime"]
+field = "modelId"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "y on long files.\\n- `?model=pulse`: m"
+value = "pulse"
+
+[[claims]]
+models = ["pulse"]
+field = "modelId"
+source = "https://docs.smallest.ai/api-reference/models/speech-to-text/transcribe"
+quote = "y on long files.\\n- `?model=pulse`: m"
+value = "pulse"

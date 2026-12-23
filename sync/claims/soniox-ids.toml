@@ -1,0 +1,22 @@
+provider = "soniox"
+
+[[claims]]
+models = ["stt-async-v6"]
+field = "modelId"
+source = "https://docs.soniox.com/stt/models.mdx"
+quote = "or real-time * `{ \"model\": \"stt-async-v6\" }`"
+value = "stt-async-v6"
+
+[[claims]]
+models = ["stt-rt-v6"]
+field = "modelId"
+source = "https://docs.soniox.com/stt/models.mdx"
+quote = "PI request: * `{ \"model\": \"stt-rt-v6\" }`"
+value = "stt-rt-v6"
+
+[[claims]]
+models = ["tts-rt-v2"]
+field = "modelId"
+source = "https://docs.soniox.com/tts/concepts/emotion-and-tone.mdx"
+quote = "API: ```json { \"model\": \"tts-rt-v2\","
+value = "tts-rt-v2"

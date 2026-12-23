@@ -8,6 +8,7 @@ source = "https://artificialanalysis.ai/speech-to-text/models/gradium"
 released = "2025-12-02"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "default"
 
 [price]
 amount = 0.36

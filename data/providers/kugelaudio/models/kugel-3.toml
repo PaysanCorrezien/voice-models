@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2026-06-06"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "kugel-3"
 
 [price]
 amount = 0.07

@@ -6,6 +6,7 @@ description = "Meta speech to text model."
 checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/meta"
 synced = ["model"]
+modelId = "muse-voice-transcribe"
 
 [price]
 amount = 0.18

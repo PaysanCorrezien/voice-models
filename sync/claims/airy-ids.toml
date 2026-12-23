@@ -1,0 +1,8 @@
+provider = "airy"
+
+[[claims]]
+models = ["airy-tts"]
+field = "modelId"
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+quote = "or vi model string DEFAULT airy-tts-v1 voi"
+value = "airy-tts-v1"

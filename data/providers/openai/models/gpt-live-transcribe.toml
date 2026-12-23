@@ -8,6 +8,7 @@ source = "live"
 openWeights = false
 synced = ["openWeights"]
 released = "2026-07-28"
+modelId = "gpt-live-transcribe"
 
 [price]
 amount = 0.017

@@ -9,6 +9,7 @@ released = "2026-08-23"
 openWeights = true
 weights = "https://huggingface.co/BreezeBlue/Breeze-TTS-2"
 synced = ["model", "released", "openWeights", "weights", "languages"]
+modelId = "breeze-tts-2"
 
 [languages]
 codes = ["en", "zh"]

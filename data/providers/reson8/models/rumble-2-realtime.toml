@@ -8,6 +8,7 @@ source = "https://artificialanalysis.ai/speech-to-text/models/reson8"
 released = "2026-11-10"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "rumble-2"
 
 [price]
 amount = 0.2566

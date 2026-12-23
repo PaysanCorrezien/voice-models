@@ -5,6 +5,7 @@ modes = ["realtime"]
 description = "Live transcription."
 checked = "2026-12-23"
 source = "models"
+modelId = "assemblyai-stt-3-7-realtime"
 
 [languages]
 codes = ["af", "ar", "ca", "da", "de", "en", "es", "et", "fa", "fi", "fr", "gl", "he", "hi", "it", "ja", "ko", "mr", "nl", "no", "pt", "ro", "ru", "sv", "tr", "ur", "vi", "xh", "yue", "zh", "zu"]

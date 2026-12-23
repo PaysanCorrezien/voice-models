@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2023-11-16"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "long-form"
 
 [price]
 amount = 100

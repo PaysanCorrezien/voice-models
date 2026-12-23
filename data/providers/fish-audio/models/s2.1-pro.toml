@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2026-10-14"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "s2.1-pro"
 
 [price]
 amount = 15

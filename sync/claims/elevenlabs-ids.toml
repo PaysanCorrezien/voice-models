@@ -1,0 +1,106 @@
+provider = "elevenlabs"
+
+[[claims]]
+models = ["eleven-flash-v2"]
+field = "modelId"
+source = "https://elevenlabs.io/docs/overview/models"
+quote = "|\\n| `eleven_flash_v2`"
+value = "eleven_flash_v2"
+
+[[claims]]
+models = ["eleven-realtime-v1-max"]
+field = "modelId"
+source = "https://elevenlabs.io/pricing/api"
+quote = "wLabel\\\":\\\"New\\\"},{\\\"id\\\":\\\"eleven_realtime_v1_max\\\",\\"
+value = "eleven_realtime_v1_max"
+
+[[claims]]
+models = ["eleven-realtime-v1-mini"]
+field = "modelId"
+source = "https://elevenlabs.io/docs/eleven-agents/customization/realtime-models"
+quote = "\\\"realtime_model\\\": \\\"eleven_realtime_v1_mini\\\"\\n"
+value = "eleven_realtime_v1_mini"
+
+[[claims]]
+models = ["eleven-turbo-v2.5"]
+field = "modelId"
+source = "https://elevenlabs.io/docs/overview/models"
+quote = "Error>\\n\\n<Warning>\\n The `eleven_turbo_v2_5` an"
+value = "eleven_turbo_v2_5"
+
+[[claims]]
+models = ["eleven_flash_v2_5"]
+field = "modelId"
+source = "https://elevenlabs.io/docs/overview/models"
+quote = "da`, `ta`, `uk`, `ru` |\\n| `eleven_flash_v2_5`"
+value = "eleven_flash_v2_5"
+
+[[claims]]
+models = ["eleven_multilingual_v2"]
+field = "modelId"
+source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
+quote = "in motion.\", \"model_id\": \"eleven_multilingual_v2\" }"
+value = "eleven_multilingual_v2"
+
+[[claims]]
+models = ["eleven_v3"]
+field = "modelId"
+source = "https://elevenlabs.io/pricing/api"
+quote = "wLabel\\\":\\\"New\\\"},{\\\"id\\\":\\\"eleven_v3\\\",\\"
+value = "eleven_v3"
+
+[[claims]]
+models = ["eleven_v3_conversational"]
+field = "modelId"
+source = "https://elevenlabs.io/pricing/api"
+quote = "\":\\\"$undefined\\\"},{\\\"id\\\":\\\"eleven_v3_conversational\\\",\\"
+value = "eleven_v3_conversational"
+
+[[claims]]
+models = ["eleven_v4"]
+field = "modelId"
+source = "https://elevenlabs.io/docs/api-reference/streaming.md"
+quote = "people love!\", modelId: \"eleven_v4\","
+value = "eleven_v4"
+
+[[claims]]
+models = ["eleven_v4_turbo"]
+field = "modelId"
+source = "https://elevenlabs.io/pricing/api"
+quote = "wLabel\\\":\\\"New\\\"},{\\\"id\\\":\\\"eleven_v4_turbo\\\",\\"
+value = "eleven_v4_turbo"
+
+[[claims]]
+models = ["scribe_v2"]
+field = "modelId"
+source = "https://elevenlabs.io/docs/api-reference/speech-to-text/convert.md"
+quote = "file\": \" >\", \"model_id\": \"scribe_v2\" }"
+value = "scribe_v2"
+
+[[claims]]
+models = ["scribe_v2_medical"]
+field = "modelId"
+source = "https://elevenlabs.io/pricing/api"
+quote = "\":\\\"$undefined\\\"},{\\\"id\\\":\\\"scribe_v2_medical\\\",\\"
+value = "scribe_v2_medical"
+
+[[claims]]
+models = ["scribe_v2_realtime"]
+field = "modelId"
+source = "https://elevenlabs.io/pricing/api"
+quote = "\":\\\"$undefined\\\"},{\\\"id\\\":\\\"scribe_v2_realtime\\\",\\"
+value = "scribe_v2_realtime"
+
+[[claims]]
+models = ["scribe_v3"]
+field = "modelId"
+source = "https://elevenlabs.io/docs/eleven-api/guides/how-to/speech-to-text/batch/keyterm-prompting.md"
+quote = "ile: audioBlob, modelId: \"scribe_v3\", /"
+value = "scribe_v3"
+
+[[claims]]
+models = ["scribe_v3_live"]
+field = "modelId"
+source = "https://elevenlabs.io/docs/eleven-api/guides/how-to/speech-to-text/batch/keyterm-prompting.md"
+quote = "ltime.connect({ modelId: \"scribe_v3_live\","
+value = "scribe_v3_live"

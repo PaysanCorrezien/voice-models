@@ -5,6 +5,7 @@ status = "ga"
 name = "Melia 1 (Realtime)"
 description = "Speechmatics multilingual real-time model."
 source = "https://www.speechmatics.com/pricing"
+modelId = "melia-1"
 
 [price]
 amount = 0.27

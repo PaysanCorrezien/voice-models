@@ -8,6 +8,7 @@ source = "models"
 released = "2023-08-22"
 openWeights = false
 synced = ["released", "openWeights"]
+modelId = "eleven_multilingual_v2"
 
 [languages]
 codes = ["ar", "bg", "cs", "da", "de", "el", "en", "es", "fi", "fil", "fr", "hi", "hr", "id", "it", "ja", "ko", "ms", "nl", "pl", "pt", "ro", "ru", "sk", "sv", "ta", "tr", "uk", "zh"]

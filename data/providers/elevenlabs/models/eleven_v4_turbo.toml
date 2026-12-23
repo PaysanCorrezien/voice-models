@@ -8,6 +8,7 @@ source = "models"
 released = "2026-09-28"
 openWeights = false
 synced = ["released", "openWeights"]
+modelId = "eleven_v4_turbo"
 
 [languages]
 codes = ["ace", "af", "am", "ar", "as", "ast", "az", "ba", "ban", "be", "bg", "bik", "bn", "bo", "bs", "ca", "ceb", "cs", "cy", "da", "de", "doi", "ee", "el", "en", "es", "et", "eu", "fa", "fan", "ff", "fi", "fil", "fr", "ga", "gcf", "gl", "gu", "ha", "he", "hi", "hr", "hu", "hy", "id", "ilo", "is", "it", "ja", "jam", "jv", "ka", "kab", "kam", "kk", "km", "kn", "ko", "kok", "ks", "ku", "ky", "lb", "lg", "lo", "lt", "lv", "mg", "mi", "mk", "ml", "mn", "mr", "ms", "mt", "my", "ne", "nl", "no", "oc", "or", "pa", "pap", "pl", "ps", "pt", "ro", "ru", "rw", "sd", "si", "sk", "sl", "sn", "so", "sr", "su", "sv", "sw", "ta", "te", "tg", "th", "ti", "tn", "tr", "tt", "ug", "uk", "ur", "uz", "vi", "wo", "yo", "yue", "zh", "zu"]

@@ -1,0 +1,8 @@
+provider = "breeze-blue"
+
+[[claims]]
+models = ["breeze-tts-2"]
+field = "modelId"
+source = "https://docs.breezeblue.ai/api-reference/text-to-speech/convert-text-to-speech"
+quote = "your trust.\", modelId: \"breeze-tts-2\","
+value = "breeze-tts-2"

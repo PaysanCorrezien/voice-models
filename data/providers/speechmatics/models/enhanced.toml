@@ -8,6 +8,7 @@ source = "https://artificialanalysis.ai/speech-to-text/models/speechmatics"
 released = "2023-03-07"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "enhanced"
 
 [price]
 amount = 0.5

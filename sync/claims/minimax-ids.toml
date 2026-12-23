@@ -1,0 +1,29 @@
+provider = "minimax"
+
+[[claims]]
+models = ["speech-2.6-hd"]
+field = "modelId"
+source = "https://platform.minimax.io/docs/pricing/overview"
+quote = "_components.code,{children:`speech-2.6-hd`}),"
+value = "speech-2.6-hd"
+
+[[claims]]
+models = ["speech-2.6-turbo"]
+field = "modelId"
+source = "https://platform.minimax.io/docs/pricing/overview"
+quote = "_components.code,{children:`speech-2.6-turbo`}),"
+value = "speech-2.6-turbo"
+
+[[claims]]
+models = ["speech-2.8-hd"]
+field = "modelId"
+source = "https://platform.minimax.io/docs/guides/speech-t2a-async"
+quote = "mps({ \"model\" : \"speech-2.8-hd\" ,"
+value = "speech-2.8-hd"
+
+[[claims]]
+models = ["speech-2.8-turbo"]
+field = "modelId"
+source = "https://platform.minimax.io/docs/api-reference/speech-t2a-websocket"
+quote = ": \"task_start\", \"model\": \"speech-2.8-turbo\","
+value = "speech-2.8-turbo"

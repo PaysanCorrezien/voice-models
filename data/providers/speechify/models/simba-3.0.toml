@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2026-02-19"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "simba-3.0"
 
 [price]
 amount = 10

@@ -8,6 +8,7 @@ checked = "2026-12-23"
 source = "small"
 openWeights = false
 synced = ["openWeights"]
+modelId = "voxtral-small-transcribe-3-1"
 
 [languages]
 codes = ["ar", "bg", "bn", "ca", "cs", "da", "de", "el", "en", "es", "et", "fa", "fi", "fil", "fr", "gu", "hi", "hu", "id", "is", "it", "ja", "km", "kn", "ko", "lb", "lt", "lv", "mk", "ml", "mr", "ms", "mt", "my", "nl", "no", "or", "pa", "pl", "pt", "ro", "ru", "sk", "sl", "sr", "sv", "ta", "te", "th", "tr", "uk", "vi", "yue", "zh"]

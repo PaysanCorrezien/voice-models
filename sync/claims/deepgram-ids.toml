@@ -1,0 +1,15 @@
+provider = "deepgram"
+
+[[claims]]
+models = ["flux-general-en"]
+field = "modelId"
+source = "https://developers.deepgram.com/docs/voice-agent-stt-models"
+quote = "| Flux STT model id: `flux-general-en` or"
+value = "flux-general-en"
+
+[[claims]]
+models = ["flux-general-multi"]
+field = "modelId"
+source = "https://developers.deepgram.com/docs/voice-agent-stt-models"
+quote = "v2\\\",\\n \\\"model\\\": \\\"flux-general-multi\\\",\\"
+value = "flux-general-multi"

@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2025-08-26"
 openWeights = true
 synced = ["model", "released", "openWeights"]
+modelId = "fal-ai/vibevoice"
 
 [price]
 amount = 0.04

@@ -5,6 +5,7 @@ status = "ga"
 name = "Transcribe Stream 1"
 description = "Fish Audio streaming speech to text model."
 source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime.md"
+modelId = "transcribe-stream-1"
 
 [price]
 amount = 0.36

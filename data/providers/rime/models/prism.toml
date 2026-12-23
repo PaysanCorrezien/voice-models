@@ -6,6 +6,7 @@ name = "Prism"
 description = "Rime speech to speech model for calls."
 source = "https://docs.rime.ai/docs/prism/overview.md"
 released = "2026-10-28"
+modelId = "prism"
 
 [price]
 amount = 0.08

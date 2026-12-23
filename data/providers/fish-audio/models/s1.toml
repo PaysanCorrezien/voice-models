@@ -9,6 +9,7 @@ released = "2025-06-03"
 openWeights = false
 synced = ["model", "released", "openWeights"]
 shutdown = "2026-12-31"
+modelId = "s1"
 
 [price]
 amount = 15

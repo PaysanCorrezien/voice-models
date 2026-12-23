@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2026-12-15"
 openWeights = false
 synced = ["model", "released", "openWeights", "price"]
+modelId = "moss-tts-2.0-pro-preview"
 
 [price]
 amount = 2.99

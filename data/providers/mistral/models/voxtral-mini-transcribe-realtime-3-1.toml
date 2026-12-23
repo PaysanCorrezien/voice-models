@@ -6,6 +6,7 @@ description = "Live transcription."
 released = "2026-12-21"
 checked = "2026-12-23"
 source = "realtime"
+modelId = "voxtral-mini-transcribe-realtime-3-1"
 
 [languages]
 count = 46

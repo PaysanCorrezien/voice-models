@@ -1,0 +1,22 @@
+provider = "together"
+
+[[claims]]
+models = ["nemotron-3-asr"]
+field = "modelId"
+source = "https://docs.together.ai/docs/serverless/models"
+quote = "textAlign:`left`},children:`nvidia/nemotron-3-asr-streaming-0.6b`}),"
+value = "nvidia/nemotron-3-asr-streaming-0.6b"
+
+[[claims]]
+models = ["parakeet-tdt-0.6b-v3"]
+field = "modelId"
+source = "https://docs.together.ai/reference/audio-transcriptions"
+quote = "`). Other STT models (e.g. `nvidia/parakeet-tdt-0.6b-v3`) a"
+value = "nvidia/parakeet-tdt-0.6b-v3"
+
+[[claims]]
+models = ["whisper-large-v3"]
+field = "modelId"
+source = "https://docs.together.ai/reference/audio-transcriptions-realtime"
+quote = "ties\": [\"audio\"], \"model\": \"openai/whisper-large-v3\" }"
+value = "openai/whisper-large-v3"

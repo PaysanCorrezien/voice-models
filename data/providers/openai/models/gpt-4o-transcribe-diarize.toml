@@ -6,6 +6,7 @@ description = "OpenAI's transcription model with speaker labels."
 shutdown = "2027-02-26"
 checked = "2026-12-23"
 source = "stt"
+modelId = "gpt-4o-transcribe-diarize"
 
 [price]
 amount = 0.006

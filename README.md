@@ -20,8 +20,8 @@ Each [release](../../releases) has two files:
 - `voice-models-json-<version>.tar.gz`: the JSON files below and the logos, for any other language.
 
 ```sh
-gh release download v1.0.0 --repo PaysanCorrezien/voice-models --pattern "*.tgz" --dir vendor
-npm install ./vendor/voice-models-sdk-1.0.0.tgz
+gh release download v1.0.1 --repo PaysanCorrezien/voice-models --pattern "*.tgz" --dir vendor
+npm install ./vendor/voice-models-sdk-1.0.1.tgz
 ```
 
 ```ts
@@ -82,7 +82,8 @@ data/logos/                               one logo per provider
 - Every price and feature names its source. If the docs don’t mention something, `[undocumented]` links the page that was read, and the site shows "–". A field that is in neither place has not been researched, and the site says so. See [RESEARCH.md](RESEARCH.md).
 - A model is listed only if it has a price or open weights, at least one documented feature, and fewer than 10 unresearched fields. `sync/rules.toml` keeps the others out.
 - Use `supported = false` only when the provider says the feature is missing.
-- A model with two prices has two files. `modelId` holds the name to send when it differs from the file name.
+- A model with two prices has two files. `modelId` is the name to send to the provider, and it is only there when confirmed. The file name (`id`) is our own key: don't send it. Each confirmed name has its quote in `sync/claims/<provider>-ids.toml`. For open weights without one, it is the Hugging Face repository.
+- A `modelId` with `<voice>` or `<language>` in it is a pattern to fill in. For Amazon Polly it is the `Engine` value.
 - A feature only one provider offers goes in the model's `[other]` section, with its own name and description. The model page lists it under the shared features, so nothing is left out to fit the shared list.
 - `languages.codes` lists every language a model supports. A model has a bare `count` only when its maker gives a number without a list, and the language filter leaves those models out.
 - Dialects, accents and scripts count as one language, so a count can be lower than the maker’s. Cantonese (`yue`) is kept apart from Chinese (`zh`).

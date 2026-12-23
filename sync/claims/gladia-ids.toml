@@ -1,0 +1,22 @@
+provider = "gladia"
+
+[[claims]]
+models = ["solaria-1-realtime"]
+field = "modelId"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+quote = "e\" }, \"model\": \"solaria-1\","
+value = "solaria-1"
+
+[[claims]]
+models = ["solaria-1"]
+field = "modelId"
+source = "https://docs.gladia.io/api-reference/v2/live/init"
+quote = "e\" }, \"model\": \"solaria-1\","
+value = "solaria-1"
+
+[[claims]]
+models = ["solaria-3"]
+field = "modelId"
+source = "https://docs.gladia.io/chapters/introduction/models"
+quote = ", { model: \"solaria-3\" ,"
+value = "solaria-3"

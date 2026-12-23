@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2026-05-19"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "coda"
 
 [price]
 amount = 0.05

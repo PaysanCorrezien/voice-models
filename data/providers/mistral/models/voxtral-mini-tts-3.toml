@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2026-10-20"
 openWeights = false
 synced = ["model", "openWeights"]
+modelId = "voxtral-mini-tts-3-0"
 
 [price]
 amount = 13

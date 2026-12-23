@@ -8,6 +8,7 @@ source = "flash-lite"
 released = "2026-09-23"
 openWeights = false
 synced = ["released", "openWeights"]
+modelId = "gemini-3.8-flash-lite-tts"
 
 [languages]
 codes = ["ace", "af", "ak", "am", "ar", "as", "awa", "az", "ban", "be", "bg", "bho", "bn", "bs", "bug", "ca", "ceb", "cs", "da", "de", "el", "en", "es", "et", "eu", "fa", "ff", "fil", "fr", "gl", "gu", "ha", "he", "hi", "hne", "hr", "ht", "hu", "hy", "id", "ilo", "is", "it", "ja", "jv", "ka", "kam", "kg", "ki", "kk", "km", "kn", "ko", "ks", "ku", "ky", "lg", "ln", "lo", "lv", "mag", "mai", "mk", "ml", "mn", "mni", "mr", "ms", "mt", "ne", "nl", "no", "nso", "ny", "or", "pa", "pl", "ps", "pt", "ro", "ru", "rw", "sat", "si", "sk", "sr", "ta", "te", "tr", "uz", "vi", "yue", "zh"]

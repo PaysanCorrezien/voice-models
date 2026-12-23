@@ -7,6 +7,7 @@ checked = "2026-12-23"
 source = "https://artificialanalysis.ai/speech-to-text/models/reson8"
 openWeights = false
 synced = ["model", "openWeights", "price"]
+modelId = "resonant-1"
 
 [price]
 amount = 1.34

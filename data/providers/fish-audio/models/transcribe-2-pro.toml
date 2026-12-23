@@ -5,6 +5,7 @@ status = "preview"
 name = "Transcribe 2 Pro"
 description = "Fish Audio speech to text model for recordings."
 source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/speech-to-text.md"
+modelId = "transcribe-2-pro"
 
 [price]
 amount = 0.16

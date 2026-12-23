@@ -9,6 +9,7 @@ released = "2026-03-01"
 openWeights = true
 weights = "https://huggingface.co/CohereLabs/cohere-transcribe-03-2026"
 synced = ["model", "released", "openWeights", "weights", "languages"]
+modelId = "cohere-transcribe-03-2026"
 
 [languages]
 codes = ["ar", "de", "el", "en", "es", "fr", "it", "ja", "ko", "nl", "pl", "pt", "vi", "zh"]

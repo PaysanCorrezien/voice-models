@@ -9,6 +9,7 @@ released = "2026-03-02"
 openWeights = true
 weights = "https://huggingface.co/google/gemma-4-E2B-it"
 synced = ["model", "released", "openWeights", "weights"]
+modelId = "google/gemma-4-E2B-it"
 
 [onDevice]
 note = "Phones and laptops."

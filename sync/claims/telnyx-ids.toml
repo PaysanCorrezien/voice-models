@@ -1,0 +1,22 @@
+provider = "telnyx"
+
+[[claims]]
+models = ["nova-2"]
+field = "modelId"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+quote = "languages plus `multi` and `deepgram/nova-2` co"
+value = "deepgram/nova-2"
+
+[[claims]]
+models = ["nova-3"]
+field = "modelId"
+source = "https://developers.telnyx.com/docs/voice/stt/models"
+quote = "must explicitly set model=\"deepgram/nova-3\" —"
+value = "deepgram/nova-3"
+
+[[claims]]
+models = ["whisper-large-v3-turbo"]
+field = "modelId"
+source = "https://developers.telnyx.com/api-reference/audio/transcribe-speech-to-text"
+quote = "s` in `verbose_json` mode. `openai/whisper-large-v3-turbo` re"
+value = "openai/whisper-large-v3-turbo"

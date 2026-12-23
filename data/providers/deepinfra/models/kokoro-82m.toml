@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2025-01-27"
 openWeights = true
 synced = ["model", "released", "openWeights"]
+modelId = "hexgrad/Kokoro-82M"
 
 [price]
 amount = 0.99

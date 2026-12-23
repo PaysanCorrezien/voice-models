@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2026-05-25"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "async_flash_v1.5"
 
 [price]
 amount = 0.5

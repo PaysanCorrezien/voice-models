@@ -1,0 +1,8 @@
+provider = "cohere"
+
+[[claims]]
+models = ["cohere-transcribe-03-2026"]
+field = "modelId"
+source = "https://docs.cohere.com/v2/changelog.md"
+quote = "riptions.create( model=\"cohere-transcribe-03-2026\","
+value = "cohere-transcribe-03-2026"

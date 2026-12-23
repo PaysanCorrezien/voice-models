@@ -1,0 +1,64 @@
+provider = "speechmatics"
+
+[[claims]]
+models = ["enhanced-realtime"]
+field = "modelId"
+source = "https://www.speechmatics.com/pricing"
+quote = "\"Multilingual\"},{\"modelId\":\"enhanced\",\"n"
+value = "enhanced"
+
+[[claims]]
+models = ["enhanced"]
+field = "modelId"
+source = "https://www.speechmatics.com/pricing"
+quote = "\"Multilingual\"},{\"modelId\":\"enhanced\",\"n"
+value = "enhanced"
+
+[[claims]]
+models = ["linden-1"]
+field = "modelId"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "2 path, and set \"model\": \"linden-1\" i"
+value = "linden-1"
+
+[[claims]]
+models = ["melia-realtime"]
+field = "modelId"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "ard model. Set \"model\": \"melia-1\" a"
+value = "melia-1"
+
+[[claims]]
+models = ["melia"]
+field = "modelId"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "ard model. Set \"model\": \"melia-1\" a"
+value = "melia-1"
+
+[[claims]]
+models = ["oak-1-realtime"]
+field = "modelId"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "uage pack. Set \"model\": \"oak-1\" a"
+value = "oak-1"
+
+[[claims]]
+models = ["oak-1"]
+field = "modelId"
+source = "https://docs.speechmatics.com/speech-to-text/models"
+quote = "uage pack. Set \"model\": \"oak-1\" a"
+value = "oak-1"
+
+[[claims]]
+models = ["standard-realtime"]
+field = "modelId"
+source = "https://www.speechmatics.com/pricing"
+quote = "on\"},{\"models\":[{\"modelId\":\"standard\",\"n"
+value = "standard"
+
+[[claims]]
+models = ["standard"]
+field = "modelId"
+source = "https://www.speechmatics.com/pricing"
+quote = "on\"},{\"models\":[{\"modelId\":\"standard\",\"n"
+value = "standard"

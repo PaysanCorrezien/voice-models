@@ -7,6 +7,7 @@ checked = "2026-12-23"
 source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
+modelId = "higgs-realtime"
 
 [price]
 amount = 0.0023

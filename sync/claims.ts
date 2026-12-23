@@ -83,7 +83,7 @@ function write(model: ModelInput, claim: z.infer<typeof Claim>): ModelInput {
   const rest = { ...undocumented, ...(!claim.documented && { [claim.field]: claim.source }) };
   const fact = factKey(claim.field);
   const synced = head.synced?.filter((field) => field !== fact);
-  const value = claim.field === "released" ? claim.value : { ...(claim.value as object), source: claim.source };
+  const value = typeof claim.value === "string" ? claim.value : { ...(claim.value as object), source: claim.source };
   return {
     ...head,
     ...(claim.documented && fact && { [fact]: value }),

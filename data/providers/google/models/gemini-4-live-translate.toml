@@ -6,6 +6,7 @@ name = "Gemini 4 Live Translate"
 description = "Google live speech translation model."
 source = "https://aistudio.google.com/docs/models/gemini-4-live-translate.md"
 released = "2026-12-02"
+modelId = "gemini-4-live-translate"
 
 [languages]
 codes = ["af", "ak", "am", "ar", "az", "be", "bg", "bn", "ca", "cs", "da", "de", "el", "en", "es", "et", "eu", "fa", "fi", "fil", "fr", "gl", "gu", "ha", "he", "hi", "hr", "hu", "hy", "id", "is", "it", "ja", "jv", "ka", "kk", "km", "kn", "ko", "lo", "lt", "lv", "mk", "ml", "mn", "mr", "ms", "my", "ne", "nl", "no", "pa", "pl", "pt", "ro", "ru", "rw", "sd", "si", "sk", "sl", "sq", "sr", "su", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "uz", "vi", "zh", "zu"]

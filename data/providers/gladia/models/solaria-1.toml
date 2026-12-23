@@ -8,6 +8,7 @@ source = "https://artificialanalysis.ai/speech-to-text/models/gladia"
 released = "2025-04-02"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "solaria-1"
 
 [price]
 amount = 0.299

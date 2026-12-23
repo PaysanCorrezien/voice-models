@@ -1,0 +1,134 @@
+provider = "google"
+
+[[claims]]
+models = ["chirp-3-streaming"]
+field = "modelId"
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+quote = "US\" ], model = \"chirp_3\" ,"
+value = "chirp_3"
+
+[[claims]]
+models = ["chirp-3"]
+field = "modelId"
+source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"
+quote = "US\" ], model = \"chirp_3\" ,"
+value = "chirp_3"
+
+[[claims]]
+models = ["gemini-2.5-flash-native-audio"]
+field = "modelId"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash-native-audio-preview-12-2025.md.txt"
+quote = "//aistudio.google.com?model=gemini-2.5-flash-native-audio-preview-12-2025) #"
+value = "gemini-2.5-flash-native-audio-preview-12-2025"
+
+[[claims]]
+models = ["gemini-2.5-flash-tts"]
+field = "modelId"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "model: \"gemini-2.5-flash-tts\" pr"
+value = "gemini-2.5-flash-tts"
+
+[[claims]]
+models = ["gemini-2.5-pro-tts"]
+field = "modelId"
+source = "https://docs.cloud.google.com/text-to-speech/docs/gemini-tts"
+quote = "model: \"gemini-2.5-pro-tts\" pr"
+value = "gemini-2.5-pro-tts"
+
+[[claims]]
+models = ["gemini-3.1-flash-live-preview"]
+field = "modelId"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-live-preview.md.txt"
+quote = "tudio.google.com/live?model=gemini-3.1-flash-live-preview) #"
+value = "gemini-3.1-flash-live-preview"
+
+[[claims]]
+models = ["gemini-3.5-transcribe-live"]
+field = "modelId"
+source = "https://ai.google.dev/gemini-api/docs/pricing.md.txt"
+quote = "//aistudio.google.com?model=gemini-3.5-transcribe-live) P"
+value = "gemini-3.5-transcribe-live"
+
+[[claims]]
+models = ["gemini-3.5-transcribe"]
+field = "modelId"
+source = "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md"
+quote = ".com/prompts/new_chat?model=gemini-3.5-transcribe) #"
+value = "gemini-3.5-transcribe"
+
+[[claims]]
+models = ["gemini-3.8-flash-lite-tts"]
+field = "modelId"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash-lite-tts.md.txt"
+quote = "//aistudio.google.com?model=gemini-3.8-flash-lite-tts) >"
+value = "gemini-3.8-flash-lite-tts"
+
+[[claims]]
+models = ["gemini-3.8-flash-tts"]
+field = "modelId"
+source = "https://ai.google.dev/gemini-api/docs/speech-generation.md.txt"
+quote = "ractions.create( model=\"gemini-3.8-flash-tts\","
+value = "gemini-3.8-flash-tts"
+
+[[claims]]
+models = ["gemini-3.8-live-extended-thinking"]
+field = "modelId"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-live-extended-thinking.md.txt"
+quote = "tudio.google.com/live?model=gemini-3.8-live-extended-thinking) #"
+value = "gemini-3.8-live-extended-thinking"
+
+[[claims]]
+models = ["gemini-3.8-live"]
+field = "modelId"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-live.md.txt"
+quote = "tudio.google.com/live?model=gemini-3.8-live) >"
+value = "gemini-3.8-live"
+
+[[claims]]
+models = ["gemini-4-live-translate"]
+field = "modelId"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-translate.md.txt"
+quote = "sion\": \"v1beta\"}) model = \"gemini-4-live-translate\" co"
+value = "gemini-4-live-translate"
+
+[[claims]]
+models = ["gemini-4-live"]
+field = "modelId"
+source = "https://ai.google.dev/gemini-api/docs/live-api/capabilities.md.txt"
+quote = "Python ```python model = \"gemini-4-live\" c"
+value = "gemini-4-live"
+
+[[claims]]
+models = ["gemini-live-1"]
+field = "modelId"
+source = "https://ai.google.dev/gemini-api/docs/live-api.md.txt"
+quote = "Model ID `gemini-live-1`"
+value = "gemini-live-1"
+
+[[claims]]
+models = ["gemini-live-duplex-1"]
+field = "modelId"
+source = "https://ai.google.dev/gemini-api/docs/models/gemini-live-duplex-1.md.txt"
+quote = "tudio.google.com/live?model=gemini-live-duplex-1) #"
+value = "gemini-live-duplex-1"
+
+[[claims]]
+models = ["gemini-transcribe-1"]
+field = "modelId"
+source = "https://ai.google.dev/gemini-api/docs/transcription.md.txt"
+quote = "ractions.create( model=\"gemini-transcribe-1\","
+value = "gemini-transcribe-1"
+
+[[claims]]
+models = ["gemini-transcribe-live-1"]
+field = "modelId"
+source = "https://ai.google.dev/gemini-api/docs/live-api/live-transcribe.md.txt"
+quote = "rsion\": \"v1beta\"}) model = \"gemini-transcribe-live-1\" c"
+value = "gemini-transcribe-live-1"
+
+[[claims]]
+models = ["gemma-4-e2b-it"]
+field = "modelId"
+source = "https://ai.google.dev/gemma/docs/capabilities/audio"
+quote = ": MODEL_ID = \"google/gemma-4-E2B-it\""
+value = "google/gemma-4-E2B-it"

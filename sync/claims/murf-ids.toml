@@ -1,0 +1,8 @@
+provider = "murf"
+
+[[claims]]
+models = ["falcon-2.1"]
+field = "modelId"
+source = "https://murf.ai/api/docs/api-reference/text-to-speech/stream"
+quote = "id=\\\"Gordon\\\",\\n model=\\\"falcon-2.1\\\",\\"
+value = "falcon-2.1"

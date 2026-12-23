@@ -1,0 +1,43 @@
+provider = "cartesia"
+
+[[claims]]
+models = ["ink-2"]
+field = "modelId"
+source = "https://docs.cartesia.ai/use-the-api/stt/keyterms.md"
+quote = "ize.websocket( > model=\"ink-2\", >"
+value = "ink-2"
+
+[[claims]]
+models = ["ink-preview"]
+field = "modelId"
+source = "https://docs.cartesia.ai/use-the-api/stt/languages"
+quote = "i/stt/turns/websocket?model=ink-preview&enc"
+value = "ink-preview"
+
+[[claims]]
+models = ["ink-whisper"]
+field = "modelId"
+source = "https://docs.cartesia.ai/api-reference/stt/transcribe"
+quote = "} payload = { \"model\": \"ink-whisper\","
+value = "ink-whisper"
+
+[[claims]]
+models = ["sonic-3.5"]
+field = "modelId"
+source = "https://docs.cartesia.ai/build-with-cartesia/tts-models/older-models"
+quote = "tableOfContents\":[{\"title\":\"sonic-3.5\",\"s"
+value = "sonic-3.5"
+
+[[claims]]
+models = ["sonic-3.6"]
+field = "modelId"
+source = "https://docs.cartesia.ai/build-with-cartesia/tts-models/latest.md"
+quote = "ended) Using the model ID `sonic-3.6` in"
+value = "sonic-3.6"
+
+[[claims]]
+models = ["sonic-3"]
+field = "modelId"
+source = "https://docs.cartesia.ai/build-with-cartesia/tts-models/sonic-3-5"
+quote = "_components.code,{children:`sonic-3`}),"
+value = "sonic-3"

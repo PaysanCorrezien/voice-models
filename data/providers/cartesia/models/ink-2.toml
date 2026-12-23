@@ -7,6 +7,7 @@ checked = "2026-12-23"
 source = "ink"
 openWeights = false
 synced = ["openWeights"]
+modelId = "ink-2"
 
 [languages]
 codes = ["en", "es", "fr", "hi", "ja"]

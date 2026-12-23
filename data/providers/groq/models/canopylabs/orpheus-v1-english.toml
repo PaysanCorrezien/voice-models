@@ -5,6 +5,7 @@ modes = ["batch"]
 description = "Canopy Labs' expressive English voices."
 checked = "2026-12-23"
 source = "orpheus"
+modelId = "canopylabs/orpheus-v1-english"
 
 [languages]
 codes = ["en"]

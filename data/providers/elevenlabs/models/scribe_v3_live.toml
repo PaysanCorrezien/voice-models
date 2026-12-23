@@ -8,6 +8,7 @@ source = "models"
 released = "2026-11-10"
 openWeights = false
 synced = ["released", "openWeights"]
+modelId = "scribe_v3_live"
 
 [languages]
 count = 90

@@ -1,0 +1,22 @@
+provider = "speechify"
+
+[[claims]]
+models = ["simba-3.0"]
+field = "modelId"
+source = "https://docs.speechify.ai/build/guides/concepts/models.md"
+quote = "Simba 3.0 - **Model id** `simba-3.0` -"
+value = "simba-3.0"
+
+[[claims]]
+models = ["simba-3.2"]
+field = "modelId"
+source = "https://docs.speechify.ai/build/guides/concepts/models.md"
+quote = "Simba 3.2 - **Model id** `simba-3.2` -"
+value = "simba-3.2"
+
+[[claims]]
+models = ["simba-3.5"]
+field = "modelId"
+source = "https://docs.speechify.ai/build/guides/concepts/models.md"
+quote = "commended) - **Model id** `simba-3.5` -"
+value = "simba-3.5"

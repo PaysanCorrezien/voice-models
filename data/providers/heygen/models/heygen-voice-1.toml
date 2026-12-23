@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2026-10-09"
 openWeights = false
 synced = ["model", "released", "openWeights", "price"]
+modelId = "heygen-voice-1"
 
 [price]
 amount = 30

@@ -8,6 +8,7 @@ source = "artificial-analysis-s2s"
 openWeights = false
 synced = ["model", "openWeights"]
 released = "2026-12-16"
+modelId = "gemini-live-duplex-1"
 
 [price]
 amount = 0.09

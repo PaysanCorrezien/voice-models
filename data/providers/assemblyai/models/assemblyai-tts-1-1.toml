@@ -8,6 +8,7 @@ source = "tts"
 released = "2026-12-09"
 openWeights = false
 synced = ["released", "openWeights"]
+modelId = "assemblyai-tts-1-1"
 
 [languages]
 codes = ["af", "ar", "ca", "da", "de", "en", "es", "fi", "fr", "he", "hi", "it", "ja", "ko", "nl", "no", "pt", "ro", "ru", "sv", "tr", "ur", "vi", "yue", "zh"]

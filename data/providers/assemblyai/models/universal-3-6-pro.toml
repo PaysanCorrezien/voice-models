@@ -6,6 +6,7 @@ description = "AssemblyAI speech to text model."
 checked = "2026-12-23"
 source = "https://openrouter.ai/assemblyai/universal-3-6-pro"
 synced = ["model"]
+modelId = "universal-3-6-pro"
 
 [price]
 amount = 0.3

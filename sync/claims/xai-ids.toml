@@ -1,0 +1,15 @@
+provider = "xai"
+
+[[claims]]
+models = ["grok-voice-3.0"]
+field = "modelId"
+source = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech.md"
+quote = "-voice-latest` | Alias for `grok-voice-3.0` |"
+value = "grok-voice-3.0"
+
+[[claims]]
+models = ["grok-voice-transcribe-2.0"]
+field = "modelId"
+source = "https://docs.x.ai/developers/model-capabilities/audio/speech-to-text.md"
+quote = "oice.transcribe({ model: \"grok-voice-transcribe-2.0\","
+value = "grok-voice-transcribe-2.0"

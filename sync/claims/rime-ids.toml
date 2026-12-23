@@ -1,0 +1,22 @@
+provider = "rime"
+
+[[claims]]
+models = ["coda"]
+field = "modelId"
+source = "https://docs.rime.ai/docs/changelog"
+quote = "delId: arcana to modelId: coda ; t"
+value = "coda"
+
+[[claims]]
+models = ["mist-v3"]
+field = "modelId"
+source = "https://docs.rime.ai/docs/changelog"
+quote = "now available via modelId: mistv3 :"
+value = "mistv3"
+
+[[claims]]
+models = ["prism"]
+field = "modelId"
+source = "https://docs.rime.ai/api-reference/prism/websocket"
+quote = "n\" , \"model\" : \"prism\" ,"
+value = "prism"

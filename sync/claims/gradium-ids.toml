@@ -1,0 +1,15 @@
+provider = "gradium"
+
+[[claims]]
+models = ["gradium-stt-realtime"]
+field = "modelId"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+quote = "model_name = ModelName( \"default\" )"
+value = "default"
+
+[[claims]]
+models = ["gradium-stt"]
+field = "modelId"
+source = "https://docs.gradium.ai/guides/transcription-settings"
+quote = "model_name = ModelName( \"default\" )"
+value = "default"

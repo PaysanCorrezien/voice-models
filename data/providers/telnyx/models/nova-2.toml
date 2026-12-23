@@ -8,6 +8,7 @@ source = "https://artificialanalysis.ai/speech-to-text/models/deepgram"
 released = "2023-09-19"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "deepgram/nova-2"
 
 [price]
 amount = 0.3

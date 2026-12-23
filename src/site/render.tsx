@@ -524,6 +524,7 @@ export function ModelPage(props: { catalog: Catalog; model: CatalogModel }) {
     ["Provider’s price", price ? <>{officialPrice(price)} <Source url={price.source} /></> : <Missing model={model} field="price" long />],
     ["Mode", modeText(model)],
     ["Languages", model.languages ? <>{model.languages.codes ? <a href="#languages">See all {languageCount(model)}</a> : `${languageCount(model)}, not listed by name`} <Source url={model.languages.source} /></> : <Missing model={model} field="languageCount" long />],
+    ["Model ID", model.modelId ?? <Missing model={model} field="modelId" long />],
     ["Released", model.released ?? <Missing model={model} field="released" long />],
     ["Weights", model.weights ? <a href={model.weights} target="_blank" rel="noopener noreferrer">Open</a> : model.openWeights === undefined ? "Not researched yet" : model.openWeights ? "Open" : "Closed"],
     ...(model.openWeights || model.onDevice
@@ -543,7 +544,7 @@ export function ModelPage(props: { catalog: Catalog; model: CatalogModel }) {
         <div class="breadcrumbs"><a href={typeHref[model.type]}>{TYPE_NAME[model.type]}</a><span>/</span><a href={providerHref(provider.id)}>{provider.name}</a></div>
         <h2>{model.name} <StatusBadge model={model} /></h2>
         <p>{model.description}</p>
-        <div class="code-line"><code>{model.modelId ?? model.id}</code><CopyButton value={model.modelId ?? model.id} /></div>
+        {model.modelId && <div class="code-line"><code>{model.modelId}</code><CopyButton value={model.modelId} /></div>}
       </section>
       <dl class="fact-grid">{facts.map(([label, value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
       {notes.length > 0 && <ul class="notes">{notes.map((note) => <li>{note}</li>)}</ul>}
@@ -592,7 +593,7 @@ export function searchEntries(catalog: Catalog) {
   const providers = Object.values(catalog.providers);
   return [
     ...providers.flatMap((provider) => Object.values(provider.models).map((model) => ({
-      title: model.name, subtitle: `${provider.name} · ${model.modelId ?? model.id}`, kind: TYPE_NAME[model.type], href: modelHref(model),
+      title: model.name, subtitle: [provider.name, model.modelId].filter(Boolean).join(" · "), kind: TYPE_NAME[model.type], href: modelHref(model),
     }))),
     ...providers.map((provider) => ({ title: provider.name, subtitle: provider.id, kind: "Provider", href: providerHref(provider.id) })),
     ...catalog.features.map((feature) => ({

@@ -8,6 +8,7 @@ source = "artificial-analysis-tts"
 released = "2025-12-10"
 openWeights = false
 synced = ["model", "released", "openWeights"]
+modelId = "gemini-2.5-pro-tts"
 
 [price]
 amount = 1.8

@@ -1,0 +1,71 @@
+provider = "fish-audio"
+
+[[claims]]
+models = ["drama-3"]
+field = "modelId"
+source = "https://docs.fish.audio/features/text-to-speech/drama-3"
+quote = "\\ --header \"model: drama-3\""
+value = "drama-3"
+
+[[claims]]
+models = ["realtime1-mini"]
+field = "modelId"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/realtime"
+quote = "altime.connect( model = \"realtime-1-mini\" )"
+value = "realtime-1-mini"
+
+[[claims]]
+models = ["s1"]
+field = "modelId"
+source = "https://docs.fish.audio/developer-guide/models-pricing/models/legacy"
+quote = "_components.code,{children:`s1`}),"
+value = "s1"
+
+[[claims]]
+models = ["s2.1-pro"]
+field = "modelId"
+source = "https://docs.fish.audio/features/text-to-speech"
+quote = "= \"es-MX\" , model = \"s2.1-pro\""
+value = "s2.1-pro"
+
+[[claims]]
+models = ["s3-pro"]
+field = "modelId"
+source = "https://docs.fish.audio/api-reference/endpoint/openapi-v1/text-to-speech"
+quote = "406a\" , model = \"s3-pro\" ,"
+value = "s3-pro"
+
+[[claims]]
+models = ["transcribe-1-pro"]
+field = "modelId"
+source = "https://docs.fish.audio/features/speech-to-text.md"
+quote = "anscribe-2-pro` (or `model: transcribe-1-pro`) w"
+value = "transcribe-1-pro"
+
+[[claims]]
+models = ["transcribe-1"]
+field = "modelId"
+source = "https://docs.fish.audio/features/speech-to-text.md"
+quote = "-1`, select it with `model: transcribe-1` an"
+value = "transcribe-1"
+
+[[claims]]
+models = ["transcribe-2-pro"]
+field = "modelId"
+source = "https://docs.fish.audio/features/speech-to-text.md"
+quote = "io=f.read(), model=\"transcribe-2-pro\","
+value = "transcribe-2-pro"
+
+[[claims]]
+models = ["transcribe-stream-1"]
+field = "modelId"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime.md"
+quote = "urity section) - `model: transcribe-stream-1` -"
+value = "transcribe-stream-1"
+
+[[claims]]
+models = ["transcribe-stream-2"]
+field = "modelId"
+source = "https://docs.fish.audio/api-reference/endpoint/websocket/asr-realtime.md"
+quote = "1, \"model\": \"transcribe-stream-2\","
+value = "transcribe-stream-2"

@@ -5,6 +5,7 @@ type = "s2s"
 name = "Qwen3.8-Omni-Flash-Realtime"
 description = "Alibaba real-time multimodal voice model."
 source = "https://www.alibabacloud.com/help/en/model-studio/realtime"
+modelId = "qwen3.8-omni-flash-realtime"
 
 [price]
 amount = 0.93
