@@ -1,6 +1,6 @@
 {
   "name": "voice-models",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "private": true,
   "description": "An open-source database of voice models: speech to text, text to speech and speech to speech",
   "license": "MIT",

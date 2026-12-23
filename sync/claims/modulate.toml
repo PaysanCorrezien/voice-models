@@ -13,4 +13,3 @@ field = "languageCount"
 source = "https://docs.modulate.ai/api-reference/stt/streaming-vfast"
 quote = "Low-latency English speech-to-text over WebSocket."
 value = { count = 1 }
-

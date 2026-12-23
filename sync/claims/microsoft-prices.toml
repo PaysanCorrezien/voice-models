@@ -29,13 +29,6 @@ quote = "\"retailPrice\":0.54"
 value = { amount = 0.54, unit = "hour" }
 
 [[claims]]
-models = ["mai-transcribe-1.5"]
-field = "price"
-source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
-quote = "MAI Transcribe-1.5: $0.36 per hour"
-value = { amount = 0.36, unit = "hour" }
-
-[[claims]]
 models = ["azure-neural"]
 field = "price"
 source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
@@ -50,7 +43,7 @@ quote = "Neural HD (real-time, partner voices and batch) 4 : $22 per 1M characte
 value = { amount = 22, unit = "million_characters", note = "Azure lists one price for its HD voices." }
 
 [[claims]]
-models = ["mai-voice-1", "mai-voice-2", "mai-voice-2.1"]
+models = ["mai-voice-2.1"]
 field = "price"
 source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
 quote = "MAI-Voice: $22 per 1M characters"

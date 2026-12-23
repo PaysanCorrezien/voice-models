@@ -56,12 +56,6 @@ source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
 documented = false
 
 [[claims]]
-models = ["fun-realtime-asr-preview"]
-field = "diarizationThreshold"
-source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime-websocket-api.md"
-documented = false
-
-[[claims]]
 models = ["qwen3-asr-0.6b"]
 field = "diarizationThreshold"
 source = "https://huggingface.co/Qwen/Qwen3-ASR-0.6B"
@@ -121,13 +115,6 @@ field = "language"
 source = "https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512"
 quote = "The language argument guides transcription with the loaded weights."
 value = { field = { path = "language" } }
-
-[[claims]]
-models = ["fun-realtime-asr-preview"]
-field = "codeSwitching"
-source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
-quote = "Fun-ASR supports seamless switching between Chinese and English"
-value = { always = true }
 
 [[claims]]
 models = ["qwen3-asr-0.6b", "qwen3-asr-1.7b"]

@@ -2,7 +2,27 @@
 
 An open-source database of voice models: speech to text, text to speech, and speech to speech. It records prices, languages, features, and the request field each provider uses for each feature.
 
-## Use it
+## Use it in a project
+
+Each [release](../../releases) has two files:
+
+- `voice-models-sdk-<version>.tgz`: the TypeScript package, with the whole catalogue inside. It works offline.
+- `voice-models-json-<version>.tar.gz`: the JSON files below and the logos, for any other language.
+
+```sh
+gh release download v1.0.0 --repo PaysanCorrezien/voice-models --pattern "*.tgz" --dir vendor
+npm install ./vendor/voice-models-sdk-1.0.0.tgz
+```
+
+```ts
+import { mapRequest } from "@voice-models/sdk";
+import { providers } from "@voice-models/sdk/snapshot";
+
+const model = providers.mistral!.models["voxtral-small-transcribe-3-1"]!;
+mapRequest(model, { keyterms: ["Brassica"], diarize: true }).request;
+```
+
+## Run the site
 
 ```sh
 bun install
@@ -49,7 +69,8 @@ data/providers/<provider>/models/*.toml   one file per model and price
 data/logos/                               one logo per provider
 ```
 
-- Every price and feature names its source. If the docs don’t mention something, `[undocumented]` links the page that was read, and the site shows "–". A field that is in neither place has not been researched. See [RESEARCH.md](RESEARCH.md).
+- Every price and feature names its source. If the docs don’t mention something, `[undocumented]` links the page that was read, and the site shows "–". A field that is in neither place has not been researched, and the site says so. See [RESEARCH.md](RESEARCH.md).
+- A model is listed only if it has a price or open weights, at least one documented feature, and fewer than 10 unresearched fields. `sync/rules.toml` keeps the others out.
 - Use `supported = false` only when the provider says the feature is missing.
 - A model with two prices has two files. `modelId` holds the name to send when it differs from the file name.
 - A feature only one provider offers goes in the model's `[other]` section, with its own name and description. The model page lists it under the shared features, so nothing is left out to fit the shared list.

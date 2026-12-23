@@ -43,20 +43,6 @@ quote = "Optional timeout after which a model response will be triggered automat
 value = { name = "Silence prompt", description = "Let the model speak again after a long silence.", field = { syntax = "audio.input.turn_detection.idle_timeout_ms" } }
 
 [[claims]]
-models = ["gpt-realtime-whisper"]
-field = "noiseReduction"
-source = "https://developers.openai.com/api/reference/resources/realtime.md"
-quote = "Noise reduction filters audio added to the input audio buffer"
-value = { field = { path = "audio.input.noise_reduction.type" }, example = "near_field" }
-
-[[claims]]
-models = ["gpt-realtime-whisper"]
-field = "other.latencyMode"
-source = "https://developers.openai.com/api/reference/resources/realtime.md"
-quote = "Controls how long the model waits before emitting transcription text"
-value = { name = "Speed or accuracy preset", description = "Wait longer for better accuracy, or less for quicker text.", field = { path = "audio.input.transcription.delay" }, values = ["minimal", "low", "medium", "high", "xhigh"] }
-
-[[claims]]
 models = ["gpt-4o-transcribe-diarize"]
 field = "knownSpeakers"
 source = "https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/index.md"
@@ -300,97 +286,97 @@ source = "https://developers.openai.com/api/docs/guides/live-conversations"
 documented = false
 
 [[claims]]
-models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+models = ["gpt-live-transcribe"]
 field = "keytermWeights"
 source = "https://developers.openai.com/api/reference/resources/realtime.md"
 documented = false
 
 [[claims]]
-models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+models = ["gpt-live-transcribe"]
 field = "keytermPronunciations"
 source = "https://developers.openai.com/api/reference/resources/realtime.md"
 documented = false
 
 [[claims]]
-models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+models = ["gpt-live-transcribe"]
 field = "savedVocabulary"
 source = "https://developers.openai.com/api/reference/resources/realtime.md"
 documented = false
 
 [[claims]]
-models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+models = ["gpt-live-transcribe"]
 field = "contextFacts"
 source = "https://developers.openai.com/api/reference/resources/realtime.md"
 documented = false
 
 [[claims]]
-models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+models = ["gpt-live-transcribe"]
 field = "history"
 source = "https://developers.openai.com/api/reference/resources/realtime.md"
 documented = false
 
 [[claims]]
-models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+models = ["gpt-live-transcribe"]
 field = "spellingRules"
 source = "https://developers.openai.com/api/reference/resources/realtime.md"
 documented = false
 
 [[claims]]
-models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+models = ["gpt-live-transcribe"]
 field = "translationTerms"
 source = "https://developers.openai.com/api/reference/resources/realtime.md"
 documented = false
 
 [[claims]]
-models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+models = ["gpt-live-transcribe"]
 field = "strictLanguages"
 source = "https://developers.openai.com/api/reference/resources/realtime.md"
 documented = false
 
 [[claims]]
-models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+models = ["gpt-live-transcribe"]
 field = "punctuation"
 source = "https://developers.openai.com/api/reference/resources/realtime.md"
 documented = false
 
 [[claims]]
-models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+models = ["gpt-live-transcribe"]
 field = "formatting"
 source = "https://developers.openai.com/api/reference/resources/realtime.md"
 documented = false
 
 [[claims]]
-models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+models = ["gpt-live-transcribe"]
 field = "profanityFilter"
 source = "https://developers.openai.com/api/reference/resources/realtime.md"
 documented = false
 
 [[claims]]
-models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+models = ["gpt-live-transcribe"]
 field = "captions"
 source = "https://developers.openai.com/api/reference/resources/realtime.md"
 documented = false
 
 [[claims]]
-models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+models = ["gpt-live-transcribe"]
 field = "summary"
 source = "https://developers.openai.com/api/reference/resources/realtime.md"
 documented = false
 
 [[claims]]
-models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+models = ["gpt-live-transcribe"]
 field = "sentiment"
 source = "https://developers.openai.com/api/reference/resources/realtime.md"
 documented = false
 
 [[claims]]
-models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+models = ["gpt-live-transcribe"]
 field = "topics"
 source = "https://developers.openai.com/api/reference/resources/realtime.md"
 documented = false
 
 [[claims]]
-models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+models = ["gpt-live-transcribe"]
 field = "endpointDelay"
 source = "https://developers.openai.com/api/reference/resources/realtime.md"
 documented = false
@@ -402,13 +388,13 @@ source = "https://developers.openai.com/api/reference/resources/realtime.md"
 documented = false
 
 [[claims]]
-models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+models = ["gpt-live-transcribe"]
 field = "alternatives"
 source = "https://developers.openai.com/api/reference/resources/realtime.md"
 documented = false
 
 [[claims]]
-models = ["gpt-live-transcribe", "gpt-realtime-whisper"]
+models = ["gpt-live-transcribe"]
 field = "knownSpeakers"
 source = "https://developers.openai.com/api/reference/resources/realtime.md"
 documented = false

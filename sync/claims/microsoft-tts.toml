@@ -8,13 +8,6 @@ quote = "Speech feature in the Speech service supports more than 400 voices and 
 value = { count = 140, atLeast = true }
 
 [[claims]]
-models = ["mai-voice-2-flash"]
-field = "languageCount"
-source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes"
-quote = "It delivers high-fidelity, natural, and expressive speech across 15 languages and supports gated instant voice cloning."
-value = { count = 15 }
-
-[[claims]]
 models = ["azure-neural"]
 field = "voice"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-speech-synthesis"
@@ -34,20 +27,6 @@ field = "voice"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
 quote = "Dragon HD Omni voices follow the naming pattern: languagelocale-voicename:DragonHDOmniLatestNeural."
 value = { field = { syntax = "<voice name=\"...:DragonHDOmniLatestNeural\">" } }
-
-[[claims]]
-models = ["mai-voice-2-flash"]
-field = "voice"
-source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes"
-quote = "en-US-Ethan:MAI-Voice-2-Flash"
-value = { field = { path = "voice.name" } }
-
-[[claims]]
-models = ["mai-voice-1"]
-field = "voice"
-source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes"
-quote = "en-us-Jasper:MAI-Voice-1"
-value = { field = { syntax = "SpeechSynthesisLanguage" } }
 
 [[claims]]
 models = ["azure-neural"]
@@ -232,13 +211,6 @@ quote = "<mstts:express-as>\nSpecifies speaking styles and roles.\nNo\nYes"
 value = { supported = false }
 
 [[claims]]
-models = ["mai-voice-1"]
-field = "emotion"
-source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes"
-quote = "MAI-Voice-1 is a new neural text-to-speech model built on Microsoft's in-house speech foundation models. It produces expressive, natural speech with consistent voice persona quality and supports emotion and style control via SSML mstts:express-as."
-value = { field = { path = "mstts:express-as" } }
-
-[[claims]]
 models = ["mai-voice-2.1", "mai-voice-2.1-flash"]
 field = "outputFormat"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
@@ -387,13 +359,6 @@ quote = "<voice>\nSpecifies the voice and optional effects ( eq_car and eq_telec
 value = { field = { path = "voice" } }
 
 [[claims]]
-models = ["mai-voice-2-flash"]
-field = "voiceCloning"
-source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes"
-quote = "It delivers high-fidelity, natural, and expressive speech across 15 languages and supports gated instant voice cloning."
-value = { note = "Gated access." }
-
-[[claims]]
 models = ["vibevoice-realtime-0.5b"]
 field = "voice"
 source = "https://raw.githubusercontent.com/microsoft/VibeVoice/main/docs/vibevoice-realtime-0.5b.md"
@@ -406,13 +371,6 @@ field = "language"
 source = "https://huggingface.co/microsoft/VibeVoice-1.5B"
 quote = "Unsupported language – the model is trained only on English and Chinese data; outputs in other languages are unsupported and may be unintelligible or offensive."
 value = {}
-
-[[claims]]
-models = ["mai-voice-1"]
-field = "ssml"
-source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes"
-quote = "MAI-Voice-1 is a new neural text-to-speech model built on Microsoft's in-house speech foundation models. It produces expressive, natural speech with consistent voice persona quality and supports emotion and style control via SSML mstts:express-as."
-value = { field = { path = "SSML" } }
 
 [[claims]]
 models = ["vibevoice-realtime-0.5b"]

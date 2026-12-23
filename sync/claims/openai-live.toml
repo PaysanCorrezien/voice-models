@@ -36,7 +36,7 @@ quote = "an updated realtime reasoning model with improved alphanumeric recognit
 value = "2026-07-06"
 
 [[claims]]
-models = ["gpt-realtime-2", "gpt-realtime-whisper"]
+models = ["gpt-realtime-2"]
 field = "released"
 source = "https://developers.openai.com/api/docs/changelog.md"
 quote = "a new realtime voice model with configurable reasoning for speech-to-speech agents"

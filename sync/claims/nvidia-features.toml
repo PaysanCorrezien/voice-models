@@ -467,115 +467,109 @@ source = "https://docs.nvidia.com/nemo/speech/nightly/tts/magpietts.html"
 documented = false
 
 [[claims]]
-models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
 field = "keytermWeights"
 source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
 documented = false
 
 [[claims]]
-models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
 field = "keytermPronunciations"
 source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
 documented = false
 
 [[claims]]
-models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
 field = "savedVocabulary"
 source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
 documented = false
 
 [[claims]]
-models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
 field = "contextFacts"
 source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
 documented = false
 
 [[claims]]
-models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
 field = "history"
 source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
 documented = false
 
 [[claims]]
-models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
 field = "spellingRules"
 source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
 documented = false
 
 [[claims]]
-models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
 field = "translationTerms"
 source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
 documented = false
 
 [[claims]]
-models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
 field = "strictLanguages"
 source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
 documented = false
 
 [[claims]]
-models = ["nemotron-3-asr"]
-field = "punctuation"
-source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
-documented = false
-
-[[claims]]
-models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
 field = "formatting"
 source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
 documented = false
 
 [[claims]]
-models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
 field = "profanityFilter"
 source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
 documented = false
 
 [[claims]]
-models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
 field = "captions"
 source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
 documented = false
 
 [[claims]]
-models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
 field = "summary"
 source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
 documented = false
 
 [[claims]]
-models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
 field = "sentiment"
 source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
 documented = false
 
 [[claims]]
-models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
 field = "topics"
 source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
 documented = false
 
 [[claims]]
-models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
 field = "endpointDelay"
 source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
 documented = false
 
 [[claims]]
-models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
 field = "noiseReduction"
 source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
 documented = false
 
 [[claims]]
-models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
 field = "alternatives"
 source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
 documented = false
 
 [[claims]]
-models = ["nemotron-3-asr", "nemotron-3.5-asr-streaming-0.6b"]
+models = ["nemotron-3.5-asr-streaming-0.6b"]
 field = "knownSpeakers"
 source = "https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b"
 documented = false

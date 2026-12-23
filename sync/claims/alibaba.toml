@@ -79,4 +79,3 @@ field = "price"
 source = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
 quote = "qwen-audio-3.1-tts-next 0.93 1.87 1 million tokens"
 value = { amount = 0.93, outputAmount = 1.87, unit = "million_tokens", note = "Singapore table; input and output token prices, respectively." }
-

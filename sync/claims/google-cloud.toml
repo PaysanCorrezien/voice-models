@@ -242,13 +242,6 @@ quote = "af-ZA\nchirp_3"
 value = { count = 83 }
 
 [[claims]]
-models = ["chirp"]
-field = "languageCount"
-source = "https://docs.cloud.google.com/speech-to-text/docs/speech-to-text-supported-languages"
-quote = "af-ZA\nchirp"
-value = { count = 97 }
-
-[[claims]]
 models = ["chirp-3-streaming", "chirp-3"]
 field = "languages"
 source = "https://docs.cloud.google.com/speech-to-text/docs/models/chirp-3"

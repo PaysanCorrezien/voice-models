@@ -31,11 +31,3 @@ source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
 quote = "zh , en , ja , ko , fr , es . Japanese, Korean, French, and Spanish are in preview. respon"
 replaces = true
 value = { codes = ["en", "es", "fr", "ja", "ko", "zh"] }
-
-[[claims]]
-models = ["stepaudio-3-asr"]
-field = "languageCount"
-source = "https://platform.stepfun.ai/docs/en/guides/models/audio"
-quote = "Chinese and English, with Japanese, Korean, French, and Spanish in preview. Realtime: Chin"
-replaces = true
-value = { codes = ["en", "es", "fr", "ja", "ko", "zh"] }

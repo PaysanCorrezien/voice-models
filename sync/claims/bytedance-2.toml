@@ -280,13 +280,6 @@ quote = "SeedTTS 3.0 supports 100+ languages and dialects for speech synthesis a
 value = { count = 100, atLeast = true }
 
 [[claims]]
-models = ["seed-audio-1-5"]
-field = "released"
-source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio1-5colaunch"
-quote = "Seed Audio 1.5 will officially launch on December 2, 2026."
-value = "2026-12-02"
-
-[[claims]]
 models = ["megatts3"]
 field = "speed"
 source = "https://huggingface.co/ByteDance/MegaTTS3/raw/main/README.md"

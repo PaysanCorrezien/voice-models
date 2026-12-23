@@ -1,9 +1,0 @@
-provider = "maya-research"
-
-[[claims]]
-models = ["maya-2-global", "maya-2-native", "maya-2-flash"]
-field = "languageCount"
-source = "https://docs.mayaresearch.ai/reference/languages"
-quote = "Hindi mr Marathi bn Bengali or Odia gu Gujarati pa Punjabi kn Kannada ta Tamil ml Malayala"
-replaces = true
-value = { codes = ["bn", "en", "gu", "hi", "kn", "ml", "mr", "or", "pa", "ta", "te"] }

@@ -1,14 +1,14 @@
 provider = "elevenlabs"
 
 [[claims]]
-models = ["eleven-flash-v2", "eleven-turbo-v2"]
+models = ["eleven-flash-v2"]
 field = "price"
 source = "https://elevenlabs.io/pricing/api"
 quote = "The Text to Speech API costs $0.08 per 1,000 characters on Eleven v4, v3, and Multilingual v2, and $0.04 on Eleven v4 Turbo, v3 Conversational, and Flash and Turbo models."
 value = { amount = 40, unit = "million_characters" }
 
 [[claims]]
-models = ["eleven-flash-v2", "eleven-turbo-v2"]
+models = ["eleven-flash-v2"]
 field = "languageCount"
 source = "https://elevenlabs.io/docs/overview/models"
 quote = "eleven_flash_v2 Ultra-fast model optimized for real-time use (~135ms†) en"
@@ -22,83 +22,83 @@ quote = "eleven_turbo_v2_5 First generation low-latency model (outclassed by Fla
 value = { count = 32 }
 
 [[claims]]
-models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven-turbo-v2"]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5"]
 field = "voice"
 source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
 quote = "voice_id (string, required) — ID of the voice to be used."
 value = { field = { path = "voice_id" } }
 
 [[claims]]
-models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven-turbo-v2"]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5"]
 field = "language"
 source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
 quote = "language_code (string, optional, nullable) — Language code (ISO 639-1) used to enforce a language for the model and text normalization."
 value = { field = { path = "language_code" } }
 
 [[claims]]
-models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven-turbo-v2"]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5"]
 field = "speed"
 source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
 quote = "speed (double, optional, nullable, default: 1) — Adjusts the speed of the voice."
 value = { field = { path = "voice_settings.speed" } }
 
 [[claims]]
-models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven-turbo-v2", "eleven_flash_v2_5", "eleven_multilingual_v2"]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven_flash_v2_5", "eleven_multilingual_v2"]
 field = "instructions"
 source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
 documented = false
 
 [[claims]]
-models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven-turbo-v2"]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5"]
 field = "timestamps"
 source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert-with-timestamps.md"
 quote = "Generate speech from text with precise character-level timing information for audio-text synchronization."
 value = { field = { syntax = "POST /v1/text-to-speech/{voice_id}/with-timestamps" } }
 
 [[claims]]
-models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven-turbo-v2"]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5"]
 field = "stream"
 source = "https://elevenlabs.io/docs/api-reference/streaming.md"
 quote = "The ElevenLabs API supports real-time audio streaming for select endpoints, returning raw audio bytes (e.g., MP3 data) directly over HTTP using chunked transfer encoding."
 value = {}
 
 [[claims]]
-models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven-turbo-v2"]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5"]
 field = "outputFormat"
 source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
 quote = "output_format (enum, optional, default: mp3_44100_128) — Output format of the generated audio."
 value = { field = { path = "output_format" } }
 
 [[claims]]
-models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven-turbo-v2", "eleven_flash_v2_5", "eleven_multilingual_v2"]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven_flash_v2_5", "eleven_multilingual_v2"]
 field = "sampleRate"
 source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
 quote = "Output format of the generated audio. Formatted as codec_sample_rate_bitrate."
 value = { field = { path = "output_format" } }
 
 [[claims]]
-models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven-turbo-v2"]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5"]
 field = "seed"
 source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
 quote = "seed (integer, optional, nullable) — If specified, our system will make a best effort to sample deterministically, such that repeated requests with the same seed and parameters should return the same result."
 value = { field = { path = "seed" } }
 
 [[claims]]
-models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven-turbo-v2"]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5"]
 field = "pronunciation"
 source = "https://elevenlabs.io/docs/api-reference/text-to-speech/convert.md"
 quote = "pronunciation_dictionary_locators (list of PronunciationDictionaryVersionLocatorRequestModel, optional, nullable) — A list of pronunciation dictionary locators (id, version_id) to be applied to the text."
 value = { field = { path = "pronunciation_dictionary_locators" } }
 
 [[claims]]
-models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven-turbo-v2", "eleven_flash_v2_5", "eleven_multilingual_v2"]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven_flash_v2_5", "eleven_multilingual_v2"]
 field = "streamInput"
 source = "https://elevenlabs.io/docs/api-reference/text-to-speech"
 quote = "The Text-to-Speech WebSockets API is designed to generate audio from partial text input while ensuring consistency throughout the generated audio."
 value = {}
 
 [[claims]]
-models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven-turbo-v2", "eleven_flash_v2_5", "eleven_multilingual_v2"]
+models = ["eleven-flash-v2", "eleven-turbo-v2.5", "eleven_flash_v2_5", "eleven_multilingual_v2"]
 field = "ssml"
 source = "https://elevenlabs.io/text-to-speech"
 quote = "<break> works on other models, <phoneme> only works on Flash v2 and Turbo v2 in English"

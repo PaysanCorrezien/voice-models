@@ -83,41 +83,6 @@ source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/hig
 documented = false
 
 [[claims]]
-models = ["mai-voice-2"]
-field = "voice"
-source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support"
-quote = "en-US-Harper:MAI-Voice-2"
-value = { field = { syntax = "<voice name=\"en-US-Harper:MAI-Voice-2\">" } }
-
-[[claims]]
-models = ["mai-voice-2"]
-field = "languageCount"
-source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support"
-quote = "en-US-Harper:MAI-Voice-2"
-value = { count = 15 }
-
-[[claims]]
-models = ["mai-voice-2", "mai-voice-2-flash"]
-field = "ssml"
-source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
-quote = "MAI-Voice models use the same Azure Speech API and SDK as other Azure neural and HD voices."
-value = { field = { syntax = "<speak>…</speak>" } }
-
-[[claims]]
-models = ["mai-voice-2", "mai-voice-2-flash"]
-field = "outputFormat"
-source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
-quote = "X-Microsoft-OutputFormat"
-value = { field = { path = "X-Microsoft-OutputFormat" } }
-
-[[claims]]
-models = ["mai-voice-2"]
-field = "voiceCloning"
-source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
-quote = "All MAI-Voice models support Instant Voice Cloning."
-value = { note = "Gated access." }
-
-[[claims]]
 models = ["mai-voice-2.1", "mai-voice-2.1-flash"]
 field = "seed"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"

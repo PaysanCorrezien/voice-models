@@ -106,20 +106,6 @@ quote = "VAD sensitivity threshold"
 value = { name = "Speech sensitivity", description = "Set how clear speech must be before it counts.", field = { path = "turn_detection.threshold" } }
 
 [[claims]]
-models = ["fun-realtime-asr-preview"]
-field = "formatting"
-source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
-quote = "ITN normalization, punctuation prediction"
-value = { always = true }
-
-[[claims]]
-models = ["fun-realtime-asr-preview"]
-field = "punctuation"
-source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
-quote = "punctuation prediction"
-value = { always = true }
-
-[[claims]]
 models = ["qwen3.5-omni-flash-realtime", "qwen3.5-omni-plus-realtime", "qwen3.8-omni-flash-realtime"]
 field = "textOutput"
 source = "https://www.alibabacloud.com/help/en/model-studio/client-events.md"
@@ -411,108 +397,6 @@ documented = false
 models = ["fun-audio-chat-8b"]
 field = "textOutput"
 source = "https://huggingface.co/FunAudioLLM/Fun-Audio-Chat-8B"
-documented = false
-
-[[claims]]
-models = ["fun-realtime-asr-preview"]
-field = "keytermWeights"
-source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
-documented = false
-
-[[claims]]
-models = ["fun-realtime-asr-preview"]
-field = "keytermPronunciations"
-source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
-documented = false
-
-[[claims]]
-models = ["fun-realtime-asr-preview"]
-field = "savedVocabulary"
-source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
-documented = false
-
-[[claims]]
-models = ["fun-realtime-asr-preview"]
-field = "contextFacts"
-source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
-documented = false
-
-[[claims]]
-models = ["fun-realtime-asr-preview"]
-field = "history"
-source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
-documented = false
-
-[[claims]]
-models = ["fun-realtime-asr-preview"]
-field = "spellingRules"
-source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
-documented = false
-
-[[claims]]
-models = ["fun-realtime-asr-preview"]
-field = "translationTerms"
-source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
-documented = false
-
-[[claims]]
-models = ["fun-realtime-asr-preview"]
-field = "strictLanguages"
-source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
-documented = false
-
-[[claims]]
-models = ["fun-realtime-asr-preview"]
-field = "profanityFilter"
-source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
-documented = false
-
-[[claims]]
-models = ["fun-realtime-asr-preview"]
-field = "captions"
-source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
-documented = false
-
-[[claims]]
-models = ["fun-realtime-asr-preview"]
-field = "summary"
-source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
-documented = false
-
-[[claims]]
-models = ["fun-realtime-asr-preview"]
-field = "sentiment"
-source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
-documented = false
-
-[[claims]]
-models = ["fun-realtime-asr-preview"]
-field = "topics"
-source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
-documented = false
-
-[[claims]]
-models = ["fun-realtime-asr-preview"]
-field = "endpointDelay"
-source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
-documented = false
-
-[[claims]]
-models = ["fun-realtime-asr-preview"]
-field = "noiseReduction"
-source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
-documented = false
-
-[[claims]]
-models = ["fun-realtime-asr-preview"]
-field = "alternatives"
-source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
-documented = false
-
-[[claims]]
-models = ["fun-realtime-asr-preview"]
-field = "knownSpeakers"
-source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
 documented = false
 
 [[claims]]

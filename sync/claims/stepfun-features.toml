@@ -1,7 +1,7 @@
 provider = "stepfun"
 
 [[claims]]
-models = ["stepaudio-2.5-tts", "stepaudio-3-tts", "step-tts-2"]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
 field = "volume"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
 quote = "The volume of the generated audio"
@@ -15,7 +15,7 @@ quote = "Whether to enable ITN"
 value = { field = { syntax = "enable_itn" } }
 
 [[claims]]
-models = ["stepaudio-2.5-asr", "stepaudio-3-asr", "stepaudio-3-asr-max"]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
 field = "formatting"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 quote = "Whether to enable ITN"
@@ -29,7 +29,7 @@ quote = "silence_duration_ms"
 value = { field = { syntax = "session.audio.input.turn_detection.silence_duration_ms" } }
 
 [[claims]]
-models = ["stepaudio-2.5-tts", "stepaudio-3-tts", "step-tts-2"]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
 field = "other.markdown"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
 quote = "Whether to enable Markdown filtering"
@@ -57,67 +57,55 @@ quote = "Fixed to [\"text\", \"audio\"]"
 value = { supported = false }
 
 [[claims]]
-models = ["step-audio-2-mini", "step-audio-r1.1", "stepaudio-3-realtime"]
+models = ["stepaudio-3-realtime"]
 field = "keyterms"
 source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
 documented = false
 
 [[claims]]
-models = ["step-audio-2-mini", "step-audio-r1.1", "stepaudio-3-realtime"]
+models = ["stepaudio-3-realtime"]
 field = "noiseReduction"
 source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
 documented = false
 
 [[claims]]
-models = ["step-audio-2-mini", "step-audio-r1.1", "stepaudio-3-realtime"]
+models = ["stepaudio-3-realtime"]
 field = "speed"
 source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
 documented = false
 
 [[claims]]
-models = ["step-audio-2-mini", "step-audio-r1.1", "stepaudio-3-realtime"]
+models = ["stepaudio-3-realtime"]
 field = "temperature"
 source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
 documented = false
 
 [[claims]]
-models = ["step-audio-2-mini", "step-audio-r1.1"]
-field = "textOutput"
-source = "https://platform.stepfun.ai/docs/en/api-reference/realtime/chat"
-documented = false
-
-[[claims]]
-models = ["step-audio-editx"]
-field = "volume"
-source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
-documented = false
-
-[[claims]]
-models = ["step-audio-editx", "step-tts-2", "stepaudio-2.5-tts", "stepaudio-3-tts"]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
 field = "pitch"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
 documented = false
 
 [[claims]]
-models = ["step-audio-editx", "step-tts-2", "stepaudio-2.5-tts", "stepaudio-3-tts"]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
 field = "pauses"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
 documented = false
 
 [[claims]]
-models = ["step-audio-editx", "step-tts-2", "stepaudio-2.5-tts", "stepaudio-3-tts"]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
 field = "normalization"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
 documented = false
 
 [[claims]]
-models = ["step-audio-editx", "step-tts-2", "stepaudio-2.5-tts", "stepaudio-3-tts"]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
 field = "temperature"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
 documented = false
 
 [[claims]]
-models = ["step-audio-editx", "step-tts-2", "stepaudio-2.5-tts", "stepaudio-3-tts"]
+models = ["stepaudio-2.5-tts", "stepaudio-3-tts"]
 field = "continuity"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/create-audio"
 documented = false
@@ -225,109 +213,109 @@ source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-stream"
 documented = false
 
 [[claims]]
-models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max", "stepaudio-3-asr"]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
 field = "keytermWeights"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 documented = false
 
 [[claims]]
-models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max", "stepaudio-3-asr"]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
 field = "keytermPronunciations"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 documented = false
 
 [[claims]]
-models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max", "stepaudio-3-asr"]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
 field = "savedVocabulary"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 documented = false
 
 [[claims]]
-models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max", "stepaudio-3-asr"]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
 field = "contextFacts"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 documented = false
 
 [[claims]]
-models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max", "stepaudio-3-asr"]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
 field = "history"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 documented = false
 
 [[claims]]
-models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max", "stepaudio-3-asr"]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
 field = "spellingRules"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 documented = false
 
 [[claims]]
-models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max", "stepaudio-3-asr"]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
 field = "translationTerms"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 documented = false
 
 [[claims]]
-models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max", "stepaudio-3-asr"]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
 field = "strictLanguages"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 documented = false
 
 [[claims]]
-models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max", "stepaudio-3-asr"]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
 field = "punctuation"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 documented = false
 
 [[claims]]
-models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max", "stepaudio-3-asr"]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
 field = "profanityFilter"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 documented = false
 
 [[claims]]
-models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max", "stepaudio-3-asr"]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
 field = "captions"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 documented = false
 
 [[claims]]
-models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max", "stepaudio-3-asr"]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
 field = "summary"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 documented = false
 
 [[claims]]
-models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max", "stepaudio-3-asr"]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
 field = "sentiment"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 documented = false
 
 [[claims]]
-models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max", "stepaudio-3-asr"]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
 field = "topics"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 documented = false
 
 [[claims]]
-models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max", "stepaudio-3-asr"]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
 field = "endpointDelay"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 documented = false
 
 [[claims]]
-models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max", "stepaudio-3-asr"]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
 field = "noiseReduction"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 documented = false
 
 [[claims]]
-models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max", "stepaudio-3-asr"]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
 field = "alternatives"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 documented = false
 
 [[claims]]
-models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max", "stepaudio-3-asr"]
+models = ["stepaudio-2.5-asr", "stepaudio-3-asr-max"]
 field = "knownSpeakers"
 source = "https://platform.stepfun.ai/docs/en/api-reference/audio/asr-sse"
 documented = false

@@ -12,9 +12,3 @@ models = ["moss-transcribe-diarize"]
 field = "onDevice"
 source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize"
 documented = false
-
-[[claims]]
-models = ["moss-transcribe-preview-2b"]
-field = "onDevice"
-source = "https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-preview-2B"
-documented = false

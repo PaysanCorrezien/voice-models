@@ -131,42 +131,6 @@ source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio-01"
 documented = false
 
 [[claims]]
-models = ["seed-audio-1-5"]
-field = "volume"
-source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio1-5colaunch"
-documented = false
-
-[[claims]]
-models = ["seed-audio-1-5"]
-field = "pitch"
-source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio1-5colaunch"
-documented = false
-
-[[claims]]
-models = ["seed-audio-1-5"]
-field = "pauses"
-source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio1-5colaunch"
-documented = false
-
-[[claims]]
-models = ["seed-audio-1-5"]
-field = "normalization"
-source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio1-5colaunch"
-documented = false
-
-[[claims]]
-models = ["seed-audio-1-5"]
-field = "temperature"
-source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio1-5colaunch"
-documented = false
-
-[[claims]]
-models = ["seed-audio-1-5"]
-field = "continuity"
-source = "https://docs.byteplus.com/en/docs/byteplusvoice/seedaudio1-5colaunch"
-documented = false
-
-[[claims]]
 models = ["seed-tts-3-0"]
 field = "pauses"
 source = "https://docs.byteplus.com/en/docs/byteplusvoice/seed-tts-3-0-websocket"

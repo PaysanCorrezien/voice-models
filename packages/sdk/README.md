@@ -2,7 +2,7 @@
 
 Typed client for the voice-models catalogue. It has no dependencies, and it reads the catalogue only: it does not call speech providers.
 
-The package is not published yet, and the catalogue has no public address, so `baseUrl` is required.
+Install it from the `.tgz` file in a release. The package is not on npm, and the catalogue has no public address, so the client needs a `baseUrl`. The [snapshot](#work-offline) needs none.
 
 ## Read the catalogue
 

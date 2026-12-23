@@ -1,8 +1,0 @@
-provider = "bytedance"
-
-[[claims]]
-models = ["seed-audio-1-5"]
-field = "price"
-source = "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-pricing"
-quote = "Dola-Seed-Audio-1.5 Text-to-audio $0.15"
-value = { amount = 0.15, unit = "minute", note = "Text to audio. With a video reference it costs $0.90 per minute, dubbing $0.60." }

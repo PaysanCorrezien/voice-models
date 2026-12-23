@@ -443,151 +443,151 @@ source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/fas
 documented = false
 
 [[claims]]
-models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+models = ["mai-transcribe-2.5", "mai-transcribe-2"]
 field = "keytermWeights"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 documented = false
 
 [[claims]]
-models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+models = ["mai-transcribe-2.5", "mai-transcribe-2"]
 field = "keytermPronunciations"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 documented = false
 
 [[claims]]
-models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+models = ["mai-transcribe-2.5", "mai-transcribe-2"]
 field = "savedVocabulary"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 documented = false
 
 [[claims]]
-models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+models = ["mai-transcribe-2.5", "mai-transcribe-2"]
 field = "contextFacts"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 documented = false
 
 [[claims]]
-models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+models = ["mai-transcribe-2.5", "mai-transcribe-2"]
 field = "history"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 documented = false
 
 [[claims]]
-models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+models = ["mai-transcribe-2.5", "mai-transcribe-2"]
 field = "spellingRules"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 documented = false
 
 [[claims]]
-models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+models = ["mai-transcribe-2.5", "mai-transcribe-2"]
 field = "translationTerms"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 documented = false
 
 [[claims]]
-models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+models = ["mai-transcribe-2.5", "mai-transcribe-2"]
 field = "strictLanguages"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 documented = false
 
 [[claims]]
-models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+models = ["mai-transcribe-2.5", "mai-transcribe-2"]
 field = "punctuation"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 documented = false
 
 [[claims]]
-models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+models = ["mai-transcribe-2.5", "mai-transcribe-2"]
 field = "formatting"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 documented = false
 
 [[claims]]
-models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+models = ["mai-transcribe-2.5", "mai-transcribe-2"]
 field = "profanityFilter"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 documented = false
 
 [[claims]]
-models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+models = ["mai-transcribe-2.5", "mai-transcribe-2"]
 field = "captions"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 documented = false
 
 [[claims]]
-models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+models = ["mai-transcribe-2.5", "mai-transcribe-2"]
 field = "summary"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 documented = false
 
 [[claims]]
-models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+models = ["mai-transcribe-2.5", "mai-transcribe-2"]
 field = "sentiment"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 documented = false
 
 [[claims]]
-models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+models = ["mai-transcribe-2.5", "mai-transcribe-2"]
 field = "topics"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 documented = false
 
 [[claims]]
-models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+models = ["mai-transcribe-2.5", "mai-transcribe-2"]
 field = "endpointDelay"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 documented = false
 
 [[claims]]
-models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+models = ["mai-transcribe-2.5", "mai-transcribe-2"]
 field = "noiseReduction"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 documented = false
 
 [[claims]]
-models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+models = ["mai-transcribe-2.5", "mai-transcribe-2"]
 field = "alternatives"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 documented = false
 
 [[claims]]
-models = ["mai-transcribe-1.5", "mai-transcribe-2-streaming", "mai-transcribe-2.5", "mai-transcribe-2"]
+models = ["mai-transcribe-2.5", "mai-transcribe-2"]
 field = "knownSpeakers"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
 documented = false
 
 [[claims]]
-models = ["mai-voice-1", "mai-voice-2-flash", "mai-voice-2.1-flash", "mai-voice-2.1", "mai-voice-2"]
+models = ["mai-voice-2.1-flash", "mai-voice-2.1"]
 field = "volume"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
 documented = false
 
 [[claims]]
-models = ["mai-voice-1", "mai-voice-2-flash", "mai-voice-2.1-flash", "mai-voice-2.1", "mai-voice-2"]
+models = ["mai-voice-2.1-flash", "mai-voice-2.1"]
 field = "pitch"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
 documented = false
 
 [[claims]]
-models = ["mai-voice-1", "mai-voice-2-flash", "mai-voice-2.1-flash", "mai-voice-2.1", "mai-voice-2"]
+models = ["mai-voice-2.1-flash", "mai-voice-2.1"]
 field = "pauses"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
 documented = false
 
 [[claims]]
-models = ["mai-voice-1", "mai-voice-2-flash", "mai-voice-2.1-flash", "mai-voice-2.1", "mai-voice-2"]
+models = ["mai-voice-2.1-flash", "mai-voice-2.1"]
 field = "normalization"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
 documented = false
 
 [[claims]]
-models = ["mai-voice-1", "mai-voice-2-flash", "mai-voice-2.1-flash", "mai-voice-2.1", "mai-voice-2"]
+models = ["mai-voice-2.1-flash", "mai-voice-2.1"]
 field = "temperature"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
 documented = false
 
 [[claims]]
-models = ["mai-voice-1", "mai-voice-2-flash", "mai-voice-2.1-flash", "mai-voice-2.1", "mai-voice-2"]
+models = ["mai-voice-2.1-flash", "mai-voice-2.1"]
 field = "continuity"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
 documented = false

@@ -1,9 +1,0 @@
-provider = "nlpearl"
-
-[[claims]]
-models = ["pearl-tts-v2-flash"]
-field = "languageCount"
-source = "https://developers.nlpearl.ai/pages/languages"
-quote = "en-HI French French, Canadian French fr-FR , fr-CA Italian Italian IT Spanish Spanish, Mex"
-replaces = true
-value = { codes = ["ar", "da", "de", "el", "en", "es", "fi", "fr", "he", "hi", "id", "it", "ja", "ko", "nl", "no", "pl", "pt", "ru", "sv", "tr", "vi", "yue", "zh"] }

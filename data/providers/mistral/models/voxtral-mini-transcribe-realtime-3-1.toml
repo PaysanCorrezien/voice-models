@@ -76,11 +76,11 @@ source = "realtime"
 field = { path = "session.language" }
 
 [features.keyterms]
-source = "realtime"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
 field = { path = "session.context_bias", as = "list" }
 
 [features.diarize]
-source = "realtime"
+source = "https://docs.mistral.ai/studio/audio/speech-to-text/transcribe-in-realtime"
 field = { path = "session.diarize" }
 
 [features.turnDetection]

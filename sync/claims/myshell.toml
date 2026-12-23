@@ -9,14 +9,6 @@ value = { count = 1, codes = ["en"] }
 replaces = true
 
 [[claims]]
-models = ["openvoicev2"]
-field = "languageCount"
-source = "https://huggingface.co/myshell-ai/OpenVoiceV2"
-quote = "English, Spanish, French, Chinese, Japanese and Korean are natively supported in OpenVoice V2."
-value = { count = 6, codes = ["en", "es", "fr", "zh", "ja", "ko"] }
-replaces = true
-
-[[claims]]
 models = ["melotts-english"]
 field = "voice"
 source = "https://huggingface.co/myshell-ai/MeloTTS-English"
@@ -38,52 +30,15 @@ quote = "# Speed is adjustable"
 value = { field = { path = "speed" } }
 
 [[claims]]
-models = ["openvoicev2"]
-field = "voice"
-source = "https://huggingface.co/myshell-ai/OpenVoiceV2"
-documented = false
-
-[[claims]]
-models = ["openvoicev2"]
-field = "language"
-source = "https://huggingface.co/myshell-ai/OpenVoiceV2"
-documented = false
-
-[[claims]]
-models = ["openvoicev2"]
-field = "emotion"
-source = "https://huggingface.co/myshell-ai/OpenVoiceV2"
-quote = "OpenVoice enables granular control over voice styles, such as emotion and accent"
-value = { note = "Set as a voice style." }
-
-[[claims]]
 models = ["melotts-english"]
 field = "price"
 source = "https://huggingface.co/myshell-ai/MeloTTS-English"
 documented = false
 
 [[claims]]
-models = ["openvoicev2"]
-field = "price"
-source = "https://huggingface.co/myshell-ai/OpenVoiceV2"
-documented = false
-
-[[claims]]
-models = ["openvoicev2"]
-field = "speed"
-source = "https://huggingface.co/myshell-ai/OpenVoiceV2"
-documented = false
-
-[[claims]]
 models = ["melotts-english"]
 field = "instructions"
 source = "https://huggingface.co/myshell-ai/MeloTTS-English"
-documented = false
-
-[[claims]]
-models = ["openvoicev2"]
-field = "instructions"
-source = "https://huggingface.co/myshell-ai/OpenVoiceV2"
 documented = false
 
 [[claims]]
@@ -99,22 +54,9 @@ source = "https://huggingface.co/myshell-ai/MeloTTS-English"
 documented = false
 
 [[claims]]
-models = ["openvoicev2"]
-field = "voiceCloning"
-source = "https://huggingface.co/myshell-ai/OpenVoiceV2"
-quote = "Accurate Tone Color Cloning. OpenVoice can accurately clone the reference tone color and generate speech in multiple languages and accents."
-value = {}
-
-[[claims]]
 models = ["melotts-english"]
 field = "timestamps"
 source = "https://huggingface.co/myshell-ai/MeloTTS-English"
-documented = false
-
-[[claims]]
-models = ["openvoicev2"]
-field = "timestamps"
-source = "https://huggingface.co/myshell-ai/OpenVoiceV2"
 documented = false
 
 [[claims]]
@@ -124,21 +66,9 @@ source = "https://huggingface.co/myshell-ai/MeloTTS-English"
 documented = false
 
 [[claims]]
-models = ["openvoicev2"]
-field = "stream"
-source = "https://huggingface.co/myshell-ai/OpenVoiceV2"
-documented = false
-
-[[claims]]
 models = ["melotts-english"]
 field = "outputFormat"
 source = "https://huggingface.co/myshell-ai/MeloTTS-English"
-documented = false
-
-[[claims]]
-models = ["openvoicev2"]
-field = "outputFormat"
-source = "https://huggingface.co/myshell-ai/OpenVoiceV2"
 documented = false
 
 [[claims]]
@@ -148,21 +78,9 @@ source = "https://huggingface.co/myshell-ai/MeloTTS-English"
 documented = false
 
 [[claims]]
-models = ["openvoicev2"]
-field = "sampleRate"
-source = "https://huggingface.co/myshell-ai/OpenVoiceV2"
-documented = false
-
-[[claims]]
 models = ["melotts-english"]
 field = "seed"
 source = "https://huggingface.co/myshell-ai/MeloTTS-English"
-documented = false
-
-[[claims]]
-models = ["openvoicev2"]
-field = "seed"
-source = "https://huggingface.co/myshell-ai/OpenVoiceV2"
 documented = false
 
 [[claims]]
@@ -172,21 +90,9 @@ source = "https://huggingface.co/myshell-ai/MeloTTS-English"
 documented = false
 
 [[claims]]
-models = ["openvoicev2"]
-field = "pronunciation"
-source = "https://huggingface.co/myshell-ai/OpenVoiceV2"
-documented = false
-
-[[claims]]
 models = ["melotts-english"]
 field = "voiceDesign"
 source = "https://huggingface.co/myshell-ai/MeloTTS-English"
-documented = false
-
-[[claims]]
-models = ["openvoicev2"]
-field = "voiceDesign"
-source = "https://huggingface.co/myshell-ai/OpenVoiceV2"
 documented = false
 
 [[claims]]
@@ -196,31 +102,13 @@ source = "https://huggingface.co/myshell-ai/MeloTTS-English"
 documented = false
 
 [[claims]]
-models = ["openvoicev2"]
-field = "multiSpeaker"
-source = "https://huggingface.co/myshell-ai/OpenVoiceV2"
-documented = false
-
-[[claims]]
 models = ["melotts-english"]
 field = "streamInput"
 source = "https://huggingface.co/myshell-ai/MeloTTS-English"
 documented = false
 
 [[claims]]
-models = ["openvoicev2"]
-field = "streamInput"
-source = "https://huggingface.co/myshell-ai/OpenVoiceV2"
-documented = false
-
-[[claims]]
 models = ["melotts-english"]
 field = "ssml"
 source = "https://huggingface.co/myshell-ai/MeloTTS-English"
-documented = false
-
-[[claims]]
-models = ["openvoicev2"]
-field = "ssml"
-source = "https://huggingface.co/myshell-ai/OpenVoiceV2"
 documented = false

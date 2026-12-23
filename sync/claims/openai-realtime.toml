@@ -176,10 +176,3 @@ field = "webrtc"
 source = "https://developers.openai.com/api/docs/guides/realtime-conversations"
 quote = "Once you have connected to the Realtime API through either WebRTC or WebSocket , you can call a Realtime model"
 value = {}
-
-[[claims]]
-models = ["gpt-realtime-whisper"]
-field = "turnDetection"
-source = "https://developers.openai.com/api/docs/guides/realtime-vad"
-quote = "For gpt-live-transcribe and gpt-realtime-whisper , omit turn detection or set it to null ."
-value = { supported = false }

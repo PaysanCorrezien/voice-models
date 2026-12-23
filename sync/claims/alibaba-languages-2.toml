@@ -21,9 +21,3 @@ models = ["qwen-audio-3.0-realtime-flash", "qwen-audio-3.0-realtime-plus"]
 field = "languageCount"
 source = "https://www.alibabacloud.com/help/en/model-studio/fun-audiochat-client-events.md"
 documented = false
-
-[[claims]]
-models = ["fun-realtime-asr-preview"]
-field = "languageCount"
-source = "https://www.alibabacloud.com/help/en/model-studio/fun-asr-realtime.md"
-documented = false

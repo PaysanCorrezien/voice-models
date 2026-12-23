@@ -7,27 +7,3 @@ source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rel
 quote = "44 voices across en-CA, en-US, ja-JP, ko-KR, pt-PT, and zh-CN"
 replaces = true
 value = { codes = ["en", "ja", "ko", "pt", "zh"], atLeast = true }
-
-[[claims]]
-models = ["mai-transcribe-1.5"]
-field = "languageCount"
-source = "https://web.archive.org/web/20260609072413/https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe"
-quote = "The following languages are currently supported"
-replaces = true
-value = { codes = ["ar", "as", "bg", "bn", "ca", "cs", "da", "de", "el", "en", "es", "et", "fi", "fr", "gu", "hi", "hu", "id", "it", "ja", "kn", "ko", "lt", "ml", "mr", "nl", "no", "or", "pa", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "ta", "te", "th", "tr", "uk", "vi"] }
-
-[[claims]]
-models = ["mai-transcribe-2-streaming"]
-field = "languageCount"
-source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-transcribe-2-streaming"
-quote = "The following languages are currently supported"
-replaces = true
-value = { codes = ["af", "ar", "as", "az", "bg", "bn", "bs", "ca", "cs", "da", "de", "el", "en", "es", "et", "fa", "fi", "fil", "fr", "gl", "gu", "he", "hi", "hu", "hy", "id", "is", "it", "ja", "kk", "kn", "ko", "lt", "lv", "mk", "ml", "mr", "ms", "ne", "nl", "no", "or", "pa", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "vi", "yue", "zh"] }
-
-[[claims]]
-models = ["mai-voice-1"]
-field = "languageCount"
-source = "https://web.archive.org/web/20260604062021/https://learn.microsoft.com/en-us/azure/ai-services/speech-service/mai-voices"
-quote = "MAI-Voice-1 is optimized for expressive, conversational, and long-form scenarios in English (US)"
-replaces = true
-value = { codes = ["en"] }

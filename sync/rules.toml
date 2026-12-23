@@ -1,4 +1,8 @@
 [providers]
+hithink = false
+nlpearl = false
+thinking-machines = false
+xiaomi = false
 alibaba_cloud = "alibaba"
 qwen = "alibaba"
 funaudiollm = "alibaba"
@@ -34,7 +38,7 @@ sarvamai = "sarvam"
 fixie-ai = "ultravox"
 zai-org = "zai"
 myshell-ai = "myshell"
-xiaomimimo = "xiaomi"
+xiaomimimo = false
 salesforce-sovereign-intelligence = "salesforce"
 vita-mllm = "vita"
 servicenow-ai = "servicenow"
@@ -46,9 +50,10 @@ pnnbao-ump = "vieneu"
 rhasspy = "piper"
 
 [names.alibaba]
+"Fun-Realtime-ASR-preview, Alibaba" = false
+"QwenAudio4-TTS-Preview" = false
 "Qwen-Audio-3.1-ASR Flash Filetrans" = "Qwen-Audio-3.1-ASR Flash"
 "Qwen Audio 3.1 ASR Flash Message" = "Qwen-Audio-3.1-ASR Flash Message"
-"Fun-Realtime-ASR-preview, Alibaba" = "Fun-Realtime-ASR Preview"
 "Qwen3.5 Omni Flash" = false
 "Qwen3 Omni 30B A3B Instruct (Realtime)" = "Qwen3-Omni-30B-A3B-Instruct"
 "Qwen3 TTS" = false
@@ -68,6 +73,11 @@ rhasspy = "piper"
 "Universal-3.6 Pro Realtime - Max Accuracy" = "Universal-3.6 Pro Realtime"
 
 [names.microsoft]
+"MAI-Transcribe-1.5" = false
+"MAI-Transcribe-2-Streaming" = false
+"MAI-Voice-1" = false
+"MAI-Voice-2-Flash" = false
+"MAI-Voice-2" = false
 "Azure STT Real-time Transcription" = "Azure Speech Realtime"
 "Azure Speech 11-2026" = "Azure Speech"
 
@@ -86,6 +96,7 @@ rhasspy = "piper"
 "Deepgram Nova-3 Realtime" = "nova-3-streaming"
 
 [names.deepinfra]
+"MiMo-V2.5-TTS" = false
 "Voxtral Small, Deepinfra" = "Voxtral Small 24B 2507"
 "Voxtral Mini, Deepinfra" = "Voxtral Mini 3B 2507"
 "Whisper (L, v3), Deepinfra" = "Whisper Large v3"
@@ -174,18 +185,18 @@ rhasspy = "piper"
 "Falcon 2" = false
 
 [names.nvidia]
-"Nemotron 3 ASR 80ms" = "Nemotron 3 ASR"
-"Nemotron 3 ASR 160ms" = "Nemotron 3 ASR"
-"Nemotron 3 ASR 560ms" = "Nemotron 3 ASR"
-"Nemotron 3 ASR 1120ms" = "Nemotron 3 ASR"
-"Nemotron 3 VoiceChat (V1)" = "Nemotron 3 VoiceChat"
+"Nemotron 3 ASR 80ms" = false
+"Nemotron 3 ASR 160ms" = false
+"Nemotron 3 ASR 560ms" = false
+"Nemotron 3 ASR 1120ms" = false
+"Nemotron 3 VoiceChat (V1)" = false
 "Magpie-Multilingual 357M (Feb 2026)" = "Magpie Multilingual 357M"
 "personaplex-7b-v1" = "PersonaPlex"
 "NVIDIA-Nemotron-3.5-Transcribe-30B-A4B" = "Nemotron 3.5 Transcribe 30B"
 
 [names.openai]
+"OpenAI GPT Realtime Whisper" = false
 "tts:GPT-Realtime-2" = false
-"OpenAI GPT Realtime Whisper" = "GPT-Realtime-Whisper"
 "GPT-Realtime-2.1 High" = "GPT-Realtime-2.1"
 "GPT-Realtime-2.1 Minimal" = "GPT-Realtime-2.1"
 "GPT-Realtime-2.1 Mini Minimal" = "GPT-Realtime-2.1 Mini"
@@ -231,9 +242,12 @@ rhasspy = "piper"
 "Speechmatics Agent STT Linden 1" = "Linden 1"
 
 [names.stepfun]
-"Step-Audio R1.1 (Realtime)" = "Step-Audio-R1.1"
-"Step Audio EditX (Mar 2026)" = "Step Audio EditX"
-"Step TTS 2 (Mar 2026)" = "Step TTS 2"
+"StepAudio 3 ASR" = false
+"Step Audio EditX (Mar 2026)" = false
+"Step TTS 2 (Mar 2026)" = false
+"Step-Audio R1.1 (Realtime)" = false
+"Step-Audio-2-mini" = false
+"Step-Audio-R1.1" = false
 "StepAudio 2.5 TTS (Aug 2026)" = "StepAudio 2.5 TTS"
 
 [names.telnyx]
@@ -241,9 +255,6 @@ rhasspy = "piper"
 "Speech 2.8 Turbo" = "MiniMax Speech 2.8 Turbo"
 "Polly Neural" = "Amazon Polly Neural"
 "Polly Standard" = "Amazon Polly Standard"
-
-[names.thinking-machines]
-"Inkling Interaction (Inkling 2)" = "Inkling Interaction"
 
 [names.together]
 "Whisper Large v3, together.ai" = "Whisper Large v3"
@@ -274,6 +285,7 @@ rhasspy = "piper"
 "Muse Voice Transcribe 1.0" = "Muse Voice Transcribe"
 
 [names.krafton]
+"Raon SpeechLM" = false
 "Raon-SpeechChat-9B" = "Raon SpeechChat"
 
 [names.kyutai]
@@ -300,6 +312,23 @@ rhasspy = "piper"
 
 [names.piper]
 "piper-voices" = "Piper"
+
+[names.maya-research]
+"Maya 2 Flash" = false
+"Maya 2 Global" = false
+"Maya 2 Native" = false
+
+[names.ant-group]
+"Ming-3.0-tts" = false
+
+[names.bytedance]
+"Seed Audio 1.5" = false
+
+[names.zai]
+"GLM-ASR-Nano-2512" = false
+
+[names.openmoss]
+"MOSS-Transcribe-preview-2B" = false
 
 [huggingface]
 live = [

@@ -140,20 +140,6 @@ quote = "The server sends one `timestamps` event per synthesis request"
 value = { note = "WebSocket only, English and Spanish. Times are estimated." }
 
 [[claims]]
-models = ["mist-v2"]
-field = "languageCount"
-source = "https://docs.rime.ai/docs/migrate-legacy-mist.md"
-quote = "Mist v3 serves the same four languages as Mist v2: English, French, German, and Spanish."
-value = { count = 4 }
-
-[[claims]]
-models = ["mist-v2"]
-field = "speed"
-source = "https://docs.rime.ai/docs/migrate-legacy-mist.md"
-quote = "On Mist v2, `speedAlpha` below 1.0 is faster."
-value = { field = { path = "speedAlpha" }, note = "Reversed: lower is faster." }
-
-[[claims]]
 models = ["coda", "coda-v2"]
 field = "instructions"
 source = "https://docs.rime.ai/api-reference/coda/http.md"

@@ -60,13 +60,6 @@ source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/trans
 documented = false
 
 [[claims]]
-models = ["universal-3-5-pro"]
-field = "prompt"
-source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"
-quote = "Note: This parameter is only supported for the AssemblyAI-STT-3.7 model."
-value = { supported = false }
-
-[[claims]]
 models = ["universal-2"]
 field = "tagAudioEvents"
 source = "https://www.assemblyai.com/docs/pre-recorded-audio/api-reference/transcripts/submit"

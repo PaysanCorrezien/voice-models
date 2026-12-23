@@ -21,12 +21,6 @@ source = "https://developers.openai.com/api/docs/models/gpt-live-transcribe.md"
 documented = false
 
 [[claims]]
-models = ["gpt-realtime-whisper"]
-field = "languageCount"
-source = "https://developers.openai.com/api/docs/models/gpt-realtime-whisper.md"
-documented = false
-
-[[claims]]
 models = ["gpt-live-1"]
 field = "languageCount"
 source = "https://developers.openai.com/api/docs/models/gpt-live-1.md"

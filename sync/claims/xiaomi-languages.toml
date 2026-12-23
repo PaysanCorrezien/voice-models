@@ -1,9 +1,0 @@
-provider = "xiaomi"
-
-[[claims]]
-models = ["mimo-v2.5-tts"]
-field = "languageCount"
-source = "https://mimo.mi.com/docs/en-US/quick-start/usage-guide/audio/speech-synthesis-v2.5"
-quote = "Chinese and English are supported : the model supports both Chinese and English voice timb"
-replaces = true
-value = { codes = ["en", "zh"] }

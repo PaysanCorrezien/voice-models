@@ -17,22 +17,6 @@ replaces = true
 value = { codes = ["af", "ar", "as", "az", "bg", "bn", "bs", "ca", "cs", "da", "de", "el", "en", "es", "et", "fa", "fi", "fil", "fr", "gl", "gu", "he", "hi", "hu", "hy", "id", "is", "it", "ja", "kk", "kn", "ko", "lt", "lv", "mk", "ml", "mr", "ms", "ne", "nl", "no", "or", "pa", "pl", "pt", "ro", "ru", "sk", "sl", "sv", "sw", "ta", "te", "th", "tr", "uk", "ur", "vi", "yue", "zh"] }
 
 [[claims]]
-models = ["mai-voice-2"]
-field = "languageCount"
-source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support"
-quote = "de-DE-Klaus:MAI-Voice-2 1 (Male) Styles angry , confused , d"
-replaces = true
-value = { codes = ["de", "en", "es", "fr", "hi", "hu", "it", "ko", "nl", "pt", "ro", "ru", "th", "tr", "zh"] }
-
-[[claims]]
-models = ["mai-voice-2-flash"]
-field = "languageCount"
-source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support"
-quote = "de-DE-Klaus:MAI-Voice-2-Flash 1 (Male) Styles angry , confus"
-replaces = true
-value = { codes = ["de", "en", "es", "fr", "hi", "hu", "id", "it", "ja", "ko", "nl", "pt", "ro", "ru", "th", "tr", "vi", "zh"] }
-
-[[claims]]
 models = ["mai-voice-2.1", "mai-voice-2.1-flash"]
 field = "languageCount"
 source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support"
