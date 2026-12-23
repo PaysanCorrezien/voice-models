@@ -14,27 +14,54 @@ amount = 3.67
 unit = "million_characters"
 source = "artificial-analysis-tts"
 
+[languages]
+codes = ["ar", "en", "hi", "ja", "ko", "th", "vi", "yue", "zh"]
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+
 [undocumented]
-languageCount = "https://airy.so"
-voice = "https://airy.so"
-language = "https://airy.so"
-speed = "https://airy.so"
-instructions = "https://airy.so"
-emotion = "https://airy.so"
-voiceCloning = "https://airy.so"
-timestamps = "https://airy.so"
-stream = "https://airy.so"
-outputFormat = "https://airy.so"
-sampleRate = "https://airy.so"
-seed = "https://airy.so"
-pronunciation = "https://airy.so"
-voiceDesign = "https://airy.so"
-multiSpeaker = "https://airy.so"
-streamInput = "https://airy.so"
-ssml = "https://airy.so"
-volume = "https://airy.so"
-pitch = "https://airy.so"
-pauses = "https://airy.so"
-normalization = "https://airy.so"
-temperature = "https://airy.so"
-continuity = "https://airy.so"
+speed = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+instructions = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+emotion = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+voiceCloning = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+timestamps = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+seed = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+pronunciation = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+voiceDesign = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+multiSpeaker = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+streamInput = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+ssml = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+volume = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+pitch = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+pauses = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+normalization = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+temperature = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+continuity = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+
+[features.voice]
+field = { path = "voice" }
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+
+[features.language]
+field = { path = "language" }
+values = ["ar", "en", "hi", "ja", "ko", "th", "vi", "yue", "zh"]
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+
+[features.stream]
+note = "Uses the /v1/audio/speech/stream endpoint."
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis-stream"
+
+[features.outputFormat]
+field = { path = "response_format" }
+values = ["mp3", "opus", "pcm", "wav"]
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+
+[features.sampleRate]
+field = { path = "sample_rate" }
+note = "Only with PCM output."
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+
+[other.speakingStyle]
+name = "Speaking style"
+description = "Choose a normal, bright, calm or whispered delivery."
+field = { path = "style" }
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"

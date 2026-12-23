@@ -3,137 +3,156 @@ provider = "airy"
 [[claims]]
 models = ["airy-tts"]
 field = "languageCount"
-source = "https://airy.so"
-documented = false
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+quote = "en, ko, zh, yue, ja, ar, hi, th, or vi"
+replaces = true
+value = { codes = ["ar", "en", "hi", "ja", "ko", "th", "vi", "yue", "zh"] }
 
 [[claims]]
 models = ["airy-tts"]
 field = "voice"
-source = "https://airy.so"
-documented = false
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+quote = "voice string id from GET /v1/voices"
+replaces = true
+value = { field = { path = "voice" } }
 
 [[claims]]
 models = ["airy-tts"]
 field = "language"
-source = "https://airy.so"
-documented = false
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+quote = "language string en, ko, zh, yue, ja, ar, hi, th, or vi"
+replaces = true
+value = { field = { path = "language" }, values = ["ar", "en", "hi", "ja", "ko", "th", "vi", "yue", "zh"] }
 
 [[claims]]
 models = ["airy-tts"]
 field = "speed"
-source = "https://airy.so"
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
 documented = false
 
 [[claims]]
 models = ["airy-tts"]
 field = "instructions"
-source = "https://airy.so"
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
 documented = false
 
 [[claims]]
 models = ["airy-tts"]
 field = "emotion"
-source = "https://airy.so"
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
 documented = false
 
 [[claims]]
 models = ["airy-tts"]
 field = "voiceCloning"
-source = "https://airy.so"
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
 documented = false
 
 [[claims]]
 models = ["airy-tts"]
 field = "timestamps"
-source = "https://airy.so"
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
 documented = false
 
 [[claims]]
 models = ["airy-tts"]
 field = "stream"
-source = "https://airy.so"
-documented = false
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis-stream"
+quote = "The response body streams raw mono audio bytes in the selected format"
+replaces = true
+value = { note = "Uses the /v1/audio/speech/stream endpoint." }
 
 [[claims]]
 models = ["airy-tts"]
 field = "outputFormat"
-source = "https://airy.so"
-documented = false
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+quote = "response_format string wav, pcm, mp3, or opus"
+replaces = true
+value = { field = { path = "response_format" }, values = ["mp3", "opus", "pcm", "wav"] }
 
 [[claims]]
 models = ["airy-tts"]
 field = "sampleRate"
-source = "https://airy.so"
-documented = false
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+quote = "Output sample rate in Hz. Available only for PCM."
+replaces = true
+value = { field = { path = "sample_rate" }, note = "Only with PCM output." }
 
 [[claims]]
 models = ["airy-tts"]
 field = "seed"
-source = "https://airy.so"
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
 documented = false
 
 [[claims]]
 models = ["airy-tts"]
 field = "pronunciation"
-source = "https://airy.so"
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
 documented = false
 
 [[claims]]
 models = ["airy-tts"]
 field = "voiceDesign"
-source = "https://airy.so"
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
 documented = false
 
 [[claims]]
 models = ["airy-tts"]
 field = "multiSpeaker"
-source = "https://airy.so"
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
 documented = false
 
 [[claims]]
 models = ["airy-tts"]
 field = "streamInput"
-source = "https://airy.so"
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
 documented = false
 
 [[claims]]
 models = ["airy-tts"]
 field = "ssml"
-source = "https://airy.so"
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
 documented = false
 
 [[claims]]
 models = ["airy-tts"]
 field = "volume"
-source = "https://airy.so"
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
 documented = false
 
 [[claims]]
 models = ["airy-tts"]
 field = "pitch"
-source = "https://airy.so"
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
 documented = false
 
 [[claims]]
 models = ["airy-tts"]
 field = "pauses"
-source = "https://airy.so"
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
 documented = false
 
 [[claims]]
 models = ["airy-tts"]
 field = "normalization"
-source = "https://airy.so"
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
 documented = false
 
 [[claims]]
 models = ["airy-tts"]
 field = "temperature"
-source = "https://airy.so"
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
 documented = false
 
 [[claims]]
 models = ["airy-tts"]
 field = "continuity"
-source = "https://airy.so"
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
 documented = false
+
+[[claims]]
+models = ["airy-tts"]
+field = "other.speakingStyle"
+source = "https://airy.so/cloud-api/docs/api/tts/speech-synthesis"
+quote = "Speaking style: normal, bright, calm, or whisper"
+value = { name = "Speaking style", description = "Choose a normal, bright, calm or whispered delivery.", field = { path = "style" } }
