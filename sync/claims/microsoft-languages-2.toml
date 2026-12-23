@@ -3,8 +3,10 @@ provider = "microsoft"
 [[claims]]
 models = ["azure-hd-2.5"]
 field = "languageCount"
-source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
-documented = false
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes"
+quote = "44 voices across en-CA, en-US, ja-JP, ko-KR, pt-PT, and zh-CN"
+replaces = true
+value = { codes = ["en", "ja", "ko", "pt", "zh"], atLeast = true }
 
 [[claims]]
 models = ["mai-transcribe-1.5"]

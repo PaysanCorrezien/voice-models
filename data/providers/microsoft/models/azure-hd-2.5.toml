@@ -15,11 +15,15 @@ unit = "million_characters"
 note = "Azure lists one price for its HD voices."
 source = "https://azure.microsoft.com/en-us/pricing/details/speech/"
 
+[languages]
+codes = ["en", "ja", "ko", "pt", "zh"]
+atLeast = true
+source = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/releasenotes"
+
 [undocumented]
 seed = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
 voiceDesign = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
 continuity = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
-languageCount = "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices"
 
 [features.voice]
 field = { path = "voice.name" }
